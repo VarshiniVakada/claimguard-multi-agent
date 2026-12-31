@@ -149,17 +149,13 @@ def _aggregate_chunk_nli(
             "supporting_text": support_text, "contradicting_text": conflict_text}
 
 
-def evaluate_evidence_sufficiency(
+def assess_claim_evidence(
     claims: List[ExtractedClaim],
     per_claim_evidence: List[List[RetrievedEvidence]],
-    all_doc_types: List[str],
-) -> Tuple[List[ClaimAssessment], GatewaySummary]:
-    """
-    Core ClaimGuard research contribution:
-    Ranks evidence with reliability weights, runs sentence-level NLI contradiction detection
-    plus deterministic numeric/entity checks, and routes the case through the Evidence Sufficiency Gateway.
-    """
-    present_doc_types = {dt.lower() for dt in all_doc_types if dt}
+) -> Tuple[List[ClaimAssessment], List[str]]:
+    """Run the unchanged Phase 9A reliability, NLI and claim scoring stage."""
+    if len(claims) != len(per_claim_evidence):
+        raise ValueError("Evidence rows must align with factual claims.")
 
     # Build sentence-level (premise, hypothesis) pairs for ONE fast batched NLI inference
     nli_pairs: List[Tuple[str, str]] = []
@@ -306,6 +302,16 @@ def evaluate_evidence_sufficiency(
             )
         )
 
+    return claim_assessments, all_conflicts
+
+
+def evaluate_gateway(
+    claim_assessments: List[ClaimAssessment],
+    all_conflicts: List[str],
+    all_doc_types: List[str],
+) -> GatewaySummary:
+    """Apply the unchanged Phase 9A case-level ESG formula and decision policy."""
+    present_doc_types = {dt.lower() for dt in all_doc_types if dt}
     total = len(claim_assessments)
     supported_count = sum(1 for c in claim_assessments if c.verdict == "SUPPORTED")
     partial_count = sum(1 for c in claim_assessments if c.verdict == "PARTIALLY_SUPPORTED")
@@ -393,4 +399,14 @@ def evaluate_evidence_sufficiency(
         },
     )
 
-    return claim_assessments, summary
+    return summary
+
+
+def evaluate_evidence_sufficiency(
+    claims: List[ExtractedClaim],
+    per_claim_evidence: List[List[RetrievedEvidence]],
+    all_doc_types: List[str],
+) -> Tuple[List[ClaimAssessment], GatewaySummary]:
+    """Compatibility entry point for existing evaluation scripts and callers."""
+    assessments, conflicts = assess_claim_evidence(claims, per_claim_evidence)
+    return assessments, evaluate_gateway(assessments, conflicts, all_doc_types)

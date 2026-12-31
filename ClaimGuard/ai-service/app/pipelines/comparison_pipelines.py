@@ -11,10 +11,13 @@ from app.models.schemas import (
     GatewaySummary,
     TextChunk,
 )
-from app.services.claim_extractor import extract_claims
-from app.services.evidence_conflict_service import apply_evidence_conflict_review
+from app.agents.claim_analysis_agent import ClaimAnalysisAgent
+from app.agents.evidence_retrieval_agent import EvidenceRetrievalAgent
+from app.agents.evidence_verification_agent import EvidenceVerificationAgent
+from app.agents.decision_recommendation_agent import DecisionRecommendationAgent
+from app.orchestration.agent_orchestrator import AgentOrchestrator
+from app.orchestration.workflow_state import ARCHITECTURE_VERSION
 from app.services.ollama_service import generate_with_ollama
-from app.services.sufficiency_gateway import evaluate_evidence_sufficiency
 from app.services.vector_store import retrieve_evidence_for_claims, retrieve_sentence_evidence_for_claims
 
 
@@ -246,61 +249,21 @@ def compare_all_approaches(
     top_k: int = DEFAULT_TOP_K,
     run_llm: bool = True,
 ) -> CompareResponse:
-    """Run all three approaches on the same complaint and evidence."""
-    all_claims = extract_claims(complaint_text)
-
-    # Only factual claims should undergo verification.
-    claims = [
-        claim for claim in all_claims
-        if claim.claim_type not in {"refund_request", "context"}
-    ]
-    if len(claims) > 100:
-        raise ValueError("Complaint contains too many factual clauses; split into separate cases.")
-    claim_texts = [claim.text for claim in claims]
-
-    if claim_texts:
-        basic_evidence, _ = retrieve_evidence_for_claims(
-            claims=claim_texts,
-            chunks=chunks,
-            top_k=top_k,
-        )
-        per_claim_evidence, total_indexed = retrieve_sentence_evidence_for_claims(
-            claims=claim_texts, chunks=chunks, top_k=top_k,
-        )
-    else:
-        basic_evidence = []
-        per_claim_evidence = []
-        total_indexed = 0
-
-    # Deduplicate retrieved chunks for Approach 2 (Basic RAG)
-    seen_ids = set()
-    unique_retrieved: List[dict] = []
-    for ev_list in basic_evidence:
-        for ev in ev_list:
-            identity = (ev.document_id, ev.source_name, ev.page_number, ev.chunk_id, ev.text)
-            if identity not in seen_ids:
-                seen_ids.add(identity)
-                unique_retrieved.append(ev.model_dump())
-
-    all_doc_types = [c.document_type for c in chunks]
-    assessments, gateway = evaluate_evidence_sufficiency(
-        claims=claims,
-        per_claim_evidence=per_claim_evidence,
-        all_doc_types=all_doc_types,
+    """Compare unchanged baselines with the four-agent ClaimGuard workflow."""
+    orchestrator = AgentOrchestrator(
+        ClaimAnalysisAgent(),
+        EvidenceRetrievalAgent(retrieve_evidence_for_claims, retrieve_sentence_evidence_for_claims),
+        EvidenceVerificationAgent(),
+        DecisionRecommendationAgent(run_claimguard_approach, _citation_label),
     )
+    workflow = orchestrator.run(complaint_text, chunks, top_k, run_llm)
+    unique_retrieved = [ev.model_dump() for ev in workflow.retrieval.basic_unique]
 
-    # Independent consistency review checks all attached evidence, even
-    # when a relevant discrepancy did not appear in the top-k NLI results.
-    review_sources = []
-    if claims:
-        gateway, review_sources = apply_evidence_conflict_review(
-            complaint_text, chunks, gateway
-        )
-
+    # The baselines are comparison harnesses, not agents. They do not receive
+    # ESG verdicts, NLI results, reliability weights or full-pipeline citations.
     if run_llm:
         approach_1 = run_ordinary_llm_approach(complaint_text)
         approach_2 = run_basic_rag_approach(complaint_text, unique_retrieved)
-        approach_3 = run_claimguard_approach(complaint_text, assessments, gateway)
     else:
         approach_1 = ApproachResult(
             approach="ordinary_llm",
@@ -327,33 +290,17 @@ def compare_all_approaches(
             model=OLLAMA_MODEL,
             used_ollama=False,
         )
-        approach_3 = run_claimguard_approach(complaint_text, assessments, gateway, run_llm=False)
-
-    if review_sources:
-        # Independent review groups complete documents; do not falsely
-        # attach an arbitrary sentence/page to a document-level discrepancy.
-        for source in review_sources:
-            item = next((c for c in chunks if (f"{c.source_name} [{c.document_id}]" if c.document_id else c.source_name) == source), None)
-            citation = EvidenceCitation(
-                citation_id=f"C{len(approach_3.citation_details)+1}", role="document_review",
-                source_name=item.source_name if item else source,
-                document_id=item.document_id if item else None,
-            )
-            approach_3.citation_details.append(citation)
-            approach_3.citations.append(_citation_label(citation))
-        approach_3.warnings.append(
-            "Independent evidence consistency review: reported discrepancies require "
-            "manual reconciliation; claim-level scores and counts are unchanged."
-        )
 
     return CompareResponse(
-        total_indexed_chunks=total_indexed,
-        claim_count=len(claims),
-        gateway=gateway,
-        claim_assessments=assessments,
+        architecture_version=ARCHITECTURE_VERSION,
+        agent_trace=workflow.trace,
+        total_indexed_chunks=workflow.retrieval.total_indexed_chunks,
+        claim_count=len(workflow.analysis.claims),
+        gateway=workflow.decision.gateway,
+        claim_assessments=workflow.verification.assessments,
         approaches={
             "ordinary_llm": approach_1,
             "basic_rag": approach_2,
-            "claimguard": approach_3,
+            "claimguard": workflow.decision.recommendation,
         },
     )

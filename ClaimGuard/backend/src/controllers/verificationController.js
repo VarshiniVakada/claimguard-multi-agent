@@ -1,4 +1,5 @@
 import crypto from "node:crypto";
+import { verifiedAgentTrace } from "../services/agentTrace.js";
 import Claim from "../models/Claim.js";
 import EvidenceDocument from "../models/Document.js";
 import {
@@ -117,6 +118,7 @@ export const verifyClaim = async (req, res, next) => {
       throw Object.assign(new Error("AI service returned an invalid or incompatible verification result."), { statusCode: 502 });
     }
     const verificationRecord = {
+      ...verifiedAgentTrace(aiResult),
       pipelineVersion: PIPELINE_VERSION, inputRevision: revisionOf(snapshot),
       verifiedAt: new Date().toISOString(), runLlm, topK, documentsProcessed: docs.length,
       totalIndexedChunks: aiResult.total_indexed_chunks ?? allChunks.length,

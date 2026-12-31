@@ -179,7 +179,7 @@ def _linked_records(complaint_text: str, chunks: Iterable[TextChunk]) -> dict[st
     return {}
 
 
-def _find_review_findings(
+def find_review_findings(
     complaint_text: str, chunks: Iterable[TextChunk]
 ) -> tuple[list[str], list[str], list[str]]:
     """Return review reasons and sources; never infer fraud or truth."""
@@ -284,7 +284,7 @@ def _find_review_findings(
 
 def find_evidence_conflicts(complaint_text: str, chunks: Iterable[TextChunk]) -> tuple[list[str], list[str]]:
     """Retained helper interface; return explicit conflicts plus reconciliation notes."""
-    conflicts, notes, sources = _find_review_findings(complaint_text, chunks)
+    conflicts, notes, sources = find_review_findings(complaint_text, chunks)
     return conflicts + notes, sources
 
 
@@ -293,7 +293,14 @@ def apply_evidence_conflict_review(
 ) -> tuple[GatewaySummary, list[str]]:
     """Escalate explicit same-record discrepancies; ambiguous event/role
     differences are review notes, not automatic contradictions."""
-    reasons, notes, sources = _find_review_findings(complaint_text, chunks)
+    reasons, notes, sources = find_review_findings(complaint_text, chunks)
+    return apply_review_findings(gateway, reasons, notes, sources)
+
+
+def apply_review_findings(
+    gateway: GatewaySummary, reasons: list[str], notes: list[str], sources: list[str]
+) -> tuple[GatewaySummary, list[str]]:
+    """Apply precomputed findings without running document verification again."""
     if not reasons and not notes:
         return gateway, []
     clarification = "Obtain the original linked records and reconcile the reported discrepancies before deciding which evidence is correct."

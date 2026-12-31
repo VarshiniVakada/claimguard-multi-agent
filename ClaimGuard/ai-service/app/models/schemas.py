@@ -1,11 +1,12 @@
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Literal, Optional
 from pydantic import BaseModel, Field
 
 
 class HealthResponse(BaseModel):
     success: bool = True
     service: str = "ClaimGuard AI Service"
-    version: str = "0.8.0"
+    version: str = "0.9.0"
+    architecture_version: str = "phase-9b-v1"
     extractors: List[str] = Field(default_factory=lambda: ["pymupdf", "python-docx", "txt"])
     embedding_model: str
     nli_model: str
@@ -216,9 +217,26 @@ class CompareRequest(BaseModel):
     )
 
 
+AgentName = Literal["claim_analysis", "evidence_retrieval", "evidence_verification", "decision_recommendation"]
+
+
+class AgentTraceStep(BaseModel):
+    agent: AgentName
+    status: Literal["completed", "failed"]
+    latency_ms: int = Field(ge=0)
+
+
+class AgentTrace(BaseModel):
+    run_id: str
+    stages: List[AgentTraceStep]
+    total_latency_ms: int = Field(ge=0)
+
+
 class CompareResponse(BaseModel):
     success: bool = True
     pipeline_version: str = "phase-9a-v1"
+    architecture_version: Optional[str] = None
+    agent_trace: Optional[AgentTrace] = None
     total_indexed_chunks: int
     claim_count: int
     gateway: GatewaySummary

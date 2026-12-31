@@ -471,6 +471,33 @@ export default function ClaimDetailPage() {
             </div>
           </section>
 
+          {verification.architectureVersion === "phase-9b-v1" && verification.agentTrace?.stages?.length === 4 && (
+            <section className="card" style={{ marginTop: 16 }}>
+              <details open>
+                <summary style={{ cursor: "pointer", fontWeight: 700 }}>
+                  Four-agent verification workflow · {Math.round(verification.agentTrace.total_latency_ms)} ms
+                </summary>
+                <ol style={{ margin: "12px 0", paddingLeft: 22 }}>
+                  {verification.agentTrace.stages.map((stage) => (
+                    <li key={stage.agent} style={{ margin: "8px 0" }}>
+                      <strong>{({
+                        claim_analysis: "Claim Analysis Agent",
+                        evidence_retrieval: "Evidence Retrieval Agent",
+                        evidence_verification: "Evidence Verification Agent",
+                        decision_recommendation: "Decision & Recommendation Agent",
+                      })[stage.agent]}</strong>
+                      {" — "}Completed · {stage.latency_ms} ms
+                    </li>
+                  ))}
+                </ol>
+                <p className="subtitle">
+                  Fixed Python orchestrator; baseline LLM generations are outside this trace.
+                  Completion records execution, not the authenticity of evidence.
+                </p>
+              </details>
+            </section>
+          )}
+
           {/* Side-by-Side 3-Approach Comparison */}
           <h2 className="section-heading">
             <Scale size={20} /> Side-by-Side Comparison of the Three Approaches

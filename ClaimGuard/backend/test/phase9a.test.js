@@ -273,9 +273,16 @@ test("valid verification completion saves matching run and revision", async ctx 
     assert.equal(filter.inputRevision, 8);
     assert.equal(update.$set.latestVerification.pipelineVersion, PIPELINE_VERSION);
     assert.equal(update.$set.latestVerification.inputRevision, 8);
+    assert.equal(update.$set.latestVerification.architectureVersion, "phase-9b-v1");
+    assert.equal(update.$set.latestVerification.agentTrace.stages.length, 4);
     return snapshot({ inputRevision: 8, ...update.$set });
   });
-  ctx.mock.method(global, "fetch", async () => new Response(JSON.stringify(aiResult), { status: 200 }));
+  const agentTrace = { run_id: "a".repeat(32), total_latency_ms: 4, stages:
+    ["claim_analysis", "evidence_retrieval", "evidence_verification", "decision_recommendation"]
+      .map(agent => ({ agent, status: "completed", latency_ms: 1 })) };
+  ctx.mock.method(global, "fetch", async () => new Response(JSON.stringify({
+    ...aiResult, architecture_version: "phase-9b-v1", agent_trace: agentTrace,
+  }), { status: 200 }));
   const r = await nativeFetch(`${url}/api/claims/${CLAIM}/verify`, {
     method: "POST", headers: { ...authHeaders(), "Content-Type":"application/json" },
     body: JSON.stringify({ runLlm: false }),
@@ -284,6 +291,7 @@ test("valid verification completion saves matching run and revision", async ctx 
   const result = await r.json();
   assert.equal(result.claim.status, "needs_evidence");
   assert.equal(result.claim.latestVerification.inputRevision, 8);
+  assert.deepEqual(result.claim.latestVerification.agentTrace, agentTrace);
   assert.equal(calls, 2);
 });
 

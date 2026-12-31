@@ -15,7 +15,7 @@ app = FastAPI(
         "semantic retrieval (Sentence Transformers + FAISS), NLI contradiction detection, "
         "and the Evidence Sufficiency Gateway."
     ),
-    version="0.8.0",
+    version="0.9.0",
 )
 
 class BodyLimitMiddleware:
