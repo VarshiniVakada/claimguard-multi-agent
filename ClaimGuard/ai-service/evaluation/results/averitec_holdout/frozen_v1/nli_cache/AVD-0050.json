@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0050",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The US saw the best carbon emission numbers in 35 years under President Donald Trump's administration.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0050_ans4",
+      "text": "carbon emission reduced under trump but it was not the lowest seen before",
+      "char_count": 73,
+      "word_count": 13,
+      "source_name": "https://web.archive.org/web/20210126090743/https://www.epa.gov/sites/production/files/2020-04/documents/us-ghg-inventory-2020-main-text.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6818636059761047,
+      "entailment": 0.0011425018310546875,
+      "neutral": 0.40478515625,
+      "contradiction": 0.59423828125
+    },
+    {
+      "chunk_id": "AVD-0050_ans1",
+      "text": "The United States... managed to cut their carbon dioxide output this year (2019)",
+      "char_count": 80,
+      "word_count": 13,
+      "source_name": "https://www.nytimes.com/2019/12/03/climate/carbon-dioxide-emissions.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.537308931350708,
+      "entailment": 0.0006079673767089844,
+      "neutral": 0.95849609375,
+      "contradiction": 0.040679931640625
+    },
+    {
+      "chunk_id": "AVD-0050_ans2",
+      "text": "6,373 metric tons of carbon dioxide in 1991",
+      "char_count": 43,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20210126090743/https://www.epa.gov/sites/production/files/2020-04/documents/us-ghg-inventory-2020-main-text.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.46966442465782166,
+      "entailment": 0.00017523765563964844,
+      "neutral": 0.00830841064453125,
+      "contradiction": 0.99169921875
+    },
+    {
+      "chunk_id": "AVD-0050_ans3",
+      "text": "George H. W. Bush",
+      "char_count": 17,
+      "word_count": 4,
+      "source_name": "https://www.metmuseum.org/toah/hd/uspr/hd_uspr.htm",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2480776458978653,
+      "entailment": 0.00011098384857177734,
+      "neutral": 0.0007066726684570312,
+      "contradiction": 0.9990234375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2120.75
+}

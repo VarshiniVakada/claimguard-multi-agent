@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0253",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "New Zealand opposition leader Judith Collins is opposed to new environmental legislation because of her connection to Oravida, a local water and dairy company that exports produce to China.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0253_ans1",
+      "text": "Her husband, David Wong-Tung, was a company director of Oravida.",
+      "char_count": 64,
+      "word_count": 10,
+      "source_name": "https://www.newsroom.co.nz/wong-tung-threatens-to-sue-newsroom",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3477110266685486,
+      "entailment": 0.0007829666137695312,
+      "neutral": 0.99169921875,
+      "contradiction": 0.007354736328125
+    },
+    {
+      "chunk_id": "AVD-0253_ans2",
+      "text": "Wong-Tung stood down from the board of Oravida NZ in 2017.",
+      "char_count": 58,
+      "word_count": 11,
+      "source_name": "https://www.newsroom.co.nz/wong-tung-threatens-to-sue-newsroom",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2770335078239441,
+      "entailment": 0.0006036758422851562,
+      "neutral": 0.99365234375,
+      "contradiction": 0.005523681640625
+    },
+    {
+      "chunk_id": "AVD-0253_ans3",
+      "text": "28/09/2020",
+      "char_count": 10,
+      "word_count": 1,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": -0.0031487178057432175,
+      "entailment": 0.002330780029296875,
+      "neutral": 0.9951171875,
+      "contradiction": 0.002574920654296875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2149.07
+}

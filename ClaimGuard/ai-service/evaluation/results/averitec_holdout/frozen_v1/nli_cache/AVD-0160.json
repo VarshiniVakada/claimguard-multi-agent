@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0160",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "U.S. mortalities this year are not materially different from the previous 5 years",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0160_ans1",
+      "text": "The cumulative number of deaths in 2020 is far greater than the cumulative number of deaths of any year from 2015 to 2019, as shown in the figures in link below.",
+      "char_count": 161,
+      "word_count": 31,
+      "source_name": "https://web.archive.org/web/20210322182354/https://www.cdc.gov/flu/weekly/weeklyarchives2019-2020/data/NCHSData39.csv",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.49218443036079407,
+      "entailment": 0.0009427070617675781,
+      "neutral": 0.0047149658203125,
+      "contradiction": 0.994140625
+    },
+    {
+      "chunk_id": "AVD-0160_ans2",
+      "text": "The Historical data on death rate shows that there were more deaths recorded in the singular year 2020 compared to the death rate rate in each year from 2015-2019",
+      "char_count": 162,
+      "word_count": 29,
+      "source_name": "https://www.macrotrends.net/countries/USA/united-states/death-rate",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.47773462533950806,
+      "entailment": 0.01256561279296875,
+      "neutral": 0.0460205078125,
+      "contradiction": 0.94140625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1568.15
+}

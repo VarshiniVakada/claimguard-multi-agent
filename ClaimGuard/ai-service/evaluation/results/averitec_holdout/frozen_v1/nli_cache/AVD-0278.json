@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0278",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "New York City Mayor Bill de Blasio officially ordered all police and citizens to stop sharing the booking photo of his daughter caught up during rioting",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0278_ans4",
+      "text": "De Blasio said in a June 1, 2020, press conference that he was unaware at that time that his daughter had been arrested but that he was proud of her. He also emphasized that her activities were peaceful.",
+      "char_count": 203,
+      "word_count": 38,
+      "source_name": "https://web.archive.org/web/20210116111713/https://www.youtube.com/watch?v=R86DSS1yxSY",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5828015804290771,
+      "entailment": 0.00038743019104003906,
+      "neutral": 0.21826171875,
+      "contradiction": 0.78125
+    },
+    {
+      "chunk_id": "AVD-0278_ans1",
+      "text": "The Mayor commented on NBC News.",
+      "char_count": 32,
+      "word_count": 6,
+      "source_name": "https://www.youtube.com/watch?v=R86DSS1yxSY",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.38063982129096985,
+      "entailment": 0.0007224082946777344,
+      "neutral": 0.1033935546875,
+      "contradiction": 0.89599609375
+    },
+    {
+      "chunk_id": "AVD-0278_ans3",
+      "text": "The booking photo posted by the Sergeants Benevolent Association was removed as it broke social media rules about sharing private information.",
+      "char_count": 142,
+      "word_count": 21,
+      "source_name": "https://www.theunionjournal.com/nypd-sergeants-union-shares-chiara-de-blasios-full-arrest-report-on-social-media/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.37393859028816223,
+      "entailment": 0.0007138252258300781,
+      "neutral": 0.88037109375,
+      "contradiction": 0.119140625
+    },
+    {
+      "chunk_id": "AVD-0278_ans2",
+      "text": "There is no evidence that he said this, and the Fyrefox.com article was proven to be a fake.",
+      "char_count": 92,
+      "word_count": 18,
+      "source_name": "http://fyrefox.com/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.11024665832519531,
+      "entailment": 0.0099945068359375,
+      "neutral": 0.70751953125,
+      "contradiction": 0.28271484375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3569.0
+}

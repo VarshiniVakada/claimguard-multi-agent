@@ -1,0 +1,474 @@
+{
+  "experiment": "Retrospective decision fusion, supplied annotated evidence",
+  "source_predictions": "C:\\Users\\varsh\\OneDrive\\Desktop\\ClaimGuard\\ai-service\\evaluation\\results\\averitec_joint\\joint_development_20261230_150936_477110_predictions.csv",
+  "source_sha256": "314c0afb11cb47c13595a1b7e44de90a8df6b903832cd7ccce0534c728043a88",
+  "development_ids": [
+    "AVD-0012",
+    "AVD-0016",
+    "AVD-0048",
+    "AVD-0054",
+    "AVD-0059",
+    "AVD-0062",
+    "AVD-0143",
+    "AVD-0145",
+    "AVD-0149",
+    "AVD-0154",
+    "AVD-0184",
+    "AVD-0193",
+    "AVD-0208",
+    "AVD-0209",
+    "AVD-0210",
+    "AVD-0218",
+    "AVD-0224",
+    "AVD-0230",
+    "AVD-0264",
+    "AVD-0267",
+    "AVD-0283",
+    "AVD-0284",
+    "AVD-0289",
+    "AVD-0294",
+    "AVD-0301",
+    "AVD-0311",
+    "AVD-0327",
+    "AVD-0354",
+    "AVD-0362",
+    "AVD-0364",
+    "AVD-0370",
+    "AVD-0405",
+    "AVD-0441",
+    "AVD-0443",
+    "AVD-0451",
+    "AVD-0458",
+    "AVD-0469",
+    "AVD-0480",
+    "AVD-0481",
+    "AVD-0496"
+  ],
+  "variants": {
+    "fixed_nli": {
+      "cases": 40,
+      "completed": 40,
+      "failed": 0,
+      "correct": 21,
+      "accuracy": 0.525,
+      "macro_f1": 0.4848396783880655,
+      "unsafe_count": 0,
+      "unsafe_denominator_completed": 30,
+      "unsafe_acceptance_rate": 0.0,
+      "prediction_counts": {
+        "INSUFFICIENT": 27,
+        "CONTRADICTORY": 11,
+        "SUFFICIENT": 2
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.33333333333333337,
+          "gold_count": 10
+        },
+        "INSUFFICIENT": {
+          "precision": 0.37037037037037035,
+          "recall": 1.0,
+          "f1": 0.5405405405405406,
+          "gold_count": 10
+        },
+        "CONTRADICTORY": {
+          "precision": 0.8181818181818182,
+          "recall": 0.45,
+          "f1": 0.5806451612903226,
+          "gold_count": 20
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 2,
+          "INSUFFICIENT": 6,
+          "CONTRADICTORY": 2,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 10,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 11,
+          "CONTRADICTORY": 9,
+          "PARTIAL": 0,
+          "ERROR": 0
+        }
+      }
+    },
+    "calibrated_nli": {
+      "cases": 40,
+      "completed": 40,
+      "failed": 0,
+      "correct": 22,
+      "accuracy": 0.55,
+      "macro_f1": 0.5046296296296297,
+      "unsafe_count": 0,
+      "unsafe_denominator_completed": 30,
+      "unsafe_acceptance_rate": 0.0,
+      "prediction_counts": {
+        "INSUFFICIENT": 26,
+        "CONTRADICTORY": 12,
+        "SUFFICIENT": 2
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.33333333333333337,
+          "gold_count": 10
+        },
+        "INSUFFICIENT": {
+          "precision": 0.38461538461538464,
+          "recall": 1.0,
+          "f1": 0.5555555555555556,
+          "gold_count": 10
+        },
+        "CONTRADICTORY": {
+          "precision": 0.8333333333333334,
+          "recall": 0.5,
+          "f1": 0.625,
+          "gold_count": 20
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 2,
+          "INSUFFICIENT": 6,
+          "CONTRADICTORY": 2,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 10,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 10,
+          "CONTRADICTORY": 10,
+          "PARTIAL": 0,
+          "ERROR": 0
+        }
+      }
+    },
+    "joint_llm": {
+      "cases": 40,
+      "completed": 40,
+      "failed": 0,
+      "correct": 24,
+      "accuracy": 0.6,
+      "macro_f1": 0.6165912518853696,
+      "unsafe_count": 2,
+      "unsafe_denominator_completed": 30,
+      "unsafe_acceptance_rate": 0.06666666666666667,
+      "prediction_counts": {
+        "CONTRADICTORY": 6,
+        "INSUFFICIENT": 24,
+        "SUFFICIENT": 10
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8000000000000002,
+          "gold_count": 10
+        },
+        "INSUFFICIENT": {
+          "precision": 0.4166666666666667,
+          "recall": 1.0,
+          "f1": 0.5882352941176471,
+          "gold_count": 10
+        },
+        "CONTRADICTORY": {
+          "precision": 1.0,
+          "recall": 0.3,
+          "f1": 0.4615384615384615,
+          "gold_count": 20
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 8,
+          "INSUFFICIENT": 2,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 10,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 2,
+          "INSUFFICIENT": 12,
+          "CONTRADICTORY": 6,
+          "PARTIAL": 0,
+          "ERROR": 0
+        }
+      }
+    },
+    "quote_gate": {
+      "cases": 40,
+      "completed": 40,
+      "failed": 0,
+      "correct": 22,
+      "accuracy": 0.55,
+      "macro_f1": 0.5738562091503269,
+      "unsafe_count": 2,
+      "unsafe_denominator_completed": 30,
+      "unsafe_acceptance_rate": 0.06666666666666667,
+      "prediction_counts": {
+        "CONTRADICTORY": 4,
+        "INSUFFICIENT": 24,
+        "SUFFICIENT": 10,
+        "PARTIAL": 2
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8000000000000002,
+          "gold_count": 10
+        },
+        "INSUFFICIENT": {
+          "precision": 0.4166666666666667,
+          "recall": 1.0,
+          "f1": 0.5882352941176471,
+          "gold_count": 10
+        },
+        "CONTRADICTORY": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.33333333333333337,
+          "gold_count": 20
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 8,
+          "INSUFFICIENT": 2,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 10,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 2,
+          "INSUFFICIENT": 12,
+          "CONTRADICTORY": 4,
+          "PARTIAL": 2,
+          "ERROR": 0
+        }
+      }
+    },
+    "disagreement_gate": {
+      "cases": 40,
+      "completed": 40,
+      "failed": 0,
+      "correct": 20,
+      "accuracy": 0.5,
+      "macro_f1": 0.5424836601307189,
+      "unsafe_count": 1,
+      "unsafe_denominator_completed": 30,
+      "unsafe_acceptance_rate": 0.03333333333333333,
+      "prediction_counts": {
+        "CONTRADICTORY": 4,
+        "INSUFFICIENT": 24,
+        "PARTIAL": 5,
+        "SUFFICIENT": 7
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.8571428571428571,
+          "recall": 0.6,
+          "f1": 0.7058823529411764,
+          "gold_count": 10
+        },
+        "INSUFFICIENT": {
+          "precision": 0.4166666666666667,
+          "recall": 1.0,
+          "f1": 0.5882352941176471,
+          "gold_count": 10
+        },
+        "CONTRADICTORY": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.33333333333333337,
+          "gold_count": 20
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 6,
+          "INSUFFICIENT": 2,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 2,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 10,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 1,
+          "INSUFFICIENT": 12,
+          "CONTRADICTORY": 4,
+          "PARTIAL": 3,
+          "ERROR": 0
+        }
+      }
+    },
+    "complementary_fusion": {
+      "cases": 40,
+      "completed": 40,
+      "failed": 0,
+      "correct": 28,
+      "accuracy": 0.7,
+      "macro_f1": 0.742731979291119,
+      "unsafe_count": 1,
+      "unsafe_denominator_completed": 30,
+      "unsafe_acceptance_rate": 0.03333333333333333,
+      "prediction_counts": {
+        "CONTRADICTORY": 11,
+        "INSUFFICIENT": 17,
+        "PARTIAL": 4,
+        "SUFFICIENT": 8
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.875,
+          "recall": 0.7,
+          "f1": 0.7777777777777777,
+          "gold_count": 10
+        },
+        "INSUFFICIENT": {
+          "precision": 0.5882352941176471,
+          "recall": 1.0,
+          "f1": 0.7407407407407407,
+          "gold_count": 10
+        },
+        "CONTRADICTORY": {
+          "precision": 1.0,
+          "recall": 0.55,
+          "f1": 0.7096774193548387,
+          "gold_count": 20
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 7,
+          "INSUFFICIENT": 1,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 2,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 10,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 1,
+          "INSUFFICIENT": 6,
+          "CONTRADICTORY": 11,
+          "PARTIAL": 2,
+          "ERROR": 0
+        }
+      }
+    },
+    "strict_consensus_fusion": {
+      "cases": 40,
+      "completed": 40,
+      "failed": 0,
+      "correct": 22,
+      "accuracy": 0.55,
+      "macro_f1": 0.5440787806379205,
+      "unsafe_count": 0,
+      "unsafe_denominator_completed": 30,
+      "unsafe_acceptance_rate": 0.0,
+      "prediction_counts": {
+        "CONTRADICTORY": 11,
+        "INSUFFICIENT": 17,
+        "PARTIAL": 11,
+        "SUFFICIENT": 1
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 1.0,
+          "recall": 0.1,
+          "f1": 0.18181818181818182,
+          "gold_count": 10
+        },
+        "INSUFFICIENT": {
+          "precision": 0.5882352941176471,
+          "recall": 1.0,
+          "f1": 0.7407407407407407,
+          "gold_count": 10
+        },
+        "CONTRADICTORY": {
+          "precision": 1.0,
+          "recall": 0.55,
+          "f1": 0.7096774193548387,
+          "gold_count": 20
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 1,
+          "INSUFFICIENT": 1,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 8,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 10,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 6,
+          "CONTRADICTORY": 11,
+          "PARTIAL": 3,
+          "ERROR": 0
+        }
+      }
+    }
+  },
+  "notes": [
+    "All results use already inspected development cases, not unseen evaluation.",
+    "Complementary fusion allows unilateral support if the other model reports INSUFFICIENT; this can accept unsupported or contradictory claims.",
+    "Strict consensus requires both models to support a claim; it may increase abstention.",
+    "Both policies combine calibrated NLI and quote-validated LLM decisions; quote validation does not establish truth.",
+    "Record the selected primary policy before accessing holdout data.",
+    "No production ClaimGuard edits and no model/API calls."
+  ]
+}

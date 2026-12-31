@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0265",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1643.84,
+  "ollama_ms": 5998.34,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "was unanimously confirmed by voice vote."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the quantity of black federal judges appointed by Trump."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "was unanimously confirmed by voice vote."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 387,
+    "eval_count": 49,
+    "total_duration": 3960009600,
+    "done_reason": "stop"
+  }
+}

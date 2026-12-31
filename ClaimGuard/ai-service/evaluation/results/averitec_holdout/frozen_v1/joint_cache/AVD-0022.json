@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0022",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1008.3,
+  "ollama_ms": 8337.36,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Election officials cleared her vote after a technical problem with her voter card."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish that other early voters in Utah were unable to cast ballots."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Election officials cleared her vote after a technical problem with her voter card."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 365,
+    "eval_count": 59,
+    "total_duration": 6279050900,
+    "done_reason": "stop"
+  }
+}

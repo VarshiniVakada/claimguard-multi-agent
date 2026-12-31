@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0418",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "450,000 people attended the Sturgis Motorcycle Rally in South Dakota, and there were only 88 positive Covid-19 tests, so a .02% infection rate.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0418_ans1",
+      "text": "South Dakota confirmed 124 COVID-19 cases tied to the Sturgis Rally as of Sept. 8, and other states have reported at least 290 people in 12 states testing positive after attending the rally. About 460,000 people attended the rally. The infection rate based on the above numbers is 0.09%.",
+      "char_count": 287,
+      "word_count": 49,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.9063749313354492,
+      "entailment": 0.0333251953125,
+      "neutral": 0.019256591796875,
+      "contradiction": 0.947265625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1614.57
+}

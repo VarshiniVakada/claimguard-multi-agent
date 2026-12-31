@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0156",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 1222.91,
+  "ollama_ms": 6529.7,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "“You also had some very fine people on both sides.”"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports the claim that Trump made the remarks in Charlottesville, Virginia, in 2017."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "“You also had some very fine people on both sides.”"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 368,
+    "eval_count": 59,
+    "total_duration": 4482900700,
+    "done_reason": "stop"
+  }
+}

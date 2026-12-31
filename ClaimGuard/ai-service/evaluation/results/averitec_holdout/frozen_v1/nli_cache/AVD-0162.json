@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0162",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Documents show the CIA made a referral to the FBI documenting the allegation that U.S. Presidential candidate Hillary Clinton had approved a campaign plan to stir up a scandal against U.S. Presidential candidate Donald Trump by tying him to Putin and the Russians’ hacking of the Democratic National Committee.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0162_ans3",
+      "text": "Director of National Intelligence John Ratcliffe declassified a CIA memo, which revealed that officials referred the matter of Hillary Clinton’s purported plan to tie then-candidate Donald Trump to Russia as a means of distracting the public from her use of a private email server ahead of the 2016 presidential election to the FBI for potential investigative action.",
+      "char_count": 367,
+      "word_count": 57,
+      "source_name": "https://www.foxnews.com/politics/dni-brennan-notes-cia-memo-clinton",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6795918941497803,
+      "entailment": 0.884765625,
+      "neutral": 0.11138916015625,
+      "contradiction": 0.003902435302734375
+    },
+    {
+      "chunk_id": "AVD-0162_ans2",
+      "text": "The Hillary Clinton campaign and the Democratic National Committee helped fund research that resulted in a now-famous dossier containing allegations about President Trump’s connections to Russia and possible coordination between his campaign and the Kremlin. Marc E. Elias, a lawyer representing the Clinton campaign and the DNC, retained Fusion GPS, a Washington firm, to conduct the research.",
+      "char_count": 394,
+      "word_count": 57,
+      "source_name": "https://www.washingtonpost.com/world/national-security/clinton-campaign-dnc-paid-for-research-that-led-to-russia-dossier/2017/10/24/226fabf0-b8e4-11e7-a908-a3470754bbb9_story.html?utm_term=.40e9f58836c2&itid=lk_inline_manual_13",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5960094332695007,
+      "entailment": 0.0016803741455078125,
+      "neutral": 0.587890625,
+      "contradiction": 0.410400390625
+    },
+    {
+      "chunk_id": "AVD-0162_ans1",
+      "text": "Hillary Clinton’s campaign manager is alleging that Russian hackers are leaking Democratic National Committee emails critical of Bernie Sanders in an effort to help Donald Trump win the election in November.",
+      "char_count": 207,
+      "word_count": 31,
+      "source_name": "https://www.cnn.com/2016/07/24/politics/robby-mook-russia-dnc-emails-trump/index.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5777188539505005,
+      "entailment": 0.01061248779296875,
+      "neutral": 0.580078125,
+      "contradiction": 0.409423828125
+    },
+    {
+      "chunk_id": "AVD-0162_ans4",
+      "text": "During a hearing before the Senate Judiciary Committee, (former FBI Director) Comey was asked whether he received an investigative referral on Clinton from 2016, but he said it didn’t “ring any bells.”",
+      "char_count": 201,
+      "word_count": 32,
+      "source_name": "https://www.foxnews.com/politics/dni-brennan-notes-cia-memo-clinton",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5375272035598755,
+      "entailment": 0.000835418701171875,
+      "neutral": 0.99462890625,
+      "contradiction": 0.004726409912109375
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 6160.86
+}

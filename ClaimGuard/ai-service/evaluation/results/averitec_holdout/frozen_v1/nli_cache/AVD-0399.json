@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0399",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "The Indian government has launched an online health consultation scheme.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0399_ans2",
+      "text": "consulting a doctor from your home and getting medicines delivered has become second nature to many Indians",
+      "char_count": 107,
+      "word_count": 17,
+      "source_name": "https://economictimes.indiatimes.com/news/politics-and-nation/national-telemedicine-service-completes-over-1-5-lakh-consultations-health-ministry/articleshow/77449268.cms?from=mdr",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4723747968673706,
+      "entailment": 0.0015659332275390625,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0006656646728515625
+    },
+    {
+      "chunk_id": "AVD-0399_ans1",
+      "text": "Telemedicine, which is a method of providing medical care remotely, usually through video chat",
+      "char_count": 94,
+      "word_count": 14,
+      "source_name": "https://www.medicalnewstoday.com/articles/telemedicine-benefits",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.36232277750968933,
+      "entailment": 0.0006361007690429688,
+      "neutral": 0.9990234375,
+      "contradiction": 0.00020897388458251953
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1117.15
+}

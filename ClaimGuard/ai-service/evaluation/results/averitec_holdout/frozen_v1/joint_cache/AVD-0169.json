@@ -1,0 +1,54 @@
+{
+  "case_id": "AVD-0169",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 189767.64,
+  "ollama_ms": 16173.32,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "People in the UK were required by law to self isolate if infected with covid 19 during the start of the 2020 covid pandemic."
+      },
+      {
+        "id": "E3",
+        "quote": "5th October 2020"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "The £500 payment was described as a “lump sum payment” not a weekly payment by HM Revenue and Customs."
+      }
+    ],
+    "reason": "Evidence does not establish the weekly payment component of the claim."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "People in the UK were required by law to self isolate if infected with covid 19 during the start of the 2020 covid pandemic."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "The £500 payment was described as a “lump sum payment” not a weekly payment by HM Revenue and Customs."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 427,
+    "eval_count": 114,
+    "total_duration": 14098176000,
+    "done_reason": "stop"
+  }
+}

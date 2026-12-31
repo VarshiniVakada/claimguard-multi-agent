@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0045",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 3855.36,
+  "ollama_ms": 10145.12,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Scientists refer to herd immunity as a dangerous fallacy that is unsupported by scientific evidence"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "CDC strongly recommends against hosting or participating in these events"
+      }
+    ],
+    "reason": "Evidence contradicts the claim that deliberately infecting children could create herd immunity"
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Scientists refer to herd immunity as a dangerous fallacy that is unsupported by scientific evidence"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "CDC strongly recommends against hosting or participating in these events"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 458,
+    "eval_count": 78,
+    "total_duration": 8109988900,
+    "done_reason": "stop"
+  }
+}

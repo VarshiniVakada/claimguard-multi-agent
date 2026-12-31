@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0302",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Melissa Francis is married to Wray Thorn.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0302_ans1",
+      "text": "The American news anchor and author is married to Wray Thorn",
+      "char_count": 60,
+      "word_count": 11,
+      "source_name": "https://trustnewsgh.com/melissa-francis-husbandis-she-marrieddating-or-engaged/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.653972864151001,
+      "entailment": 0.042724609375,
+      "neutral": 0.9560546875,
+      "contradiction": 0.0010919570922851562
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 810.75
+}

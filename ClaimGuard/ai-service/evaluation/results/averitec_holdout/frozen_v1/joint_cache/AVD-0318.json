@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0318",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2793.58,
+  "ollama_ms": 21635.76,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E3",
+        "quote": "We represent the world's commitment to the promotion and protection of the full range of human rights and freedoms set out in the Universal Declaration of Human Rights."
+      },
+      {
+        "id": "E2",
+        "quote": "The UN High Commissioner for Human Rights has urged Turkey to launch an immediate independent investigation into violations and abuses committed in parts of north, northwest and northeast Syria, which are under the control of its forces and affiliated armed groups."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports the claim that the UN High Commissioner for Human Rights has urged Turkey to investigate human rights violations committed by its forces and affiliated armed groups."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E3",
+      "quote": "We represent the world's commitment to the promotion and protection of the full range of human rights and freedoms set out in the Universal Declaration of Human Rights."
+    },
+    {
+      "id": "E2",
+      "quote": "The UN High Commissioner for Human Rights has urged Turkey to launch an immediate independent investigation into violations and abuses committed in parts of north, northwest and northeast Syria, which are under the control of its forces and affiliated armed groups."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 489,
+    "eval_count": 139,
+    "total_duration": 19593290500,
+    "done_reason": "stop"
+  }
+}

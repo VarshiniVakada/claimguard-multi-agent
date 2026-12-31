@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0394",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "80 million ballots for the US November 3 2020 election will be mailed to US voters who didn’t request them.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0394_ans1",
+      "text": "Approximately 80 million mail ballots",
+      "char_count": 37,
+      "word_count": 5,
+      "source_name": "https://web.archive.org/web/20210126053648/https://www.nytimes.com/interactive/2020/08/11/us/politics/vote-by-mail-us-states.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7548582553863525,
+      "entailment": 0.0028972625732421875,
+      "neutral": 0.99560546875,
+      "contradiction": 0.0014591217041015625
+    },
+    {
+      "chunk_id": "AVD-0394_ans2",
+      "text": "No this is the estimated total amount of Mail Ballots altogether.",
+      "char_count": 65,
+      "word_count": 11,
+      "source_name": "https://web.archive.org/web/20210126053648/https://www.nytimes.com/interactive/2020/08/11/us/politics/vote-by-mail-us-states.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.615303635597229,
+      "entailment": 0.0015459060668945312,
+      "neutral": 0.99658203125,
+      "contradiction": 0.0021076202392578125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1325.69
+}

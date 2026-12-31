@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0216",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "52% of Nigeria’s current population lives in urban areas.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0216_ans4",
+      "text": "Nigeria had a 52% urbanization rate as of 2020.",
+      "char_count": 47,
+      "word_count": 9,
+      "source_name": "https://web.archive.org/web/20210604144803/https://population.un.org/wup/Download/Files/WUP2018-F09-Urbanization_Rate.xls",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7967520356178284,
+      "entailment": 0.7939453125,
+      "neutral": 0.19873046875,
+      "contradiction": 0.007534027099609375
+    },
+    {
+      "chunk_id": "AVD-0216_ans1",
+      "text": "Nigeria's 2020 urban population is estimated at 107.11 million.",
+      "char_count": 63,
+      "word_count": 9,
+      "source_name": "https://web.archive.org/web/20210604144738/https://population.un.org/wup/Download/Files/WUP2018-F03-Urban_Population.xls",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7401804327964783,
+      "entailment": 0.0044403076171875,
+      "neutral": 0.99462890625,
+      "contradiction": 0.0011463165283203125
+    },
+    {
+      "chunk_id": "AVD-0216_ans2",
+      "text": "Nigeria's rural population is estimated at 99.04 million.",
+      "char_count": 57,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20210604144741/https://population.un.org/wup/Download/Files/WUP2018-F04-Rural_Population.xls",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6842344999313354,
+      "entailment": 0.0087432861328125,
+      "neutral": 0.9765625,
+      "contradiction": 0.01448822021484375
+    },
+    {
+      "chunk_id": "AVD-0216_ans3",
+      "text": "An estimate of 206.15 million people.",
+      "char_count": 37,
+      "word_count": 6,
+      "source_name": "https://web.archive.org/web/20210604144745/https://population.un.org/wup/Download/Files/WUP2018-F05-Total_Population.xls",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3855087161064148,
+      "entailment": 0.0007147789001464844,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0004544258117675781
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1683.62
+}

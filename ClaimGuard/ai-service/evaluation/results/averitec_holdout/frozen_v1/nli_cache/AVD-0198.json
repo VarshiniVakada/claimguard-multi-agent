@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0198",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Trade relations between the United States and Africa have declined significantly while Donald Trump was president of the US.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0198_ans1",
+      "text": "In 2018 trade between China and Africa was $185.3 billion, according to the most recent CARI data available. Official Chinese data valued this at a higher $204.2 billion. In contrast, trade between Africa and the US was valued at $127 billion in 2011, before falling to less than half ($61 billion) in 2018. Ahead of the 2020 US election, the Mail & Guardian newspaper in South Africa wrote of declining US influence in Africa in recent years, as China’s trade volumes grew.",
+      "char_count": 474,
+      "word_count": 82,
+      "source_name": "https://www.multivu.com/players/uk/8330751-dmcc-research-bridge-trade-finance-gap/docs/8330751DMCCFuture_1526466555636-1301108344.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6443819999694824,
+      "entailment": 0.011444091796875,
+      "neutral": 0.98583984375,
+      "contradiction": 0.0026378631591796875
+    },
+    {
+      "chunk_id": "AVD-0198_ans2",
+      "text": "Experts say this shouldn’t be attributed to political disinterest or the US losing ground to China, but rather to waning US reliance on African oil imports.",
+      "char_count": 156,
+      "word_count": 26,
+      "source_name": "https://www.csis.org/analysis/africa-china-united-states-and-oil",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5347229242324829,
+      "entailment": 0.0011682510375976562,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0012292861938476562
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3624.33
+}

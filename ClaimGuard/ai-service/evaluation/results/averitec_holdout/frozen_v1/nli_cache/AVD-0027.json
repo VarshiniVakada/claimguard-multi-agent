@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0027",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "Ivermectin is a treatment for coronavirus.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0027_ans2",
+      "text": "The clinical efficacy and utility of ivermectin in SARS CoV-2 infected patients are unpredictable at this stage, as we are dealing with a completely novel virus. We await results of well-designed large scale randomized controlled clinical trials exploring treatment efficacy of ivermectin to treat SARS-CoV-2.",
+      "char_count": 309,
+      "word_count": 45,
+      "source_name": "https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC7521351/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7351977825164795,
+      "entailment": 0.95849609375,
+      "neutral": 0.036773681640625,
+      "contradiction": 0.004695892333984375
+    },
+    {
+      "chunk_id": "AVD-0027_ans1",
+      "text": "Ivermectin is one of the most important antibiotics discovered.",
+      "char_count": 63,
+      "word_count": 9,
+      "source_name": "https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(19)30490-5/fulltext",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6554747223854065,
+      "entailment": 0.0005712509155273438,
+      "neutral": 0.0313720703125,
+      "contradiction": 0.96826171875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1938.84
+}

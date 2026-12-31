@@ -1,0 +1,60 @@
+{
+  "case_id": "AVD-0173",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 10626.69,
+  "ollama_ms": 388184.33,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "These symptoms are generally not caused by the use of masks."
+      },
+      {
+        "id": "E3",
+        "quote": "A few seconds of oxygen deprivation won't cause lasting harm, so a child who holds his breath in frustration, a combatant choked unconscious during a Jiu-Jitsu match, and a diver who needs a few extra seconds to come up for air are unlikely to experience brain damage."
+      },
+      {
+        "id": "E4",
+        "quote": "Some training routines help the body make more efficient use of oxygen, enabling the brain to go longer periods without this vital element."
+      },
+      {
+        "id": "E5",
+        "quote": "At 30-180 seconds of oxygen deprivation, you may lose consciousness. At the one-minute mark, brain cells begin dying. At three minutes, neurons suffer more extensive damage, and lasting brain damage becomes more likely."
+      }
+    ],
+    "reason": "Evidence does not establish all material facts, including the duration of oxygen deprivation required to cause brain damage."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "These symptoms are generally not caused by the use of masks."
+    },
+    {
+      "id": "E3",
+      "quote": "A few seconds of oxygen deprivation won't cause lasting harm, so a child who holds his breath in frustration, a combatant choked unconscious during a Jiu-Jitsu match, and a diver who needs a few extra seconds to come up for air are unlikely to experience brain damage."
+    },
+    {
+      "id": "E4",
+      "quote": "Some training routines help the body make more efficient use of oxygen, enabling the brain to go longer periods without this vital element."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 979,
+    "eval_count": 209,
+    "total_duration": 386123997700,
+    "done_reason": "stop"
+  }
+}

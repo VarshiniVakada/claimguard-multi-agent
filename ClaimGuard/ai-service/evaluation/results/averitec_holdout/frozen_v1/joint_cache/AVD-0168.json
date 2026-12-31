@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0168",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 780.67,
+  "ollama_ms": 8459.7,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Evidence does not establish the number of people who received clemency during the Obama/Biden administration."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 342,
+    "eval_count": 40,
+    "total_duration": 6404420200,
+    "done_reason": "stop"
+  }
+}

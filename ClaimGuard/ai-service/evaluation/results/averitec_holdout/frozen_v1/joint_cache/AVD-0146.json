@@ -1,0 +1,64 @@
+{
+  "case_id": "AVD-0146",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 10161.98,
+  "ollama_ms": 32465.58,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The special operations team is able to sneak to the target deep inside Syria, but finds a \"dry hole\" -- no hostages are there."
+      },
+      {
+        "id": "E4",
+        "quote": "The U.S. government obtained intelligence on the possible location of American captives held by ISIS in Syria last year, but Obama administration officials waited nearly a month to launch a rescue mission because of concerns that the intelligence wasn’t conclusive and some of it had come from a foreign service, U.S. and British officials told The Daily Beast."
+      },
+      {
+        "id": "E5",
+        "quote": "The intelligence on where the hostages are was provided by a foreign intelligence partner and the White House doesn't give the green light, hoping to confirm and bolster the foreign intelligence before sending in troops, according to a counterterrorism official."
+      },
+      {
+        "id": "E3",
+        "quote": "Hostage rescue raid came too late: The president waited nearly a month before giving the go-ahead for a daring bid to free western hostages including James Foley"
+      }
+    ],
+    "opposing": [],
+    "reason": "The evidence supports that the US government waited nearly a month to act on information that might have saved Kayla Mueller, a humanitarian worker held hostage and sexually abused by the Islamic State terrorist group."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The special operations team is able to sneak to the target deep inside Syria, but finds a \"dry hole\" -- no hostages are there."
+    },
+    {
+      "id": "E4",
+      "quote": "The U.S. government obtained intelligence on the possible location of American captives held by ISIS in Syria last year, but Obama administration officials waited nearly a month to launch a rescue mission because of concerns that the intelligence wasn’t conclusive and some of it had come from a foreign service, U.S. and British officials told The Daily Beast."
+    },
+    {
+      "id": "E5",
+      "quote": "The intelligence on where the hostages are was provided by a foreign intelligence partner and the White House doesn't give the green light, hoping to confirm and bolster the foreign intelligence before sending in troops, according to a counterterrorism official."
+    },
+    {
+      "id": "E3",
+      "quote": "Hostage rescue raid came too late: The president waited nearly a month before giving the go-ahead for a daring bid to free western hostages including James Foley"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 820,
+    "eval_count": 260,
+    "total_duration": 30404105600,
+    "done_reason": "stop"
+  }
+}

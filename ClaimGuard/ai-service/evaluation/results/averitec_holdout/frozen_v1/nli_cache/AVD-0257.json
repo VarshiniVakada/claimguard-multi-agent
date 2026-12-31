@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0257",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "A child died in Germany from wearing a mask.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0257_ans2",
+      "text": "On October 1, 2020, the Lower Franconia Police Department posted a warning on its Twitter account that mask critics are spreading a hoax about a 6-year-old dying from wearing the mask schools have required since re-opening on August 12",
+      "char_count": 235,
+      "word_count": 39,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.5343825817108154,
+      "entailment": 0.06500244140625,
+      "neutral": 0.89453125,
+      "contradiction": 0.040313720703125
+    },
+    {
+      "chunk_id": "AVD-0257_ans1",
+      "text": "Claudia Strauber",
+      "char_count": 16,
+      "word_count": 2,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.0639122873544693,
+      "entailment": 0.0019388198852539062,
+      "neutral": 0.99658203125,
+      "contradiction": 0.001720428466796875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1599.49
+}

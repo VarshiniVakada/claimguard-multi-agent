@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0473",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Donald trump said \"We have already built 300 miles of border wall.\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0473_ans1",
+      "text": "When Trump was campaigning to become president, the southwest border had 654 miles of primary barriers. Under Trump, that has increased by three miles, to 657.",
+      "char_count": 159,
+      "word_count": 26,
+      "source_name": "https://www.politifact.com/truth-o-meter/promises/trumpometer/promise/1397/build-wall-and-make-mexico-pay-it/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6484192609786987,
+      "entailment": 0.0043182373046875,
+      "neutral": 0.62109375,
+      "contradiction": 0.374755859375
+    },
+    {
+      "chunk_id": "AVD-0473_ans2",
+      "text": "Trump's administration mainly replaced barriers installed by previous administrations with new ones that are expected to be more effective in stopping illegal immigration and drug smuggling. Mexico has not paid for any construction. Americans are paying the costs",
+      "char_count": 263,
+      "word_count": 38,
+      "source_name": "https://www.politifact.com/truth-o-meter/promises/trumpometer/promise/1397/build-wall-and-make-mexico-pay-it/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.47638803720474243,
+      "entailment": 0.0005044937133789062,
+      "neutral": 0.99365234375,
+      "contradiction": 0.005611419677734375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1628.66
+}

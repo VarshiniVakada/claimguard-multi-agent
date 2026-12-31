@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0440",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Economic damage caused by the pandemic shows United States GDP (gross domestic product) falling by 33 percent compared to India's 23.9 percent drop.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0440_ans2",
+      "text": "In the Indian case, the GDP contracted by 23.9%",
+      "char_count": 47,
+      "word_count": 9,
+      "source_name": "https://web.archive.org/web/20210418201910/https://vivekkaul.com/2020/09/01/the-us-economy-contracted-by-9-1-and-not-32-indias-economy-contracted-by-23-9/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5729994773864746,
+      "entailment": 0.0008549690246582031,
+      "neutral": 0.99609375,
+      "contradiction": 0.0032253265380859375
+    },
+    {
+      "chunk_id": "AVD-0440_ans3",
+      "text": "The way the United States reports GDP growth/contraction is different from the way India does",
+      "char_count": 93,
+      "word_count": 15,
+      "source_name": "https://web.archive.org/web/20210418201910/https://vivekkaul.com/2020/09/01/the-us-economy-contracted-by-9-1-and-not-32-indias-economy-contracted-by-23-9/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5677025318145752,
+      "entailment": 0.00038695335388183594,
+      "neutral": 0.99658203125,
+      "contradiction": 0.0032501220703125
+    },
+    {
+      "chunk_id": "AVD-0440_ans4",
+      "text": "If the US were to report the GDP growth/contraction in the same way as India, its GDP during April to June 2020 contracted by 9.1%",
+      "char_count": 130,
+      "word_count": 25,
+      "source_name": "https://web.archive.org/web/20210418201910/https://vivekkaul.com/2020/09/01/the-us-economy-contracted-by-9-1-and-not-32-indias-economy-contracted-by-23-9/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.540115237236023,
+      "entailment": 0.00640106201171875,
+      "neutral": 0.106201171875,
+      "contradiction": 0.88720703125
+    },
+    {
+      "chunk_id": "AVD-0440_ans1",
+      "text": "it dropped by 9.1%",
+      "char_count": 18,
+      "word_count": 4,
+      "source_name": "https://web.archive.org/web/20210324051531/https://www.bea.gov/sites/default/files/2020-07/gdp2q20_adv.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.44016188383102417,
+      "entailment": 0.0022830963134765625,
+      "neutral": 0.436767578125,
+      "contradiction": 0.56103515625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3077.67
+}

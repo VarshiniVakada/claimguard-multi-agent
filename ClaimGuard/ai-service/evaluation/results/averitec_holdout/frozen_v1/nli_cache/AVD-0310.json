@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0310",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "US Supreme Court Justice, Ruth Bader Ginsburg, fought cancer for decades before she passed away in September 2020.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0310_ans2",
+      "text": "On September 18, 2020, Justice Ruth Bader Ginsburg, the second woman to serve on the Supreme Court of the United States, passed away at the age of eighty-seven",
+      "char_count": 159,
+      "word_count": 28,
+      "source_name": "https://crsreports.congress.gov/product/pdf/LSB/LSB10537",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.799694299697876,
+      "entailment": 0.0008759498596191406,
+      "neutral": 0.9990234375,
+      "contradiction": 0.00030994415283203125
+    },
+    {
+      "chunk_id": "AVD-0310_ans1",
+      "text": "Ruth Bader Ginsburg was a U.S. Supreme Court justice, the second woman to be appointed to the position.",
+      "char_count": 103,
+      "word_count": 18,
+      "source_name": "https://www.biography.com/law-figure/ruth-bader-ginsburg",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6602315902709961,
+      "entailment": 0.004955291748046875,
+      "neutral": 0.671875,
+      "contradiction": 0.322998046875
+    },
+    {
+      "chunk_id": "AVD-0310_ans3",
+      "text": "She died of complications from metastatic pancreatic cancer.",
+      "char_count": 60,
+      "word_count": 8,
+      "source_name": "https://apnews.com/article/ruth-bader-ginsburg-voting-rights-politics-joe-biden-elections-bf6704fa6e900967a705054c801a5495",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.38763391971588135,
+      "entailment": 0.00156402587890625,
+      "neutral": 0.98681640625,
+      "contradiction": 0.011688232421875
+    },
+    {
+      "chunk_id": "AVD-0310_ans4",
+      "text": "colon cancer (first diagnosed in 1999), pancreatic cancer (2009)",
+      "char_count": 64,
+      "word_count": 9,
+      "source_name": "https://www.newyorker.com/news/postscript/ruth-bader-ginsburg-supreme-court-the-great-equalizer-obituary",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2830302119255066,
+      "entailment": 0.0073699951171875,
+      "neutral": 0.546875,
+      "contradiction": 0.44580078125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2760.25
+}

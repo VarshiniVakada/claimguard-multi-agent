@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0472",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The Trump RNC Acceptance Speech Was The First Time The White House Was Used For 'Purely Political Campaign Event'",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0472_ans1",
+      "text": "There have been many. One example is eighty years before Trump's speech, in 1940, President Franklin D. Roosevelt delivered his acceptance speech. There is a photograph of him sitting at his desk in the White House.",
+      "char_count": 215,
+      "word_count": 36,
+      "source_name": "https://fredericksburg.com/opinion/commentary-trump-s-white-house-convention-speech-is-politics-as-usual/article_abd08a88-c665-5668-951f-b755bb208dbf.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4674672484397888,
+      "entailment": 0.00037550926208496094,
+      "neutral": 0.0229949951171875,
+      "contradiction": 0.9765625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1143.36
+}

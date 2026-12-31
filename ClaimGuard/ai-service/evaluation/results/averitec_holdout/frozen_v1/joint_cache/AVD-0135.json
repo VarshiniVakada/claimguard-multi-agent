@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0135",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 7398.95,
+  "ollama_ms": 11960.94,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "gargling with salt water will prevent/cure"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "gargling with salt water will prevent/cure"
+      }
+    ],
+    "reason": "Evidence directly refutes a material component of the claim, as it supports the remedy, while E3 states that stories containing inaccurate information about cures or preventative measures, including gargling with salt water, exist."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "gargling with salt water will prevent/cure"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "gargling with salt water will prevent/cure"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 816,
+    "eval_count": 100,
+    "total_duration": 9926594600,
+    "done_reason": "stop"
+  }
+}

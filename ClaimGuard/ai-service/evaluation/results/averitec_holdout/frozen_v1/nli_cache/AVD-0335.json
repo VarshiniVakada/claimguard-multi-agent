@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0335",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The US government has plans to force a COVID-19 vaccine on everyone.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0335_ans1",
+      "text": "The Defense Department have said that they will help distribute the vaccine, according to the release, but there is no mention of forcing it on Americans. An 11-page strategy to distribute a vaccine from the Pentagon and HHS also does not discuss forcing vaccines on people.",
+      "char_count": 274,
+      "word_count": 46,
+      "source_name": "https://web.archive.org/web/20210405232153/https://www.hhs.gov/sites/default/files/strategy-for-distributing-covid-19-vaccine.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6799228191375732,
+      "entailment": 0.0001666545867919922,
+      "neutral": 0.01192474365234375,
+      "contradiction": 0.98779296875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1234.31
+}

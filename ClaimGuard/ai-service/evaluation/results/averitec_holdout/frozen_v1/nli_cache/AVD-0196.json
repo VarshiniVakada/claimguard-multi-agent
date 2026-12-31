@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0196",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Today, we grapple with multiple challenges with a population exceeding 200 million.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0196_ans1",
+      "text": "Estimated to be in the region of 200 million.",
+      "char_count": 45,
+      "word_count": 9,
+      "source_name": "https://web.archive.org/web/20210419113335/https://dailytrust.com/concerns-as-nigeria-sets-for-census-after-14-years",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5058095455169678,
+      "entailment": 0.006275177001953125,
+      "neutral": 0.9921875,
+      "contradiction": 0.0016222000122070312
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 726.07
+}

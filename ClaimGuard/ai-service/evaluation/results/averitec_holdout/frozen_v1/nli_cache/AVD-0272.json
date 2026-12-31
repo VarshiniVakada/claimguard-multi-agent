@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0272",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "False Facebook posts claim Philippine vice president demanded multi-billion dollar budget for her office in 2021",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0272_ans1",
+      "text": "At the live video’s 12-minute 38-second mark, Robredo states: \"We submitted initially a budget of 720 million pesos ($14.8 million), which is the same budget as what we had last year. But what the DBM approved was only 679 million pesos. So that's the budget we are presenting, your honor, the one approved by DBM.\"",
+      "char_count": 315,
+      "word_count": 55,
+      "source_name": "https://www.facebook.com/watch/live/?v=649280959125959&ref=watch_permalink",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4071655869483948,
+      "entailment": 0.0027713775634765625,
+      "neutral": 0.9951171875,
+      "contradiction": 0.0021724700927734375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1683.54
+}

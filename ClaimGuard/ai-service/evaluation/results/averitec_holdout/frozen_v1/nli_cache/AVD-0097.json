@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0097",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Commission on Human Rights (CHR) Chairman Chito Gascon called a “surprise military attack” by the Philippine Army, conducted on members of the New People’s Army (NPA) a “violation of human rights.”",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0097_ans1",
+      "text": "It was published on pinoynewscenter.blogspot.com",
+      "char_count": 48,
+      "word_count": 5,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.2265874594449997,
+      "entailment": 0.016143798828125,
+      "neutral": 0.982421875,
+      "contradiction": 0.001293182373046875
+    },
+    {
+      "chunk_id": "AVD-0097_ans2",
+      "text": "It is a website known for publishing false claims",
+      "char_count": 49,
+      "word_count": 9,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.1654719114303589,
+      "entailment": 0.01215362548828125,
+      "neutral": 0.97998046875,
+      "contradiction": 0.00804901123046875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1854.54
+}

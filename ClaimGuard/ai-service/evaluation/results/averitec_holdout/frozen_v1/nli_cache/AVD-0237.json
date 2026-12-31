@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0237",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Covid 19 Will Go Away If You Stop Getting Tested, It's Just The Elderly Dying and People Are Being Intentionally Infected",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0237_ans1",
+      "text": "The National Institutes of Health asserts that the tests will save lives and people who have the virus will have it whether they get tested or not",
+      "char_count": 146,
+      "word_count": 27,
+      "source_name": "https://web.archive.org/web/20210121025807/https://www.nia.nih.gov/news/why-covid-19-testing-key-getting-back-normal",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6823811531066895,
+      "entailment": 0.0011348724365234375,
+      "neutral": 0.05938720703125,
+      "contradiction": 0.939453125
+    },
+    {
+      "chunk_id": "AVD-0237_ans2",
+      "text": "The CDC states that people who are more advanced in age stand greater risk of dying from the virus but young adults have died from it too",
+      "char_count": 137,
+      "word_count": 27,
+      "source_name": "https://web.archive.org/web/20210116142758/https://www.cdc.gov/coronavirus/2019-ncov/need-extra-precautions/older-adults.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6009417176246643,
+      "entailment": 0.0026035308837890625,
+      "neutral": 0.8505859375,
+      "contradiction": 0.1470947265625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1518.94
+}

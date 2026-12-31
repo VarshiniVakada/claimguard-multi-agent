@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0104",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Former President Donald Trump who lost the popular vote by 3 million has nominated a full third of The United Supreme Court, as of 13th October 2020.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0104_ans1",
+      "text": "As of Thursday, Trump set a record for the most ever federal appeals judges confirmed during the first year of a presidency, Axios reports. Trump has successfully appointed 12 so far; President Barack Obama confirmed just three in his first year, and President George W. Bush confirmed six. He beat out presidents Richard Nixon and John F. Kennedy, who each confirmed 11.",
+      "char_count": 371,
+      "word_count": 62,
+      "source_name": "https://time.com/5066679/donald-trump-federal-judges-record/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5101712346076965,
+      "entailment": 0.0124969482421875,
+      "neutral": 0.81787109375,
+      "contradiction": 0.1695556640625
+    },
+    {
+      "chunk_id": "AVD-0104_ans2",
+      "text": "Trump’s success at installing top-level judges – he has placed more, faster, than any previous president – has owed to the preparedness of outside groups in taking advantage of Republican control of both the presidency and the US Senate, which is in charge of confirming judges. Trump also has benefited from dozens of retirements by judges who were appointed by previous Republican presidents. But his best friend in the effort has been Mitch McConnell, the Senate majority leader, who by blocking nominees under Barack Obama helped create 17 appeals court vacancies for Trump when he took office, more than any of his recent predecessors. McConnell also held a supreme court seat open for Trump, and he has changed Senate rules to speed the confirmation of Trump judges.",
+      "char_count": 772,
+      "word_count": 127,
+      "source_name": "https://www.theguardian.com/us-news/2020/apr/28/explainer-why-has-trump-appointed-so-many-judges",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4808800220489502,
+      "entailment": 0.006069183349609375,
+      "neutral": 0.2369384765625,
+      "contradiction": 0.7568359375
+    },
+    {
+      "chunk_id": "AVD-0104_ans3",
+      "text": "While experts advise that it could take five years or more for the full picture to develop of how Trump’s judges are changing the courts, and the country, signs are emerging of a potential phase shift. Formerly reliable progressive benches have issued rulings that threaten access to reproductive healthcare, while others have greenlighted the Trump administration’s most reckless attacks on voting rights and on vulnerable populations, from the disabled to victims of police abuse to asylum seekers. The supreme court, meanwhile, has consistently sided with Trump administration requests for emergency relief from lower court rulings against executive actions by Trump to create a wealth test for green card applicants, divert Pentagon funding for a border wall, ban transgender individuals from the military and more.",
+      "char_count": 819,
+      "word_count": 124,
+      "source_name": "https://www.theguardian.com/us-news/2020/apr/28/explainer-why-has-trump-appointed-so-many-judges",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.43168365955352783,
+      "entailment": 0.01953125,
+      "neutral": 0.73681640625,
+      "contradiction": 0.2437744140625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 6685.87
+}

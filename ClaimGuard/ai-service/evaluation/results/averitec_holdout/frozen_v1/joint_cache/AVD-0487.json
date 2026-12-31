@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0487",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 4426.26,
+  "ollama_ms": 10099.27,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E3",
+        "quote": "\"I can tell you that that's not the case here in my state of Maryland, and it's not what I'm hearing from all of the other governors.\""
+      }
+    ],
+    "reason": "Evidence does not establish the seamless partnership with governors across America as claimed."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E3",
+      "quote": "\"I can tell you that that's not the case here in my state of Maryland, and it's not what I'm hearing from all of the other governors.\""
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 515,
+    "eval_count": 75,
+    "total_duration": 8033700100,
+    "done_reason": "stop"
+  }
+}

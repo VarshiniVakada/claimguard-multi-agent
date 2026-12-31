@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0491",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "EU Trade Commissioner resigned after being accused of violating COVID-19 health rules in Ireland",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0491_ans2",
+      "text": "Confirmed in resignation letter attached as source.",
+      "char_count": 51,
+      "word_count": 7,
+      "source_name": "https://web.archive.org/web/20210127095755/https://ec.europa.eu/commission/commissioners/2019-2024/hogan/announcements/resignation-statement-commissioner-phil-hogan_en",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3387607932090759,
+      "entailment": 0.0006136894226074219,
+      "neutral": 0.99853515625,
+      "contradiction": 0.0006728172302246094
+    },
+    {
+      "chunk_id": "AVD-0491_ans1",
+      "text": "Phil Hogan.",
+      "char_count": 11,
+      "word_count": 2,
+      "source_name": "https://web.archive.org/web/20210127095755/https://ec.europa.eu/commission/commissioners/2019-2024/hogan/announcements/resignation-statement-commissioner-phil-hogan_en",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": -0.0028997203335165977,
+      "entailment": 0.0015783309936523438,
+      "neutral": 0.974609375,
+      "contradiction": 0.0237579345703125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1060.75
+}

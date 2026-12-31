@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0042",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 3346.13,
+  "ollama_ms": 5884.35,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Evidence does not establish a direct link between wearing face masks and infections from bacteria such as staphylococcus."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 545,
+    "eval_count": 43,
+    "total_duration": 3836145700,
+    "done_reason": "stop"
+  }
+}

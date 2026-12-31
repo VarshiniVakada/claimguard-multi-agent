@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0254",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The Nigerian government is donating $600 million to Democratic presidential nominee Joe Biden’s campaign.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0254_ans4",
+      "text": "Campaigns are prohibited from accepting contributions from certain types of organizations and individuals. These prohibited sources include foreign nationals. An individual who is not a citizen of the United States or a national of the United States and has not been lawfully admitted to the U.S. for permanent residence, as defined in 8 U.S.C. § 1101(a)(20); or A foreign principal, as defined in 22 U.S.C. § 611(b).",
+      "char_count": 417,
+      "word_count": 67,
+      "source_name": "https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/who-can-and-cant-contribute/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.20756453275680542,
+      "entailment": 9.1552734375e-05,
+      "neutral": 0.009521484375,
+      "contradiction": 0.990234375
+    },
+    {
+      "chunk_id": "AVD-0254_ans2",
+      "text": "Lai Mohammed, Minister of Information and Culture.",
+      "char_count": 50,
+      "word_count": 7,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.19804441928863525,
+      "entailment": 0.00257110595703125,
+      "neutral": 0.98388671875,
+      "contradiction": 0.01366424560546875
+    },
+    {
+      "chunk_id": "AVD-0254_ans1",
+      "text": "There are no credible news reports.",
+      "char_count": 35,
+      "word_count": 6,
+      "source_name": "https://www.google.com/search?q=Nigeria+endorsing+Joe+Biden&rlz=1C5CHFA_enUS890US890&source=lnms&tbm=nws&sa=X&ved=2ahUKEwivhYzls7LsAhUPhXIEHazqCBgQ_AUoAXoECAsQAw&biw=1440&bih=722",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.036152392625808716,
+      "entailment": 0.0038604736328125,
+      "neutral": 0.9228515625,
+      "contradiction": 0.073486328125
+    },
+    {
+      "chunk_id": "AVD-0254_ans3",
+      "text": "Neither appear on the list.",
+      "char_count": 27,
+      "word_count": 5,
+      "source_name": "https://www.fec.gov/data/receipts/?data_type=processed&committee_id=C00703975&contributor_name=Lai+Mohammed%2C&two_year_transaction_period=2020",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": -0.03182074427604675,
+      "entailment": 0.0018091201782226562,
+      "neutral": 0.96875,
+      "contradiction": 0.0295867919921875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 5730.82
+}

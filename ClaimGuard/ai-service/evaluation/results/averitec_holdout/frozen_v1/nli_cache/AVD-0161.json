@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0161",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "President Donald J Trump said it [coronavirus] was a hoax.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0161_ans3",
+      "text": "President Trump did not directly call the virus a \"hoax\". He accused Democrats in February of \"politicising the coronavirus\" and mentioned the impeachment process against him, calling that a \"hoax\".",
+      "char_count": 198,
+      "word_count": 30,
+      "source_name": "https://www.bbc.co.uk/news/election-us-2020-54434575",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8064972758293152,
+      "entailment": 0.046661376953125,
+      "neutral": 0.01317596435546875,
+      "contradiction": 0.93994140625
+    },
+    {
+      "chunk_id": "AVD-0161_ans2",
+      "text": "President Donald Trump said that he and first lady Melania Trump have tested positive for the coronavirus,",
+      "char_count": 106,
+      "word_count": 17,
+      "source_name": "https://apnews.com/article/health-donald-trump-ap-top-news-elections-virus-outbreak-7fece2838ff7a9bd91ccf5ac287348b3",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6471265554428101,
+      "entailment": 0.00012254714965820312,
+      "neutral": 0.0009760856628417969,
+      "contradiction": 0.9990234375
+    },
+    {
+      "chunk_id": "AVD-0161_ans1",
+      "text": "He was quoted as saying \"hysteria\" over the outbreak was a Democratic hoax",
+      "char_count": 74,
+      "word_count": 13,
+      "source_name": "https://www.france24.com/en/20200320-from-hoax-to-pandemic-trump-s-shifting-rhetoric-on-coronavirus",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5952885150909424,
+      "entailment": 0.006595611572265625,
+      "neutral": 0.99267578125,
+      "contradiction": 0.000492095947265625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2444.09
+}

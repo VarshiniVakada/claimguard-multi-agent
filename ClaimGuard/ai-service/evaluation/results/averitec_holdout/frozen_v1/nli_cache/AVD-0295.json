@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0295",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The Trump campaign only asked that Biden to release his list of potential Supreme Court nominees after Justice Ruth Bader Ginsburg passed away.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0295_ans1",
+      "text": "He asked for the list on the 22nd of June",
+      "char_count": 41,
+      "word_count": 10,
+      "source_name": "https://web.archive.org/web/20220922153805/https://www.youtube.com/watch?v=SNFFHLnxArU&t=878s",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.30826711654663086,
+      "entailment": 0.0016307830810546875,
+      "neutral": 0.2200927734375,
+      "contradiction": 0.7783203125
+    },
+    {
+      "chunk_id": "AVD-0295_ans2",
+      "text": "He made another request on the 24th of August",
+      "char_count": 45,
+      "word_count": 9,
+      "source_name": "https://web.archive.org/web/20210721011037/https://www.rev.com/blog/transcripts/donald-trump-2020-rnc-speech-transcript-august-24",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.17500509321689606,
+      "entailment": 0.0003826618194580078,
+      "neutral": 0.042877197265625,
+      "contradiction": 0.95654296875
+    },
+    {
+      "chunk_id": "AVD-0295_ans3",
+      "text": "It’s been noted that she passed away on Rosh Hashanah which is on the 19th of September",
+      "char_count": 87,
+      "word_count": 17,
+      "source_name": "https://web.archive.org/web/20210805005743/https://www.rev.com/blog/transcripts/joe-biden-philadelphia-speech-transcript-sept-20-accuses-trump-republicans-of-abuse-of-power-over-scotus",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.010226011276245117,
+      "entailment": 0.001644134521484375,
+      "neutral": 0.986328125,
+      "contradiction": 0.01209259033203125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1796.09
+}

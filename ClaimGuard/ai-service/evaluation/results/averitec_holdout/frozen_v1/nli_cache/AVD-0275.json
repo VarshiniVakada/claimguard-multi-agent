@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0275",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Adani Logistics Limited has established a food silo in the aftermath of the three farm and agriculture-related bills passing Parliament.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0275_ans1",
+      "text": "The Adani silo in the Dagru village in Moga in question has not been put up after the passage of the bills. Rather, it was set up in 2007, providing silo solution to the FCI. BOOM contacted an official of Adani Logistics for a comment. \"The construction of which started in 2005 and completed in 2007 when Adani won a tender under a national scheme came up in year 2000\", said Puneet Mehndiratta, Vice President, Terminal Operations, Adani Agri Logistics Ltd, adding that the board was put up him. He rubbished claims that such projects could come up overnight [after passage of the bill], stating that they take 2 years till fruition. https://www.boomlive.in/fake-news/no-an-adani-food-silo-has-not-come-up-after-passage-of-agri-bills-9891?infinitescroll=1",
+      "char_count": 757,
+      "word_count": 113,
+      "source_name": "https://web.archive.org/web/20201206141751/https://www.financialexpress.com/archive/adani-silos-to-break-even-over-next-5-6-years/374290/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7070467472076416,
+      "entailment": 0.5693359375,
+      "neutral": 0.243408203125,
+      "contradiction": 0.1871337890625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3190.71
+}

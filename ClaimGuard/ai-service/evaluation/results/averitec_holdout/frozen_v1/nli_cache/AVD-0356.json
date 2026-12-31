@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0356",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Ignat Shchetinin And Sammy Scott Piatt, charged with arson connected to Clackamas County, Oregon wildfires.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0356_ans3",
+      "text": "Clackamas County: 2 arson arrests not connected to wildfires",
+      "char_count": 60,
+      "word_count": 9,
+      "source_name": "https://web.archive.org/web/20210117133032/https://www.koin.com/news/crime/clackamas-county-2-arson-arrests-not-connected-to-wildfires/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6190942525863647,
+      "entailment": 0.0006160736083984375,
+      "neutral": 0.020355224609375,
+      "contradiction": 0.97900390625
+    },
+    {
+      "chunk_id": "AVD-0356_ans2",
+      "text": "Ignat Shchetinin, 37. He was also charged with possession of Methamphetamine",
+      "char_count": 76,
+      "word_count": 11,
+      "source_name": "https://web.archive.org/web/20210305224122/https://www.clackamas.us/sheriff/2020-09-12-CCSOPR-FredMeyerArrest.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5548233985900879,
+      "entailment": 0.0018053054809570312,
+      "neutral": 0.98974609375,
+      "contradiction": 0.00849151611328125
+    },
+    {
+      "chunk_id": "AVD-0356_ans1",
+      "text": "He was on probation at the time for felony and possession of body armor and methamphetamine drug charge",
+      "char_count": 103,
+      "word_count": 18,
+      "source_name": "https://web.archive.org/web/20200930010328/https://web3.clackamas.us/roster/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.263577938079834,
+      "entailment": 0.01378631591796875,
+      "neutral": 0.8515625,
+      "contradiction": 0.134765625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1739.62
+}

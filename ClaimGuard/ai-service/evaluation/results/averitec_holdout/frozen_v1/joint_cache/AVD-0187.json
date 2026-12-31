@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0187",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 1636.62,
+  "ollama_ms": 14448.27,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Many sources identify the man, but these are other fact-checking resources and so are not acceptable in this project."
+      },
+      {
+        "id": "E2",
+        "quote": "But I have only been able to find other fact-checking organisations-these sources are not accepted in this project."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the claim that the man is the father of Sandeep Thakur."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Many sources identify the man, but these are other fact-checking resources and so are not acceptable in this project."
+    },
+    {
+      "id": "E2",
+      "quote": "But I have only been able to find other fact-checking organisations-these sources are not accepted in this project."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 409,
+    "eval_count": 102,
+    "total_duration": 12400952200,
+    "done_reason": "stop"
+  }
+}

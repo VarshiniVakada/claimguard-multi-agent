@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0036",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "COVID-19 pandemic pre-planned with the help from Bill Gates.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0036_ans1",
+      "text": "The suggestion that COVID-19 is a deliberately planned pandemic is false. ... Centers for Disease Control (CDC) explains the source of COVID-19 was most likely a large seafood and live animal market in Wuhan, China, COVID-19 is believed to have spread from an animal to a person much like MERS and SARS. There is no indication or publicly available evidence suggesting that the coronavirus was \"designed.\"",
+      "char_count": 405,
+      "word_count": 66,
+      "source_name": "https://web.archive.org/web/20201201040410/https://emergency.cdc.gov/han/han00426.asp",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5270664691925049,
+      "entailment": 0.00045752525329589844,
+      "neutral": 0.1689453125,
+      "contradiction": 0.83056640625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1650.43
+}

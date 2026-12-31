@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0300",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "You could text RBG to 50409 to sign a petition to tell your senator not to replace Ruth Bader Ginsberg in the Supreme court until after the 2020 election",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0300_ans3",
+      "text": "The users name who sends the message will be added to an online petition, which is then generated as an email",
+      "char_count": 109,
+      "word_count": 21,
+      "source_name": "https://web.archive.org/web/20210304181545/https://misbar.com/en/factcheck/2020/09/22/texting-rbg-to-50409-will-advocate-delay-on-justice-vote",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.20567983388900757,
+      "entailment": 0.007053375244140625,
+      "neutral": 0.8134765625,
+      "contradiction": 0.179443359375
+    },
+    {
+      "chunk_id": "AVD-0300_ans1",
+      "text": "Resistbot is an automated way of changing texts into emails and sending them to elected representatives.",
+      "char_count": 104,
+      "word_count": 16,
+      "source_name": "https://resist.bot/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.19593507051467896,
+      "entailment": 0.0042877197265625,
+      "neutral": 0.98193359375,
+      "contradiction": 0.0136871337890625
+    },
+    {
+      "chunk_id": "AVD-0300_ans2",
+      "text": "50409",
+      "char_count": 5,
+      "word_count": 1,
+      "source_name": "https://resist.bot/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1245107650756836,
+      "entailment": 0.00470733642578125,
+      "neutral": 0.89208984375,
+      "contradiction": 0.1033935546875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2180.12
+}

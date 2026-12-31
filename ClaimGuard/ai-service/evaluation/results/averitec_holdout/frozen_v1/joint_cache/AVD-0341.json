@@ -1,0 +1,35 @@
+{
+  "case_id": "AVD-0341",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2227.9,
+  "ollama_ms": 9105.34,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "The Africa Town Coalition"
+      }
+    ],
+    "reason": "Evidence does not establish the NFL's support for the Africa Town Coalition or the organization that yelled \"hope they die\" outside the mother's hospital."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 408,
+    "eval_count": 61,
+    "total_duration": 7087380400,
+    "done_reason": "stop"
+  }
+}

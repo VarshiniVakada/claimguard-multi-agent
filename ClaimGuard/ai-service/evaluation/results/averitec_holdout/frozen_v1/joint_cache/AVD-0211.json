@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0211",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 313643.45,
+  "ollama_ms": 6357.32,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Evidence does not establish the specific time period or percentage of the drop in oil prices in Nigeria."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 383,
+    "eval_count": 39,
+    "total_duration": 4329967900,
+    "done_reason": "stop"
+  }
+}

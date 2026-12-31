@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0303",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 800.21,
+  "ollama_ms": 4730.78,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Evidence does not establish ownership, only founders and size of the company."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 340,
+    "eval_count": 34,
+    "total_duration": 2683049100,
+    "done_reason": "stop"
+  }
+}

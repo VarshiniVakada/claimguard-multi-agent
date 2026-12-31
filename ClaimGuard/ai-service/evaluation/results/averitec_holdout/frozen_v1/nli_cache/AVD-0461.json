@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0461",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Since 2002, South Africa’s police force has grown by 50%.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0461_ans3",
+      "text": "45.3%",
+      "char_count": 5,
+      "word_count": 1,
+      "source_name": "https://www.calculator.net/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2668711245059967,
+      "entailment": 0.0005640983581542969,
+      "neutral": 0.044921875,
+      "contradiction": 0.95458984375
+    },
+    {
+      "chunk_id": "AVD-0461_ans2",
+      "text": "192,277",
+      "char_count": 7,
+      "word_count": 1,
+      "source_name": "https://web.archive.org/web/20210603081707/https://www.saps.gov.za/about/stratframework/annual_report/2018_2019/saps_annualreport2018_2019v2.pdf#page=41",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.004182644188404083,
+      "entailment": 0.00033855438232421875,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0004858970642089844
+    },
+    {
+      "chunk_id": "AVD-0461_ans1",
+      "text": "132,310",
+      "char_count": 7,
+      "word_count": 1,
+      "source_name": "https://web.archive.org/web/20200918235056/https://www.westerncape.gov.za/sites/www.westerncape.gov.za/files/documents/2003/saps_annreport_0203_part3.pdf#page=5",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": -0.11905808746814728,
+      "entailment": 0.00034236907958984375,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0004458427429199219
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1156.79
+}

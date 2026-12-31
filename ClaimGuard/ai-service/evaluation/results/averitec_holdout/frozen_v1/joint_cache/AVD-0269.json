@@ -1,0 +1,70 @@
+{
+  "case_id": "AVD-0269",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 7870.82,
+  "ollama_ms": 24080.04,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E3",
+        "quote": "President Trump has vowed to protect people with pre-existing conditions if the ACA is overturned and recently issued an executive order saying it is the “policy of the United States” to “ensure that Americans with pre-existing conditions can obtain the insurance of their choice at affordable rates.”"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "This executive order is basically meaningless and has no legal effect,"
+      },
+      {
+        "id": "E4",
+        "quote": "The order “is aspirational,” Karen Pollitz, senior fellow at the Kaiser Family Foundation who works on its Program for the Study of Health Reform and Private Insurance, told us in a phone interview. “It has no force of law."
+      },
+      {
+        "id": "E2",
+        "quote": ""
+      },
+      {
+        "id": "E3",
+        "quote": "President Trump has vowed to protect people with pre-existing conditions if the ACA is overturned and recently issued an executive order saying it is the “policy of the United States” to “ensure that Americans with pre-existing conditions can obtain the insurance of their choice at affordable rates.”"
+      }
+    ],
+    "reason": "Evidence does not establish all material facts. The claim requires that the executive order legally ensures health coverage protections for those with pre-existing medical conditions, but the evidence only shows that the order is 'aspirational' and 'has no force of law,' and that it does not make anything concrete."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E3",
+      "quote": "President Trump has vowed to protect people with pre-existing conditions if the ACA is overturned and recently issued an executive order saying it is the “policy of the United States” to “ensure that Americans with pre-existing conditions can obtain the insurance of their choice at affordable rates.”"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "This executive order is basically meaningless and has no legal effect,"
+    },
+    {
+      "id": "E4",
+      "quote": "The order “is aspirational,” Karen Pollitz, senior fellow at the Kaiser Family Foundation who works on its Program for the Study of Health Reform and Private Insurance, told us in a phone interview. “It has no force of law."
+    },
+    {
+      "id": "E3",
+      "quote": "President Trump has vowed to protect people with pre-existing conditions if the ACA is overturned and recently issued an executive order saying it is the “policy of the United States” to “ensure that Americans with pre-existing conditions can obtain the insurance of their choice at affordable rates.”"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 661,
+    "eval_count": 285,
+    "total_duration": 22021552900,
+    "done_reason": "stop"
+  }
+}

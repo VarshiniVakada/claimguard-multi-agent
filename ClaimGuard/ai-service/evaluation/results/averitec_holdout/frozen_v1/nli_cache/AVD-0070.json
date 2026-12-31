@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0070",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "White House coronavirus adviser Dr. Anthony Fauci wrote a 2008 paper that found most 1918-1919 Spanish Influenza pandemic deaths were because of bacterial pneumonia from wearing masks.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0070_ans1",
+      "text": "The majority of deaths in the 1918–1919 influenza pandemic likely resulted directly from secondary bacterial pneumonia caused by common upper respiratory–tract bacteria.",
+      "char_count": 169,
+      "word_count": 22,
+      "source_name": "https://web.archive.org/web/20210316154559/https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2599911#",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6604578495025635,
+      "entailment": 0.0005998611450195312,
+      "neutral": 0.99365234375,
+      "contradiction": 0.005832672119140625
+    },
+    {
+      "chunk_id": "AVD-0070_ans2",
+      "text": "Not mentioned.",
+      "char_count": 14,
+      "word_count": 2,
+      "source_name": "https://web.archive.org/web/20210316154559/https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2599911#",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.0724879577755928,
+      "entailment": 0.0038604736328125,
+      "neutral": 0.88720703125,
+      "contradiction": 0.1087646484375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1790.22
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0158",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 5622.16,
+  "ollama_ms": 12411.89,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Espacenet, a platform for searching patents and applications developed by the European Patent Office, state that it is a continuation of US patent application 62/240783 from 2015."
+      },
+      {
+        "id": "E2",
+        "quote": "It is the continuation of an application from 2015. The US application number is 62/240783"
+      }
+    ],
+    "opposing": [],
+    "reason": ""
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Espacenet, a platform for searching patents and applications developed by the European Patent Office, state that it is a continuation of US patent application 62/240783 from 2015."
+    },
+    {
+      "id": "E2",
+      "quote": "It is the continuation of an application from 2015. The US application number is 62/240783"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 647,
+    "eval_count": 97,
+    "total_duration": 10346021100,
+    "done_reason": "stop"
+  }
+}

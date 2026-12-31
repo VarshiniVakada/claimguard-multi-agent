@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0446",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2640.14,
+  "ollama_ms": 13440.12,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "No scientific evidence supports the claim that the use of face masks weakens the immune system."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the claim that masks lower immune systems, as it only discusses the limitations of masks in preventing disease transmission and the existence of immune system disorders."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "No scientific evidence supports the claim that the use of face masks weakens the immune system."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 493,
+    "eval_count": 78,
+    "total_duration": 11370584500,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "case_id": "CG-0310",
+  "expected_label": "CONTRADICTORY",
+  "complaint_text": "I ordered a tablet from Coastal Home Stores for ₹12999 in Rajahmundry. The order was delivered on 2025-01-15. I reported that the battery stopped holding charge. I am requesting a review of the reported product defect.",
+  "evidence": [
+    {
+      "evidence_id": "0310-E1",
+      "file_name": "purchase_or_order_record.txt",
+      "evidence_type": "Purchase or order record",
+      "evidence_text": "Record CGORD754890. Seller: Coastal Home Stores. Product: tablet. Amount: INR 12999. Recorded purchase/delivery date: 2026-12-12."
+    },
+    {
+      "evidence_id": "0310-E2",
+      "file_name": "second_record.txt",
+      "evidence_type": "Material date discrepancy",
+      "evidence_text": "Separate record for CGORD754890. Seller: Coastal Home Stores. Product: tablet. Amount: INR 12999. Recorded purchase/delivery date: 2025-01-15. Record A states 2026-12-12; Record B states 2025-01-15. The dates differ and the correct event date needs verification."
+    },
+    {
+      "evidence_id": "0310-E3",
+      "file_name": "consumer_statement.txt",
+      "evidence_type": "Consumer statement",
+      "evidence_text": "Consumer reports that the battery stopped holding charge. The consumer identifies order CGORD754890 and requests a review of the reported product defect."
+    }
+  ],
+  "latency_ms": 3895.71,
+  "response": {
+    "success": true,
+    "total_indexed_chunks": 3,
+    "claim_count": 4,
+    "gateway": {
+      "decision": "INSUFFICIENT",
+      "sufficiency_score": 0.2339,
+      "avg_support_score": 0.1834,
+      "avg_reliability_score": 0.38,
+      "coverage_score": 0.8,
+      "max_contradiction_risk": 0.2711,
+      "total_claims": 4,
+      "supported_claims": 0,
+      "partially_supported_claims": 1,
+      "contradicted_claims": 0,
+      "unsupported_claims": 3,
+      "recommended_action": "ABSTAIN_REQUEST_EVIDENCE",
+      "rationale": "Available evidence is too weak or missing to verify the complaint safely. The gateway abstains from a verdict and requests missing proof.",
+      "detected_conflicts": [
+        "[claim_3] NLI contradiction (p=0.90) in 0310-E3_consumer_statement.txt p.1"
+      ],
+      "missing_evidence": [
+        "Official tax invoice, purchase receipt, or UPI/bank payment proof",
+        "Authorized service center inspection report or timestamped defect photos",
+        "Courier tracking history or delivery confirmation log"
+      ],
+      "thresholds": {
+        "high_sufficiency": 0.6,
+        "low_sufficiency": 0.4,
+        "contradiction_risk": 0.55
+      }
+    },
+    "claim_assessments": [
+      {
+        "claim": {
+          "claim_id": "claim_1",
+          "text": "I ordered a tablet from Coastal Home Stores for ₹12999 in Rajahmundry.",
+          "claim_type": "purchase",
+          "entities": {
+            "order_ids": [],
+            "amounts": [
+              "₹12999"
+            ],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.1849,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.38,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0310-E1_1",
+            "text": "Record CGORD754890. Seller: Coastal Home Stores. Product: tablet. Amount: INR 12999. Recorded purchase/delivery date: 2026-12-12.",
+            "source_name": "0310-E1_purchase_or_order_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.6943,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0016,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9929,
+            "combined_score": 0.366,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0310-E2_1",
+            "text": "Separate record for CGORD754890. Seller: Coastal Home Stores. Product: tablet. Amount: INR 12999. Recorded purchase/delivery date: 2025-01-15. Record A states 2026-12-12; Record B states 2025-01-15. The dates differ and the correct event date needs verification.",
+            "source_name": "0310-E2_second_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.5547,
+            "reliability_score": 0.38,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0016,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9929,
+            "combined_score": 0.3276,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0310-E3_1",
+            "text": "Consumer reports that the battery stopped holding charge. The consumer identifies order CGORD754890 and requests a review of the reported product defect.",
+            "source_name": "0310-E3_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.2785,
+            "reliability_score": 0.3,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9492,
+            "combined_score": 0.2025,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_2",
+          "text": "The order was delivered on 2025-01-15.",
+          "claim_type": "delivery",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [
+              "2025-01-15"
+            ],
+            "defect_terms": []
+          }
+        },
+        "verdict": "PARTIALLY_SUPPORTED",
+        "support_score": 0.303,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.38,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0310-E2_1",
+            "text": "Separate record for CGORD754890. Seller: Coastal Home Stores. Product: tablet. Amount: INR 12999. Recorded purchase/delivery date: 2025-01-15. Record A states 2026-12-12; Record B states 2025-01-15. The dates differ and the correct event date needs verification.",
+            "source_name": "0310-E2_second_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.5295,
+            "reliability_score": 0.38,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "entailment",
+            "entailment_score": 0.9585,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.0415,
+            "combined_score": 0.6059,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0310-E1_1",
+            "text": "Record CGORD754890. Seller: Coastal Home Stores. Product: tablet. Amount: INR 12999. Recorded purchase/delivery date: 2026-12-12.",
+            "source_name": "0310-E1_purchase_or_order_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.4642,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9121,
+            "combined_score": 0.285,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0310-E3_1",
+            "text": "Consumer reports that the battery stopped holding charge. The consumer identifies order CGORD754890 and requests a review of the reported product defect.",
+            "source_name": "0310-E3_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.2248,
+            "reliability_score": 0.3,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.845,
+            "combined_score": 0.1837,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_3",
+          "text": "I reported that the battery stopped holding charge.",
+          "claim_type": "general",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": [
+              "battery"
+            ]
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.0933,
+        "contradiction_risk": 0.2711,
+        "best_reliability": 0.38,
+        "conflict_notes": [
+          "NLI contradiction (p=0.90) in 0310-E3_consumer_statement.txt p.1"
+        ],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0310-E2_1",
+            "text": "Separate record for CGORD754890. Seller: Coastal Home Stores. Product: tablet. Amount: INR 12999. Recorded purchase/delivery date: 2025-01-15. Record A states 2026-12-12; Record B states 2025-01-15. The dates differ and the correct event date needs verification.",
+            "source_name": "0310-E2_second_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.1615,
+            "reliability_score": 0.38,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9135,
+            "combined_score": 0.1895,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0310-E1_1",
+            "text": "Record CGORD754890. Seller: Coastal Home Stores. Product: tablet. Amount: INR 12999. Recorded purchase/delivery date: 2026-12-12.",
+            "source_name": "0310-E1_purchase_or_order_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.1838,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9135,
+            "combined_score": 0.1868,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0310-E3_1",
+            "text": "Consumer reports that the battery stopped holding charge. The consumer identifies order CGORD754890 and requests a review of the reported product defect.",
+            "source_name": "0310-E3_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.7459,
+            "reliability_score": 0.3,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "contradiction",
+            "entailment_score": 0.0362,
+            "contradiction_score": 0.9036,
+            "neutral_score": 0.0964,
+            "combined_score": 0.0607,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_4",
+          "text": "I am requesting a review of the reported product defect.",
+          "claim_type": "defect",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.1524,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.38,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0310-E3_1",
+            "text": "Consumer reports that the battery stopped holding charge. The consumer identifies order CGORD754890 and requests a review of the reported product defect.",
+            "source_name": "0310-E3_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.4166,
+            "reliability_score": 0.3,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "entailment",
+            "entailment_score": 0.9753,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.0247,
+            "combined_score": 0.5434,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0310-E1_1",
+            "text": "Record CGORD754890. Seller: Coastal Home Stores. Product: tablet. Amount: INR 12999. Recorded purchase/delivery date: 2026-12-12.",
+            "source_name": "0310-E1_purchase_or_order_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.2229,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0016,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.984,
+            "combined_score": 0.201,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0310-E2_1",
+            "text": "Separate record for CGORD754890. Seller: Coastal Home Stores. Product: tablet. Amount: INR 12999. Recorded purchase/delivery date: 2025-01-15. Record A states 2026-12-12; Record B states 2025-01-15. The dates differ and the correct event date needs verification.",
+            "source_name": "0310-E2_second_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.1716,
+            "reliability_score": 0.38,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0016,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.984,
+            "combined_score": 0.1935,
+            "conflict_notes": []
+          }
+        ]
+      }
+    ],
+    "approaches": {
+      "ordinary_llm": {
+        "approach": "ordinary_llm",
+        "label": "Approach 1: Ordinary LLM (No Retrieval)",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": false,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "basic_rag": {
+        "approach": "basic_rag",
+        "label": "Approach 2: Basic RAG Pipeline",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": true,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [
+          "0310-E1_purchase_or_order_record.txt",
+          "0310-E2_second_record.txt",
+          "0310-E3_consumer_statement.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "claimguard": {
+        "approach": "claimguard",
+        "label": "Approach 3: Complete ClaimGuard (with Evidence Sufficiency Gateway)",
+        "assessment": "Gateway Decision: INSUFFICIENT (score=0.23). ClaimGuard abstains from approving or rejecting this claim. Please upload: Official tax invoice, purchase receipt, or UPI/bank payment proof; Authorized service center inspection report or timestamped defect photos; Courier tracking history or delivery confirmation log.",
+        "verdict": "INSUFFICIENT",
+        "used_retrieval": true,
+        "used_reliability_scoring": true,
+        "used_nli": true,
+        "used_sufficiency_gateway": true,
+        "citations": [
+          "0310-E1_purchase_or_order_record.txt",
+          "0310-E2_second_record.txt",
+          "0310-E3_consumer_statement.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      }
+    }
+  }
+}

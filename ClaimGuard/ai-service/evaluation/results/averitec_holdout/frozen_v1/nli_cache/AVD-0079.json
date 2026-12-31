@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0079",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Prominent US Democrat party members including Hillary and Bill Clinton, were running a child sex-trafficking ring in the basement of a Washington, D.C., pizzeria.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0079_ans2",
+      "text": "Pizzagate was a widely discredited news story which linked Hilary Clinton’s presidential campaign with a fictional human trafficking ring.",
+      "char_count": 138,
+      "word_count": 19,
+      "source_name": "https://www.scotsman.com/news/politics/what-is-pizzagate-the-fake-news-scandal-involving-hilary-clinton-and-wikileaks-explained-and-why-its-trending-amid-epstein-inquiry-2879166",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6222791075706482,
+      "entailment": 0.004199981689453125,
+      "neutral": 0.53173828125,
+      "contradiction": 0.4638671875
+    },
+    {
+      "chunk_id": "AVD-0079_ans1",
+      "text": "James Alefantis, the owner of Comet, said in a statement on Sunday night: \"Let me state unequivocally: these stories are completely and entirely false, and there is no basis in fact to any of them. What happened today demonstrates that promoting false and reckless conspiracy theories comes with consequences. I hope that those involved in fanning these flames will take a moment to contemplate what happened here today, and stop promoting these falsehoods right away.\"",
+      "char_count": 469,
+      "word_count": 75,
+      "source_name": "https://money.cnn.com/2016/12/05/media/fake-news-real-violence-pizzagate/index.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.12947241961956024,
+      "entailment": 0.0011987686157226562,
+      "neutral": 0.984375,
+      "contradiction": 0.014251708984375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3276.32
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0309",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Sightway Capital is owned by Two Sigma Investments.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0309_ans1",
+      "text": "Two Sigma",
+      "char_count": 9,
+      "word_count": 2,
+      "source_name": "https://www.greatrockcapital.com/about",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4038983881473541,
+      "entailment": 0.01629638671875,
+      "neutral": 0.953125,
+      "contradiction": 0.0303497314453125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 609.46
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0068",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "National Testing Agency (NTA) has made a major blunder in NEET Exam Result 2020. They stated that the all India topper had failed.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0068_ans1",
+      "text": "No, this is a press release from NTA about the fake news, “In this context, it is clarified that all genuine grievances will be entertained by the NTA. However, manipulated and fabricated cases will be viewed seriously and NTA will be forced to take legal action as per laws of the land against such candidates including cancellation of their candidature or other unscrupulous agents representing such candidates,” NTA statement dated October 20, 2020, said.",
+      "char_count": 458,
+      "word_count": 74,
+      "source_name": "https://web.archive.org/web/20201031154319im_/http://newsmobile.in/wp-content/uploads/2020/10/Screenshot-184.png",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.39827853441238403,
+      "entailment": 0.004486083984375,
+      "neutral": 0.96826171875,
+      "contradiction": 0.0271759033203125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1897.92
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0470",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "A crowdfunding campaign on the Christian site GiveSendGo solicited donations to help Kyle Rittenhouse, a 17-year-old accused of killing two people at a protest in Kenosha, Wisconsin.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0470_ans3",
+      "text": "A self-described Christian fundraising site, GiveSendGo, said on Friday it has raised more than $100,000 for Rittenhouse’s defense.",
+      "char_count": 131,
+      "word_count": 18,
+      "source_name": "https://www.detroitnews.com/story/news/nation/2020/08/28/teen-charged-kenosha-killings-stalls-return-wisconsin/5656681002/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5799516439437866,
+      "entailment": 0.052703857421875,
+      "neutral": 0.94482421875,
+      "contradiction": 0.0023059844970703125
+    },
+    {
+      "chunk_id": "AVD-0470_ans2",
+      "text": "Wisconsin has a Christian crowdfunding site set up for his legal defense with over $80,000 raised!",
+      "char_count": 98,
+      "word_count": 16,
+      "source_name": "https://hollywoodunlocked.com/over-80k-raised-for-kenosha-shooter-kyle-rittenhouse/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5668972730636597,
+      "entailment": 0.001834869384765625,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0010843276977539062
+    },
+    {
+      "chunk_id": "AVD-0470_ans1",
+      "text": "It is a Christian crowdfunding website",
+      "char_count": 38,
+      "word_count": 6,
+      "source_name": "https://web.archive.org/web/20210301153229mp_/https://www.givesendgo.com/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4698527455329895,
+      "entailment": 0.00800323486328125,
+      "neutral": 0.99072265625,
+      "contradiction": 0.0015096664428710938
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2516.28
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0023",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Trash Can Plastered With 'Ballot Box' Sign In Philadelphia Was Intended To Get People To Toss Their Ballots In The Trash.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0023_ans1",
+      "text": "The posters proclaiming Ballot Box on sidewalk solar-powered trash compactors were created to advertise Ballot Box an exhibit and not to throw votes in the trash.",
+      "char_count": 162,
+      "word_count": 26,
+      "source_name": "https://www.instagram.com/p/CG2aethncKr/?utm_source=ig_embed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6766029596328735,
+      "entailment": 0.0001901388168334961,
+      "neutral": 0.0008983612060546875,
+      "contradiction": 0.9990234375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1063.85
+}

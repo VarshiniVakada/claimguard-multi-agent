@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0236",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "In England You can get a £3,000 fine for not wearing a cloth over your face at the time of this claim.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0236_ans1",
+      "text": "maximum of £3,200 for those who repeatedly flout face covering rules",
+      "char_count": 68,
+      "word_count": 11,
+      "source_name": "https://web.archive.org/web/20210115141954/https://www.gov.uk/government/news/prime-minister-announces-stronger-enforcement-measures-as-easements-resume",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6708800196647644,
+      "entailment": 0.02392578125,
+      "neutral": 0.947265625,
+      "contradiction": 0.0285797119140625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1149.43
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0250",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "AARP endorsed President Biden and gave financial support to planned parenthood.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0250_ans2",
+      "text": "Planned Parenthood is not on AARP’s most recent Form 990 (filed in November 2019 for the 2018 year) - this form is designed to give the public financial information about non-profit organisations which AARP, as a non-profit, is required to file every year with the Internal Revenue Service. Pages 31 to 83 lists the organisations AARP gave grants and other financial assistance to.",
+      "char_count": 381,
+      "word_count": 63,
+      "source_name": "https://www.aarp.org/content/dam/aarp/about_aarp/annual_reports/2019/2018-aarp-form-990-public-disclosure.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6024951338768005,
+      "entailment": 0.001007080078125,
+      "neutral": 0.751953125,
+      "contradiction": 0.2470703125
+    },
+    {
+      "chunk_id": "AVD-0250_ans1",
+      "text": "The AARP’s policy handbook states: “ The AARP Board of Directors, the National Policy Council, other volunteer leaders and designated staff shall not take part in any public political or partisan activity that may be construed as AARP’s endorsement of political parties, government officials, or candidates for any federal, state, or major municipal office.”",
+      "char_count": 358,
+      "word_count": 54,
+      "source_name": "https://states.aarp.org/aarps-policy-political-partisan-activity",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4265619218349457,
+      "entailment": 0.00022339820861816406,
+      "neutral": 0.984375,
+      "contradiction": 0.0154876708984375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2368.81
+}

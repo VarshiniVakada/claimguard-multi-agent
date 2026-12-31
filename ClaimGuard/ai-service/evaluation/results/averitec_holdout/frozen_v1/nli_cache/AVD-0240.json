@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0240",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Judith Collins, the National Party leader stated that New Zealand was using more coal to generate electricity because of the oil and gas exploration ban.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0240_ans1",
+      "text": "Electricity generation from coal increased by 43 per cent in 2019",
+      "char_count": 65,
+      "word_count": 11,
+      "source_name": "https://www.mbie.govt.nz/dmsdocument/11679-energy-in-new-zealand-2020",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5192315578460693,
+      "entailment": 0.0004963874816894531,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0003941059112548828
+    },
+    {
+      "chunk_id": "AVD-0240_ans2",
+      "text": "An increase need for non-renewable generation in was due to less favourable hydrological conditions and lower gas availability.",
+      "char_count": 127,
+      "word_count": 18,
+      "source_name": "https://web.archive.org/web/20210222082524/https://www.mbie.govt.nz/dmsdocument/11679-energy-in-new-zealand-2020",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3123812675476074,
+      "entailment": 0.0011806488037109375,
+      "neutral": 0.99609375,
+      "contradiction": 0.0025787353515625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1416.18
+}

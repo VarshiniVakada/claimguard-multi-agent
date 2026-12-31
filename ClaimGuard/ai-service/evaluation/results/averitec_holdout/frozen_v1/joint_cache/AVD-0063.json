@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0063",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 6267.39,
+  "ollama_ms": 17015.13,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "There is no convincing reason – either in theory or according to hard evidence – that 5G technology, by design, could present novel risks to any living thing's health, human or otherwise."
+      },
+      {
+        "id": "E2",
+        "quote": "The weight of scientific evidence has not linked exposure to radio frequency Energy from mobile devices with any known health problems."
+      },
+      {
+        "id": "E3",
+        "quote": "The project website provides additional information on RF exposure and mobile phone use."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes that 5G technology does not present novel risks to health, and regulatory bodies maintain safety standards."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "There is no convincing reason – either in theory or according to hard evidence – that 5G technology, by design, could present novel risks to any living thing's health, human or otherwise."
+    },
+    {
+      "id": "E2",
+      "quote": "The weight of scientific evidence has not linked exposure to radio frequency Energy from mobile devices with any known health problems."
+    },
+    {
+      "id": "E3",
+      "quote": "The project website provides additional information on RF exposure and mobile phone use."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 653,
+    "eval_count": 142,
+    "total_duration": 14978350000,
+    "done_reason": "stop"
+  }
+}

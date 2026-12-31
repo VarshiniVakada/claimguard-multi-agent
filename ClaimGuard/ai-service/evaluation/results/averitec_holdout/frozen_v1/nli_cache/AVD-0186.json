@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0186",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "President Trump's positive COVID-19 test result is a 'con'",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0186_ans3",
+      "text": "Oct. 1 2020 he tweeted that he and the first lady had tested positive for covid.",
+      "char_count": 80,
+      "word_count": 16,
+      "source_name": "https://www.reuters.com/article/health-coronavirus-usa-trump-quotes-fact-idUSKBN26N0QJ",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5960308313369751,
+      "entailment": 0.007251739501953125,
+      "neutral": 0.98779296875,
+      "contradiction": 0.004917144775390625
+    },
+    {
+      "chunk_id": "AVD-0186_ans1",
+      "text": "COVID-19",
+      "char_count": 8,
+      "word_count": 1,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.5743162631988525,
+      "entailment": 0.020660400390625,
+      "neutral": 0.9677734375,
+      "contradiction": 0.01175689697265625
+    },
+    {
+      "chunk_id": "AVD-0186_ans4",
+      "text": "Mr. Trump’s physician Sean Conley, after Mr. Trump’s announcement, confirming the infections and saying the Trumps will remain at home during their convalescence. “Rest assured I expect the President to continue carrying out his duties without disruption while recovering,” Mr. Conley said.",
+      "char_count": 290,
+      "word_count": 42,
+      "source_name": "https://www.thehindu.com/news/international/coronavirus-us-president-trump-tests-positive-for-covid-19/article61723012.ece",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4599807560443878,
+      "entailment": 0.1146240234375,
+      "neutral": 0.85986328125,
+      "contradiction": 0.025726318359375
+    },
+    {
+      "chunk_id": "AVD-0186_ans2",
+      "text": "2nd November 2020",
+      "char_count": 17,
+      "word_count": 3,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.1809316873550415,
+      "entailment": 0.0098876953125,
+      "neutral": 0.97998046875,
+      "contradiction": 0.00995635986328125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3748.81
+}

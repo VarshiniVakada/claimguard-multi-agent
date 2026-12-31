@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0366",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The eligibility criteria for applying to take the exam for the Union Public Service Commission (UPSC) of India, differentiates depending on whether you are a Hindu or a Muslim.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0366_ans1",
+      "text": "There is no mention of religion affecting candidates.",
+      "char_count": 53,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20200919092343/https://www.upsc.gov.in/sites/default/files/Notification-CSPE_2020_N_Engl.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.22646522521972656,
+      "entailment": 0.0003027915954589844,
+      "neutral": 0.004276275634765625,
+      "contradiction": 0.99560546875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 921.01
+}

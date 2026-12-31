@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0229",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 1418.16,
+  "ollama_ms": 10941.8,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "President Muhammadu Buhari’s independence day speech included claims about Nigeria’s historical and current population, the legacy of military rule, reduced government revenue and oil prices in other countries."
+      },
+      {
+        "id": "E2",
+        "quote": "45.1 million"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish all material facts."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "President Muhammadu Buhari’s independence day speech included claims about Nigeria’s historical and current population, the legacy of military rule, reduced government revenue and oil prices in other countries."
+    },
+    {
+      "id": "E2",
+      "quote": "45.1 million"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 379,
+    "eval_count": 84,
+    "total_duration": 8890318400,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "AVD-0464",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1545.69,
+  "ollama_ms": 6750.49,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E3",
+        "quote": "558"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes the number of people killed by the police and in police custody."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 374,
+    "eval_count": 44,
+    "total_duration": 4726219000,
+    "done_reason": "stop"
+  }
+}

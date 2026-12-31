@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0280",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Premier Daniel Andrews of the state of Victoria in Australia borrowed money from the IMF and now is in default.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0280_ans1",
+      "text": "The IMF assists countries hit by crises by providing them financial support to create breathing room as they implement adjustment policies to restore economic stability and growth. It also provides precautionary financing to help prevent and insure against crises. The IMF’s lending toolkit is continuously refined to meet countries’ changing needs.",
+      "char_count": 349,
+      "word_count": 51,
+      "source_name": "https://web.archive.org/web/20210516171847/https://www.imf.org/en/About/Factsheets/IMF-Lending",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4582159221172333,
+      "entailment": 0.0006475448608398438,
+      "neutral": 0.98388671875,
+      "contradiction": 0.015380859375
+    },
+    {
+      "chunk_id": "AVD-0280_ans2",
+      "text": "Neither are on the list of outstanding credit at 31/08/2020",
+      "char_count": 59,
+      "word_count": 10,
+      "source_name": "https://www.imf.org/external/np/fin/tad/extcred2.aspx?date1key=2020-08-31&reportdate=2020-08-31",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.20374329388141632,
+      "entailment": 0.0018138885498046875,
+      "neutral": 0.62353515625,
+      "contradiction": 0.37451171875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2300.2
+}

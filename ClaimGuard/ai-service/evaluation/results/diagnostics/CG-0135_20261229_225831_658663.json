@@ -1,0 +1,26 @@
+{
+  "case_id": "CG-0135",
+  "expected_label": "SUFFICIENT",
+  "complaint_text": "My headphones purchase from OrbitKart India cost ₹4999. After delivery in Visakhapatnam, the package arrived with missing components. I contacted the seller and want a delivery investigation.",
+  "evidence": [
+    {
+      "evidence_id": "0135-E1",
+      "file_name": "purchase_invoice.txt",
+      "evidence_type": "Purchase invoice",
+      "evidence_text": "Invoice CGORD269065. Seller: OrbitKart India. Item: headphones. Amount paid: INR 4999. Invoice date: 2025-11-04. Order reference: CGORD269065."
+    },
+    {
+      "evidence_id": "0135-E2",
+      "file_name": "delivery_or_transaction_proof.txt",
+      "evidence_type": "Transaction or delivery record",
+      "evidence_text": "Order CGORD269065 for headphones. Payment status: captured. Delivery record date: 2026-12-07. Delivery city: Visakhapatnam. The record is linked to the same order reference."
+    },
+    {
+      "evidence_id": "0135-E3",
+      "file_name": "issue_or_service_record.txt",
+      "evidence_type": "Issue or service record",
+      "evidence_text": "Customer support case for order CGORD269065. Consumer reported: the package arrived with missing components. Report date: 2026-02-13. The record identifies the same product and order. Requested action: a delivery investigation."
+    }
+  ],
+  "error": "URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+}

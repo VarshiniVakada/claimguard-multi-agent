@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0475",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1423.59,
+  "ollama_ms": 8162.87,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "\"Cardiopulmonary arrest complicating law enforcement subdual, restraint, and neck compression.\""
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "\"Manner of death: Homicide\""
+      }
+    ],
+    "reason": "Evidence directly refutes claim of drug overdose as cause of death."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 392,
+    "eval_count": 82,
+    "total_duration": 6105972700,
+    "done_reason": "stop"
+  }
+}

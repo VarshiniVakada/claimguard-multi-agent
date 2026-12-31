@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0006",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 1729.27,
+  "ollama_ms": 10760.25,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "“Our research shows what Syrians on the ground have known for years: that chemical weapons have become a completely normalised component of the Syrian regime arsenal used for years in full view of the international community with near impunity,”"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the claim that the US and its allies are using media outlets to publish articles based on fabricated information."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "“Our research shows what Syrians on the ground have known for years: that chemical weapons have become a completely normalised component of the Syrian regime arsenal used for years in full view of the international community with near impunity,”"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 389,
+    "eval_count": 95,
+    "total_duration": 8699477800,
+    "done_reason": "stop"
+  }
+}

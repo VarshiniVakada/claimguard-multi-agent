@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0343",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 3023.79,
+  "ollama_ms": 16757.61,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The AARP Board of Directors, the National Policy Council, other volunteer leaders and designated staff shall not take part in any public political or partisan activity that may be construed as AARP's endorsement of political parties, government officials, or candidates for any federal, state, or major municipal office.\""
+      },
+      {
+        "id": "E2",
+        "quote": "The promotion of social welfare does not include direct or indirect participation or intervention in political campaigns on behalf of or in opposition to any candidate for public office.\""
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes AARP's prohibition on political involvement and its tax-exempt status as a social welfare organization."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The AARP Board of Directors, the National Policy Council, other volunteer leaders and designated staff shall not take part in any public political or partisan activity that may be construed as AARP's endorsement of political parties, government officials, or candidates for any federal, state, or major municipal office.\""
+    },
+    {
+      "id": "E2",
+      "quote": "The promotion of social welfare does not include direct or indirect participation or intervention in political campaigns on behalf of or in opposition to any candidate for public office.\""
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 493,
+    "eval_count": 146,
+    "total_duration": 14708015000,
+    "done_reason": "stop"
+  }
+}

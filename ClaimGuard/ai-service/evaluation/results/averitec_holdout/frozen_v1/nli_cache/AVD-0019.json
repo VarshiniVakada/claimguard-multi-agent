@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0019",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "Even if your mail-in ballot is postmarked prior to the Election day but arrives after the Election day it will be thrown out.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0019_ans3",
+      "text": "Even if your mail-in ballot is postmarked today, if it arrives after Election Day, it will be thrown out. Discounted. Ignored. (Thanks, Supreme Court. Thanks, GOP.",
+      "char_count": 163,
+      "word_count": 26,
+      "source_name": "https://www.facebook.com/GilbertLiz/photos/a.356148997800555/3549940058421417",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8770095109939575,
+      "entailment": 0.8427734375,
+      "neutral": 0.11676025390625,
+      "contradiction": 0.040313720703125
+    },
+    {
+      "chunk_id": "AVD-0019_ans2",
+      "text": "Wisconsin is one of about 30 states that require absentee ballots be received by Election Day to be counted.",
+      "char_count": 108,
+      "word_count": 19,
+      "source_name": "https://www.cbsnews.com/news/wisconsin-election-supreme-court-rules-againt-absentee-ballots-after-election-day/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4526199400424957,
+      "entailment": 0.0032444000244140625,
+      "neutral": 0.04315185546875,
+      "contradiction": 0.95361328125
+    },
+    {
+      "chunk_id": "AVD-0019_ans1",
+      "text": "There are 22 states plus the District of Columbia",
+      "char_count": 49,
+      "word_count": 9,
+      "source_name": "https://www.buzzfeednews.com/article/addybaird/vote-by-mail-state-deadlines",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.11037328839302063,
+      "entailment": 0.0229644775390625,
+      "neutral": 0.53076171875,
+      "contradiction": 0.446044921875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2564.24
+}

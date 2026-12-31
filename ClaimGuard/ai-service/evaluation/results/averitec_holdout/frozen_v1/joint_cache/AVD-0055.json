@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0055",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2054.78,
+  "ollama_ms": 21187.98,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "Imports from China decline by 27.63% during April-August 2020"
+      },
+      {
+        "id": "E2",
+        "quote": "There was no increase, rather there was a decrease in the imports from China of 27.63% between April to August"
+      },
+      {
+        "id": "E3",
+        "quote": "India's imports from China declined by 27.63 per cent during April-August this fiscal to $21.58 billion over the same period previous year, Parliament was informed on Monday."
+      }
+    ],
+    "reason": "Evidence directly refutes a material component of the claim: there was a decrease, not an increase, in imports from China."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "Imports from China decline by 27.63% during April-August 2020"
+    },
+    {
+      "id": "E2",
+      "quote": "There was no increase, rather there was a decrease in the imports from China of 27.63% between April to August"
+    },
+    {
+      "id": "E3",
+      "quote": "India's imports from China declined by 27.63 per cent during April-August this fiscal to $21.58 billion over the same period previous year, Parliament was informed on Monday."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 434,
+    "eval_count": 151,
+    "total_duration": 19144034600,
+    "done_reason": "stop"
+  }
+}

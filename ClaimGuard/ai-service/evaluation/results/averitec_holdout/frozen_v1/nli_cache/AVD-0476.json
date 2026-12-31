@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0476",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Donald Trump said: Biden \"has pledged a $4 trillion tax hike on almost all American families.\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0476_ans1",
+      "text": "I will raise taxes for anybody making over $400,000,” Biden told Muir, adding, “no new taxes” would be raised for anyone making under $400,000.",
+      "char_count": 143,
+      "word_count": 24,
+      "source_name": "https://abcnews.go.com/Politics/biden-abcs-david-muir-raising-taxes-taxes-making/story?id=72554803",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5730765461921692,
+      "entailment": 0.00042057037353515625,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0018091201782226562
+    },
+    {
+      "chunk_id": "AVD-0476_ans2",
+      "text": "Biden would also raise taxes on corporations by raising the corporate income tax rate and imposing a corporate minimum book tax.",
+      "char_count": 128,
+      "word_count": 21,
+      "source_name": "https://taxfoundation.org/joe-biden-tax-plan-2020/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5372989177703857,
+      "entailment": 0.0006766319274902344,
+      "neutral": 0.994140625,
+      "contradiction": 0.0049591064453125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1768.01
+}

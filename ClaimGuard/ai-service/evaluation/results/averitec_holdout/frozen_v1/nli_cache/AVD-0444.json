@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0444",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "It's NOT a SECOND WAVE of COVID-19 coming soon. It's the NORMAL COLD / FLU SEASON",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0444_ans2",
+      "text": "Flu cases are reported as estimated prevalence, Covid-19 cases are confirmed cases.",
+      "char_count": 83,
+      "word_count": 12,
+      "source_name": "https://asm.org/Articles/2020/July/COVID-19-and-the-Flu",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5293958187103271,
+      "entailment": 0.0184173583984375,
+      "neutral": 0.403564453125,
+      "contradiction": 0.578125
+    },
+    {
+      "chunk_id": "AVD-0444_ans1",
+      "text": "Because COVID-19 and the flu present very similarly, they are nearly impossible to differentiate based on symptoms alone. Accurate diagnosis requires laboratory testing to identify genetic or molecular components of the infecting virus. There are a number of Food and Drug Administration (FDA)-approved diagnostic tests available for the flu, including viral culture, serology, rapid antigen testing, molecular tests and immunofluorescence assays. And the FDA has issued Emergency Use Authorizations (EUAs) for molecular tests, serology assays and rapid antigen testing to diagnose COVID-19 (note that EUAs do not confer FDA approval).",
+      "char_count": 635,
+      "word_count": 90,
+      "source_name": "https://asm.org/Articles/2020/July/COVID-19-and-the-Flu",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.42987173795700073,
+      "entailment": 0.0504150390625,
+      "neutral": 0.412353515625,
+      "contradiction": 0.537109375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4105.44
+}

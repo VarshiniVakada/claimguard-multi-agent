@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0436",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "Igbo people In Nigeria (Igbo people are found in southeastern Nigeria) are the richest people per capita in Africa.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0436_ans2",
+      "text": "With a population of around 40 million throughout Nigeria, they are one of the biggest and most influential tribes. Igbos are well-known for their entrepreneurial endeavours,",
+      "char_count": 174,
+      "word_count": 26,
+      "source_name": "https://theculturetrip.com/africa/nigeria/articles/an-introduction-to-nigerias-igbo-people/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8007590770721436,
+      "entailment": 0.0006284713745117188,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0005779266357421875
+    },
+    {
+      "chunk_id": "AVD-0436_ans1",
+      "text": "Igbo make up around 18 per cent of Nigeria’s population.",
+      "char_count": 56,
+      "word_count": 10,
+      "source_name": "https://minorityrights.org/minorities/igbo/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7897251844406128,
+      "entailment": 0.00035262107849121094,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0006837844848632812
+    },
+    {
+      "chunk_id": "AVD-0436_ans3",
+      "text": "Due to the sensitivity of ethnicity in Nigeria, the National Population Commission (NPC) did not collect data analysed based on ethnicity in the last census held in 2006 to avoid the political row the outcome would have created",
+      "char_count": 227,
+      "word_count": 38,
+      "source_name": "https://web.archive.org/web/20200908012032/https://dailytrust.com/fact-check-no-evidence-80-million-yoruba-live-in-brazil",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.32166391611099243,
+      "entailment": 0.00027060508728027344,
+      "neutral": 0.998046875,
+      "contradiction": 0.0018510818481445312
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2473.97
+}

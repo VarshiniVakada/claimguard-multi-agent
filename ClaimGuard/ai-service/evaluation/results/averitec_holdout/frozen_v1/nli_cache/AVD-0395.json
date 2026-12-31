@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0395",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "Under Trump's watch, auto assembly plants have been added at an unprecedented rate in Michigan, Ohio, North Carolina, South Carolina and possibly other states.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0395_ans3",
+      "text": "The new facility will be in Southeast Michigan, with “hundreds of local jobs” created in the future. Waymo boasts how this will be the “world’s first factory 100%-dedicated to the mass production of L4 autonomous vehicles.”",
+      "char_count": 223,
+      "word_count": 36,
+      "source_name": "https://9to5google.com/2019/01/22/waymo-michigan-self-driving-factory/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.49576613306999207,
+      "entailment": 0.002079010009765625,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0007853507995605469
+    },
+    {
+      "chunk_id": "AVD-0395_ans1",
+      "text": "NAVYA has announced it will open its first North American production plant for its autonomous vehicles in the city of Saline, Michigan.",
+      "char_count": 135,
+      "word_count": 22,
+      "source_name": "https://www.intelligenttransport.com/transport-news/24458/navya-production-plant-michigan/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.44117242097854614,
+      "entailment": 0.0029850006103515625,
+      "neutral": 0.99609375,
+      "contradiction": 0.000823974609375
+    },
+    {
+      "chunk_id": "AVD-0395_ans2",
+      "text": "oyota announced plans to invest $106 million and add 50 jobs at its Alabama engine plant, the latest expansion for the Huntsville facility that is a key part of the automaker’s global operations.",
+      "char_count": 195,
+      "word_count": 33,
+      "source_name": "https://alabamanewscenter.com/2017/09/27/toyota-to-invest-106m-in-alabama-engine-plant-add-50-jobs/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3935427963733673,
+      "entailment": 0.002674102783203125,
+      "neutral": 0.99658203125,
+      "contradiction": 0.000797271728515625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2974.7
+}

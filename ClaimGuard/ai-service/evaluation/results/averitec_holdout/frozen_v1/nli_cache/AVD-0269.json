@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0269",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "US President Donald Trump's executive order on September 24, 2020 legally ensures health coverage protections for those with pre existing medical conditions.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0269_ans3",
+      "text": "President Trump’s executive order essentially means he says he is committed to protecting people with preexisting condition without putting anything real into effect, explains Tara Sklar, JD, MPH, a professor of health law at University of Arizona’s James E. Rogers College of Law. Without a law, an executive order cannot force an insurance providers to cover preexisting conditions. An executive order essentially lays out a goal, but it doesn’t make anything concrete, says Dr. Daniel B. Fagbuyi, an emergency physician and Obama administration biodefense and public health advisor. “This executive order is basically meaningless and has no legal effect,” says Sklar.",
+      "char_count": 670,
+      "word_count": 101,
+      "source_name": "https://www.healthline.com/health-news/why-trumps-executive-order-doesnt-protect-people-with-preexisting-conditions#What-does-an-executive-order-actually-do?",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.713371753692627,
+      "entailment": 0.0004248619079589844,
+      "neutral": 0.0017032623291015625,
+      "contradiction": 0.998046875
+    },
+    {
+      "chunk_id": "AVD-0269_ans1",
+      "text": "Executive Order on An America-First Healthcare Plan.",
+      "char_count": 52,
+      "word_count": 7,
+      "source_name": "https://trumpwhitehouse.archives.gov/presidential-actions/executive-order-america-first-healthcare-plan/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6895127892494202,
+      "entailment": 0.0014247894287109375,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0016078948974609375
+    },
+    {
+      "chunk_id": "AVD-0269_ans2",
+      "text": "President Trump has vowed to protect people with pre-existing conditions if the ACA is overturned and recently issued an executive order saying it is the “policy of the United States” to “ensure that Americans with pre-existing conditions can obtain the insurance of their choice at affordable rates.”",
+      "char_count": 301,
+      "word_count": 47,
+      "source_name": "https://www.kff.org/policy-watch/protecting-people-with-pre-existing-conditions-isnt-as-easy-as-it-seems/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.631971001625061,
+      "entailment": 0.0235443115234375,
+      "neutral": 0.97119140625,
+      "contradiction": 0.005138397216796875
+    },
+    {
+      "chunk_id": "AVD-0269_ans4",
+      "text": "But experts say the order is largely symbolic. Protections for people with preexisting conditions are already in place under the Affordable Care Act, though the administration — as the order emphasizes — wants to get rid of that law. The order “is aspirational,” Karen Pollitz, senior fellow at the Kaiser Family Foundation who works on its Program for the Study of Health Reform and Private Insurance, told us in a phone interview. “It has no force of law.",
+      "char_count": 457,
+      "word_count": 78,
+      "source_name": "https://web.archive.org/web/20210426170852/https://www.kff.org/person/karen-pollitz/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6000229120254517,
+      "entailment": 0.000835418701171875,
+      "neutral": 0.0026302337646484375,
+      "contradiction": 0.99658203125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 7870.82
+}

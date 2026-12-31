@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0396",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "PGA star Bubba Watson wrote a post that says, \"I see signs all over saying black lives matter. I’m just trying to figure out which black lives matter.”",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0396_ans2",
+      "text": "appreciate the fact-checkers who have already debunked the claim and pointed out that the message was being shared long before anyone put my name on it.",
+      "char_count": 152,
+      "word_count": 26,
+      "source_name": "https://archive.ph/ZDTEG#selection-2017.0-2021.155",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.17478075623512268,
+      "entailment": 0.00255584716796875,
+      "neutral": 0.982421875,
+      "contradiction": 0.01525115966796875
+    },
+    {
+      "chunk_id": "AVD-0396_ans1",
+      "text": "OK, I have gotten a few questions about a Facebook post going around that says I wrote it. I'm not sure how or why my name ended up on the post, but it ain't from me. I hadn’t seen it until I was asked about it. Someone decided to pretend it was from me and I guess it took off. It’s unfortunate how things like this spread online. I hope this is a good reminder to be careful what you believe on the internet. When it comes to me personally, if it's on facebook and it is from me, you will find it right here on my official page. I appreciate the fact-checkers who have already debunked the claim and pointed out that the message was being shared long before",
+      "char_count": 659,
+      "word_count": 130,
+      "source_name": "https://archive.ph/ZDTEG#selection-2017.0-2021.155",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1622457504272461,
+      "entailment": 0.0243072509765625,
+      "neutral": 0.953125,
+      "contradiction": 0.022613525390625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 5196.16
+}

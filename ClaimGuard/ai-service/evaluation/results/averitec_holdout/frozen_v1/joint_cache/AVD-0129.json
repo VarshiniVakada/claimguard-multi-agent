@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0129",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 908.68,
+  "ollama_ms": 11306.64,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "There is no evidence that Biden proposed a nationwide property tax increase. Local and state governments collect property taxes, not the federal government. Its a fake post."
+      }
+    ],
+    "reason": "Evidence does not establish the material fact of a nationwide property tax increase proposed by Biden."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "There is no evidence that Biden proposed a nationwide property tax increase. Local and state governments collect property taxes, not the federal government. Its a fake post."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 356,
+    "eval_count": 76,
+    "total_duration": 9292201100,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0122",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2459.28,
+  "ollama_ms": 25632.43,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Robert E. Lee owned slaves. He managed even more. When defied, he did not hesitate to use violence typical of the institution of slavery"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Robert E. Lee personally owned slaves that he inherited upon the death of his mother, Ann Lee, in 1829. Following the death of his father-in-law, George Washington Parke Custis, in 1857, Lee assumed command of 189 enslaved people, working the estates of Arlington, White House, and Romancoke."
+      }
+    ],
+    "reason": "Evidence directly refutes the claim that Robert E. Lee was not a slave owner."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Robert E. Lee owned slaves. He managed even more. When defied, he did not hesitate to use violence typical of the institution of slavery"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "Robert E. Lee personally owned slaves that he inherited upon the death of his mother, Ann Lee, in 1829. Following the death of his father-in-law, George Washington Parke Custis, in 1857, Lee assumed command of 189 enslaved people, working the estates of Arlington, White House, and Romancoke."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 445,
+    "eval_count": 153,
+    "total_duration": 23580882000,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "case_id": "AVD-0352",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2675.65,
+  "ollama_ms": 16025.74,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E3",
+        "quote": "@realDonaldTrump"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "the tweet came from a fake twitter account"
+      },
+      {
+        "id": "E2",
+        "quote": "A searchable database of all his tweets make no mention of this claim"
+      },
+      {
+        "id": "E4",
+        "quote": "It came from an account called @RealDonaldTrwp"
+      }
+    ],
+    "reason": "Evidence directly refutes the claim, as it comes from a fake account and no official tweet exists."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E3",
+      "quote": "@realDonaldTrump"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "the tweet came from a fake twitter account"
+    },
+    {
+      "id": "E2",
+      "quote": "A searchable database of all his tweets make no mention of this claim"
+    },
+    {
+      "id": "E4",
+      "quote": "It came from an account called @RealDonaldTrwp"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 420,
+    "eval_count": 108,
+    "total_duration": 13992376400,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "case_id": "CG-0269",
+  "expected_label": "INSUFFICIENT",
+  "complaint_text": "I ordered a kitchen appliance from OrbitKart India for ₹45999 in Bengaluru. The order was delivered on 2026-02-23. I reported that the refund amount was lower than the amount paid. I am requesting a reconciliation of the amount paid and amount refunded.",
+  "evidence": [
+    {
+      "evidence_id": "0269-E1",
+      "file_name": "purchase_invoice.txt",
+      "evidence_type": "Purchase invoice",
+      "evidence_text": "Invoice CGORD430211. Seller: OrbitKart India. Item: kitchen appliance. Amount: INR 45999. Date: 2025-01-20."
+    },
+    {
+      "evidence_id": "0269-E2",
+      "file_name": "consumer_statement.txt",
+      "evidence_type": "Consumer statement",
+      "evidence_text": "Consumer reports: the refund amount was lower than the amount paid. No photograph, service report, return receipt or other issue-specific corroboration supplied."
+    }
+  ],
+  "latency_ms": 2875.88,
+  "response": {
+    "success": true,
+    "total_indexed_chunks": 2,
+    "claim_count": 3,
+    "gateway": {
+      "decision": "PARTIAL",
+      "sufficiency_score": 0.6877,
+      "avg_support_score": 0.3127,
+      "avg_reliability_score": 0.99,
+      "coverage_score": 1.0,
+      "max_contradiction_risk": 0.0,
+      "total_claims": 3,
+      "supported_claims": 1,
+      "partially_supported_claims": 0,
+      "contradicted_claims": 0,
+      "unsupported_claims": 2,
+      "recommended_action": "CONDITIONAL_RESOLUTION",
+      "rationale": "Some claims are corroborated, but supporting evidence is incomplete. Provide cautious guidance and request the remaining documents.",
+      "detected_conflicts": [],
+      "missing_evidence": [
+        "Courier tracking history or delivery confirmation log"
+      ],
+      "thresholds": {
+        "high_sufficiency": 0.6,
+        "low_sufficiency": 0.4,
+        "contradiction_risk": 0.55
+      }
+    },
+    "claim_assessments": [
+      {
+        "claim": {
+          "claim_id": "claim_1",
+          "text": "I ordered a kitchen appliance from OrbitKart India for ₹45999 in Bengaluru.",
+          "claim_type": "purchase",
+          "entities": {
+            "order_ids": [],
+            "amounts": [
+              "₹45999"
+            ],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "SUPPORTED",
+        "support_score": 0.5283,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.99,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0269-E1_1",
+            "text": "Invoice CGORD430211. Seller: OrbitKart India. Item: kitchen appliance. Amount: INR 45999. Date: 2025-01-20.",
+            "source_name": "0269-E1_purchase_invoice.txt",
+            "document_type": "invoice",
+            "page_number": 1,
+            "similarity_score": 0.7078,
+            "reliability_score": 0.99,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0016,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9938,
+            "combined_score": 0.5947,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0269-E2_1",
+            "text": "Consumer reports: the refund amount was lower than the amount paid. No photograph, service report, return receipt or other issue-specific corroboration supplied.",
+            "source_name": "0269-E2_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.2171,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9566,
+            "combined_score": 0.1985,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_2",
+          "text": "The order was delivered on 2026-02-23.",
+          "claim_type": "delivery",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [
+              "2026-02-23"
+            ],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.1877,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.99,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0269-E1_1",
+            "text": "Invoice CGORD430211. Seller: OrbitKart India. Item: kitchen appliance. Amount: INR 45999. Date: 2025-01-20.",
+            "source_name": "0269-E1_purchase_invoice.txt",
+            "document_type": "invoice",
+            "page_number": 1,
+            "similarity_score": 0.4739,
+            "reliability_score": 0.99,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9773,
+            "combined_score": 0.5124,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0269-E2_1",
+            "text": "Consumer reports: the refund amount was lower than the amount paid. No photograph, service report, return receipt or other issue-specific corroboration supplied.",
+            "source_name": "0269-E2_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.1205,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9703,
+            "combined_score": 0.1647,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_3",
+          "text": "I reported that the refund amount was lower than the amount paid.",
+          "claim_type": "payment",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.2222,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.99,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0269-E2_1",
+            "text": "Consumer reports: the refund amount was lower than the amount paid. No photograph, service report, return receipt or other issue-specific corroboration supplied.",
+            "source_name": "0269-E2_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.7815,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "entailment",
+            "entailment_score": 0.9209,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.0791,
+            "combined_score": 0.6723,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0269-E1_1",
+            "text": "Invoice CGORD430211. Seller: OrbitKart India. Item: kitchen appliance. Amount: INR 45999. Date: 2025-01-20.",
+            "source_name": "0269-E1_purchase_invoice.txt",
+            "document_type": "invoice",
+            "page_number": 1,
+            "similarity_score": 0.1235,
+            "reliability_score": 0.99,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0053,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.988,
+            "combined_score": 0.3913,
+            "conflict_notes": []
+          }
+        ]
+      }
+    ],
+    "approaches": {
+      "ordinary_llm": {
+        "approach": "ordinary_llm",
+        "label": "Approach 1: Ordinary LLM (No Retrieval)",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": false,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "basic_rag": {
+        "approach": "basic_rag",
+        "label": "Approach 2: Basic RAG Pipeline",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": true,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [
+          "0269-E1_purchase_invoice.txt",
+          "0269-E2_consumer_statement.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "claimguard": {
+        "approach": "claimguard",
+        "label": "Approach 3: Complete ClaimGuard (with Evidence Sufficiency Gateway)",
+        "assessment": "Gateway Decision: PARTIAL (score=0.69). Some claims are corroborated, but supporting evidence is incomplete. Provide cautious guidance and request the remaining documents.",
+        "verdict": "PARTIAL",
+        "used_retrieval": true,
+        "used_reliability_scoring": true,
+        "used_nli": true,
+        "used_sufficiency_gateway": true,
+        "citations": [
+          "0269-E1_purchase_invoice.txt",
+          "0269-E2_consumer_statement.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      }
+    }
+  }
+}

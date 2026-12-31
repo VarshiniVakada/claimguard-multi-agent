@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0189",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The Democrats deliberately spread the COVID-19 virus to US President Donald Trump during the first US presidential debate on Sept. 29, 2020.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0189_ans3",
+      "text": "The claim is false and thousands of posts circulated in social media were alse fake. Clint Watts, a disinformation expert with the Foreign Policy Research Institute, published a report in July describing one or both of the candidates contracting COVID-19 resulting in a scenario for prompting an onslaught of disinformation in the campaign.",
+      "char_count": 340,
+      "word_count": 53,
+      "source_name": "https://apnews.com/article/election-2020-virus-outbreak-donald-trump-conspiracy-theories-melania-trump-50bfad6b0d2fef7ba65f54b7b8ea2a98",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4392872452735901,
+      "entailment": 0.0005884170532226562,
+      "neutral": 0.10711669921875,
+      "contradiction": 0.89208984375
+    },
+    {
+      "chunk_id": "AVD-0189_ans2",
+      "text": "She said herself that it was impossible to prove",
+      "char_count": 48,
+      "word_count": 9,
+      "source_name": "https://web.archive.org/web/20201005094809/https://twitter.com/DeAnna4Congress/status/1311964066714472448",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.03371438756585121,
+      "entailment": 0.002410888671875,
+      "neutral": 0.9765625,
+      "contradiction": 0.0209808349609375
+    },
+    {
+      "chunk_id": "AVD-0189_ans1",
+      "text": "DeAnna Lorraine",
+      "char_count": 15,
+      "word_count": 2,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.025579657405614853,
+      "entailment": 0.003627777099609375,
+      "neutral": 0.85009765625,
+      "contradiction": 0.146240234375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3544.64
+}

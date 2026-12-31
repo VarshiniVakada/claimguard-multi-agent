@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0167",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "49 percent of Nigerians are in extreme poverty.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0167_ans1",
+      "text": "The World Poverty Clock is an interactive data platform that captures the poverty rate as well as related mortality rates.",
+      "char_count": 122,
+      "word_count": 20,
+      "source_name": "https://gdc.unicef.org/resource/world-poverty-clock",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.38530460000038147,
+      "entailment": 0.0003261566162109375,
+      "neutral": 0.99951171875,
+      "contradiction": 0.00022864341735839844
+    },
+    {
+      "chunk_id": "AVD-0167_ans2",
+      "text": "33%",
+      "char_count": 3,
+      "word_count": 1,
+      "source_name": "https://worldpoverty.io/map",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.23138055205345154,
+      "entailment": 0.007297515869140625,
+      "neutral": 0.2418212890625,
+      "contradiction": 0.7509765625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1145.69
+}

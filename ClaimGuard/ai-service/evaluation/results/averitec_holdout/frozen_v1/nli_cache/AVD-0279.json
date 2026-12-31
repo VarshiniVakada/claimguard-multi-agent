@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0279",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The Victorian Premier Daniel Andrews of the state of Victoria in Australia accepted a multi-million dollar bribe from the IMF conditional on Andrews locking down the state of Victoria unnecessarily during the COVID-19 pandemic.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0279_ans1",
+      "text": "The IMF only lends to national governments.",
+      "char_count": 43,
+      "word_count": 7,
+      "source_name": "https://web.archive.org/web/20210516171847/https://www.imf.org/en/About/Factsheets/IMF-Lending",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.345148503780365,
+      "entailment": 0.0024204254150390625,
+      "neutral": 0.74267578125,
+      "contradiction": 0.2548828125
+    },
+    {
+      "chunk_id": "AVD-0279_ans2",
+      "text": "Australia and the State of Victoria do not appear on the IMF Credit Outstanding list.",
+      "char_count": 85,
+      "word_count": 15,
+      "source_name": "https://www.imf.org/external/np/fin/tad/extcred2.aspx?date1key=2020-08-31&reportdate=2020-08-31",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.33645886182785034,
+      "entailment": 0.001201629638671875,
+      "neutral": 0.943359375,
+      "contradiction": 0.055419921875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1768.5
+}

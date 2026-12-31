@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0009",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "You’re watching the cheaters and all those people that send in the phony ballots. … They want to have the count weeks after November 3.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0009_ans2",
+      "text": "The counting will take time and is not done by the end of election day.",
+      "char_count": 71,
+      "word_count": 15,
+      "source_name": "https://calmatters.org/politics/california-election-2020/2020/03/california-primary-election-results-delayed/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6114137768745422,
+      "entailment": 0.005092620849609375,
+      "neutral": 0.951171875,
+      "contradiction": 0.04351806640625
+    },
+    {
+      "chunk_id": "AVD-0009_ans1",
+      "text": "Vote-by-mail ballots that are mailed must be postmarked on or before Election Day and received by your county elections office no later than 7 days after Election Day.",
+      "char_count": 167,
+      "word_count": 28,
+      "source_name": "https://www.sos.ca.gov/elections/voter-registration/vote-mail",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.42923563718795776,
+      "entailment": 0.060882568359375,
+      "neutral": 0.8251953125,
+      "contradiction": 0.114013671875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1906.3
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0322",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 4089.06,
+  "ollama_ms": 11813.13,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Individuals with suspected or known infectious TB should wear a surgical mask..."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E3",
+        "quote": "...a suspected infectious TB patient who needs a chest x-ray will be masked and escorted to the radiology department."
+      },
+      {
+        "id": "E4",
+        "quote": "Rapid identification of these patients will enable staff to mask or isolate them as necessary."
+      }
+    ],
+    "reason": "Evidence supports wearing masks for suspected infectious TB, contradicting the claim that nobody needs to wear a mask for tuberculosis."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E3",
+      "quote": "...a suspected infectious TB patient who needs a chest x-ray will be masked and escorted to the radiology department."
+    },
+    {
+      "id": "E4",
+      "quote": "Rapid identification of these patients will enable staff to mask or isolate them as necessary."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 540,
+    "eval_count": 123,
+    "total_duration": 9770280800,
+    "done_reason": "stop"
+  }
+}

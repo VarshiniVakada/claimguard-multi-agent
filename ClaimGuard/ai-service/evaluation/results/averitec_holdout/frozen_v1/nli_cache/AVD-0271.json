@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0271",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "House Speaker Nancy Pelosi said of US employers, “Employers cutting hours is a good thing. It then gives that person time to pursue their dreams and passions.”",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0271_ans1",
+      "text": "The quote seems to be misinterpreted from a statement Pelosi made in 2013 in a CNN interview titled \"State of Union\" where she said, “Overwhelmingly for the American people, this is a liberation,” she answered, in part. “This is life, healthy life, liberty, the freedom to pursue your happiness which could be, follow your passion for good rather than follow your palate and be constrained by your policy.” after being asked if she was worried that the Affordable Care Act would result in employers reducing employee hours to keep the costs of providing health care to employees down.",
+      "char_count": 584,
+      "word_count": 98,
+      "source_name": "https://transcripts.cnn.com/show/sotu/date/2013-09-22/segment/01",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4024888277053833,
+      "entailment": 0.01654052734375,
+      "neutral": 0.95068359375,
+      "contradiction": 0.03265380859375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2628.47
+}

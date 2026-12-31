@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0151",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Zimbabwe gets more than half of the African Export Import Bank loans.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0151_ans1",
+      "text": "Zimbabwe got US$2,78 billion.",
+      "char_count": 29,
+      "word_count": 4,
+      "source_name": "https://web.archive.org/web/20210917074327/https://afr-corp-media-prod.s3-eu-west-1.amazonaws.com/afrexim/Afreximbank-Half-Year-2020-Results-Presentation-.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5341570377349854,
+      "entailment": 0.0018711090087890625,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0009984970092773438
+    },
+    {
+      "chunk_id": "AVD-0151_ans2",
+      "text": "US$15.2 billion at the end of June 2020.",
+      "char_count": 40,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20210917074327/https://afr-corp-media-prod.s3-eu-west-1.amazonaws.com/afrexim/Afreximbank-Half-Year-2020-Results-Presentation-.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.13407167792320251,
+      "entailment": 0.0006532669067382812,
+      "neutral": 0.99853515625,
+      "contradiction": 0.0007433891296386719
+    },
+    {
+      "chunk_id": "AVD-0151_ans3",
+      "text": "18.2%",
+      "char_count": 5,
+      "word_count": 1,
+      "source_name": "https://www.online-calculator.com/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.11711692810058594,
+      "entailment": 0.0009050369262695312,
+      "neutral": 0.998046875,
+      "contradiction": 0.0009937286376953125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1257.13
+}

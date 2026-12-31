@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0463",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "US cable news channel Fox News is not available in Canada due to media legislation in the country.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0463_ans2",
+      "text": "Fox news has a list of countries where Fox News is available, and Canada is there.",
+      "char_count": 82,
+      "word_count": 16,
+      "source_name": "https://web.archive.org/web/20210120094149/https://www.foxnews.com/story/where-in-the-world-is-fox",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7404341697692871,
+      "entailment": 0.0002033710479736328,
+      "neutral": 0.0019741058349609375,
+      "contradiction": 0.998046875
+    },
+    {
+      "chunk_id": "AVD-0463_ans1",
+      "text": "The Canadian Radio-television and Telecommunications Commission (CRTC) approved the distribution in Canada of the US-based Fox News Channel in 2004 and according to the Fox News website, the channel is currently available through 16 cable or satellite providers, with two also providing the Fox Business channel.",
+      "char_count": 312,
+      "word_count": 46,
+      "source_name": "https://web.archive.org/web/20211111214212/https://crtc.gc.ca/eng/archive/2004/pb2004-88.htm?_ga=2.207427606.447073514.1599668141-1761786067.1599668141",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6441079378128052,
+      "entailment": 0.00021135807037353516,
+      "neutral": 0.0007877349853515625,
+      "contradiction": 0.9990234375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2160.35
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0042",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Wearing face masks can cause infections from bacteria such as staphylococcus.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0042_ans1",
+      "text": "Wearing masks for a long time causes a lot of physiological and psychological loads and can reduce work efficiency. The activity cannot be performed as much or as efficiently while wearing the mask as when the masks are not worn. In addition, when you can continue an activity, it decreases when using the mask. Prolonged use of N95 and surgical masks can cause physical side effects such as acne, difficulty breathing, headaches, impaired cognition, rashes, and skin breakdown. It also interferes with vision, communication, and thermal balance [34].",
+      "char_count": 551,
+      "word_count": 88,
+      "source_name": "https://www.auctoresonline.org/article/do-face-masks-increase-the-rate-of-staphylococcus-aureus-infection-as-secondary-infection-during-covid-19",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6012271642684937,
+      "entailment": 0.0007686614990234375,
+      "neutral": 0.99560546875,
+      "contradiction": 0.0038356781005859375
+    },
+    {
+      "chunk_id": "AVD-0042_ans2",
+      "text": "You probably come into contact with staph bacteria on a daily basis, but it doesn’t always cause an infection. If you have a break in your skin, though, such as a cut, scrape, or burn, the bacteria can enter your body and cause an infection. There are several things that can cause a a break in the delicate skin inside your nose, including: excessive nose blowing picking your nose plucking or tweezing your nose hairs having a nose piercing",
+      "char_count": 442,
+      "word_count": 79,
+      "source_name": "https://www.healthline.com/health/staph-infection-in-nose#causes",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5918393731117249,
+      "entailment": 0.00237274169921875,
+      "neutral": 0.98046875,
+      "contradiction": 0.01739501953125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3346.13
+}

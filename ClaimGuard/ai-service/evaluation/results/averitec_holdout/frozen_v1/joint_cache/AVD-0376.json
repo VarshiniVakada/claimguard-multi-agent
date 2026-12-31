@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0376",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 1500.18,
+  "ollama_ms": 7120.69,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Evidence does not establish the 2020 data, only 2019 data."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 404,
+    "eval_count": 36,
+    "total_duration": 5063658300,
+    "done_reason": "stop"
+  }
+}

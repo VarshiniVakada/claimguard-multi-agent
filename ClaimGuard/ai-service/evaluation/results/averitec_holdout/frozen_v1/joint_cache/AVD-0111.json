@@ -1,0 +1,62 @@
+{
+  "case_id": "AVD-0111",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 11715.5,
+  "ollama_ms": 18953.24,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "\"Abraham Lincoln was up for reelection, and it was 27 days before the election, and a seat became open on the United States Supreme Court. Abraham Lincoln's party was in charge, not only in the White House, but the Senate,\""
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E4",
+        "quote": "He submitted a nomination a day after Congress reconvened."
+      },
+      {
+        "id": "E5",
+        "quote": "Though he won reelection, Lincoln did not put forth a nomination to replace Taney until lawmakers returned to Washington."
+      },
+      {
+        "id": "E6",
+        "quote": "Yes it did miss few details."
+      }
+    ],
+    "reason": "Evidence directly refutes a material component: Harris' claim that Lincoln delayed the nomination to give Americans a say in the decision is contradicted by evidence that Lincoln submitted a nomination a day after Congress reconvened, not to defer to voters."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "\"Abraham Lincoln was up for reelection, and it was 27 days before the election, and a seat became open on the United States Supreme Court. Abraham Lincoln's party was in charge, not only in the White House, but the Senate,\""
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E4",
+      "quote": "He submitted a nomination a day after Congress reconvened."
+    },
+    {
+      "id": "E5",
+      "quote": "Though he won reelection, Lincoln did not put forth a nomination to replace Taney until lawmakers returned to Washington."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 915,
+    "eval_count": 193,
+    "total_duration": 16915859600,
+    "done_reason": "stop"
+  }
+}

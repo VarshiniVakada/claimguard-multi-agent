@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0420",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 3383.85,
+  "ollama_ms": 27669.0,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "There are lots of rules for how and when to add different illnesses onto death certificates, depending on whether the patient died of or with something, and whether this comorbidity exacerbated, in this case, Covid 19."
+      },
+      {
+        "id": "E2",
+        "quote": "“When the evidence tells you that COVID-19 was the likely cause of death then you should report it as the likely cause of death, whether you have a lab test or not. And medical examiners, physicians, and coroners are trained to make these determinations.”"
+      },
+      {
+        "id": "E3",
+        "quote": "\"I don’t think in any case are we over-estimating the deaths due to COVID-19. I think most likely we’re underestimating and in some cases we may be underestimating by a lot\""
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish that deaths from poisoning, trauma, and unintentional injury are fraudulently added to the tally of COVID-19 deaths."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "There are lots of rules for how and when to add different illnesses onto death certificates, depending on whether the patient died of or with something, and whether this comorbidity exacerbated, in this case, Covid 19."
+    },
+    {
+      "id": "E2",
+      "quote": "“When the evidence tells you that COVID-19 was the likely cause of death then you should report it as the likely cause of death, whether you have a lab test or not. And medical examiners, physicians, and coroners are trained to make these determinations.”"
+    },
+    {
+      "id": "E3",
+      "quote": "\"I don’t think in any case are we over-estimating the deaths due to COVID-19. I think most likely we’re underestimating and in some cases we may be underestimating by a lot\""
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 512,
+    "eval_count": 217,
+    "total_duration": 25614640600,
+    "done_reason": "stop"
+  }
+}

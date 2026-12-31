@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0203",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "For a cumulative 29 of our 60 years of existence as a nation, we have been under military rule.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0203_ans3",
+      "text": "It spent 29 years under military rule",
+      "char_count": 37,
+      "word_count": 7,
+      "source_name": "https://www.globalscientificjournal.com/researchpaper/MILITARY_ADMINISTRATION_IN_NIGERIA_29_YEARS_OF_SAD_POLITICAL_EXPERIENCE_AND_DEMOCRATIC_TRUNCATION.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6847524046897888,
+      "entailment": 0.01233673095703125,
+      "neutral": 0.98388671875,
+      "contradiction": 0.00379180908203125
+    },
+    {
+      "chunk_id": "AVD-0203_ans2",
+      "text": "60 years",
+      "char_count": 8,
+      "word_count": 2,
+      "source_name": "https://www.thecable.ng/nigeria-is-60-here-are-those-whose-labour-led-to-independence",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.43573176860809326,
+      "entailment": 0.00167083740234375,
+      "neutral": 0.990234375,
+      "contradiction": 0.00792694091796875
+    },
+    {
+      "chunk_id": "AVD-0203_ans1",
+      "text": "1st October 1960",
+      "char_count": 16,
+      "word_count": 3,
+      "source_name": "https://www.thecable.ng/nigeria-is-60-here-are-those-whose-labour-led-to-independence",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.24918049573898315,
+      "entailment": 0.0041961669921875,
+      "neutral": 0.98876953125,
+      "contradiction": 0.006816864013671875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1342.07
+}

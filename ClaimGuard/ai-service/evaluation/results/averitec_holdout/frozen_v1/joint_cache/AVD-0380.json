@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0380",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 2827.22,
+  "ollama_ms": 16904.7,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Claim's date (December 2020) does not match the date mentioned in evidence (July 1, 2019) for a Federal Communications Commission appointment."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 457,
+    "eval_count": 53,
+    "total_duration": 14830401300,
+    "done_reason": "stop"
+  }
+}

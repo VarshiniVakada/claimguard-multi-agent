@@ -1,0 +1,62 @@
+{
+  "case_id": "AVD-0219",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 2071.53,
+  "ollama_ms": 15657.72,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Nigeria's urban population at 107.11 million as of 2020."
+      },
+      {
+        "id": "E4",
+        "quote": "An estimated population of 206.15 million."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Nigeria's urban population at 99.04 million as of 2020."
+      },
+      {
+        "id": "E3",
+        "quote": "51.96%"
+      }
+    ],
+    "reason": "Evidence does not establish the percentage of the population living in urban areas."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Nigeria's urban population at 107.11 million as of 2020."
+    },
+    {
+      "id": "E4",
+      "quote": "An estimated population of 206.15 million."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "Nigeria's urban population at 99.04 million as of 2020."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 426,
+    "eval_count": 115,
+    "total_duration": 13619578300,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0007",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 6562.2,
+  "ollama_ms": 15897.51,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "So if the U.S. had acted as effectively as Germany, 70% of U.S. coronavirus deaths might have been prevented."
+      },
+      {
+        "id": "E2",
+        "quote": "161,358"
+      },
+      {
+        "id": "E3",
+        "quote": "230,512"
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim includes a specific number (225,000) which is not supported by the provided evidence."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "So if the U.S. had acted as effectively as Germany, 70% of U.S. coronavirus deaths might have been prevented."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 506,
+    "eval_count": 97,
+    "total_duration": 13853508000,
+    "done_reason": "stop"
+  }
+}

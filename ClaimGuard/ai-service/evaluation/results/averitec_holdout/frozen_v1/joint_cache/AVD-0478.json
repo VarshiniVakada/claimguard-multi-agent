@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0478",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 6074.8,
+  "ollama_ms": 7516.7,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E2",
+        "quote": "Needless violence won’t heal us. We need to end the violence — and peacefully come together to demand justice."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes that Joe Biden did condemn the violence and looting, as stated in E2."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "Needless violence won’t heal us. We need to end the violence — and peacefully come together to demand justice."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 469,
+    "eval_count": 70,
+    "total_duration": 5469018000,
+    "done_reason": "stop"
+  }
+}

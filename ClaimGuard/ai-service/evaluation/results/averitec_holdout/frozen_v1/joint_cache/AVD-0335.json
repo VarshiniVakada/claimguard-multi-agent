@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0335",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1234.31,
+  "ollama_ms": 12551.62,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "The Defense Department have said that they will help distribute the vaccine, according to the release, but there is no mention of forcing it on Americans."
+      },
+      {
+        "id": "E1",
+        "quote": "An 11-page strategy to distribute a vaccine from the Pentagon and HHS also does not discuss forcing vaccines on people."
+      }
+    ],
+    "reason": "Evidence does not establish all material facts."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "The Defense Department have said that they will help distribute the vaccine, according to the release, but there is no mention of forcing it on Americans."
+    },
+    {
+      "id": "E1",
+      "quote": "An 11-page strategy to distribute a vaccine from the Pentagon and HHS also does not discuss forcing vaccines on people."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 380,
+    "eval_count": 97,
+    "total_duration": 10504879500,
+    "done_reason": "stop"
+  }
+}

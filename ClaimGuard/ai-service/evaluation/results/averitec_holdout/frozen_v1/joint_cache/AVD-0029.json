@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0029",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1377.07,
+  "ollama_ms": 10332.26,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Paul Pogba has dispelled reports from the Middle East suggesting he was quitting the France national team after recent comments from president Emmanuel Macron"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Paul Pogba is NOT quitting international football as a retaliation to statements by French president Emmanuel Macron alleging that Islam was the source of international terrorism."
+      }
+    ],
+    "reason": "Evidence supports all material components of the claim, including the denial of Pogba quitting the team."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Paul Pogba has dispelled reports from the Middle East suggesting he was quitting the France national team after recent comments from president Emmanuel Macron"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "Paul Pogba is NOT quitting international football as a retaliation to statements by French president Emmanuel Macron alleging that Islam was the source of international terrorism."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 396,
+    "eval_count": 112,
+    "total_duration": 8287976400,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0255",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1455.71,
+  "ollama_ms": 10374.43,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "There are no credible reports anyway about Olive Garden banning its employees from wearing masks depicting the American flag."
+      },
+      {
+        "id": "E2",
+        "quote": "In response to a question about the claim on the chain’s official Facebook page, Olive Garden also said that claim is “not true.”"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the existence of the claim."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "There are no credible reports anyway about Olive Garden banning its employees from wearing masks depicting the American flag."
+    },
+    {
+      "id": "E2",
+      "quote": "In response to a question about the claim on the chain’s official Facebook page, Olive Garden also said that claim is “not true.”"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 386,
+    "eval_count": 93,
+    "total_duration": 8301009200,
+    "done_reason": "stop"
+  }
+}

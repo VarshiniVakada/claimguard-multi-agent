@@ -1,0 +1,44 @@
+{
+  "case_id": "AVD-0408",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1620.57,
+  "ollama_ms": 11314.04,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "No, It was done from the fake handle of the account not actual Trump's real account."
+      },
+      {
+        "id": "E2",
+        "quote": "New Zealand"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence directly refutes a material component of the claim (the tweet was not from Trump's real account and the location is unrelated to the claim)"
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "No, It was done from the fake handle of the account not actual Trump's real account."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 372,
+    "eval_count": 88,
+    "total_duration": 9273541100,
+    "done_reason": "stop"
+  }
+}

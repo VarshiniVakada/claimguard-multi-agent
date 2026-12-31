@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0144",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "New Zealand spends less on pensions than most wealthy countries, spending 4.4 per cent of GDP",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0144_ans2",
+      "text": "Most wealthy countries spend well over 10% of their GDP on pensions.",
+      "char_count": 68,
+      "word_count": 12,
+      "source_name": "https://www.oecd-ilibrary.org/sites/d6831cac-en/index.html?itemId=/content/component/d6831cac-en",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6843915581703186,
+      "entailment": 0.0028247833251953125,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0003490447998046875
+    },
+    {
+      "chunk_id": "AVD-0144_ans1",
+      "text": "4.8% of GDP",
+      "char_count": 11,
+      "word_count": 3,
+      "source_name": "https://www.treasury.govt.nz/sites/default/files/2020-05/nzsf-model-changes-befu20.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3786551058292389,
+      "entailment": 0.0030670166015625,
+      "neutral": 0.892578125,
+      "contradiction": 0.1041259765625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1192.7
+}

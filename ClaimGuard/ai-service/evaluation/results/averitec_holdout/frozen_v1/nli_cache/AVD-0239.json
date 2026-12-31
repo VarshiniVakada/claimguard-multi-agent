@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0239",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The number of police decline when National Party leader Judith Collins’ was police minister.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0239_ans1",
+      "text": "According to NZ Police, in June 2008, there were 8,211 police officers. Ms Collins first became police minister in November 2008.",
+      "char_count": 129,
+      "word_count": 21,
+      "source_name": "https://www.aap.com.au/factcheck/nz-prime-minister-jacinda-ardern-says-police-numbers-declined-under-nationals-leader/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5700333714485168,
+      "entailment": 0.0169677734375,
+      "neutral": 0.9765625,
+      "contradiction": 0.006542205810546875
+    },
+    {
+      "chunk_id": "AVD-0239_ans3",
+      "text": "There were 8,923 police officers in June 2015 and this dropped to 8,899 in June 2016. Ms Collins portfolios changed again in December 2016.",
+      "char_count": 139,
+      "word_count": 24,
+      "source_name": "https://www.aap.com.au/factcheck/nz-prime-minister-jacinda-ardern-says-police-numbers-declined-under-nationals-leader/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5468448400497437,
+      "entailment": 0.026641845703125,
+      "neutral": 0.96875,
+      "contradiction": 0.004756927490234375
+    },
+    {
+      "chunk_id": "AVD-0239_ans4",
+      "text": "AAP FactCheck calculated police numbers as a ratio of the resident population for the years in which Judith Collins was police minister by dividing the population figures by the constabulary numbers for the corresponding year. This revealed there was one police officer for every 519 NZ residents in June 2008, one for every 498 residents in June 2009, 1/500 in 2010, 1/507 in 2011, 1/514 in 2015 and 1/526 in 2016",
+      "char_count": 414,
+      "word_count": 71,
+      "source_name": "https://www.aap.com.au/factcheck/nz-prime-minister-jacinda-ardern-says-police-numbers-declined-under-nationals-leader/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5292367339134216,
+      "entailment": 0.84716796875,
+      "neutral": 0.14111328125,
+      "contradiction": 0.0115814208984375
+    },
+    {
+      "chunk_id": "AVD-0239_ans2",
+      "text": "The NZ Police figures show officer numbers then rose to 8,643 in June 2009 and 8,707 in June 2010, before dropping to 8,638 in June 2011.",
+      "char_count": 137,
+      "word_count": 26,
+      "source_name": "https://www.aap.com.au/factcheck/nz-prime-minister-jacinda-ardern-says-police-numbers-declined-under-nationals-leader/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.392516553401947,
+      "entailment": 0.0006208419799804688,
+      "neutral": 0.998046875,
+      "contradiction": 0.0011377334594726562
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 5098.36
+}

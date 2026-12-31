@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0068",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1897.92,
+  "ollama_ms": 13016.71,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "manipulated and fabricated cases will be viewed seriously and NTA will be forced to take legal action as per laws of the land against such candidates including cancellation of their candidature or other unscrupulous agents representing such candidates,"
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim about the all India topper failing is directly contradicted by the NTA's statement regarding the handling of manipulated and fabricated cases."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "manipulated and fabricated cases will be viewed seriously and NTA will be forced to take legal action as per laws of the land against such candidates including cancellation of their candidature or other unscrupulous agents representing such candidates,"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 440,
+    "eval_count": 102,
+    "total_duration": 10954219700,
+    "done_reason": "stop"
+  }
+}

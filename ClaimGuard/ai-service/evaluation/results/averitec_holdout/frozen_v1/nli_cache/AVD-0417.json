@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0417",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "US President Donald Trump plans to cut social security, resulting in social security becoming permanently depleted by the middle of calendar year 2023.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0417_ans1",
+      "text": "President Trump’s memorandum to Treasury Secretary Steven Mnuchin ordering that he suspend Social Security taxes for some employers and their employees for the rest of this year...",
+      "char_count": 180,
+      "word_count": 27,
+      "source_name": "https://www.washingtonpost.com/business/2020/08/10/social-security-payroll-tax-cut/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4998972415924072,
+      "entailment": 0.003208160400390625,
+      "neutral": 0.9521484375,
+      "contradiction": 0.044464111328125
+    },
+    {
+      "chunk_id": "AVD-0417_ans4",
+      "text": "This will have zero impact on Social Security",
+      "char_count": 45,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20200912181437/https://www.whitehouse.gov/briefings-statements/remarks-president-trump-air-force-one-departure-morristown-nj-081020/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4831535816192627,
+      "entailment": 6.079673767089844e-05,
+      "neutral": 0.004547119140625,
+      "contradiction": 0.99560546875
+    },
+    {
+      "chunk_id": "AVD-0417_ans2",
+      "text": "The temporary payroll tax cut will last from September 1, 2020 until December 31, 2020.",
+      "char_count": 87,
+      "word_count": 15,
+      "source_name": "https://www.forbes.com/sites/zackfriedman/2020/08/31/payroll-tax-cut-trump/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.40178394317626953,
+      "entailment": 0.0008921623229980469,
+      "neutral": 0.814453125,
+      "contradiction": 0.1846923828125
+    },
+    {
+      "chunk_id": "AVD-0417_ans5",
+      "text": "There would be an automatic contribution from the general fund to provide for Social Security funding.",
+      "char_count": 102,
+      "word_count": 16,
+      "source_name": "https://money.usnews.com/money/personal-finance/taxes/articles/the-payroll-tax-cut-heres-what-it-means-for-you",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.37178537249565125,
+      "entailment": 0.0003502368927001953,
+      "neutral": 0.193115234375,
+      "contradiction": 0.806640625
+    },
+    {
+      "chunk_id": "AVD-0417_ans3",
+      "text": "It may be permanent.",
+      "char_count": 20,
+      "word_count": 4,
+      "source_name": "https://web.archive.org/web/20200912181437/https://www.whitehouse.gov/briefings-statements/remarks-president-trump-air-force-one-departure-morristown-nj-081020/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.22064608335494995,
+      "entailment": 0.0010843276977539062,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0016279220581054688
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4086.72
+}

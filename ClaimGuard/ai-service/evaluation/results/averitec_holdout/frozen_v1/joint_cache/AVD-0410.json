@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0410",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 1264.5,
+  "ollama_ms": 11685.97,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Taiwan's Ministry of National Defense on Friday dismissed the reports that claimed country's air defence system shot down a Chinese fighter jet."
+      },
+      {
+        "id": "E1",
+        "quote": "Times Now"
+      }
+    ],
+    "reason": "Evidence does not establish that Taiwan's air defence system shot down a Chinese fighter jet."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 363,
+    "eval_count": 81,
+    "total_duration": 9643007900,
+    "done_reason": "stop"
+  }
+}

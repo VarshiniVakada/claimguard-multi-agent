@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0221",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "Fuel in Nigeria in 2020 was not cheaper than that in Saudi Arabia.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0221_ans1",
+      "text": "N162 per litre",
+      "char_count": 14,
+      "word_count": 3,
+      "source_name": "https://punchng.com/petrol-price-in-nigeria-one-of-the-cheapest-in-africa-says-fg/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.33140528202056885,
+      "entailment": 0.0046234130859375,
+      "neutral": 0.99169921875,
+      "contradiction": 0.003810882568359375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 706.13
+}

@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0132",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 892.19,
+  "ollama_ms": 6983.34,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Yes the data is published monthly by the Office for National Statistics."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence directly contradicts a material component of the claim."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Yes the data is published monthly by the Office for National Statistics."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 345,
+    "eval_count": 54,
+    "total_duration": 4938999100,
+    "done_reason": "stop"
+  }
+}

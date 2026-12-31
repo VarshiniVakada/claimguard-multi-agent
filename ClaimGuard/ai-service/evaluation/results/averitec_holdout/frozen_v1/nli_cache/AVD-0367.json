@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0367",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "Biden called law enforcement the enemy.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0367_ans3",
+      "text": "In an interview with activist Ady Barkan on July 8, Biden discussed how a community could see law enforcement if officers arrive in armored vehicles. Biden states, \"Surplus military equipment for law enforcement: they don’t need that. The last thing you need is an up-armored Humvee coming into a neighborhood; it’s like the military invading. They don’t know anybody; they become the enemy. They're supposed to be protecting these people.\" Hence, he is not specifically calling law enforcement the enemy, but the idea of them being in military armored vehicles could potentially make communities feel uneasy.",
+      "char_count": 609,
+      "word_count": 96,
+      "source_name": "https://web.archive.org/web/20200916083838/https://www.youtube.com/watch?v=V4CLoiA3vfQ&feature=youtu.be&t=1366",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7131462097167969,
+      "entailment": 0.06951904296875,
+      "neutral": 0.01338958740234375,
+      "contradiction": 0.9169921875
+    },
+    {
+      "chunk_id": "AVD-0367_ans1",
+      "text": "Biden said that local law enforcement using “an up-armored Humvee” in a neighborhood looks “like the military invading,” adding, “They become the enemy.”",
+      "char_count": 153,
+      "word_count": 23,
+      "source_name": "https://web.archive.org/web/20210426170819/https://www.youtube.com/watch?v=V4CLoiA3vfQ&feature=youtu.be&t=1366",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6905549764633179,
+      "entailment": 0.99365234375,
+      "neutral": 0.004924774169921875,
+      "contradiction": 0.00164031982421875
+    },
+    {
+      "chunk_id": "AVD-0367_ans2",
+      "text": "Biden campaign spokesperson Rosemary Boeglin told us in a statement: “For years, Biden has opposed providing police with equipment that only belongs in war zones — and was remarking that doing so can create and deepen divides between communities and the officers who serve them. That’s why Biden has long advocated for community policing strategies that strengthen relationships and foster trust.”",
+      "char_count": 397,
+      "word_count": 61,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.6334971785545349,
+      "entailment": 0.0005345344543457031,
+      "neutral": 0.00601959228515625,
+      "contradiction": 0.99365234375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 5324.78
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0030",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The Wire called Durga puja racist and the goddess Durga a sex worker",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0030_ans1",
+      "text": "They were referencing HRD minister Smriti Irani",
+      "char_count": 47,
+      "word_count": 7,
+      "source_name": "https://web.archive.org/web/20201101134920/https://thewire.in/politics/mahishasura-and-the-minister",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1782066524028778,
+      "entailment": 0.0010385513305664062,
+      "neutral": 0.76171875,
+      "contradiction": 0.2371826171875
+    },
+    {
+      "chunk_id": "AVD-0030_ans2",
+      "text": "She read from a pamphlet allegedly brought out by the organisers of the event",
+      "char_count": 77,
+      "word_count": 14,
+      "source_name": "https://web.archive.org/web/20201101134920/https://thewire.in/politics/mahishasura-and-the-minister",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.12274658679962158,
+      "entailment": 0.0013551712036132812,
+      "neutral": 0.62548828125,
+      "contradiction": 0.373046875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1123.48
+}

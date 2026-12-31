@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0225",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "At independence, Nigeria had a population of 45 million.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0225_ans3",
+      "text": "6,956,000 Urban population at mid year.",
+      "char_count": 39,
+      "word_count": 6,
+      "source_name": "https://africacheck.org//sites/default/files/Copy-of-WUP2018-F03-Urban_Population.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3379935622215271,
+      "entailment": 0.0006852149963378906,
+      "neutral": 0.98974609375,
+      "contradiction": 0.0093536376953125
+    },
+    {
+      "chunk_id": "AVD-0225_ans2",
+      "text": "45,138,458",
+      "char_count": 10,
+      "word_count": 1,
+      "source_name": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=NG",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.31119436025619507,
+      "entailment": 0.0092010498046875,
+      "neutral": 0.98583984375,
+      "contradiction": 0.004718780517578125
+    },
+    {
+      "chunk_id": "AVD-0225_ans1",
+      "text": "01/10/1960",
+      "char_count": 10,
+      "word_count": 1,
+      "source_name": "https://fmic.gov.ng/nigerias-independence-day/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.109157994389534,
+      "entailment": 0.0006518363952636719,
+      "neutral": 0.998046875,
+      "contradiction": 0.001285552978515625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1137.26
+}

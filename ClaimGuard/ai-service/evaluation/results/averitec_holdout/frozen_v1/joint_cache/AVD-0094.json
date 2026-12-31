@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0094",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1133.7,
+  "ollama_ms": 8843.47,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Amy Coney Barrett graduated first in her class in law school."
+      },
+      {
+        "id": "E2",
+        "quote": "Notre Dame Law School."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports all material components of the claim."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Amy Coney Barrett graduated first in her class in law school."
+    },
+    {
+      "id": "E2",
+      "quote": "Notre Dame Law School."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 364,
+    "eval_count": 64,
+    "total_duration": 6817787700,
+    "done_reason": "stop"
+  }
+}

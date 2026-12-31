@@ -1,0 +1,70 @@
+{
+  "case_id": "AVD-0109",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 4895.87,
+  "ollama_ms": 16680.3,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E3",
+        "quote": "Tonight, @FLOTUS and I tested positive for COVID-19. We will begin our quarantine and recovery process immediately. We will get through this TOGETHER!"
+      },
+      {
+        "id": "E5",
+        "quote": "This evening I'm happy to report that the President is doing very well. He is not requiring any supplemental oxygen, but in consultation with specialists we have elected to initiate Remdesivir therapy,"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "No results for \"\"President Donald Trump Passes Away\" (from:CNN)\""
+      },
+      {
+        "id": "E4",
+        "quote": "A CNN sitemap of articles published in the month of October 2020 doesn't contain any news items relevant to the claim."
+      },
+      {
+        "id": "E6",
+        "quote": "Instagram"
+      }
+    ],
+    "reason": "Evidence does not establish all material facts."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E3",
+      "quote": "Tonight, @FLOTUS and I tested positive for COVID-19. We will begin our quarantine and recovery process immediately. We will get through this TOGETHER!"
+    },
+    {
+      "id": "E5",
+      "quote": "This evening I'm happy to report that the President is doing very well. He is not requiring any supplemental oxygen, but in consultation with specialists we have elected to initiate Remdesivir therapy,"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "No results for \"\"President Donald Trump Passes Away\" (from:CNN)\""
+    },
+    {
+      "id": "E4",
+      "quote": "A CNN sitemap of articles published in the month of October 2020 doesn't contain any news items relevant to the claim."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 567,
+    "eval_count": 187,
+    "total_duration": 14614822000,
+    "done_reason": "stop"
+  }
+}

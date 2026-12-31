@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0454",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "US President Trump instructed his administration to halt funding of the World Health Organization while a review was conducted to assess the World Health Organization’s role regarding the spread of coronavirus.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0454_ans2",
+      "text": "AFP reported that as of May 31, the U.S. owed WHO $203 million in outstanding assessed contribution fees, according to a WHO status report. As of Aug. 31, the U.S. owes WHO about $99 million, that report states, indicating the U.S. has paid WHO since Trump’s claims were made. This suggests that the president did not stop funding WHO in 2020.",
+      "char_count": 343,
+      "word_count": 61,
+      "source_name": "https://www.who.int/about/finances-accountability/funding/AC_Status_Report_2020.pdf?ua=1",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4459482729434967,
+      "entailment": 0.0005116462707519531,
+      "neutral": 0.0244293212890625,
+      "contradiction": 0.97509765625
+    },
+    {
+      "chunk_id": "AVD-0454_ans3",
+      "text": "Because he felt they weren't being accountable",
+      "char_count": 46,
+      "word_count": 7,
+      "source_name": "https://web.archive.org/web/20210711160610/https://www.whitehouse.gov/briefings-statements/remarks-president-trump-press-briefing/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.22561019659042358,
+      "entailment": 0.0017080307006835938,
+      "neutral": 0.99658203125,
+      "contradiction": 0.0014753341674804688
+    },
+    {
+      "chunk_id": "AVD-0454_ans1",
+      "text": "No answer could be found as the website quoted in the article is no longer available.",
+      "char_count": 85,
+      "word_count": 16,
+      "source_name": "https://www.whitehouse.gov/briefings-statements/remarks-president-trump-press-briefing/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.17857342958450317,
+      "entailment": 0.001407623291015625,
+      "neutral": 0.99267578125,
+      "contradiction": 0.006053924560546875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4498.58
+}

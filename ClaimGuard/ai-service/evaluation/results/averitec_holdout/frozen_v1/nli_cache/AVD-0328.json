@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0328",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Carlos Gimenez approved a 67% pay raise for himself and increased his own pension.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0328_ans4",
+      "text": "His pension increased based on a fixed formula that is determined by age, years of service, the average of your highest 5 or 8 fiscal years of pay",
+      "char_count": 146,
+      "word_count": 28,
+      "source_name": "https://web.archive.org/web/20210306020638/https://www.myfrs.com/FRSPro_ComparePlan_BenificCal.htm",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4972013831138611,
+      "entailment": 0.0011806488037109375,
+      "neutral": 0.51025390625,
+      "contradiction": 0.48876953125
+    },
+    {
+      "chunk_id": "AVD-0328_ans2",
+      "text": "He increased it because he had been taking a pay-cut since 2011 when he became Mayor",
+      "char_count": 84,
+      "word_count": 16,
+      "source_name": "https://web.archive.org/web/20201005162557/http://www.miamidade.gov/govaction/commminute.asp?cmbmeetdate=4153&file=false",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.47509753704071045,
+      "entailment": 0.0006103515625,
+      "neutral": 0.95361328125,
+      "contradiction": 0.0460205078125
+    },
+    {
+      "chunk_id": "AVD-0328_ans1",
+      "text": "He was earning around $150, 000 after he cut his salary when he first became mayor in 2011",
+      "char_count": 90,
+      "word_count": 18,
+      "source_name": "https://web.archive.org/web/20191222115621/https://miami.cbslocal.com/2011/06/29/mayor-elect-gimenez-lets-get-to-work/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.39957568049430847,
+      "entailment": 8.320808410644531e-05,
+      "neutral": 0.01094818115234375,
+      "contradiction": 0.98876953125
+    },
+    {
+      "chunk_id": "AVD-0328_ans3",
+      "text": "By 67%",
+      "char_count": 6,
+      "word_count": 2,
+      "source_name": "https://web.archive.org/web/20201005162557/http://www.miamidade.gov/govaction/commminute.asp?cmbmeetdate=4153&file=false",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.38312768936157227,
+      "entailment": 0.0010232925415039062,
+      "neutral": 0.998046875,
+      "contradiction": 0.00091552734375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2469.28
+}

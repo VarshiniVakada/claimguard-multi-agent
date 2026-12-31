@@ -1,0 +1,11 @@
+ELECTROMART OFFICIAL TAX INVOICE
+Invoice Number: INV-2026-99214
+Order ID: ORD-99214
+Invoice Date: 10 January 2026
+Customer: Test Consumer
+Item: ElectroView 55-inch Smart OLED TV (Model EV-55O)
+Quantity: 1
+Total Paid: INR 64,999.00
+Payment Status: Paid via UPI
+Warranty Coverage: 12 months manufacturer warranty from date of delivery (valid until 10 January 2027).
+Note: Screen panel manufacturing defects (including dead pixels and vertical lines) are covered under warranty.

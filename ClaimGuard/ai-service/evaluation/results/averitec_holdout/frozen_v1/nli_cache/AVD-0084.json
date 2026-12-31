@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0084",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Pennsylvania US rejects 372,000 mail-in ballots.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0084_ans1",
+      "text": "Pa. has rejected 372,000 ballot applications — most of them duplicates, not actual ballots",
+      "char_count": 90,
+      "word_count": 14,
+      "source_name": "https://www.inquirer.com/politics/election/pennsylvania-mail-ballot-rejections-duplicate-applications-20201016.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7077656388282776,
+      "entailment": 0.0760498046875,
+      "neutral": 0.90673828125,
+      "contradiction": 0.0174102783203125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 779.12
+}

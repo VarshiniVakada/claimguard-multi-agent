@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0099",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "The iPhone 12 won’t come with earphones and a charging adapter.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0099_ans1",
+      "text": "Apple has decided to leave them out the box?",
+      "char_count": 44,
+      "word_count": 9,
+      "source_name": "https://metro.co.uk/2020/10/13/apple-iphone-12-wont-come-with-headphones-or-a-charger-in-the-box-13417398/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.28694677352905273,
+      "entailment": 0.003871917724609375,
+      "neutral": 0.99560546875,
+      "contradiction": 0.0005645751953125
+    },
+    {
+      "chunk_id": "AVD-0099_ans2",
+      "text": "Apple says it is removing those accessories to lessen iPhone packaging, reduce carbon emissions, and cut back on the mining and use of materials used to make these items.",
+      "char_count": 170,
+      "word_count": 29,
+      "source_name": "https://metro.co.uk/2020/10/13/apple-iphone-12-wont-come-with-headphones-or-a-charger-in-the-box-13417398/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.26070457696914673,
+      "entailment": 0.005214691162109375,
+      "neutral": 0.99462890625,
+      "contradiction": 0.00023567676544189453
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1592.01
+}

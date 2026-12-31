@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0100",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 3210.32,
+  "ollama_ms": 18588.19,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E2",
+        "quote": "Once alive and living outside the mother's womb, the neonate is a legal person and has the same rights as any other person, and there is a requirement to provide health care in the same way as for any other neonate."
+      },
+      {
+        "id": "E1",
+        "quote": "If it was passed, then The amendment would have required that if a baby was born alive following a failed abortion, a qualified health practitioner or any other health practitioner present at the time the child is born, would have a duty to provide the child with appropriate medical care and treatment."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes that there is a legal requirement to provide medical support to babies born alive after an abortion in New Zealand."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "Once alive and living outside the mother's womb, the neonate is a legal person and has the same rights as any other person, and there is a requirement to provide health care in the same way as for any other neonate."
+    },
+    {
+      "id": "E1",
+      "quote": "If it was passed, then The amendment would have required that if a baby was born alive following a failed abortion, a qualified health practitioner or any other health practitioner present at the time the child is born, would have a duty to provide the child with appropriate medical care and treatment."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 495,
+    "eval_count": 162,
+    "total_duration": 16548594700,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0447",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1179.83,
+  "ollama_ms": 11020.62,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Vaccinations and their subsequent exemptions are a directive of the state and local government"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Some states make it compulsory whereas others have exemptions"
+      }
+    ],
+    "reason": "Evidence does not establish the specific policy of President Trump regarding vaccine mandates."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Vaccinations and their subsequent exemptions are a directive of the state and local government"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "Some states make it compulsory whereas others have exemptions"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 363,
+    "eval_count": 75,
+    "total_duration": 8982290200,
+    "done_reason": "stop"
+  }
+}

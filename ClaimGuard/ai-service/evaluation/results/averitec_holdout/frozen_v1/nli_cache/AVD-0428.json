@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0428",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "U.S. citizens should show up at polling places on Election Day and cast an in-person ballot if poll workers can’t confirm that their mail-in ballot was received.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0428_ans3",
+      "text": "\"votes more than once\" does not include the casting of an additional ballot if all prior ballots of that voter were invalidated, nor does it include the voting in two jurisdictions under section 10502 of this title, to the extent two ballots are not cast for an election to the same candidacy or office.",
+      "char_count": 303,
+      "word_count": 54,
+      "source_name": "https://uscode.house.gov/view.xhtml?req=(title:52%20section:10307%20edition:prelim)",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3566848635673523,
+      "entailment": 0.095703125,
+      "neutral": 0.84228515625,
+      "contradiction": 0.06219482421875
+    },
+    {
+      "chunk_id": "AVD-0428_ans2",
+      "text": "Whoever votes more than once in an election referred to in paragraph (2) shall be fined not more than $10,000 or imprisoned not more than five years, or both. (2) The prohibition of this subsection applies with respect to any general, special, or primary election held solely or in part for the purpose of selecting or electing any candidate for the office of President, Vice President, presidential elector, Member of the United States Senate, Member of the United States House of Representatives, Delegate from the District of Columbia, Guam, or the Virgin Islands, or Resident Commissioner of the Commonwealth of Puerto Rico. (3) As used in this subsection, the term \"votes more than once\" does not include the casting of an additional ballot if all prior ballots of that voter",
+      "char_count": 780,
+      "word_count": 130,
+      "source_name": "https://uscode.house.gov/view.xhtml?req=(title:52%20section:10307%20edition:prelim)",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3348079323768616,
+      "entailment": 0.86572265625,
+      "neutral": 0.10076904296875,
+      "contradiction": 0.03338623046875
+    },
+    {
+      "chunk_id": "AVD-0428_ans1",
+      "text": "But in different ways. 19 stets have an online tracking system.",
+      "char_count": 63,
+      "word_count": 11,
+      "source_name": "https://www.ncsl.org/research/elections-and-campaigns/absentee-and-early-voting.aspx",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1598384827375412,
+      "entailment": 0.2056884765625,
+      "neutral": 0.75634765625,
+      "contradiction": 0.03778076171875
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 7595.54
+}

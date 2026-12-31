@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0355",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 930.37,
+  "ollama_ms": 7525.47,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "the unemployment rate for Edo State was recorded at 19%"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports the claim that the unemployment rate in Edo State was 19% during Godwin Obaseki's tenure."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "the unemployment rate for Edo State was recorded at 19%"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 360,
+    "eval_count": 66,
+    "total_duration": 5473206300,
+    "done_reason": "stop"
+  }
+}

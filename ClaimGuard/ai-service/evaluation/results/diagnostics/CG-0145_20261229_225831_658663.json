@@ -1,0 +1,26 @@
+{
+  "case_id": "CG-0145",
+  "expected_label": "SUFFICIENT",
+  "complaint_text": "My mobile phone purchase from Coastal Home Stores cost ₹18999. After delivery in Bhimavaram, the delivery was substantially delayed. I contacted the seller and want a delivery investigation.",
+  "evidence": [
+    {
+      "evidence_id": "0145-E1",
+      "file_name": "purchase_invoice.txt",
+      "evidence_type": "Purchase invoice",
+      "evidence_text": "Invoice CGORD348255. Seller: Coastal Home Stores. Item: mobile phone. Amount paid: INR 18999. Invoice date: 2025-09-06. Order reference: CGORD348255."
+    },
+    {
+      "evidence_id": "0145-E2",
+      "file_name": "delivery_or_transaction_proof.txt",
+      "evidence_type": "Transaction or delivery record",
+      "evidence_text": "Order CGORD348255 for mobile phone. Payment status: captured. Delivery record date: 2026-10-09. Delivery city: Bhimavaram. The record is linked to the same order reference."
+    },
+    {
+      "evidence_id": "0145-E3",
+      "file_name": "issue_or_service_record.txt",
+      "evidence_type": "Issue or service record",
+      "evidence_text": "Customer support case for order CGORD348255. Consumer reported: the delivery was substantially delayed. Report date: 2026-12-15. The record identifies the same product and order. Requested action: a delivery investigation."
+    }
+  ],
+  "error": "URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0447",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "US President Trump made vaccines voluntary, not mandatory, in the US.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0447_ans1",
+      "text": "Vaccinations and their subsequent exemptions are a directive of the state and local government",
+      "char_count": 94,
+      "word_count": 14,
+      "source_name": "https://web.archive.org/web/20210710222015/https://www.cdc.gov/vaccines/imz-managers/laws/state-reqs.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5949591398239136,
+      "entailment": 0.0013856887817382812,
+      "neutral": 0.42529296875,
+      "contradiction": 0.5732421875
+    },
+    {
+      "chunk_id": "AVD-0447_ans2",
+      "text": "Some states make it compulsory whereas others have exemptions",
+      "char_count": 61,
+      "word_count": 9,
+      "source_name": "https://web.archive.org/web/20210710222015/https://www.cdc.gov/vaccines/imz-managers/laws/state-reqs.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4530929923057556,
+      "entailment": 0.002414703369140625,
+      "neutral": 0.72216796875,
+      "contradiction": 0.275146484375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1179.83
+}

@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0350",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Former FBI Director James Comey and former CIA Director John Brennan have been charged with multiple counts of treason.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0350_ans2",
+      "text": "James Comey, the seventh Director of the Federal Bureau of Investigation (FBI), was fired by U.S. President Donald Trump on May 9, 2017",
+      "char_count": 135,
+      "word_count": 23,
+      "source_name": "https://en.wikipedia.org/wiki/Dismissal_of_James_Comey",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.49886399507522583,
+      "entailment": 0.0003743171691894531,
+      "neutral": 0.99072265625,
+      "contradiction": 0.00911712646484375
+    },
+    {
+      "chunk_id": "AVD-0350_ans5",
+      "text": "There is no mention of such charges being levied against either of the two on the Department of Justice’s website.",
+      "char_count": 114,
+      "word_count": 20,
+      "source_name": "https://web.archive.org/web/20210819084719/https://search.justice.gov/search?query=James+Comey&op=Search&affiliate=justice",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.37489205598831177,
+      "entailment": 0.00011742115020751953,
+      "neutral": 0.037384033203125,
+      "contradiction": 0.96240234375
+    },
+    {
+      "chunk_id": "AVD-0350_ans4",
+      "text": "Department of Justice’s website",
+      "char_count": 31,
+      "word_count": 4,
+      "source_name": "https://web.archive.org/web/20210819084719/https://search.justice.gov/search?query=James+Comey&op=Search&affiliate=justice",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.18408943712711334,
+      "entailment": 0.0005269050598144531,
+      "neutral": 0.99462890625,
+      "contradiction": 0.00466156005859375
+    },
+    {
+      "chunk_id": "AVD-0350_ans3",
+      "text": "In office March 8, 2013 – January 20, 2017",
+      "char_count": 42,
+      "word_count": 9,
+      "source_name": "https://en.wikipedia.org/wiki/John_Brennan_(CIA_officer)",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.08758162707090378,
+      "entailment": 0.0005078315734863281,
+      "neutral": 0.9951171875,
+      "contradiction": 0.004528045654296875
+    },
+    {
+      "chunk_id": "AVD-0350_ans1",
+      "text": "14th September 2020",
+      "char_count": 19,
+      "word_count": 3,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.03991842642426491,
+      "entailment": 0.0005168914794921875,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0024566650390625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3327.99
+}

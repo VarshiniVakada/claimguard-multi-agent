@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0034",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 3497.05,
+  "ollama_ms": 8893.02,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Evidence does not establish the exact number of flu deaths in 2019 and 2020, and the claim of 'almost 0' in 2020 is not supported by the provided evidence."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 492,
+    "eval_count": 60,
+    "total_duration": 6861313400,
+    "done_reason": "stop"
+  }
+}

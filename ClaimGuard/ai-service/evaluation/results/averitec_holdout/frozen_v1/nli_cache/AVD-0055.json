@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0055",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "India’s imports from China increased by 27% in April-August 2020",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0055_ans1",
+      "text": "Imports from China decline by 27.63% during April-August 2020",
+      "char_count": 61,
+      "word_count": 9,
+      "source_name": "https://web.archive.org/web/20201101024850/https://www.businesstoday.in/current/economy-politics/imports-from-china-decline-by-27-63-during-april-august-2020-piyush-goyal/story/416674.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7455964684486389,
+      "entailment": 0.0019178390502929688,
+      "neutral": 0.0044097900390625,
+      "contradiction": 0.99365234375
+    },
+    {
+      "chunk_id": "AVD-0055_ans3",
+      "text": "There was no increase, rather there was a decrease in the imports from China of 27.63% between April to August",
+      "char_count": 110,
+      "word_count": 20,
+      "source_name": "https://web.archive.org/web/20201108092805/https://timesofindia.indiatimes.com/business/india-business/indias-imports-from-china-dip-27-63-during-april-august-piyush-goyal/articleshow/78237856.cms",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7258262634277344,
+      "entailment": 0.0005412101745605469,
+      "neutral": 0.0037555694580078125,
+      "contradiction": 0.99560546875
+    },
+    {
+      "chunk_id": "AVD-0055_ans2",
+      "text": "India's imports from China declined by 27.63 per cent during April-August this fiscal to $21.58 billion over the same period previous year, Parliament was informed on Monday.",
+      "char_count": 174,
+      "word_count": 27,
+      "source_name": "https://timesofindia.indiatimes.com/business/india-business/indias-imports-from-china-dip-27-63-during-april-august-piyush-goyal/articleshow/78237856.cms",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7053759694099426,
+      "entailment": 0.00093841552734375,
+      "neutral": 0.01540374755859375,
+      "contradiction": 0.98388671875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2054.78
+}

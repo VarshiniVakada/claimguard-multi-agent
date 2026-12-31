@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0495",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 4620.16,
+  "ollama_ms": 17571.74,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The abuses occurred when the FBI launched an investigation, as part of a larger probe into Moscow’s political interference, to determine whether Trump campaign adviser Carter Page coordinated with Russia to influence the presidential election."
+      },
+      {
+        "id": "E2",
+        "quote": "Not one found that Obama initiated or meddled in the FBI’s work."
+      },
+      {
+        "id": "E4",
+        "quote": "\"We did not find documentary or testimonial evidence that political bias or improper motivation influenced the decision to open the operation\""
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish all material facts, specifically that the Obama-Biden administration initiated or meddled in the FBI's work."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The abuses occurred when the FBI launched an investigation, as part of a larger probe into Moscow’s political interference, to determine whether Trump campaign adviser Carter Page coordinated with Russia to influence the presidential election."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 540,
+    "eval_count": 149,
+    "total_duration": 15532213900,
+    "done_reason": "stop"
+  }
+}

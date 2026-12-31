@@ -1,0 +1,7 @@
+﻿case_id,split,expected_label,predicted_label,correct,evidence_count,indexed_chunks,claim_count,sufficiency_score,contradiction_risk,supported_claims,partially_supported_claims,contradicted_claims,unsupported_claims,latency_ms,error
+CG-0322,train,CONTRADICTORY,,False,3,,,,,,,,,,URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+CG-0186,train,INSUFFICIENT,,False,2,,,,,,,,,,URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+CG-0112,train,SUFFICIENT,,False,3,,,,,,,,,,URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+CG-0344,train,CONTRADICTORY,,False,3,,,,,,,,,,URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+CG-0254,train,INSUFFICIENT,,False,2,,,,,,,,,,URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+CG-0019,train,SUFFICIENT,,False,3,,,,,,,,,,URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>

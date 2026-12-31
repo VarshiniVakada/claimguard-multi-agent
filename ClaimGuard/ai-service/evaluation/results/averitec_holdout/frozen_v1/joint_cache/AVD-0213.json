@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0213",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 1883.81,
+  "ollama_ms": 16138.58,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The military held sway for twenty nine years out of the initial forty years of the country’s post independence history before her return to civil rule in 1999."
+      },
+      {
+        "id": "E2",
+        "quote": "Nigeria returned to democracy in 1999, after two long periods of military rule—1966–79 and 1983–98—during which the military wielded executive, legislative, and judicial power"
+      }
+    ],
+    "opposing": [],
+    "reason": ""
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The military held sway for twenty nine years out of the initial forty years of the country’s post independence history before her return to civil rule in 1999."
+    },
+    {
+      "id": "E2",
+      "quote": "Nigeria returned to democracy in 1999, after two long periods of military rule—1966–79 and 1983–98—during which the military wielded executive, legislative, and judicial power"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 421,
+    "eval_count": 110,
+    "total_duration": 14059126100,
+    "done_reason": "stop"
+  }
+}

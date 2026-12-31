@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0302",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 810.75,
+  "ollama_ms": 7699.97,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The American news anchor and author is married to Wray Thorn"
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim includes all material components and the evidence supports all of them."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The American news anchor and author is married to Wray Thorn"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 334,
+    "eval_count": 54,
+    "total_duration": 5631485200,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0159",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "US President Donald Trump following his positive diagnosis of COVID-19, was given treatment developed from the use of fetal tissue, made by the company Regeneron.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0159_ans1",
+      "text": "The President's physician, Sean Conley, said in a statement that Mr Trump \"remains fatigued but in good spirits\" after receiving an intravenous dose of Regeneron Pharmaceuticals' dual antibody.",
+      "char_count": 193,
+      "word_count": 28,
+      "source_name": "https://www.abc.net.au/news/2020-10-03/donald-trump-experiment-coronavirus-treatment-what-we-know/12728896",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5397809743881226,
+      "entailment": 0.00616455078125,
+      "neutral": 0.85107421875,
+      "contradiction": 0.1429443359375
+    },
+    {
+      "chunk_id": "AVD-0159_ans5",
+      "text": "The effectiveness of the antibody therapy was tested by employing a fetal tissue cell line from the 1980s widely used in biomedical research, according to Regeneron Pharmaceuticals, its manufacturer. The cell line is old enough that it would fall outside restrictions on federal funding of fetal tissue research the Trump administration imposed last year, according to National Institutes of Health guidelines.",
+      "char_count": 410,
+      "word_count": 61,
+      "source_name": "https://www.washingtonpost.com/health/trump-antibody-treatment-fetal-tissue/2020/10/08/92f9b2d6-0971-11eb-9be6-cf25fb429f1a_story.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5193402767181396,
+      "entailment": 0.01080322265625,
+      "neutral": 0.966796875,
+      "contradiction": 0.022216796875
+    },
+    {
+      "chunk_id": "AVD-0159_ans3",
+      "text": "To develop REGN-COV2, Regeneron scientists evaluated thousands of fully-human antibodies produced by the company's VelocImmune® mice, which have been genetically modified to have a human immune system, as well as antibodies identified from humans who have recovered from COVID-19.",
+      "char_count": 280,
+      "word_count": 39,
+      "source_name": "https://investor.regeneron.com/news-releases/news-release-details/regenerons-regn-cov2-antibody-cocktail-reduced-viral-levels-and",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.48139244318008423,
+      "entailment": 0.00391387939453125,
+      "neutral": 0.85693359375,
+      "contradiction": 0.1390380859375
+    },
+    {
+      "chunk_id": "AVD-0159_ans4",
+      "text": "These antibodies were then tested against a replica of COVID-19 that was present in what is called a “cell line,” meant to simulate the virus' effect on the human body.",
+      "char_count": 168,
+      "word_count": 30,
+      "source_name": "https://www.washingtonpost.com/health/trump-antibody-treatment-fetal-tissue/2020/10/08/92f9b2d6-0971-11eb-9be6-cf25fb429f1a_story.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4617242217063904,
+      "entailment": 0.0020656585693359375,
+      "neutral": 0.85791015625,
+      "contradiction": 0.1400146484375
+    },
+    {
+      "chunk_id": "AVD-0159_ans2",
+      "text": "REGN-COV2",
+      "char_count": 9,
+      "word_count": 1,
+      "source_name": "https://www.abc.net.au/news/2020-10-03/donald-trump-experiment-coronavirus-treatment-what-we-know/12728896",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.19232697784900665,
+      "entailment": 0.005832672119140625,
+      "neutral": 0.9658203125,
+      "contradiction": 0.028411865234375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 5981.81
+}

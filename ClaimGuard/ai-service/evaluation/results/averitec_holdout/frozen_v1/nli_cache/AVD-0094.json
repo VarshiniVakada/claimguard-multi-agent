@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0094",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "US Judge Amy Coney Barrett graduated at the top of her law school class at Notre Dame Law School",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0094_ans2",
+      "text": "Amy Coney Barrett graduated first in her class in law school.",
+      "char_count": 61,
+      "word_count": 11,
+      "source_name": "https://www.politico.com/news/2020/09/20/amy-coney-barrett-supreme-court-419219",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8361102342605591,
+      "entailment": 0.0010957717895507812,
+      "neutral": 0.99853515625,
+      "contradiction": 0.00013458728790283203
+    },
+    {
+      "chunk_id": "AVD-0094_ans1",
+      "text": "Notre Dame Law School.",
+      "char_count": 22,
+      "word_count": 4,
+      "source_name": "https://www.wicker.senate.gov/2020/9/wicker-welcomes-nomination-of-judge-amy-coney-barrett-to-u-s-supreme-court",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5868198871612549,
+      "entailment": 0.0008258819580078125,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0003261566162109375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1133.7
+}

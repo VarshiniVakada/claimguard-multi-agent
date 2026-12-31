@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0165",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "OPCW scenario of the Navalny case is a fantastic story and a planned conspiracy scenario",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0165_ans2",
+      "text": "OPCW confirms nerve agent used in Navalny poisoning",
+      "char_count": 51,
+      "word_count": 8,
+      "source_name": "https://www.startribune.com/germany-opcw-says-nerve-agent-used-in-navalny-poisoning/572650552/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5411453247070312,
+      "entailment": 0.00283050537109375,
+      "neutral": 0.990234375,
+      "contradiction": 0.006923675537109375
+    },
+    {
+      "chunk_id": "AVD-0165_ans1",
+      "text": "OPCW is the implementing body for the Chemical Weapons Convention. Our mission is to achieve a world free of chemical weapons.",
+      "char_count": 126,
+      "word_count": 21,
+      "source_name": "https://www.opcw.org/about-us/opcw-basics",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.46119171380996704,
+      "entailment": 0.0013837814331054688,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0011472702026367188
+    },
+    {
+      "chunk_id": "AVD-0165_ans3",
+      "text": "Apart from a specialized laboratory in Germany, two independent facilities in France and Sweden tested Navalny’s samples and reported the presence of Novichok, a class of military grade nerve agents that were developed by the Soviet Union.",
+      "char_count": 239,
+      "word_count": 37,
+      "source_name": "https://www.polygraph.info/a/fact-check-schroeder-navalny-poisoning/30871063.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2625531852245331,
+      "entailment": 0.0032138824462890625,
+      "neutral": 0.9951171875,
+      "contradiction": 0.0016078948974609375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2286.09
+}

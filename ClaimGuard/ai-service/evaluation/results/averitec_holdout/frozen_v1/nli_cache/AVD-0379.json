@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0379",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Kasab was fed biriyani.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0379_ans5",
+      "text": "Mumbai terror-attack accused Ajmal Kasab's demand for mutton biryani in jail was just a myth and was \"concocted\" to stop an \"emotional wave\" which was being created in favour of the militant, claimed Ujjwal Nikam, public prosecutor in the case. \"Kasab never demanded biryani and was never served by the government. I concocted it just to break an emotional atmosphere which was taking shape in favour of Kasab during the trial of the case,\" Nikam told reporters on the sidelines of international conference on counterterrorism here.",
+      "char_count": 532,
+      "word_count": 86,
+      "source_name": "https://web.archive.org/web/20201101082343/https://timesofindia.indiatimes.com/india/Kasab-never-asked-for-biryani-we-fabricated-it-public-prosecutor-Ujjwal-Nikam-says/articleshow/46639254.cms",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4033122658729553,
+      "entailment": 0.0003123283386230469,
+      "neutral": 0.0008606910705566406,
+      "contradiction": 0.9990234375
+    },
+    {
+      "chunk_id": "AVD-0379_ans1",
+      "text": "26/11 Mumbai Attacks: ’The only 26/11 attacker caught alive - Ajmal Kasab (terrorist)",
+      "char_count": 85,
+      "word_count": 13,
+      "source_name": "https://www.hindustantimes.com/india-news/the-time-for-jihad-has-come-what-26-11-attacker-ajmal-kasab-said-in-his-testimony/story-s7ODHsqQM2rnYXPrtv79nN.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.39033955335617065,
+      "entailment": 0.00047898292541503906,
+      "neutral": 0.99853515625,
+      "contradiction": 0.0007758140563964844
+    },
+    {
+      "chunk_id": "AVD-0379_ans2",
+      "text": "A perpetrator of the 26/11 Mumbai Attacks: ’The only 26/11 attacker caught alive - Ajmal Kasab (terrorist)",
+      "char_count": 106,
+      "word_count": 17,
+      "source_name": "https://www.hindustantimes.com/india-news/the-time-for-jihad-has-come-what-26-11-attacker-ajmal-kasab-said-in-his-testimony/story-s7ODHsqQM2rnYXPrtv79nN.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.38671228289604187,
+      "entailment": 0.0005292892456054688,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0006041526794433594
+    },
+    {
+      "chunk_id": "AVD-0379_ans4",
+      "text": "On March 26, BJP President Amit Shah was in Moradabad, Uttar Pradesh to address a campaign rally. Addressing the rally, he took a jibe at the erstwhile UPA regime for being soft against terrorists. He said, “Friends, you tell me, elections are going to be held in the country. Can anybody give a jaw-breaking response to terrorists other than Modiji?…. Can anybody give a jaw-breaking reply to Pakistan? The country wants a Prime Minister, who just by taking an oath will send shivers down enemies’ spine. For 30 years, you (Congress) have been feeding them (terrorists) biryani and I can say without any hesitation that the time when terrorists were given biryani is over now -translated)”",
+      "char_count": 690,
+      "word_count": 116,
+      "source_name": "https://www.altnews.in/biryani-for-terrorists-bjp-continues-to-milk-a-false-claim/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2622259259223938,
+      "entailment": 0.0018215179443359375,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0003981590270996094
+    },
+    {
+      "chunk_id": "AVD-0379_ans3",
+      "text": "BJP Home minister Amit Shah",
+      "char_count": 27,
+      "word_count": 5,
+      "source_name": "https://www.altnews.in/biryani-for-terrorists-bjp-continues-to-milk-a-false-claim/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2515229284763336,
+      "entailment": 0.0020046234130859375,
+      "neutral": 0.98876953125,
+      "contradiction": 0.0092620849609375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 8361.49
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0098",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "IMAGE CLAIMS DONALD TRUMP CURRENTLY FACES A COURT CASE FOR ALLEGEDLY SEXUALLY ASSAULTING A 13-YEAR-OLD",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0098_ans2",
+      "text": "A 2016 lawsuit accusing Trump of raping a 13-year-old girl was dropped by the alleged victim.",
+      "char_count": 93,
+      "word_count": 16,
+      "source_name": "https://web.archive.org/web/20210117013453/https://www.vox.com/policy-and-politics/2016/11/3/13501364/trump-rape-13-year-old-lawsuit-katie-johnson-allegation",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6109738349914551,
+      "entailment": 0.0010738372802734375,
+      "neutral": 0.0013790130615234375,
+      "contradiction": 0.99755859375
+    },
+    {
+      "chunk_id": "AVD-0098_ans1",
+      "text": "Trump’s publicly available schedule for Oct. 14 shows no such appearance in court,",
+      "char_count": 82,
+      "word_count": 13,
+      "source_name": "https://web.archive.org/web/20210110213522/https://factba.se/topic/calendar",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.42498481273651123,
+      "entailment": 0.0012598037719726562,
+      "neutral": 0.9873046875,
+      "contradiction": 0.0115814208984375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1497.83
+}

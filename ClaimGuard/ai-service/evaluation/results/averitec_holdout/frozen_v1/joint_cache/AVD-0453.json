@@ -1,0 +1,66 @@
+{
+  "case_id": "AVD-0453",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 4670.95,
+  "ollama_ms": 110967.91,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "No record of this statement can be found,"
+      },
+      {
+        "id": "E3",
+        "quote": "False Information. Checked by independent fact-checkers."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Flagging of false news may indeed have an effect on reducing false news sharing intentions by diminishing the credibility of misleading information."
+      },
+      {
+        "id": "E4",
+        "quote": "A Facebook post"
+      }
+    ],
+    "reason": "Evidence directly refutes a material component of the claim: Collins did not endorse Trump and instead called him 'unsuitable for the presidency'."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "No record of this statement can be found,"
+    },
+    {
+      "id": "E3",
+      "quote": "False Information. Checked by independent fact-checkers."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "Flagging of false news may indeed have an effect on reducing false news sharing intentions by diminishing the credibility of misleading information."
+    },
+    {
+      "id": "E4",
+      "quote": "A Facebook post"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 478,
+    "eval_count": 128,
+    "total_duration": 102592125000,
+    "done_reason": "stop"
+  }
+}

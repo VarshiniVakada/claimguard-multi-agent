@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0349",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1240.09,
+  "ollama_ms": 13208.41,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Report shows maps of wildfires in Mexico across the Northern region on June 12, 2020"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Report shows there are 21 wildfires currently burning in British Columbia, with the majority now in the province’s Kamloops Fire Centre."
+      }
+    ],
+    "reason": "Evidence on wildfires in Mexico and British Columbia contradicts claim that wildfires do not affect Mexico and Canada."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Report shows maps of wildfires in Mexico across the Northern region on June 12, 2020"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "Report shows there are 21 wildfires currently burning in British Columbia, with the majority now in the province’s Kamloops Fire Centre."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 379,
+    "eval_count": 103,
+    "total_duration": 11165083900,
+    "done_reason": "stop"
+  }
+}

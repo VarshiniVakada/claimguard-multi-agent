@@ -1,0 +1,35 @@
+{
+  "case_id": "AVD-0330",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 801.09,
+  "ollama_ms": 7025.26,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "Minneapolis Has Not ‘Defunded the Police’."
+      }
+    ],
+    "reason": "Evidence directly refutes a material component of the claim."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 334,
+    "eval_count": 52,
+    "total_duration": 4982722100,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0231",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Judith Collins said, on Donald Trump, \"actually, he's a damn sight better than any of the other Presidents that have been there before him, including those that you admire, Miss Arden,\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0231_ans1",
+      "text": "She it is a misquoted speech from a Newshub Leaders Debate , she said... “(Mr Trump) has actually done some quite recent stuff with Israel and UAE and so actually that’s better than war, don’t you think?,” Collins said in response to Gower’s question. “He hasn’t been ready to rush into war.” “It is a worry when the best thing you can say is at least we haven’t had war,” Labour leader Jacinda Ardern responded. Ms Collins continued: “Well actually it’s a damn sight better than any of the other presidents that have been there before, including those that you admire, Ms Ardern. Actually I think keeping away from war is a good thing.”",
+      "char_count": 637,
+      "word_count": 114,
+      "source_name": "https://www.youtube.com/watch?v=50FHR7h3k8A&t=4956s",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5095990896224976,
+      "entailment": 0.69580078125,
+      "neutral": 0.2496337890625,
+      "contradiction": 0.0548095703125
+    },
+    {
+      "chunk_id": "AVD-0231_ans2",
+      "text": "No, In Collins quote, 'it's' has been replace by 'he's' which changes the meaning - wrongly implying that the National leader said the current US president was better than all those before him.",
+      "char_count": 193,
+      "word_count": 33,
+      "source_name": "https://www.aap.com.au/factcheck/manipulated-collins-quote-misrepresents-praise-for-trump/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.42882782220840454,
+      "entailment": 0.0026149749755859375,
+      "neutral": 0.9853515625,
+      "contradiction": 0.01190948486328125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 5459.37
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0400",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The Daily Trust news report about a UK judge ruling on how Nigerian Vice President Yemi Osinbajo detected the Process and Industrious Development Limited (P&ID) fraud against Nigeria is fake news.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0400_ans1",
+      "text": "The “fake news alert” on the report published by Daily Trust that Sir Cranston ruled that Professor Osinbajo detected P&ID’s alleged fraud against Nigeria is misleading. The report is a genuine account of the judgment read by Sir Cranston. Sir Cranston mentioned unambiguously that Vice President Osinbajo described the P&ID transaction as ‘a fraud on the nation.’",
+      "char_count": 364,
+      "word_count": 57,
+      "source_name": "https://web.archive.org/web/20200926194342/https://www.lawyard.ng/wp-content/uploads/2020/09/Federal-Republic-of-Nigeria-v.-Process-Industrial-Developments-Ltd-20....pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8343747854232788,
+      "entailment": 0.0027923583984375,
+      "neutral": 0.003215789794921875,
+      "contradiction": 0.994140625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1694.66
+}

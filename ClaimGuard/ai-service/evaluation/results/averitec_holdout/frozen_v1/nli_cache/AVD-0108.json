@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0108",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Anthony Fauci the NIAID director is a democrat.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0108_ans1",
+      "text": "Fauci says he is an independent nonpartisan and his voter registration shows that he is not affiliated with any political party, although he still votes",
+      "char_count": 152,
+      "word_count": 25,
+      "source_name": "https://en.wikipedia.org/wiki/Anthony_Fauci#Personal_life",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5489618182182312,
+      "entailment": 0.0006532669067382812,
+      "neutral": 0.1954345703125,
+      "contradiction": 0.8037109375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 972.06
+}

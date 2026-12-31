@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0033",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 850.99,
+  "ollama_ms": 7486.9,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The New York Post endorses President Donald J. Trump for re-election."
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim has supporting evidence that establishes all material components."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The New York Post endorses President Donald J. Trump for re-election."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 342,
+    "eval_count": 55,
+    "total_duration": 5428836000,
+    "done_reason": "stop"
+  }
+}

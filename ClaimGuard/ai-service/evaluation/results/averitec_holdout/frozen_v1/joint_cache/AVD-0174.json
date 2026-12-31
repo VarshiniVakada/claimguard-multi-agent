@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0174",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1085.78,
+  "ollama_ms": 10159.91,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "no major changes in end-tidal CO2 or CO2 retention"
+      },
+      {
+        "id": "E2",
+        "quote": "pulse oximetry showed no major changes in oxygen saturation."
+      }
+    ],
+    "reason": "Evidence does not establish all material facts."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "no major changes in end-tidal CO2 or CO2 retention"
+    },
+    {
+      "id": "E2",
+      "quote": "pulse oximetry showed no major changes in oxygen saturation."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 360,
+    "eval_count": 69,
+    "total_duration": 8133351800,
+    "done_reason": "stop"
+  }
+}

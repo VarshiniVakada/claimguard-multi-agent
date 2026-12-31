@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0212",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1477.12,
+  "ollama_ms": 9703.16,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Data from the World Bank and the UN’s department of economic and social affairs shows Nigeria’s population was 45.1 million in 1960."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes population figure and relevant date."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Data from the World Bank and the UN’s department of economic and social affairs shows Nigeria’s population was 45.1 million in 1960."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 368,
+    "eval_count": 66,
+    "total_duration": 7641439600,
+    "done_reason": "stop"
+  }
+}

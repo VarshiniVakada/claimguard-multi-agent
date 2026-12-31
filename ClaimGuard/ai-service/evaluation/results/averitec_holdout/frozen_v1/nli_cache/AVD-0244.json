@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0244",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Eating millets will protect you from Coronavirus.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0244_ans2",
+      "text": "Millets are a group of cereal grains that belong to the Poaceae family, commonly known as the grass family (1). It’s widely consumed in developing countries throughout Africa and Asia. While it may look like a seed, millet’s nutritional profile is similar to that of sorghum and other cereals (2Trusted Source). Millets have gained popularity in the West because they are gluten-free and boasts high protein, fiber, and antioxidant contents",
+      "char_count": 440,
+      "word_count": 70,
+      "source_name": "https://www.healthline.com/nutrition/what-is-millet#_noHeaderPrefixedContent",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.49916738271713257,
+      "entailment": 0.0006685256958007812,
+      "neutral": 0.998046875,
+      "contradiction": 0.0012731552124023438
+    },
+    {
+      "chunk_id": "AVD-0244_ans1",
+      "text": "Eating a healthy diet is very important during the COVID-19 pandemic. What we eat and drink can affect our body’s ability to prevent, fight and recover from infections. While no foods or dietary supplements can prevent or cure COVID-19 infection, healthy diets are important for supporting immune systems. Good nutrition can also reduce the likelihood of developing other health problems, including obesity, heart disease, diabetes and some types of cancer. For babies, a healthy diet means exclusive breastfeeding in the first six months, with the introduction of nutritious and safe foods to complement breastmilk from age 6 months to 2 years and beyond. For young children, a healthy and balanced diet is essential for growth and development. For older people, it can help to ensure healthier and more active lives.",
+      "char_count": 818,
+      "word_count": 130,
+      "source_name": "https://web.archive.org/web/20210423040719mp_/https://www.who.int/campaigns/connecting-the-world-to-combat-coronavirus/healthyathome/healthyathome---healthy-diet",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.48194003105163574,
+      "entailment": 0.0006618499755859375,
+      "neutral": 0.998046875,
+      "contradiction": 0.0013322830200195312
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 4557.2
+}

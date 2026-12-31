@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0162",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 6160.86,
+  "ollama_ms": 10971.97,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Evidence does not establish that Hillary Clinton approved a campaign plan to stir up a scandal against Donald Trump by tying him to Putin and the Russians' hacking of the Democratic National Committee."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 610,
+    "eval_count": 55,
+    "total_duration": 8920260400,
+    "done_reason": "stop"
+  }
+}

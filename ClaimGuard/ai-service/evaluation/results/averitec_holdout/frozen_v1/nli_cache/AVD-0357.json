@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0357",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Nigerian Government had placed a ban on alcohol in sachet and polythene.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0357_ans3",
+      "text": "Only that no new products in sachet and small volume PET or glass bottles above 30%ABV will be registered by NAFDAC. AND THAT. Furthermore, to reduce availability and curb abuse, effective January 31st, 2020, producers of alcohol in sachets and small volume PET and glass bottles are to reduce production by 50% of capacity prior to January 2020.",
+      "char_count": 346,
+      "word_count": 58,
+      "source_name": "https://www.vanguardngr.com/2020/09/nafdac-moves-to-stop-alcoholic-drinks-in-sachets-small-bottles-2/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4222646951675415,
+      "entailment": 0.0010423660278320312,
+      "neutral": 0.01971435546875,
+      "contradiction": 0.9794921875
+    },
+    {
+      "chunk_id": "AVD-0357_ans2",
+      "text": "NAFDAC expressed worry over the sale and consumption of alcoholic beverages in sachets and small volume glass and Poly-Ethylene Terephthalate (PET) bottles.",
+      "char_count": 156,
+      "word_count": 22,
+      "source_name": "https://www.vanguardngr.com/2020/09/nafdac-moves-to-stop-alcoholic-drinks-in-sachets-small-bottles-2/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3972773253917694,
+      "entailment": 0.0002486705780029297,
+      "neutral": 0.0218353271484375,
+      "contradiction": 0.97802734375
+    },
+    {
+      "chunk_id": "AVD-0357_ans1",
+      "text": "National Agency for Food Administration and Control, (NAFDAC) has regulatory responsibilities for alcohol.",
+      "char_count": 106,
+      "word_count": 13,
+      "source_name": "https://www.vanguardngr.com/2020/09/nafdac-moves-to-stop-alcoholic-drinks-in-sachets-small-bottles-2/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.37409353256225586,
+      "entailment": 0.0004742145538330078,
+      "neutral": 0.99853515625,
+      "contradiction": 0.0011749267578125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3197.16
+}

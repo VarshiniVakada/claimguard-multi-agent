@@ -1,0 +1,65 @@
+{
+  "attempted_cases": 69,
+  "completed_cases": 69,
+  "failed_cases": 0,
+  "accuracy_on_completed": 0.7826,
+  "accuracy_counting_failures_as_incorrect": 0.7826,
+  "macro_f1_gold_classes": 0.8528,
+  "unsafe_acceptance_rate": 0.0,
+  "abstention_rate": 0.6232,
+  "partial_rate": 0.1884,
+  "average_api_latency_ms": 3087.01,
+  "prediction_counts": {
+    "SUFFICIENT": 13,
+    "PARTIAL": 13,
+    "CONTRADICTORY": 25,
+    "INSUFFICIENT": 18
+  },
+  "per_class": {
+    "CONTRADICTORY": {
+      "precision": 0.92,
+      "recall": 1.0,
+      "f1": 0.9583,
+      "gold_count": 23
+    },
+    "INSUFFICIENT": {
+      "precision": 1.0,
+      "recall": 0.7826,
+      "f1": 0.878,
+      "gold_count": 23
+    },
+    "SUFFICIENT": {
+      "precision": 1.0,
+      "recall": 0.5652,
+      "f1": 0.7222,
+      "gold_count": 23
+    }
+  },
+  "confusion": {
+    "CONTRADICTORY": {
+      "CONTRADICTORY": 23,
+      "INSUFFICIENT": 0,
+      "PARTIAL": 0,
+      "SUFFICIENT": 0
+    },
+    "INSUFFICIENT": {
+      "CONTRADICTORY": 0,
+      "INSUFFICIENT": 18,
+      "PARTIAL": 5,
+      "SUFFICIENT": 0
+    },
+    "SUFFICIENT": {
+      "CONTRADICTORY": 2,
+      "INSUFFICIENT": 0,
+      "PARTIAL": 8,
+      "SUFFICIENT": 13
+    }
+  },
+  "notes": [
+    "Synthetic seed labels require human review; results are not proof of real-world performance.",
+    "Dataset has no PARTIAL gold class; PARTIAL predictions count as strict mismatches.",
+    "CONFLICTED gold labels are mapped to CONTRADICTORY for evaluation.",
+    "Latency is client-observed FastAPI request duration, not end-to-end frontend or Express latency.",
+    "No Ollama comparisons are run in this gateway-only evaluation."
+  ]
+}

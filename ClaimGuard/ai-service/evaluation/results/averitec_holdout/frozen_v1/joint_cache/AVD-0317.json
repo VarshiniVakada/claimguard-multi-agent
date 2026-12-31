@@ -1,0 +1,98 @@
+{
+  "case_id": "AVD-0317",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 7943.61,
+  "ollama_ms": 41901.23,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E2",
+        "quote": "The new measures will take effect at 12:01 a.m. EDT on Saturday, March 21, 2020, and was set to end at 12:00 p.m. EDT on Tuesday, April 21, 2020."
+      },
+      {
+        "id": "E3",
+        "quote": "The new measures will take effect at 12:01 a.m. EDT on Saturday, March 21, 2020, and end at 12:00 p.m. EDT on Tuesday, April 21, 2020."
+      },
+      {
+        "id": "E7",
+        "quote": "On 18/09/2020 the restrictions were extended to 21/10/2020."
+      },
+      {
+        "id": "E8",
+        "quote": "In order to limit the further spread of coronavirus."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "85% of Canadians would like the borders with the U.S. to remain closed until at least the end of 2020"
+      },
+      {
+        "id": "E4",
+        "quote": "The Government of Canada’s top priority remains the health and safety of Canadians, so this extension will continue to protect people on both sides of the border"
+      },
+      {
+        "id": "E5",
+        "quote": "The Government of Canada’s top priority remains the health and safety of Canadians, and this extension will continue to protect people on both sides of the border while ensuring the flow of essential goods and services between our two countries."
+      },
+      {
+        "id": "E6",
+        "quote": "Canada's Health Minister Patty Hajdu mentioned in an interview that she was \"happy\" with the border closure because Canada already has its \"hands full\" with the pandemic."
+      }
+    ],
+    "reason": "Claim that Canada wants to reopen the border contradicts evidence showing border restrictions were extended and measures were in place to protect health and safety."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "The new measures will take effect at 12:01 a.m. EDT on Saturday, March 21, 2020, and was set to end at 12:00 p.m. EDT on Tuesday, April 21, 2020."
+    },
+    {
+      "id": "E3",
+      "quote": "The new measures will take effect at 12:01 a.m. EDT on Saturday, March 21, 2020, and end at 12:00 p.m. EDT on Tuesday, April 21, 2020."
+    },
+    {
+      "id": "E7",
+      "quote": "On 18/09/2020 the restrictions were extended to 21/10/2020."
+    },
+    {
+      "id": "E8",
+      "quote": "In order to limit the further spread of coronavirus."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "85% of Canadians would like the borders with the U.S. to remain closed until at least the end of 2020"
+    },
+    {
+      "id": "E4",
+      "quote": "The Government of Canada’s top priority remains the health and safety of Canadians, so this extension will continue to protect people on both sides of the border"
+    },
+    {
+      "id": "E5",
+      "quote": "The Government of Canada’s top priority remains the health and safety of Canadians, and this extension will continue to protect people on both sides of the border while ensuring the flow of essential goods and services between our two countries."
+    },
+    {
+      "id": "E6",
+      "quote": "Canada's Health Minister Patty Hajdu mentioned in an interview that she was \"happy\" with the border closure because Canada already has its \"hands full\" with the pandemic."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 761,
+    "eval_count": 374,
+    "total_duration": 39870130400,
+    "done_reason": "stop"
+  }
+}

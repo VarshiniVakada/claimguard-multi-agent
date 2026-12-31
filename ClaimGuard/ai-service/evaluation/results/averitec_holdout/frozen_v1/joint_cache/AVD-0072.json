@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0072",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 6446.34,
+  "ollama_ms": 9333.9,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Claim does not specify the period of increase, while evidence E2 states a 27.63% decline, and evidence E1 states a 24.7% year-on-year decline."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 672,
+    "eval_count": 58,
+    "total_duration": 7262620700,
+    "done_reason": "stop"
+  }
+}

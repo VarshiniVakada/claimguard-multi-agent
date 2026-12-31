@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0181",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Dr. Ebeneezer, a medical doctor and a herbal practitioner at the Amuzu Hospital has instructed men to have sex at least 21 times a month to avoid prostate cancer.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0181_ans2",
+      "text": "Evidence suggests that ejaculation frequency may be inversely related to the risk of prostate cancer (PCa), a disease for which few modifiable risk factors have been identified.",
+      "char_count": 177,
+      "word_count": 27,
+      "source_name": "https://web.archive.org/web/20201228105910/https://www.sciencedirect.com/science/article/abs/pii/S0302283816003778?via%3Dihub",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6281471848487854,
+      "entailment": 0.0008578300476074219,
+      "neutral": 0.306640625,
+      "contradiction": 0.6923828125
+    },
+    {
+      "chunk_id": "AVD-0181_ans3",
+      "text": "That was not their conclusion, only that more frequent ejaculation is associated with lower risk of prostate cancer.",
+      "char_count": 116,
+      "word_count": 18,
+      "source_name": "https://web.archive.org/web/20201228105910/https://www.sciencedirect.com/science/article/abs/pii/S0302283816003778?via%3Dihub",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5761711001396179,
+      "entailment": 0.0008640289306640625,
+      "neutral": 0.99853515625,
+      "contradiction": 0.0004153251647949219
+    },
+    {
+      "chunk_id": "AVD-0181_ans1",
+      "text": "The original article claims Ebeneezer is a medical doctor and a herbal practitioner at the Amuzu Hospital",
+      "char_count": 105,
+      "word_count": 17,
+      "source_name": "https://web.archive.org/web/20210119165100/https://www.westafricareporters.com/men-must-have-sex-at-least-21-times-a-month-to-avoid-prostate-cancer-expert/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.46108728647232056,
+      "entailment": 0.0006895065307617188,
+      "neutral": 0.99609375,
+      "contradiction": 0.0031223297119140625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2714.19
+}

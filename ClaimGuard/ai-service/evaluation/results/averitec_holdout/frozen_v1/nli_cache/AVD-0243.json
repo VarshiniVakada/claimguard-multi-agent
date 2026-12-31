@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0243",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "U.S. Centers for Disease Control and Prevention downgrades COVID-19, rating it less fatal than seasonal flu",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0243_ans3",
+      "text": "The data is being misinterpreted, Dr. Anthony Fauci, director of the National Institute of Allergy and Infectious Diseases, has estimated, without using \"infection fatality rate\" specifically, that COVID-19 is about 10 times more lethal than seasonal flu. In March, Fauci told Congress: \"I think if you count all the cases of minimally symptomatic or asymptomatic infection, that probably brings the mortality down to around 1%, which means this is 10 times more lethal than the seasonal flu.\"",
+      "char_count": 493,
+      "word_count": 77,
+      "source_name": "https://web.archive.org/web/20201231022439/https://timmermanreport.com/2020/04/why-covid-19-cant-be-directly-compared-with-the-flu/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6682814359664917,
+      "entailment": 0.003665924072265625,
+      "neutral": 0.1336669921875,
+      "contradiction": 0.86279296875
+    },
+    {
+      "chunk_id": "AVD-0243_ans1",
+      "text": "Seasonal flu kills about 0.1% of infected people, depending on the strain.",
+      "char_count": 74,
+      "word_count": 12,
+      "source_name": "https://www.nytimes.com/article/coronavirus-vs-flu.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.532052755355835,
+      "entailment": 0.013763427734375,
+      "neutral": 0.982421875,
+      "contradiction": 0.003635406494140625
+    },
+    {
+      "chunk_id": "AVD-0243_ans2",
+      "text": "Approximately 1-2%",
+      "char_count": 18,
+      "word_count": 2,
+      "source_name": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjhp.12438",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1277521848678589,
+      "entailment": 0.0034313201904296875,
+      "neutral": 0.99609375,
+      "contradiction": 0.00047588348388671875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 5155.95
+}

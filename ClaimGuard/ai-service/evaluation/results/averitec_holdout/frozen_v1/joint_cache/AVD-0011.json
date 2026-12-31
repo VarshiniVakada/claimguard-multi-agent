@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0011",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2807.27,
+  "ollama_ms": 12479.26,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Trump suggested nuking hurricanes to stop them from hitting U.S"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "He did speak of the congressional army taking all of the airports over, however there were no airports at the time. However he blamed his teleprompter."
+      }
+    ],
+    "reason": "The evidence supports the claim that Donald Trump suggested nuking hurricanes, but contradicts the claim about airports."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Trump suggested nuking hurricanes to stop them from hitting U.S"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "He did speak of the congressional army taking all of the airports over, however there were no airports at the time. However he blamed his teleprompter."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 448,
+    "eval_count": 102,
+    "total_duration": 10432572700,
+    "done_reason": "stop"
+  }
+}

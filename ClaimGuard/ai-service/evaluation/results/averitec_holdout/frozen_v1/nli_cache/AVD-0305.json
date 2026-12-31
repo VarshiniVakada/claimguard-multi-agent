@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0305",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Zimbabwe recorded its first coronavirus Infection before 20 February 2020.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0305_ans1",
+      "text": "Posted on Feb 20 -2020 The Ministry of Health and Child Care would like to safely confirm that the reported suspected COVID-19 case in Zimbabwe has been ruled out as negative and Zimbabwe is still coronavirus free. This case confirms the effectiveness of Zimbabwe's surveillance system in dealing with COVID-19.",
+      "char_count": 311,
+      "word_count": 50,
+      "source_name": "https://perma.cc/N77H-XGML",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.633001983165741,
+      "entailment": 0.0171966552734375,
+      "neutral": 0.96240234375,
+      "contradiction": 0.02032470703125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1391.79
+}

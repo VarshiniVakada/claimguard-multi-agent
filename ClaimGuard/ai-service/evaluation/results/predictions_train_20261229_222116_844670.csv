@@ -1,0 +1,7 @@
+﻿case_id,split,expected_label,predicted_label,correct,evidence_count,indexed_chunks,claim_count,sufficiency_score,contradiction_risk,supported_claims,partially_supported_claims,contradicted_claims,unsupported_claims,latency_ms,error
+CG-0322,train,CONTRADICTORY,INSUFFICIENT,False,3,3,3,0.3837,0.0,0,0,0,3,3738.93,
+CG-0186,train,INSUFFICIENT,INSUFFICIENT,True,2,2,2,0.3274,0.0032,0,0,0,2,2617.91,
+CG-0112,train,SUFFICIENT,SUFFICIENT,True,3,3,4,0.6405,0.1933,2,2,0,0,4180.74,
+CG-0344,train,CONTRADICTORY,INSUFFICIENT,False,3,3,2,0.3948,0.0014,0,0,0,2,3272.56,
+CG-0254,train,INSUFFICIENT,INSUFFICIENT,True,2,2,3,0.3331,0.0007,0,0,0,3,2435.87,
+CG-0019,train,SUFFICIENT,CONTRADICTORY,False,3,3,2,0.3996,0.5829,1,0,1,0,3177.79,

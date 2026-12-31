@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0185",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "The wife of Lal Bahadur Shastri (ex Prime minister of India) repaid his car loan after his death.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0185_ans2",
+      "text": "\"It was repaid by my mother from the pension she received after my father's death,\" Anil told TNN. The car in question, a cream coloured 1964 model Fiat with the impressive number, DLE 6, is now an essential part of the Lal Bahadur Shastri Memorial at 1, Motilal Nehru Marg, in Delhi.",
+      "char_count": 284,
+      "word_count": 52,
+      "source_name": "https://web.archive.org/web/20201109040706/https://economictimes.indiatimes.com/news/politics-and-nation/when-lal-bahadur-shashtris-widow-had-to-repay-a-rs-5000-pnb-loan-from-her-pension/articleshow/63009549.cms",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5605319142341614,
+      "entailment": 0.97705078125,
+      "neutral": 0.01473236083984375,
+      "contradiction": 0.0083465576171875
+    },
+    {
+      "chunk_id": "AVD-0185_ans1",
+      "text": "The former PM's family was looking for a drive. After enquiries by VS Venkatraman, the special assistant to the PM, the Shastris came to know that a new Fiat would cost them around Rs 12,000. The family, however, had only Rs 7,000 in the bank. Shastri applied for a Rs 5,000 loan which was sanctioned the same day.",
+      "char_count": 314,
+      "word_count": 58,
+      "source_name": "https://web.archive.org/web/20201109040706/https://economictimes.indiatimes.com/news/politics-and-nation/when-lal-bahadur-shashtris-widow-had-to-repay-a-rs-5000-pnb-loan-from-her-pension/articleshow/63009549.cms",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5254665017127991,
+      "entailment": 0.0005755424499511719,
+      "neutral": 0.99658203125,
+      "contradiction": 0.0026607513427734375
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 2606.24
+}

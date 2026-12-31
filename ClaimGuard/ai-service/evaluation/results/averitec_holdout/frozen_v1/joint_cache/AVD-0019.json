@@ -1,0 +1,58 @@
+{
+  "case_id": "AVD-0019",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2564.24,
+  "ollama_ms": 17321.88,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Even if your mail-in ballot is postmarked today, if it arrives after Election Day, it will be thrown out."
+      },
+      {
+        "id": "E3",
+        "quote": "There are 22 states plus the District of Columbia"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Wisconsin is one of about 30 states that require absentee ballots be received by Election Day to be counted."
+      }
+    ],
+    "reason": "Evidence does not establish all material facts."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Even if your mail-in ballot is postmarked today, if it arrives after Election Day, it will be thrown out."
+    },
+    {
+      "id": "E3",
+      "quote": "There are 22 states plus the District of Columbia"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "Wisconsin is one of about 30 states that require absentee ballots be received by Election Day to be counted."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 434,
+    "eval_count": 108,
+    "total_duration": 15264774800,
+    "done_reason": "stop"
+  }
+}

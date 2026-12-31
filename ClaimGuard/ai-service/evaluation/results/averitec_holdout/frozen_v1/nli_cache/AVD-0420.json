@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0420",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The U.S. Centers for Disease Control and Prevention fraudulently add deaths from poisoning, trauma, and unintentional injury to their tally of COVID-19 deaths.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0420_ans1",
+      "text": "There are lots of rules for how and when to add different illnesses onto death certificates, depending on whether the patient died of or with something, and whether this comorbidity exacerbated, in this case, Covid 19.",
+      "char_count": 218,
+      "word_count": 36,
+      "source_name": "https://msdh.ms.gov/msdhsite/_static/14,22075,420,694.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5408823490142822,
+      "entailment": 0.00041294097900390625,
+      "neutral": 0.095458984375,
+      "contradiction": 0.904296875
+    },
+    {
+      "chunk_id": "AVD-0420_ans2",
+      "text": "“When the evidence tells you that COVID-19 was the likely cause of death then you should report it as the likely cause of death, whether you have a lab test or not. And medical examiners, physicians, and coroners are trained to make these determinations.”",
+      "char_count": 255,
+      "word_count": 44,
+      "source_name": "https://www.snopes.com/fact-check/cdc-guidelines-covid19/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5024509429931641,
+      "entailment": 0.0008935928344726562,
+      "neutral": 0.61572265625,
+      "contradiction": 0.38330078125
+    },
+    {
+      "chunk_id": "AVD-0420_ans3",
+      "text": "\"I don’t think in any case are we over-estimating the deaths due to COVID-19. I think most likely we’re underestimating and in some cases we may be underestimating by a lot\"",
+      "char_count": 173,
+      "word_count": 31,
+      "source_name": "https://www.snopes.com/fact-check/cdc-guidelines-covid19/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4857689142227173,
+      "entailment": 0.000995635986328125,
+      "neutral": 0.88720703125,
+      "contradiction": 0.1116943359375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3383.85
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0486",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Donald Trump said \"Last month, I took on Big Pharma. You think that is easy? I signed orders that would massively lower the cost of your prescription drugs.\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0486_ans2",
+      "text": "Trump signed four executive orders on July 24, 2020, to lower prescription drug prices.",
+      "char_count": 87,
+      "word_count": 14,
+      "source_name": "https://web.archive.org/web/20210117025709/https://www.hhs.gov/about/news/2020/07/24/trump-administration-announces-historic-action-lower-drug-prices-americans.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6694735288619995,
+      "entailment": 0.0009298324584960938,
+      "neutral": 0.998046875,
+      "contradiction": 0.0011234283447265625
+    },
+    {
+      "chunk_id": "AVD-0486_ans1",
+      "text": "Trump signed four executive orders on July 24, 2020, that are aimed at lowering prescription drug prices.",
+      "char_count": 105,
+      "word_count": 17,
+      "source_name": "https://web.archive.org/web/20210117025709/https://www.hhs.gov/about/news/2020/07/24/trump-administration-announces-historic-action-lower-drug-prices-americans.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6424354314804077,
+      "entailment": 0.0008702278137207031,
+      "neutral": 0.998046875,
+      "contradiction": 0.0012197494506835938
+    },
+    {
+      "chunk_id": "AVD-0486_ans3",
+      "text": "He said exactly what is claimed at the 2020 RNC (republican national convention) in his speech.",
+      "char_count": 95,
+      "word_count": 16,
+      "source_name": "https://abcnews.go.com/Politics/full-text-donald-trumps-2020-republican-national-convention/story?id=72659782",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.313681423664093,
+      "entailment": 0.000911712646484375,
+      "neutral": 0.998046875,
+      "contradiction": 0.0009918212890625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2273.28
+}

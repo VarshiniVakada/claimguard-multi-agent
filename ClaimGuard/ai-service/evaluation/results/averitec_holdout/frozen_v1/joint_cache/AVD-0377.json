@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0377",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 968.24,
+  "ollama_ms": 8649.5,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "AstraZeneca Oxford SARS-CoV-2 vaccine, AZD1222, COVID-19 vaccine trials temporarily paused"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports the claim that vaccine trials were paused, with a specific vaccine mentioned."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "AstraZeneca Oxford SARS-CoV-2 vaccine, AZD1222, COVID-19 vaccine trials temporarily paused"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 349,
+    "eval_count": 69,
+    "total_duration": 6592337600,
+    "done_reason": "stop"
+  }
+}

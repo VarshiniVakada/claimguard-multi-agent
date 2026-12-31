@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0003",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Due to Imran Khan's criticism of Macron's comments on Islam, French authorities cancelled the visas of 183 Pakistani citizens and deported 118 from the country.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0003_ans3",
+      "text": "They were tweeted by @PakConsulateFr, which is not Pakistani Consulate of France official Twitter account.",
+      "char_count": 106,
+      "word_count": 15,
+      "source_name": "https://web.archive.org/web/20210629013122/https://twitter.com/PakConsulateFr/status/1322495811993903104",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.46710240840911865,
+      "entailment": 0.0142059326171875,
+      "neutral": 0.94384765625,
+      "contradiction": 0.042022705078125
+    },
+    {
+      "chunk_id": "AVD-0003_ans1",
+      "text": "Macron described Islam as a religion “in crisis” worldwide and vowed to present a bill in December to strengthen a law that officially separated church and state in France.",
+      "char_count": 172,
+      "word_count": 29,
+      "source_name": "https://www.aljazeera.com/news/2020/10/26/french-president-comments-over-islam-keep-sparking-outrage",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.27769970893859863,
+      "entailment": 0.008209228515625,
+      "neutral": 0.98779296875,
+      "contradiction": 0.00406646728515625
+    },
+    {
+      "chunk_id": "AVD-0003_ans2",
+      "text": "It is unfortunate that he has chosen to encourage Islamophobia by attacking Islam rather than the terrorists who carry out violence, be it Muslims, White Supremacists or Nazi ideologists. Sadly, President Macron has chosen to deliberately provoke Muslims, incl his own citizens, through encouraging the display of blasphemous cartoons targeting Islam & our Prophet PBUH. By attacking Islam, clearly without having any understanding of it, President Macron has attacked & hurt the sentiments of millions of Muslims in Europe & across the world",
+      "char_count": 542,
+      "word_count": 83,
+      "source_name": "https://web.archive.org/web/20210905081440/https://twitter.com/ImranKhanPTI/status/1320286665785704448",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.23861202597618103,
+      "entailment": 0.01123046875,
+      "neutral": 0.98486328125,
+      "contradiction": 0.0038852691650390625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 4934.6
+}

@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0185",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 2606.24,
+  "ollama_ms": 10101.34,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "\"It was repaid by my mother from the pension she received after my father's death,\""
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports the claim that the car loan was repaid by Lal Bahadur Shastri's wife, as stated in quote E1."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "\"It was repaid by my mother from the pension she received after my father's death,\""
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 508,
+    "eval_count": 76,
+    "total_duration": 8050151600,
+    "done_reason": "stop"
+  }
+}

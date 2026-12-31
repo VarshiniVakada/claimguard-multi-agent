@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0216",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1683.62,
+  "ollama_ms": 15249.48,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Nigeria had a 52% urbanization rate as of 2020."
+      },
+      {
+        "id": "E2",
+        "quote": "Nigeria's 2020 urban population is estimated at 107.11 million."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes the claim that 52% of Nigeria's population lives in urban areas, with supporting quotes from E1 and E2."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Nigeria had a 52% urbanization rate as of 2020."
+    },
+    {
+      "id": "E2",
+      "quote": "Nigeria's 2020 urban population is estimated at 107.11 million."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 417,
+    "eval_count": 96,
+    "total_duration": 13182961100,
+    "done_reason": "stop"
+  }
+}

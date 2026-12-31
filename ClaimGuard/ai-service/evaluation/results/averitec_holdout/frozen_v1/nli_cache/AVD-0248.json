@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0248",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "There is more chance of an asteroid hitting Earth on 02/11/2020 than dying from COVID-19.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0248_ans3",
+      "text": "COVID-19 infection fatality rate (IFR) is an important statistic for policy about the disease. • Published estimates vary, with a ‘true’ fatality rate hard to calculate. • Systematically reviewing the literature and meta-analysing the results show an IFR of 0.68% (0.53%–0.82%). • This rate varied from place to place, with a lower range of 0.17% and a highest estimate of 1.7%. • Serology studies with a lower risk of bias appeared to demonstrate a higher IFR than those at a higher risk of bias.",
+      "char_count": 497,
+      "word_count": 84,
+      "source_name": "https://www.ijidonline.com/article/S1201-9712%2820%2932180-9/fulltext",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5310308337211609,
+      "entailment": 0.306396484375,
+      "neutral": 0.59033203125,
+      "contradiction": 0.1031494140625
+    },
+    {
+      "chunk_id": "AVD-0248_ans1",
+      "text": "Asteroid 2018VP1 is very small, approx. 6.5 feet, and poses no threat to Earth. It currently has a 0.41% chance of entering our planet’s atmosphere, but if it did, it would disintegrate due to its extremely small size.",
+      "char_count": 218,
+      "word_count": 38,
+      "source_name": "https://twitter.com/AsteroidWatch/status/1297576303206576133",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.49234309792518616,
+      "entailment": 0.50048828125,
+      "neutral": 0.37744140625,
+      "contradiction": 0.1221923828125
+    },
+    {
+      "chunk_id": "AVD-0248_ans2",
+      "text": "There are three measures of risk: the “case fatality rate”, the “crude mortality rate”, and the “infection fatality rate”, and they’re all different.",
+      "char_count": 149,
+      "word_count": 23,
+      "source_name": "https://ourworldindata.org/mortality-risk-covid",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.34533512592315674,
+      "entailment": 0.039215087890625,
+      "neutral": 0.90625,
+      "contradiction": 0.054412841796875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 6107.26
+}

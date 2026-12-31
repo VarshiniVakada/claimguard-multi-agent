@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0235",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Kamala Harris called Joe Biden Trash.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0235_ans1",
+      "text": "Kamala D. Harris is the Vice President of the United States of America and the first woman of color to hold the office.",
+      "char_count": 119,
+      "word_count": 23,
+      "source_name": "https://www.nytimes.com/spotlight/kamala-harris",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4616515636444092,
+      "entailment": 0.0005030632019042969,
+      "neutral": 0.1759033203125,
+      "contradiction": 0.82373046875
+    },
+    {
+      "chunk_id": "AVD-0235_ans2",
+      "text": "Joe Biden (1942-), a man who spent nearly a half-century in public service as a senator and vice president, and who endured profound family loss, became the 46th president of the United States on January 20, 2021.",
+      "char_count": 213,
+      "word_count": 37,
+      "source_name": "https://www.history.com/topics/us-presidents/joe-biden",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.43524622917175293,
+      "entailment": 0.0003864765167236328,
+      "neutral": 0.9912109375,
+      "contradiction": 0.00823211669921875
+    },
+    {
+      "chunk_id": "AVD-0235_ans4",
+      "text": "Harris did not make the comment which originates from a political blog entry, published on June 28, 2019. The author, the lead editor of FinFlam website who goes by “Big John,” was expressing his views on the first primary Democratic debate for the 2020 presidential campaign, held on June 27, 2019.",
+      "char_count": 299,
+      "word_count": 51,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.3469771146774292,
+      "entailment": 0.0011272430419921875,
+      "neutral": 0.54345703125,
+      "contradiction": 0.45556640625
+    },
+    {
+      "chunk_id": "AVD-0235_ans3",
+      "text": "the full quote matches text in a blog post written by someone else to review Harris’s performance during a Democratic primary debate.",
+      "char_count": 133,
+      "word_count": 22,
+      "source_name": "https://web.archive.org/web/20210420160506/https://finflam.com/archives/5678",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.34114110469818115,
+      "entailment": 0.0011053085327148438,
+      "neutral": 0.9970703125,
+      "contradiction": 0.001911163330078125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3503.92
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0085",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 2589.48,
+  "ollama_ms": 19779.62,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "He and Jill made $11 million in 2017 and $4.6 million in 2018, and paid $3.7 million in taxes in 2017 and $1.5 million in 2018, financial documents released by Biden’s campaign last year show."
+      },
+      {
+        "id": "E2",
+        "quote": "The American people deserve transparency from their leaders, it's why as of today, I've released 22 years of my tax returns."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the claim that Joe Biden acquired his recent wealth since leaving office in 2017, as the evidence only shows income and tax payments from 2017 and 2018."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "He and Jill made $11 million in 2017 and $4.6 million in 2018, and paid $3.7 million in taxes in 2017 and $1.5 million in 2018, financial documents released by Biden’s campaign last year show."
+    },
+    {
+      "id": "E2",
+      "quote": "The American people deserve transparency from their leaders, it's why as of today, I've released 22 years of my tax returns."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 454,
+    "eval_count": 159,
+    "total_duration": 17751691500,
+    "done_reason": "stop"
+  }
+}

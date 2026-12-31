@@ -1,0 +1,64 @@
+{
+  "case_id": "AVD-0101",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 8238.39,
+  "ollama_ms": 21730.69,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Part of Biden’s “Build Back Better” agenda, these plans are a Green New Deal in all but name."
+      },
+      {
+        "id": "E2",
+        "quote": "if you set aside the most left-wing programs included in New York Representative Alexandria Ocasio-Cortez’s 2019 Green New Deal resolution, like Medicare for All and a federal job guarantee, Biden’s plans broadly align with an approach advocated by the green new deal."
+      },
+      {
+        "id": "E3",
+        "quote": "Biden railed against the Trump administration's countless attacks on the Affordable Care Act. As president, he promised to protect and build on the ACA."
+      },
+      {
+        "id": "E4",
+        "quote": "Medicare for all was in the Green New Deal."
+      }
+    ],
+    "opposing": [],
+    "reason": ""
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Part of Biden’s “Build Back Better” agenda, these plans are a Green New Deal in all but name."
+    },
+    {
+      "id": "E2",
+      "quote": "if you set aside the most left-wing programs included in New York Representative Alexandria Ocasio-Cortez’s 2019 Green New Deal resolution, like Medicare for All and a federal job guarantee, Biden’s plans broadly align with an approach advocated by the green new deal."
+    },
+    {
+      "id": "E3",
+      "quote": "Biden railed against the Trump administration's countless attacks on the Affordable Care Act. As president, he promised to protect and build on the ACA."
+    },
+    {
+      "id": "E4",
+      "quote": "Medicare for all was in the Green New Deal."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 648,
+    "eval_count": 172,
+    "total_duration": 19682969100,
+    "done_reason": "stop"
+  }
+}

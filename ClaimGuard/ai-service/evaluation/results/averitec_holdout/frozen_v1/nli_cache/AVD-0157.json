@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0157",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Vice president of the U.S Mike Pence said “When Joe Biden was vice president of the United States, the FBI actually spied on President Trump and my campaign.”",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0157_ans1",
+      "text": "the FBI launched an investigation known as “Crossfire Hurricane” after receiving a tip from a foreign diplomat that the Trump campaign may have had advance knowledge of the WikiLeaks dump of DNC emails. An FBI agent, part of the probe, attended a security briefing for Trump in August 2016. Michael Flynn, one of Trump’s advisers, was a subject of the Crossfire Hurricane probe and the agent wrote a memo on his observations. “During the [intelligence] briefs, writer actively listened for topics or questions regarding the Russian Federation,” he wrote, recording comments by Trump.",
+      "char_count": 583,
+      "word_count": 93,
+      "source_name": "https://web.archive.org/web/20210114103838/https://www.politico.com/f/?id=00000173-7d7b-d3de-ab7b-7d7b6dba0000",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5059480667114258,
+      "entailment": 0.002227783203125,
+      "neutral": 0.96044921875,
+      "contradiction": 0.037353515625
+    },
+    {
+      "chunk_id": "AVD-0157_ans3",
+      "text": "An FBI surveillance warrant was issued in October 2016 regarding Carter Page, a Trump foreign policy adviser, who was one of four Trump officials under scrutiny (including Flynn). The warrant was approved after Page left the campaign, but Page said he remained in contact with Trump campaign officials “through the election, transition, and later during the Trump administration.” He said the FBI quizzed him on “my early 2017 text messages with Steve Bannon,” one of Trump’s top advisers.",
+      "char_count": 489,
+      "word_count": 78,
+      "source_name": "https://web.archive.org/web/20210118231614/https://www.lawfareblog.com/document-justice-department-releases-carter-page-fisa-application",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.40547025203704834,
+      "entailment": 0.004070281982421875,
+      "neutral": 0.646484375,
+      "contradiction": 0.34912109375
+    },
+    {
+      "chunk_id": "AVD-0157_ans2",
+      "text": "An FBI informant in Europe, a professor named Stefan Halper, met in Europe in the summer of 2016 with at least three people working on the Trump campaign.",
+      "char_count": 154,
+      "word_count": 28,
+      "source_name": "https://web.archive.org/web/20201119015327/https://www.washingtonpost.com/politics/2019/05/06/whats-evidence-spying-trumps-campaign-heres-your-guide/?itid=lk_inline_manual_29",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.40102654695510864,
+      "entailment": 0.005054473876953125,
+      "neutral": 0.85009765625,
+      "contradiction": 0.14501953125
+    },
+    {
+      "chunk_id": "AVD-0157_ans4",
+      "text": "The Justice Department inspector general investigated the origins of the probe and found numerous errors. It also found that the threshold for starting a counterintelligence investigation was rather low. But “we did not find documentary or testimonial evidence that political bias or improper motivation influenced [the] decision to open Crossfire Hurricane,” the report said.",
+      "char_count": 376,
+      "word_count": 54,
+      "source_name": "https://web.archive.org/web/20210118231614/https://www.justice.gov/storage/120919-examination.pdf#page=390",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3017905354499817,
+      "entailment": 0.0023193359375,
+      "neutral": 0.9580078125,
+      "contradiction": 0.03985595703125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 7329.65
+}

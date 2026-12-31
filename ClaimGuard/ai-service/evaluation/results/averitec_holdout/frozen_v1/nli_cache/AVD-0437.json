@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0437",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The US military will check purity and distribute COVID-19 vaccines in US.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0437_ans1",
+      "text": "It is unlikely the military will be involved, either in the distribution of a vaccine or in deciding who gets those precious initial deliveries, officials from both the White House and Defense Department said.",
+      "char_count": 209,
+      "word_count": 34,
+      "source_name": "https://web.archive.org/web/20210825065043/https://www.mcclatchydc.com/news/coronavirus/article244555822.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6802706718444824,
+      "entailment": 8.404254913330078e-05,
+      "neutral": 0.00504302978515625,
+      "contradiction": 0.9951171875
+    },
+    {
+      "chunk_id": "AVD-0437_ans2",
+      "text": "an official at the Department of Health and Human Services went further, stating that military assistance in distributing a vaccine would be the exception — not the norm",
+      "char_count": 169,
+      "word_count": 28,
+      "source_name": "https://web.archive.org/web/20210825065043/https://www.mcclatchydc.com/news/coronavirus/article244555822.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5417010188102722,
+      "entailment": 0.0006661415100097656,
+      "neutral": 0.99853515625,
+      "contradiction": 0.0006809234619140625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1669.14
+}

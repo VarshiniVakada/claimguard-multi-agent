@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0047",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The umbilical cord should not be cut until 1 hour after birth or they baby will not have enough blood right after birth.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0047_ans1",
+      "text": "Late cord clamping (performed approximately 1–3 min after birth) is recommended for all births,",
+      "char_count": 95,
+      "word_count": 14,
+      "source_name": "https://web.archive.org/web/20201111203457/https://www.who.int/elena/titles/full_recommendations/cord_clamping/en/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6367713212966919,
+      "entailment": 0.0003542900085449219,
+      "neutral": 0.00968170166015625,
+      "contradiction": 0.98974609375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 921.27
+}

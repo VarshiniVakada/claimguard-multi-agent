@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0426",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Fox News is unavailable in Canada because the Radio Act makes it a crime to lie to the public via airwaves.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0426_ans3",
+      "text": "FOX News Channel is currently available internationally via the providers listed below. Inc. Canada",
+      "char_count": 99,
+      "word_count": 14,
+      "source_name": "https://www.foxnews.com/story/where-in-the-world-is-fox",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7108010649681091,
+      "entailment": 0.0008816719055175781,
+      "neutral": 0.12054443359375,
+      "contradiction": 0.87841796875
+    },
+    {
+      "chunk_id": "AVD-0426_ans2",
+      "text": "CBC News · Posted: Nov 18, 2004 11:17 AM ET | Last Updated: November 19, 2004 The conservative-leaning Fox News Channel will soon be coming to Canadian digital television channels. The Canadian Radio-television and Telecommunications Commission (CRTC) approved an application Thursday to bring the Fox News Channel, one of the highest-rated news channels in the United States, onto Canadian digital airwaves.",
+      "char_count": 408,
+      "word_count": 61,
+      "source_name": "https://www.cbc.ca/news/canada/crtc-approves-fox-news-for-canada-1.492643",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6558319330215454,
+      "entailment": 0.0012025833129882812,
+      "neutral": 0.98046875,
+      "contradiction": 0.0184478759765625
+    },
+    {
+      "chunk_id": "AVD-0426_ans1",
+      "text": "It has the Canadian Radio-televison and Telecommunications Commission Act.",
+      "char_count": 74,
+      "word_count": 9,
+      "source_name": "https://www.laws.justice.gc.ca/eng/acts/C-22/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5360480546951294,
+      "entailment": 0.000885009765625,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0018053054809570312
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3877.35
+}

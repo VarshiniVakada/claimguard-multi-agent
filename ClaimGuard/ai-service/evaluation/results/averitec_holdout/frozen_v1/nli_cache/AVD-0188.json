@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0188",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "US President Donald Trump's positive COVID-19 result is a false positive, which could allow an adversary in the White House to poison the president’s soda and later say that he suffered from COVID-19.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0188_ans3",
+      "text": "Following Trumps positive test result from a standard test, An update was posted from the Presidents physician, stating that, it was then confirmed with a PCR test also.",
+      "char_count": 169,
+      "word_count": 28,
+      "source_name": "https://web.archive.org/web/20211202041922/https://twitter.com/PressSec45/status/1312122950133272576",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5236514806747437,
+      "entailment": 0.0011186599731445312,
+      "neutral": 0.10137939453125,
+      "contradiction": 0.8974609375
+    },
+    {
+      "chunk_id": "AVD-0188_ans4",
+      "text": "No, it was just media speculation that Trump was using a fabricated diagnosis to benefit his re-election campaign. A memo from Conley specified that Trump had PCR-confirmation",
+      "char_count": 175,
+      "word_count": 27,
+      "source_name": "https://www.nbcnews.com/politics/donald-trump/trump-denies-positive-covid-test-days-first-presidential-debate-n1285158",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.42087939381599426,
+      "entailment": 0.0016918182373046875,
+      "neutral": 0.0634765625,
+      "contradiction": 0.93505859375
+    },
+    {
+      "chunk_id": "AVD-0188_ans2",
+      "text": "Over the years, there have been repeated security breaches at the White House involving intruders jumping over the perimeter fence. Three years ago, a man opened fire from a car on Constitution Avenue, breaking the outer pane of a window in the private quarters of the president and his family.",
+      "char_count": 294,
+      "word_count": 50,
+      "source_name": "https://www.cfa.gov/about-cfa/blog/2015/01/white-house-security-it-takes-more-fence",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.22342173755168915,
+      "entailment": 0.024688720703125,
+      "neutral": 0.9658203125,
+      "contradiction": 0.0096435546875
+    },
+    {
+      "chunk_id": "AVD-0188_ans1",
+      "text": "Test results are wrong much more frequently than you might expect. While tests may truthfully say they are more than 90% accurate, in practical use they can often perform far below that level.",
+      "char_count": 192,
+      "word_count": 33,
+      "source_name": "https://www.npr.org/sections/health-shots/2020/04/15/834497497/antibody-tests-for-coronavirus-can-miss-the-mark",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2157978117465973,
+      "entailment": 0.005779266357421875,
+      "neutral": 0.9892578125,
+      "contradiction": 0.00496673583984375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4907.93
+}

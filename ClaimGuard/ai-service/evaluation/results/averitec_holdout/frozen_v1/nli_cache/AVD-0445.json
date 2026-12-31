@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0445",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The World Health Organization (WHO) says there is no proof that face masks protect against Covid-19.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0445_ans3",
+      "text": "The use of ‘fabric’ face masks as an additional preventative measure against COVID-19 has been recommended for public use by the National Department of Health (NDoH). The spread of COVID-19 is mainly via respiratory droplets produced when an infected person coughs or sneezes, similar to how influenza and other respiratory pathogens spread. Therefore, wearing a fabric face mask is added as a prevention measure to help limit community transmission of the virus",
+      "char_count": 462,
+      "word_count": 72,
+      "source_name": "https://www.nicd.ac.za/covid-19-guidelines-on-fabric-face-masks/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.641893744468689,
+      "entailment": 0.00255584716796875,
+      "neutral": 0.056854248046875,
+      "contradiction": 0.9404296875
+    },
+    {
+      "chunk_id": "AVD-0445_ans2",
+      "text": "More importantly, our data showed that masks worn by non-HCWs can also effectively prevent the spread of respiratory viruses and reduce the risk of virus infection by 56% in non-household settings, indicating the potential benefits of wearing masks for the general public. Moreover, significant protective effects were found in the study conducted in the general population indicating the potential benefits of wearing masks for the general public",
+      "char_count": 447,
+      "word_count": 67,
+      "source_name": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7253999/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6172372102737427,
+      "entailment": 0.0005993843078613281,
+      "neutral": 0.00521087646484375,
+      "contradiction": 0.994140625
+    },
+    {
+      "chunk_id": "AVD-0445_ans1",
+      "text": "Masks are a key measure to suppress transmission and save lives. Masks should be used as part of a comprehensive ‘Do it all!’ approach including physical distancing, avoiding crowded, closed and close-contact settings, good ventilation, cleaning hands, covering sneezes and coughs, and more. Depending on the type, masks can be used for either protection of healthy persons or to prevent onward transmission.",
+      "char_count": 408,
+      "word_count": 62,
+      "source_name": "https://web.archive.org/web/20210221062916/https://www.who.int/emergencies/diseases/novel-coronavirus-2019/question-and-answers-hub/q-a-detail/coronavirus-disease-covid-19-masks",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5060001611709595,
+      "entailment": 0.0129852294921875,
+      "neutral": 0.9228515625,
+      "contradiction": 0.0640869140625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4367.47
+}

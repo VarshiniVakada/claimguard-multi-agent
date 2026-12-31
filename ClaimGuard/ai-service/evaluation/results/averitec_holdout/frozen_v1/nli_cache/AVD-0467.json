@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0467",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Amber Alert Issued For License Plate Q72B381",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0467_ans1",
+      "text": "AMBER alerts, the United States’ child abduction alert system, is coming to Facebook. Today, the social network announced a partnership with the National Center for Missing and Exploited Children to help bring timely information about missing kids to Facebook members located in targeted search areas.",
+      "char_count": 301,
+      "word_count": 45,
+      "source_name": "https://www.techlicious.com/blog/facebook-amber-alerts-center-for-missing-and-exploited-children/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4302525520324707,
+      "entailment": 0.00391387939453125,
+      "neutral": 0.99267578125,
+      "contradiction": 0.0034198760986328125
+    },
+    {
+      "chunk_id": "AVD-0467_ans3",
+      "text": "It is the United States’ child abduction alert system that is present on the social network for alerting of Missing and Exploited Children to help bring timely information about missing kids to Facebook",
+      "char_count": 202,
+      "word_count": 33,
+      "source_name": "https://www.techlicious.com/blog/facebook-amber-alerts-center-for-missing-and-exploited-children/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.329983651638031,
+      "entailment": 0.033599853515625,
+      "neutral": 0.95361328125,
+      "contradiction": 0.01300048828125
+    },
+    {
+      "chunk_id": "AVD-0467_ans5",
+      "text": "No alerts at all on that day.",
+      "char_count": 29,
+      "word_count": 7,
+      "source_name": "https://www.facebook.com/AMBERalert/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.31893250346183777,
+      "entailment": 8.738040924072266e-05,
+      "neutral": 0.0015039443969726562,
+      "contradiction": 0.99853515625
+    },
+    {
+      "chunk_id": "AVD-0467_ans2",
+      "text": "No alerts on that day.",
+      "char_count": 22,
+      "word_count": 5,
+      "source_name": "https://www.facebook.com/AMBERalert/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.30235689878463745,
+      "entailment": 9.810924530029297e-05,
+      "neutral": 0.0009794235229492188,
+      "contradiction": 0.9990234375
+    },
+    {
+      "chunk_id": "AVD-0467_ans4",
+      "text": "August 30 2020",
+      "char_count": 14,
+      "word_count": 3,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.09393003582954407,
+      "entailment": 0.04547119140625,
+      "neutral": 0.64599609375,
+      "contradiction": 0.308349609375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3680.07
+}

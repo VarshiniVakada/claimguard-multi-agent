@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0085",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "It's unclear how Joe Biden acquired his recent wealth since leaving office in 2017",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0085_ans2",
+      "text": "But in the two years after he left the White House, Biden made $15.6 million, largely through speaking fees and book profits. He and Jill made $11 million in 2017 and $4.6 million in 2018, and paid $3.7 million in taxes in 2017 and $1.5 million in 2018, financial documents released by Biden’s campaign last year show.",
+      "char_count": 318,
+      "word_count": 57,
+      "source_name": "https://www.cnn.com/2020/09/29/politics/joe-biden-tax-returns/index.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.57778000831604,
+      "entailment": 0.19677734375,
+      "neutral": 0.794921875,
+      "contradiction": 0.00839996337890625
+    },
+    {
+      "chunk_id": "AVD-0085_ans1",
+      "text": "The American people deserve transparency from their leaders, it's why as of today, I've released 22 years of my tax returns.",
+      "char_count": 124,
+      "word_count": 21,
+      "source_name": "https://twitter.com/JoeBiden/status/1310998525321383944?s=20",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.18879885971546173,
+      "entailment": 0.002704620361328125,
+      "neutral": 0.99365234375,
+      "contradiction": 0.0035800933837890625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2589.48
+}

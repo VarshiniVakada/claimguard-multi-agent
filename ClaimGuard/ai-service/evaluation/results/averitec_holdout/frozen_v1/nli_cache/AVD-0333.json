@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0333",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Kim Martin Morrow the CEO of Netflix has just been charged with 15 charges for child pornography and 31,000 files have been found on his personal computers for child porn from ages 8 and as young as toddlers.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0333_ans3",
+      "text": "Reed Hastings, Co- chief Executive officer.",
+      "char_count": 43,
+      "word_count": 6,
+      "source_name": "https://www1.salary.com/NETFLIX-INC-Executive-Salaries.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.29444849491119385,
+      "entailment": 0.00015437602996826172,
+      "neutral": 0.0022716522216796875,
+      "contradiction": 0.99755859375
+    },
+    {
+      "chunk_id": "AVD-0333_ans2",
+      "text": "CEO and founder Reed Hastings",
+      "char_count": 29,
+      "word_count": 5,
+      "source_name": "https://www.inc.com/minda-zetlin/netflix-blockbuster-meeting-marc-randolph-reed-hastings-john-antioco.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2845507264137268,
+      "entailment": 0.00785064697265625,
+      "neutral": 0.52978515625,
+      "contradiction": 0.462158203125
+    },
+    {
+      "chunk_id": "AVD-0333_ans1",
+      "text": "Founder, Reed Hastings",
+      "char_count": 22,
+      "word_count": 3,
+      "source_name": "https://www.theverge.com/2020/7/16/21327550/netflix-ted-sarandos-ceo-netflix-reed-hastings-board-member-originals-tv-movies",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.20085576176643372,
+      "entailment": 0.01010894775390625,
+      "neutral": 0.90673828125,
+      "contradiction": 0.08331298828125
+    },
+    {
+      "chunk_id": "AVD-0333_ans4",
+      "text": "Ted Sarandos Co-Chief Executive Officer",
+      "char_count": 39,
+      "word_count": 5,
+      "source_name": "https://www1.salary.com/NETFLIX-INC-Executive-Salaries.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1811780333518982,
+      "entailment": 0.0115966796875,
+      "neutral": 0.779296875,
+      "contradiction": 0.208984375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2582.73
+}

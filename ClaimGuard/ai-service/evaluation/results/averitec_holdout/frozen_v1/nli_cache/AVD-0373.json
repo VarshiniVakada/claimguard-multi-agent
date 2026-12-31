@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0373",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Greater number of Muslim aspirants are suddenly taking the UPCS (i.e. Union Public Service Commission for recruitment to higher Civil Services of the Government of India) exam",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0373_ans2",
+      "text": "In 2015, 36 Muslims made the cut out of 1078 qualifiers. In 2016, this number rose to 50 with an increase in recruitment to 1099. Out of the 990 qualifiers in 2017, 52 were Muslims and in 2018, the number fell to 28 as recruitment plunged to 759.",
+      "char_count": 246,
+      "word_count": 48,
+      "source_name": "https://web.archive.org/web/20210928150132im_/https://i1.wp.com/www.altnews.in/wp-content/uploads/2020/09/Percentage-of-Muslim-qualifiers-in-UPSC-2015-2019-1.png?w=600&ssl=1",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.574187695980072,
+      "entailment": 0.003520965576171875,
+      "neutral": 0.9921875,
+      "contradiction": 0.00405120849609375
+    },
+    {
+      "chunk_id": "AVD-0373_ans1",
+      "text": "Out of the 829 qualifying candidates, 42 were Muslims which is 5%",
+      "char_count": 65,
+      "word_count": 12,
+      "source_name": "https://web.archive.org/web/20210520181041/https://upsconline.nic.in/FR-CSE-2019-040820-ENG.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.42084765434265137,
+      "entailment": 0.0005960464477539062,
+      "neutral": 0.99853515625,
+      "contradiction": 0.0007987022399902344
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2630.99
+}

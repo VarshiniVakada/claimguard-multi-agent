@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0332",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Australian politician, Daniel Andrews said “In fact, you’d be surprised at how much can be avoided if people stop insisting on their personal freedoms. Because insisting on human rights is not only selfish, it’s stupid.”",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0332_ans1",
+      "text": "It was included in a satirical article published by the Australian edition of UK magazine The Spectator on September 15, 2020.",
+      "char_count": 126,
+      "word_count": 21,
+      "source_name": "https://web.archive.org/web/20210123151451/https://www.spectator.com.au/2020/09/if-you-dont-want-to-be-kicked-in-the-head-dont-put-your-head-under-a-jackboot-its-not-only-selfish-its-stupid/%C2%A0",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.34095144271850586,
+      "entailment": 0.0012388229370117188,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0011587142944335938
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1305.54
+}

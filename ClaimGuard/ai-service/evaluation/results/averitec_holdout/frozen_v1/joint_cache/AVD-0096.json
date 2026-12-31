@@ -1,0 +1,64 @@
+{
+  "case_id": "AVD-0096",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 10025.42,
+  "ollama_ms": 21486.88,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E3",
+        "quote": "Abortions are now permitted for women who are less than 20 weeks pregnant to be carried out by a qualified health practitioner and over 20 weeks a health practitioner must reasonably believe that the abortion is clinically appropriate in the circumstances."
+      },
+      {
+        "id": "E4",
+        "quote": "(1) A qualified health practitioner may only provide abortion services to a woman who is more than 20 weeks pregnant if the health practitioner reasonably believes that the abortion is clinically appropriate in the circumstances."
+      },
+      {
+        "id": "E5",
+        "quote": "(ii) the woman’s— (A) physical health; and (B) mental health; and (C) overall well-being;"
+      },
+      {
+        "id": "E2",
+        "quote": "only explicitly allowed for abortions on disability grounds before 20 weeks and after 20 weeks were only permitted if it was “necessary to save the life of the woman or girl or to prevent serious permanent injury to her physical or mental health”."
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim is supported by evidence that outlines specific conditions under which abortions are permitted, including restrictions on gestational age and requirements for clinical appropriateness."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E3",
+      "quote": "Abortions are now permitted for women who are less than 20 weeks pregnant to be carried out by a qualified health practitioner and over 20 weeks a health practitioner must reasonably believe that the abortion is clinically appropriate in the circumstances."
+    },
+    {
+      "id": "E4",
+      "quote": "(1) A qualified health practitioner may only provide abortion services to a woman who is more than 20 weeks pregnant if the health practitioner reasonably believes that the abortion is clinically appropriate in the circumstances."
+    },
+    {
+      "id": "E5",
+      "quote": "(ii) the woman’s— (A) physical health; and (B) mental health; and (C) overall well-being;"
+    },
+    {
+      "id": "E2",
+      "quote": "only explicitly allowed for abortions on disability grounds before 20 weeks and after 20 weeks were only permitted if it was “necessary to save the life of the woman or girl or to prevent serious permanent injury to her physical or mental health”."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 752,
+    "eval_count": 242,
+    "total_duration": 19440332800,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0160",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1568.15,
+  "ollama_ms": 13532.56,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The cumulative number of deaths in 2020 is far greater than the cumulative number of deaths of any year from 2015 to 2019, as shown in the figures in link below."
+      },
+      {
+        "id": "E2",
+        "quote": "The Historical data on death rate shows that there were more deaths recorded in the singular year 2020 compared to the death rate rate in each year from 2015-2019"
+      }
+    ],
+    "opposing": [],
+    "reason": ""
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The cumulative number of deaths in 2020 is far greater than the cumulative number of deaths of any year from 2015 to 2019, as shown in the figures in link below."
+    },
+    {
+      "id": "E2",
+      "quote": "The Historical data on death rate shows that there were more deaths recorded in the singular year 2020 compared to the death rate rate in each year from 2015-2019"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 417,
+    "eval_count": 111,
+    "total_duration": 11480596700,
+    "done_reason": "stop"
+  }
+}

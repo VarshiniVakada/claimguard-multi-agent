@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0158",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Richard A. Rothschild filed a patent for novel coronavirus tests in 2015.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0158_ans2",
+      "text": "Espacenet, a platform for searching patents and applications developed by the European Patent Office, state that it is a continuation of US patent application 62/240783 from 2015.",
+      "char_count": 179,
+      "word_count": 27,
+      "source_name": "https://worldwide.espacenet.com/publicationDetails/biblio?II=0&ND=3&adjacent=true&locale=en_EP&FT=D&date=20200903&CC=US&NR=2020279585A1&KC=A1%C2%A0",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.32528287172317505,
+      "entailment": 0.0006427764892578125,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0015840530395507812
+    },
+    {
+      "chunk_id": "AVD-0158_ans3",
+      "text": "It is the continuation of an application from 2015. The US application number is 62/240783",
+      "char_count": 90,
+      "word_count": 15,
+      "source_name": "https://worldwide.espacenet.com/publicationDetails/originalDocument?CC=US&NR=2020279585A1&KC=A1&FT=D&ND=3&date=20200903&DB=&locale=en_EP",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.23703551292419434,
+      "entailment": 0.0008535385131835938,
+      "neutral": 0.99853515625,
+      "contradiction": 0.0007548332214355469
+    },
+    {
+      "chunk_id": "AVD-0158_ans1",
+      "text": "May 2020",
+      "char_count": 8,
+      "word_count": 2,
+      "source_name": "https://register.epo.org/documentView?number=US.202016876114.A&documentId=80-5-US++1687611401P1+",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.15413619577884674,
+      "entailment": 0.004978179931640625,
+      "neutral": 0.90673828125,
+      "contradiction": 0.08807373046875
+    },
+    {
+      "chunk_id": "AVD-0158_ans5",
+      "text": "can be searched to identify at least one biometric event. Video corresponding to the biometric event can then be displayed, either alone or together with at least one biometric of the user during the biometric event.",
+      "char_count": 216,
+      "word_count": 36,
+      "source_name": "https://ppubs.uspto.gov/pubwebapp/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.07395434379577637,
+      "entailment": 0.0006842613220214844,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0016412734985351562
+    },
+    {
+      "chunk_id": "AVD-0158_ans4",
+      "text": "A method is provided for processing and displaying biometric data of a user, either alone or together (in synchronization) with other data, such as video data of the user during a time that the biometric data was acquired. The method includes storing biometric data so that it is linked to an identifier and at least one time-stamp (e.g., a start time, a sample rate, etc.), and storing video data so that it is linked to the identifier and at least one time-stamp (e.g., a start time). By storing data in this fashion, biometric data can be displayed (either in real-time or delayed) in synchronization with video data, and biometric data can be searched to identify at least one biometric event. Video corresponding to the biometric event can then be displayed,",
+      "char_count": 763,
+      "word_count": 130,
+      "source_name": "https://ppubs.uspto.gov/pubwebapp/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.011139653623104095,
+      "entailment": 0.004947662353515625,
+      "neutral": 0.9921875,
+      "contradiction": 0.0027008056640625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 5622.16
+}

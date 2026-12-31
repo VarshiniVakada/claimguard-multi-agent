@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0290",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 1451.96,
+  "ollama_ms": 11499.18,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "As much as we would like to believe that something like this is true, till date, no cure or treatment, especially home remedy has been found to be effective in rooting out the virus. Neither have they been approved by WHO or any such health body."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes that no home remedy has been approved by WHO."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "As much as we would like to believe that something like this is true, till date, no cure or treatment, especially home remedy has been found to be effective in rooting out the virus. Neither have they been approved by WHO or any such health body."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 383,
+    "eval_count": 92,
+    "total_duration": 9446891000,
+    "done_reason": "stop"
+  }
+}

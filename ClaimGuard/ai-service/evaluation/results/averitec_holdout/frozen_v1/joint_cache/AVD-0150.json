@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0150",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 4983.05,
+  "ollama_ms": 6579.38,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Evidence does not establish the claim that the Democrats want to ban fracking, as it only shows Joe Biden's stance on fracking, which is not a policy of the Democratic party."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 531,
+    "eval_count": 55,
+    "total_duration": 4553411400,
+    "done_reason": "stop"
+  }
+}

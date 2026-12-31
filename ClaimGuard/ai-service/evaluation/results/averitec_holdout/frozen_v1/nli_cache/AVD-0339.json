@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0339",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "A Democratic Vice Presidential nominee, Kamala Harris, said that there will be \"a federal tax on your home for slavery reparations.\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0339_ans3",
+      "text": "Kamala Harris, has recently voiced support for slavery reparations, what form those reparations would take is unclear.",
+      "char_count": 118,
+      "word_count": 17,
+      "source_name": "https://fortune.com/2019/02/27/slavery-reparations-democrats-2020/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7075276374816895,
+      "entailment": 0.00038743019104003906,
+      "neutral": 0.1824951171875,
+      "contradiction": 0.81689453125
+    },
+    {
+      "chunk_id": "AVD-0339_ans1",
+      "text": "Although she has stated her support for studying reparations - she has not mentioned anything on any tax for reparations.",
+      "char_count": 121,
+      "word_count": 20,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.5414468050003052,
+      "entailment": 3.695487976074219e-05,
+      "neutral": 0.0024280548095703125,
+      "contradiction": 0.99755859375
+    },
+    {
+      "chunk_id": "AVD-0339_ans2",
+      "text": "In an interview on March 2019, Harris said \" I think that the word, the term reparations, it means different things to different people. But what I mean by it is that we need to study the effects of generations of discrimination and institutional racism and determine what can be done, in terms of intervention, to correct course.\"",
+      "char_count": 331,
+      "word_count": 58,
+      "source_name": "https://web.archive.org/web/20210131181103/https://www.npr.org/2019/03/14/703299534/sen-kamala-harris-on-reparations",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4847218990325928,
+      "entailment": 0.0010232925415039062,
+      "neutral": 0.11480712890625,
+      "contradiction": 0.88427734375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3452.41
+}

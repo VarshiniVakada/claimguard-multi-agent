@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0174",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Carbon dioxide intoxication is caused by wearing face masks.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0174_ans2",
+      "text": "no major changes in end-tidal CO2 or CO2 retention",
+      "char_count": 50,
+      "word_count": 9,
+      "source_name": "https://www.atsjournals.org/doi/pdf/10.1513/AnnalsATS.202007-812RL",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2109737992286682,
+      "entailment": 0.0001666545867919922,
+      "neutral": 0.0496826171875,
+      "contradiction": 0.9501953125
+    },
+    {
+      "chunk_id": "AVD-0174_ans1",
+      "text": "pulse oximetry showed no major changes in oxygen saturation.",
+      "char_count": 60,
+      "word_count": 9,
+      "source_name": "https://www.atsjournals.org/doi/pdf/10.1513/AnnalsATS.202007-812RL",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1395053118467331,
+      "entailment": 0.0012273788452148438,
+      "neutral": 0.74755859375,
+      "contradiction": 0.251220703125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1085.78
+}

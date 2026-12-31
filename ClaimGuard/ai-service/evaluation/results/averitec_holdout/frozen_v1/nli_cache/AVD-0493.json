@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0493",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Where President Donald Trump achieved energy independence for the United States, Joe Biden would abolish fossil fuels and end fracking.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0493_ans1",
+      "text": "Joe BIden produced a clean energy plan which does not say anything about abolishing fossil fuels and banning fracking. It is a measured document which generally encourages a move towards investment in greener energy, net-zero emissions and increasing taxes to fund these moves, but not outright bans.",
+      "char_count": 300,
+      "word_count": 47,
+      "source_name": "https://joebiden.com/climate-plan/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7865651249885559,
+      "entailment": 0.0009326934814453125,
+      "neutral": 0.085693359375,
+      "contradiction": 0.91357421875
+    },
+    {
+      "chunk_id": "AVD-0493_ans2",
+      "text": "During a debate with Bernie Sanders: There was a lot of confusion Sunday night about whether Joe Biden made a big change in his energy platform during his debate with Bernie Sanders. He didn't. What happened: At one point during his exchange on climate policy with Bernie Sanders, Biden said \"no new fracking.\" That raised antennae about whether he was going beyond his existing vow to end new oil-and-gas permitting on federal lands and waters. But his campaign later clarified that Biden was re-stating his existing platform about policy on federal lands, not endorsing Sanders' call for a nationwide ban.",
+      "char_count": 607,
+      "word_count": 100,
+      "source_name": "https://www.axios.com/bernie-sanders-joe-biden-fracking-democratic-debate-99040579-caff-45d5-b169-402a411a57d5.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7007894515991211,
+      "entailment": 0.007068634033203125,
+      "neutral": 0.82958984375,
+      "contradiction": 0.1632080078125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4090.05
+}

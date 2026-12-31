@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0234",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 3987.42,
+  "ollama_ms": 5439.29,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Evidence does not establish the claim of a 60% drop in government revenue."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 546,
+    "eval_count": 36,
+    "total_duration": 3403200700,
+    "done_reason": "stop"
+  }
+}

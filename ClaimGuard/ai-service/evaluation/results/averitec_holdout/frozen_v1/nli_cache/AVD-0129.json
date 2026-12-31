@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0129",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Joe Biden proposed a US wide 2% property tax increase.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0129_ans1",
+      "text": "There is no evidence that Biden proposed a nationwide property tax increase. Local and state governments collect property taxes, not the federal government. Its a fake post.",
+      "char_count": 173,
+      "word_count": 27,
+      "source_name": "https://www.taxpolicycenter.org/publications/analysis-former-vice-president-bidens-tax-proposals/full",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7484696507453918,
+      "entailment": 0.0002665519714355469,
+      "neutral": 0.263427734375,
+      "contradiction": 0.736328125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 908.68
+}

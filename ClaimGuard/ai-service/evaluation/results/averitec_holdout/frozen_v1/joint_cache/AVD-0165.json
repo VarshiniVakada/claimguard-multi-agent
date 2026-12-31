@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0165",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2286.09,
+  "ollama_ms": 9274.15,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "OPCW confirms nerve agent used in Navalny poisoning"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports all material components of the claim, including the use of nerve agent and the involvement of Novichok."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "OPCW confirms nerve agent used in Navalny poisoning"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 432,
+    "eval_count": 61,
+    "total_duration": 7244096600,
+    "done_reason": "stop"
+  }
+}

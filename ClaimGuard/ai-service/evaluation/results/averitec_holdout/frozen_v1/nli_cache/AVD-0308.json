@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0308",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Ruth Bader Ginsburg was nominated and confirmed 43 days before an election.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0308_ans1",
+      "text": "President Clinton announced Ruth Bader Ginsburg as White's replacement on June 15, 1993, and she was confirmed by the United States Senate on August 3, 1993.",
+      "char_count": 157,
+      "word_count": 26,
+      "source_name": "https://en.wikipedia.org/wiki/Bill_Clinton_Supreme_Court_candidates",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6423432230949402,
+      "entailment": 0.96337890625,
+      "neutral": 0.020721435546875,
+      "contradiction": 0.01611328125
+    },
+    {
+      "chunk_id": "AVD-0308_ans2",
+      "text": "The US elections around that time took place in 1992 and 1994.",
+      "char_count": 62,
+      "word_count": 12,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.406046986579895,
+      "entailment": 0.0010709762573242188,
+      "neutral": 0.99658203125,
+      "contradiction": 0.0025348663330078125
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 1426.79
+}

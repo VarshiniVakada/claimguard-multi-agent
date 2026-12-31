@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0256",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Amy Coney Barrett has a written track record, disagreeing adamantly with the U.S. Supreme Court’s decision to uphold the Affordable Care Act.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0256_ans1",
+      "text": "Amy Coney Barrett fought to undermine health care for millions in her attack on the Affordable Care Act, and publicly criticized Chief Justice John Roberts for his decision to uphold the law.",
+      "char_count": 191,
+      "word_count": 32,
+      "source_name": "https://www.afj.org/nominee/amy-coney-barrett/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6517567038536072,
+      "entailment": 0.82421875,
+      "neutral": 0.1722412109375,
+      "contradiction": 0.00357818603515625
+    },
+    {
+      "chunk_id": "AVD-0256_ans2",
+      "text": "Barrett criticized Chief Justice Roberts for his opinion in NFIB v. Sebelius, which upheld the ACA against a constitutional challenge, saying he “pushed the Affordable Care Act beyond its plausible meaning to save the statute.",
+      "char_count": 226,
+      "word_count": 35,
+      "source_name": "http://demandjustice.org/wp-content/uploads/2020/09/Demand-Justice-Fact-Sheet-on-Amy-Coney-Barrett.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5320253372192383,
+      "entailment": 0.92138671875,
+      "neutral": 0.07745361328125,
+      "contradiction": 0.0013551712036132812
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 2051.78
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0213",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "For a cumulative 29 of our 60 years of existence as a nation, we have been under military rule.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0213_ans2",
+      "text": "The military held sway for twenty nine years out of the initial forty years of the country’s post independence history before her return to civil rule in 1999.",
+      "char_count": 159,
+      "word_count": 28,
+      "source_name": "https://www.researchgate.net/publication/350758052_The_Long_Years_of_Military_Rule_in_Nigeria_A_Blessing_or_a_Curse",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.491921067237854,
+      "entailment": 0.95849609375,
+      "neutral": 0.0074462890625,
+      "contradiction": 0.0340576171875
+    },
+    {
+      "chunk_id": "AVD-0213_ans1",
+      "text": "Nigeria returned to democracy in 1999, after two long periods of military rule—1966–79 and 1983–98—during which the military wielded executive, legislative, and judicial power",
+      "char_count": 175,
+      "word_count": 24,
+      "source_name": "https://www.cfr.org/blog/making-military-reform-and-civilian-oversight-reality-nigeria",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3663399815559387,
+      "entailment": 0.52197265625,
+      "neutral": 0.15478515625,
+      "contradiction": 0.3232421875
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 1883.81
+}

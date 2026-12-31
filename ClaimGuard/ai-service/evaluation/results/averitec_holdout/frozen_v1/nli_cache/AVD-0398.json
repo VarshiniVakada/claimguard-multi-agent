@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0398",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Wearing a face mask can cause pleurisy.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0398_ans3",
+      "text": "There is no evidence that wearing a face mask causes ill health.",
+      "char_count": 64,
+      "word_count": 12,
+      "source_name": "https://www.bbc.co.uk/news/53108405",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5543183088302612,
+      "entailment": 0.0002484321594238281,
+      "neutral": 0.018951416015625,
+      "contradiction": 0.98095703125
+    },
+    {
+      "chunk_id": "AVD-0398_ans2",
+      "text": "Causes of pleurisy Pleurisy is usually caused by a virus, such as the flu virus. Less common causes include: bacterial infections, such as pneumonia or tuberculosis a blood clot in the lungs (pulmonary embolism) injury – if the ribs are bruised or fractured, the pleura can become inflamed lung cancer autoimmune conditions, such as rheumatoid arthritis and lupus",
+      "char_count": 363,
+      "word_count": 58,
+      "source_name": "https://www2.hse.ie/conditions/pleurisy/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5528217554092407,
+      "entailment": 0.0009746551513671875,
+      "neutral": 0.994140625,
+      "contradiction": 0.0046539306640625
+    },
+    {
+      "chunk_id": "AVD-0398_ans1",
+      "text": "Pleurisy is inflammation of the tissue between the lungs and ribcage (pleura)",
+      "char_count": 77,
+      "word_count": 12,
+      "source_name": "https://www2.hse.ie/conditions/pleurisy/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.543006181716919,
+      "entailment": 0.00038814544677734375,
+      "neutral": 0.99560546875,
+      "contradiction": 0.00385284423828125
+    },
+    {
+      "chunk_id": "AVD-0398_ans4",
+      "text": "None found in a search of the internet. Such a warning would be easily found on multiple sites.",
+      "char_count": 95,
+      "word_count": 18,
+      "source_name": "https://www.lungmds.com/pulmonary-disease/pleurisy/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.16266001760959625,
+      "entailment": 0.0012331008911132812,
+      "neutral": 0.88720703125,
+      "contradiction": 0.1116943359375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4173.54
+}

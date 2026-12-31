@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0215",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "52% of Nigeria’s current population lives in urban areas",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0215_ans2",
+      "text": "The UN’s department of economic and social affairs estimates Nigeria’s 2020 urban population at 107.11 million.",
+      "char_count": 111,
+      "word_count": 16,
+      "source_name": "https://population.un.org/wup/Download/Files/WUP2018-F03-Urban_Population.xls",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7524200677871704,
+      "entailment": 0.01116943359375,
+      "neutral": 0.986328125,
+      "contradiction": 0.0023708343505859375
+    },
+    {
+      "chunk_id": "AVD-0215_ans5",
+      "text": "Urban population figure represents 51.96% of the total population number.",
+      "char_count": 73,
+      "word_count": 10,
+      "source_name": "https://calculator-1.com/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5312214493751526,
+      "entailment": 0.0167388916015625,
+      "neutral": 0.96826171875,
+      "contradiction": 0.01523590087890625
+    },
+    {
+      "chunk_id": "AVD-0215_ans3",
+      "text": "99.04 million live in rural areas,",
+      "char_count": 34,
+      "word_count": 6,
+      "source_name": "https://population.un.org/wup/Download/Files/WUP2018-F04-Rural_Population.xls",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5144450664520264,
+      "entailment": 0.019378662109375,
+      "neutral": 0.857421875,
+      "contradiction": 0.123046875
+    },
+    {
+      "chunk_id": "AVD-0215_ans4",
+      "text": "206.15 million total population.",
+      "char_count": 32,
+      "word_count": 4,
+      "source_name": "https://calculator-1.com/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.38834133744239807,
+      "entailment": 0.0007638931274414062,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0003504753112792969
+    },
+    {
+      "chunk_id": "AVD-0215_ans1",
+      "text": "10th January 2020",
+      "char_count": 17,
+      "word_count": 3,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": -0.02688809111714363,
+      "entailment": 0.00081634521484375,
+      "neutral": 0.99853515625,
+      "contradiction": 0.0004799365997314453
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2735.71
+}

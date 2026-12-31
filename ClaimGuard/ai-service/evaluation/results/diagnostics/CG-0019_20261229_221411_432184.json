@@ -1,0 +1,267 @@
+{
+  "case_id": "CG-0019",
+  "expected_label": "SUFFICIENT",
+  "complaint_text": "I am raising a complaint about order CGORD250461. The smart television supplied by Prism Appliances cost ₹32999; the device stopped powering on. Please consider repair or replacement under the applicable terms.",
+  "evidence": [
+    {
+      "evidence_id": "0019-E1",
+      "file_name": "purchase_invoice.txt",
+      "evidence_type": "Purchase invoice",
+      "evidence_text": "Invoice CGORD250461. Seller: Prism Appliances. Item: smart television. Amount paid: INR 32999. Invoice date: 2025-03-24. Order reference: CGORD250461."
+    },
+    {
+      "evidence_id": "0019-E2",
+      "file_name": "delivery_or_transaction_proof.txt",
+      "evidence_type": "Transaction or delivery record",
+      "evidence_text": "Order CGORD250461 for smart television. Payment status: captured. Delivery record date: 2026-04-27. Delivery city: Chennai. The record is linked to the same order reference."
+    },
+    {
+      "evidence_id": "0019-E3",
+      "file_name": "issue_or_service_record.txt",
+      "evidence_type": "Issue or service record",
+      "evidence_text": "Customer support case for order CGORD250461. Consumer reported: the device stopped powering on. Report date: 2026-06-06. The record identifies the same product and order. Requested action: repair or replacement under the applicable terms."
+    }
+  ],
+  "latency_ms": 3248.29,
+  "response": {
+    "success": true,
+    "total_indexed_chunks": 3,
+    "claim_count": 2,
+    "gateway": {
+      "decision": "CONTRADICTORY",
+      "sufficiency_score": 0.3996,
+      "avg_support_score": 0.4497,
+      "avg_reliability_score": 0.99,
+      "coverage_score": 1.0,
+      "max_contradiction_risk": 0.5829,
+      "total_claims": 2,
+      "supported_claims": 1,
+      "partially_supported_claims": 0,
+      "contradicted_claims": 1,
+      "unsupported_claims": 0,
+      "recommended_action": "ESCALATE_MANUAL_REVIEW",
+      "rationale": "Reliable evidence contradicts one or more key claims. Auto-resolution is blocked and manual reviewer verification is required.",
+      "detected_conflicts": [
+        "[claim_1] NLI contradiction (p=0.96) in 0019-E3_issue_or_service_record.txt p.1"
+      ],
+      "missing_evidence": [
+        "Clarification or original unedited receipt to resolve conflicting figures/terms"
+      ],
+      "thresholds": {
+        "high_sufficiency": 0.6,
+        "low_sufficiency": 0.4,
+        "contradiction_risk": 0.55
+      }
+    },
+    "claim_assessments": [
+      {
+        "claim": {
+          "claim_id": "claim_1",
+          "text": "I am raising a complaint about order CGORD250461.",
+          "claim_type": "general",
+          "entities": {
+            "order_ids": [
+              "order CGORD250461"
+            ],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "CONTRADICTED",
+        "support_score": 0.3918,
+        "contradiction_risk": 0.5829,
+        "best_reliability": 0.99,
+        "conflict_notes": [
+          "NLI contradiction (p=0.96) in 0019-E3_issue_or_service_record.txt p.1"
+        ],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0019-E1_1",
+            "text": "Invoice CGORD250461. Seller: Prism Appliances. Item: smart television. Amount paid: INR 32999. Invoice date: 2025-03-24. Order reference: CGORD250461.",
+            "source_name": "0019-E1_purchase_invoice.txt",
+            "document_type": "invoice",
+            "page_number": 1,
+            "similarity_score": 0.4198,
+            "reliability_score": 0.99,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0383,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.7941,
+            "combined_score": 0.5049,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0019-E2_1",
+            "text": "Order CGORD250461 for smart television. Payment status: captured. Delivery record date: 2026-04-27. Delivery city: Chennai. The record is linked to the same order reference.",
+            "source_name": "0019-E2_delivery_or_transaction_proof.txt",
+            "document_type": "delivery_log",
+            "page_number": 1,
+            "similarity_score": 0.5254,
+            "reliability_score": 0.85,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0022,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.8557,
+            "combined_score": 0.482,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0019-E3_1",
+            "text": "Customer support case for order CGORD250461. Consumer reported: the device stopped powering on. Report date: 2026-06-06. The record identifies the same product and order. Requested action: repair or replacement under the applicable terms.",
+            "source_name": "0019-E3_issue_or_service_record.txt",
+            "document_type": "chat_log",
+            "page_number": 1,
+            "similarity_score": 0.4886,
+            "reliability_score": 0.61,
+            "reliability_tier": "medium",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "contradiction",
+            "entailment_score": 0.0051,
+            "contradiction_score": 0.9555,
+            "neutral_score": 0.0445,
+            "combined_score": 0.0516,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_2",
+          "text": "The smart television supplied by Prism Appliances cost ₹32999; the device stopped powering on.",
+          "claim_type": "general",
+          "entities": {
+            "order_ids": [],
+            "amounts": [
+              "₹32999"
+            ],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "SUPPORTED",
+        "support_score": 0.5076,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.99,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0019-E1_1",
+            "text": "Invoice CGORD250461. Seller: Prism Appliances. Item: smart television. Amount paid: INR 32999. Invoice date: 2025-03-24. Order reference: CGORD250461.",
+            "source_name": "0019-E1_purchase_invoice.txt",
+            "document_type": "invoice",
+            "page_number": 1,
+            "similarity_score": 0.6554,
+            "reliability_score": 0.99,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0015,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9876,
+            "combined_score": 0.5763,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0019-E2_1",
+            "text": "Order CGORD250461 for smart television. Payment status: captured. Delivery record date: 2026-04-27. Delivery city: Chennai. The record is linked to the same order reference.",
+            "source_name": "0019-E2_delivery_or_transaction_proof.txt",
+            "document_type": "delivery_log",
+            "page_number": 1,
+            "similarity_score": 0.4006,
+            "reliability_score": 0.85,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0019,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.6837,
+            "combined_score": 0.4383,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0019-E3_1",
+            "text": "Customer support case for order CGORD250461. Consumer reported: the device stopped powering on. Report date: 2026-06-06. The record identifies the same product and order. Requested action: repair or replacement under the applicable terms.",
+            "source_name": "0019-E3_issue_or_service_record.txt",
+            "document_type": "chat_log",
+            "page_number": 1,
+            "similarity_score": 0.4545,
+            "reliability_score": 0.61,
+            "reliability_tier": "medium",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0015,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9933,
+            "combined_score": 0.373,
+            "conflict_notes": []
+          }
+        ]
+      }
+    ],
+    "approaches": {
+      "ordinary_llm": {
+        "approach": "ordinary_llm",
+        "label": "Approach 1: Ordinary LLM (No Retrieval)",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": false,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "basic_rag": {
+        "approach": "basic_rag",
+        "label": "Approach 2: Basic RAG Pipeline",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": true,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [
+          "0019-E2_delivery_or_transaction_proof.txt",
+          "0019-E3_issue_or_service_record.txt",
+          "0019-E1_purchase_invoice.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "claimguard": {
+        "approach": "claimguard",
+        "label": "Approach 3: Complete ClaimGuard (with Evidence Sufficiency Gateway)",
+        "assessment": "Gateway Decision: CONTRADICTORY (score=0.40). Conflicts detected: [claim_1] NLI contradiction (p=0.96) in 0019-E3_issue_or_service_record.txt p.1. Recommend manual review before any resolution.",
+        "verdict": "CONTRADICTORY",
+        "used_retrieval": true,
+        "used_reliability_scoring": true,
+        "used_nli": true,
+        "used_sufficiency_gateway": true,
+        "citations": [
+          "0019-E1_purchase_invoice.txt",
+          "0019-E2_delivery_or_transaction_proof.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      }
+    }
+  }
+}

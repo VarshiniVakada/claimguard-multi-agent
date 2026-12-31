@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0070",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1790.22,
+  "ollama_ms": 13574.89,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The majority of deaths in the 1918–1919 influenza pandemic likely resulted directly from secondary bacterial pneumonia caused by common upper respiratory–tract bacteria."
+      },
+      {
+        "id": "E2",
+        "quote": "Not mentioned."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes that bacterial pneumonia caused most 1918-1919 Spanish Influenza pandemic deaths."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The majority of deaths in the 1918–1919 influenza pandemic likely resulted directly from secondary bacterial pneumonia caused by common upper respiratory–tract bacteria."
+    },
+    {
+      "id": "E2",
+      "quote": "Not mentioned."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 397,
+    "eval_count": 90,
+    "total_duration": 11525955400,
+    "done_reason": "stop"
+  }
+}

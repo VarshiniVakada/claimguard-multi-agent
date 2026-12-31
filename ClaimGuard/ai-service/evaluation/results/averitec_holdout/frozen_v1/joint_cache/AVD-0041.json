@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0041",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 1834.94,
+  "ollama_ms": 11857.21,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Rock star Jon Bon Jovi gave a small concert at a drive-in rally in eastern Pennsylvania for Joe Biden on Saturday, performing three songs and praising Biden's response to the coronavirus."
+      },
+      {
+        "id": "E2",
+        "quote": "About 230 cars with people were in attendance"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the number of people (12) or pumpkins (7) at the event."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Rock star Jon Bon Jovi gave a small concert at a drive-in rally in eastern Pennsylvania for Joe Biden on Saturday, performing three songs and praising Biden's response to the coronavirus."
+    },
+    {
+      "id": "E2",
+      "quote": "About 230 cars with people were in attendance"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 398,
+    "eval_count": 102,
+    "total_duration": 9802343600,
+    "done_reason": "stop"
+  }
+}

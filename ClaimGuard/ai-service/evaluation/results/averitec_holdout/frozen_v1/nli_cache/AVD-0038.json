@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0038",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Breitbart News reports that the daughter of Delaware Democratic Senator Chris Coons and seven other underage girls were featured on Hunter Biden's laptop.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0038_ans1",
+      "text": "No evidence was found online that Breitbart News had reported on the daughter of Delaware Democratic Senator Chris Coons and seven other underaged girls being featured on Hunter Biden's laptop.",
+      "char_count": 193,
+      "word_count": 30,
+      "source_name": "https://www.google.com/search?q=Did+the+Breitbart+News+report+that+the+daughter+of+Delaware+Democratic+Senator+Chris+Coons+and+seven+other+underaged+girls+were+featured+on+Hunter+Biden%27s+laptop%3F&sourceid=chrome&ie=UTF-8",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8569122552871704,
+      "entailment": 0.0022907257080078125,
+      "neutral": 0.0080718994140625,
+      "contradiction": 0.98974609375
+    },
+    {
+      "chunk_id": "AVD-0038_ans2",
+      "text": "Lauren Witzke @LaurenWitzkeDE BIG BREAKING NEWS: \"Sources close to and with deep knowledge of the investigation, have informed me that Chris Coons' DAUGHTER in addition to seven other underage girls are also featured on [Hunter Biden's] laptop.\"",
+      "char_count": 245,
+      "word_count": 37,
+      "source_name": "https://web.archive.org/web/20201127225251/https://twitter.com/LaurenWitzkeDE/status/1320053164641538048?ref_src=twsrc%5Etfw",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8556615710258484,
+      "entailment": 0.0291900634765625,
+      "neutral": 0.0804443359375,
+      "contradiction": 0.890625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2197.65
+}

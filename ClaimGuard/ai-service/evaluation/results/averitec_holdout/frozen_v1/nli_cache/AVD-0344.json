@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0344",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "McDonald’s take down American flags at their fast-food restaurants in support of Black Lives Matter and antifa (an umbrella term for far-left anti-fascism groups).",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0344_ans1",
+      "text": "McDonald’s USA stated that the company “unequivocally stands behind the need for equality and social justice, and these rumors [about the American flag] are not true.”",
+      "char_count": 167,
+      "word_count": 26,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.670007586479187,
+      "entailment": 0.0018205642700195312,
+      "neutral": 0.982421875,
+      "contradiction": 0.0157012939453125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1378.94
+}

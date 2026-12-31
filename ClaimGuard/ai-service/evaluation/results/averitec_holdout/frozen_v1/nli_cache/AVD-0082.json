@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0082",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "NBC News Kristen Welker gave thousands of dollars to Obama, Clinton and Biden, is registered as a Democrat & her family spent Christmas with the Obamas at the White House.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0082_ans1",
+      "text": "A post shared on Facebook claims NBC News’ Kristen Welker “gave thousands of dollars to Obama, Clinton and Biden, is registered as a Democrat & her family spent Christmas with the Obamas at the White House.”",
+      "char_count": 207,
+      "word_count": 36,
+      "source_name": "https://web.archive.org/web/20201203133943/https://www.facebook.com/xraymart/posts/10213780377302144",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.9683420658111572,
+      "entailment": 0.9765625,
+      "neutral": 0.021636962890625,
+      "contradiction": 0.001956939697265625
+    },
+    {
+      "chunk_id": "AVD-0082_ans3",
+      "text": "She went for the annual White House press Christmas party which was hosted by Obama at the time and also an event which other journalist attend",
+      "char_count": 143,
+      "word_count": 26,
+      "source_name": "https://web.archive.org/web/20201125024031/https://obamawhitehouse.archives.gov/21stcenturygov/tools/visitor-records",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5854506492614746,
+      "entailment": 0.0015745162963867188,
+      "neutral": 0.99560546875,
+      "contradiction": 0.0027179718017578125
+    },
+    {
+      "chunk_id": "AVD-0082_ans2",
+      "text": "A search on the FEC campaign finance data which tracks as far back as the 1970s doesn't show any record of her donating thousands of dollars but she did donate money",
+      "char_count": 165,
+      "word_count": 31,
+      "source_name": "https://www.fec.gov/data/receipts/individual-contributions/?contributor_name=Kristen+Welker",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.38925987482070923,
+      "entailment": 0.0005884170532226562,
+      "neutral": 0.9951171875,
+      "contradiction": 0.00405120849609375
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 3003.5
+}

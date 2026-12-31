@@ -1,0 +1,26 @@
+{
+  "case_id": "CG-0044",
+  "expected_label": "SUFFICIENT",
+  "complaint_text": "My office chair purchase from Nila Consumer Goods cost ₹45999. After delivery in Tirupati, the item developed a fault shortly after delivery. I contacted the seller and want a refund review under the seller's stated policy.",
+  "evidence": [
+    {
+      "evidence_id": "0044-E1",
+      "file_name": "purchase_invoice.txt",
+      "evidence_type": "Purchase invoice",
+      "evidence_text": "Invoice CGORD448436. Seller: Nila Consumer Goods. Item: office chair. Amount paid: INR 45999. Invoice date: 2026-10-02. Order reference: CGORD448436."
+    },
+    {
+      "evidence_id": "0044-E2",
+      "file_name": "delivery_or_transaction_proof.txt",
+      "evidence_type": "Transaction or delivery record",
+      "evidence_text": "Order CGORD448436 for office chair. Payment status: captured. Delivery record date: 2025-11-05. Delivery city: Tirupati. The record is linked to the same order reference."
+    },
+    {
+      "evidence_id": "0044-E3",
+      "file_name": "issue_or_service_record.txt",
+      "evidence_type": "Issue or service record",
+      "evidence_text": "Customer support case for order CGORD448436. Consumer reported: the item developed a fault shortly after delivery. Report date: 2025-01-11. The record identifies the same product and order. Requested action: a refund review under the seller's stated policy."
+    }
+  ],
+  "error": "URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+}

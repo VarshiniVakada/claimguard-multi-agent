@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0017",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The plentiful evidence we have indicates that masks would not meaningfully help with aerosol transmission of COVID 19.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0017_ans1",
+      "text": "Surgical face masks significantly reduced detection of influenza virus RNA in respiratory droplets and coronavirus RNA in aerosols, with a trend toward reduced detection of coronavirus RNA in respiratory droplets. Our results indicate that surgical face masks could prevent transmission of human coronaviruses and influenza viruses from symptomatic individuals.",
+      "char_count": 361,
+      "word_count": 49,
+      "source_name": "https://www.nature.com/articles/s41591-020-0843-2?error=cookies_not_supported&code=06c46169-a951-475f-84e1-3761c88a0a71",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6170864105224609,
+      "entailment": 0.00011444091796875,
+      "neutral": 0.0008959770202636719,
+      "contradiction": 0.9990234375
+    },
+    {
+      "chunk_id": "AVD-0017_ans2",
+      "text": "At of claim yes, the (CDC) and the World Health Organization now recommended cloth masks for the general public, but earlier in the pandemic, both organizations recommended just the opposite.",
+      "char_count": 191,
+      "word_count": 30,
+      "source_name": "https://www.ucsf.edu/news/2020/06/417906/still-confused-about-masks-heres-science-behind-how-face-masks-prevent",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5616529583930969,
+      "entailment": 0.0008296966552734375,
+      "neutral": 0.99169921875,
+      "contradiction": 0.007495880126953125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2115.8
+}

@@ -1,0 +1,482 @@
+{
+  "case_id": "AVD-0496",
+  "expected": "Refuted",
+  "input": {
+    "complaint_text": "This Democratic Party of Joe Biden is pushing the so-called Green New Deal. If given power, they would essentially ban animal agriculture and eliminate gas-powered cars.",
+    "chunks": [
+      {
+        "chunk_id": "AVD-0496_e1",
+        "text": "Question: Does the Democratic Party of Joe Biden has a 10 year Green New Deal in their party's Manifesto ? Answer: Joe Biden\u2019s Build Back Better plan ensures that \u2013 coming out of this profound public health and economic crisis, and facing the persistent climate crisis \u2013 we are never caught flat-footed again. He will launch a national effort aimed at creating the jobs we need to build a modern, sustainable infrastructure now and deliver an",
+        "char_count": 442,
+        "word_count": 76,
+        "source_name": "web.archihttps",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e2",
+        "text": "equitable clean energy future. The current coronavirus crisis destroyed millions of American jobs, including hundreds of thousands in clean energy. It has exacerbated historic environmental injustices. And all this comes at a moment when the science tells us there is no time for delay on climate change. Biden will immediately invest in engines of sustainable job creation \u2013 new industries and re-invigorated regional economies spurred by innovation",
+        "char_count": 450,
+        "word_count": 67,
+        "source_name": "web.archihttps",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e3",
+        "text": "from our national labs and universities; commercialized into new and better products that can be manufactured and built by American workers; and put together using feedstocks, materials, and parts supplied by small businesses, family farms, and job creators all across our country.",
+        "char_count": 281,
+        "word_count": 42,
+        "source_name": "web.archihttps",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e4",
+        "text": "Question: Does the Democratic Party of Joe Biden plan to essentially ban animal agriculture and eliminate gas-powered cars in 10 years ? Answer: INVEST IN SUSTAINABLE AGRICULTURE AND CONSERVATION Mobilizing the next generation of conservation and resilience workers through a Civilian Climate Corps. Biden will put a new, diverse generation of patriotic Americans to work conserving our public lands, bolstering community resilience, and addressing",
+        "char_count": 448,
+        "word_count": 64,
+        "source_name": "web.archihttps",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e5",
+        "text": "the changing climate, while putting good-paying union jobs within reach for more Americans, including women and people of color. This initiative will be complemented by a new generation of scientists and land managers committed to ecological integrity and natural climate solutions. These workers will use sound, science-based techniques to thin and sustainably manage our forests, making them more resilient to wildfire and enhancing their carbon",
+        "char_count": 447,
+        "word_count": 65,
+        "source_name": "web.archihttps",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e6",
+        "text": "intake and habitat integrity; restore wetlands to protect clean water supplies and leverage greater flood protection; repair dilapidated irrigation systems to conserve water; plant millions of trees to help reduce heat stress in urban neighborhoods; protect and restore coastal ecosystems, such as wetlands, seagrasses, oyster reefs, and mangrove and kelp forests, to protect vulnerable coastlines, sequester carbon, and support biodiversity and",
+        "char_count": 445,
+        "word_count": 61,
+        "source_name": "web.archihttps",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e7",
+        "text": "fisheries; enhance the carbon intake of natural and working lands, wetlands, reefs, and underwater mangrove and kelp forests; remove invasive species; improve wildlife corridors; build hiking and biking trails and access to other recreational amenities; and reinvigorate landscapes and seascapes, unlocking economic and climate resilience in places like the Great Lakes, the Everglades, our nation\u2019s great river systems including the Colorado River,",
+        "char_count": 449,
+        "word_count": 62,
+        "source_name": "web.archihttps",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e8",
+        "text": "and the Gulf of Mexic",
+        "char_count": 21,
+        "word_count": 5,
+        "source_name": "web.archihttps",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e9",
+        "text": "Question: Is the Democratic Party of Joe Biden pushing the so-called Green New Deal? Answer: The Sunrise Movement, which supported Vermont Sen. Bernie Sanders in the Democratic primary, in April called on Biden to adopt the frameworks of the Green New Deal. When Biden released the new plan July 14, the group tweeted its support.",
+        "char_count": 330,
+        "word_count": 55,
+        "source_name": "www.nbcnews.com",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e10",
+        "text": "Question: What is Joe Biden's plan for the Green New Deal? Answer: Biden\u2019s overarching economic recovery plan, which includes his new climate plan. Biden\u2019s campaign rolled out the Build Back Better agenda recently to address economic recovery for small businesses and families. The new $2 trillion climate plan sets a target for achieving net-zero emissions by 2050, which would balance out the emission and removal of greenhouse gases that warm the",
+        "char_count": 449,
+        "word_count": 71,
+        "source_name": "web.archive.org",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e11",
+        "text": "planet. His plan would make the electricity sector free of carbon pollution by 2035; make all new U.S.-made buses zero-emissions by 2030; set a goal for disadvantaged communities to receive 40% of benefits from \"clean energy\" and infrastructure spending; and create a net-zero emissions standard for all new commercial buildings by 2030. Biden is aiming to move toward a less carbon-intensive economy by creating millions of jobs to help reshape the",
+        "char_count": 449,
+        "word_count": 71,
+        "source_name": "web.archive.org",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e12",
+        "text": "country\u2019s energy, transportation and infrastructure sectors, with workers being able to join unions and collectively bargain.",
+        "char_count": 125,
+        "word_count": 16,
+        "source_name": "web.archive.org",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e13",
+        "text": "Question: What is the Green New Deal? Answer: The Democratic debate over environmental issues has centered heavily around the Green New Deal, a plan to rapidly switch to clean energy to head off the worst projected effects of climate change. However, unlike other ideas that Democrats are discussing on the campaign trail, the Green New Deal is not a clear policy proposal in and of itself. Instead, it refers to a 14-page resolution sponsored by",
+        "char_count": 446,
+        "word_count": 75,
+        "source_name": "www.nbcnews.com",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e14",
+        "text": "Rep. Alexandria Ocasio-Cortez, D-N.Y., and Sen. Edward Markey, D-Mass., that lays out a series of broad goals and guiding principles and then leaves it to lawmakers to figure out how to meet them. The resolution calls for \u201ca new national, social, industrial and economic mobilization on a scale not seen since World War II and the New Deal,\u201d one that over 10 years would move to renewable energy for electricity, and make transportation, housing,",
+        "char_count": 446,
+        "word_count": 74,
+        "source_name": "www.nbcnews.com",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e15",
+        "text": "agriculture and manufacturing more energy-efficient. The goal is to create millions of new jobs in clean energy and get to net-zero emissions by 2050, not only in the United States, but around the world.",
+        "char_count": 203,
+        "word_count": 34,
+        "source_name": "www.nbcnews.com",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e16",
+        "text": "Question: Which presidential candidates are proposing the Green New Deal? Answer: Among the candidates who have put out plans along these lines are former Vice President Joe Biden, Sen. Elizabeth Warren of Massachusetts, Sen. Bernie Sanders of Vermont, Sen. Kamala Harris of California, Sen. Cory Booker of New Jersey, South Bend, Indiana, Mayor Pete Buttigieg, former Rep. Beto O\u2019Rourke, and businessman Andrew Yang. The plans differ in scale.",
+        "char_count": 444,
+        "word_count": 68,
+        "source_name": "www.nbcnews.com",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e17",
+        "text": "Sander's, the largest by far, proposes $16 trillion in spending, paid for in part by fees on fossil fuel companies. Warren's plan calls for $3 trillion in federal investment over ten years, Biden calls for $1.7 trillion, and O'Rourke calls for $1.5 trillion, and they predict their plans would mobilize even larger contributions from the private sector.",
+        "char_count": 353,
+        "word_count": 57,
+        "source_name": "www.nbcnews.com",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e18",
+        "text": "Question: Will the Green New Deal ban animal agriculture? Answer: There is no mention of banning animal agriculture.",
+        "char_count": 116,
+        "word_count": 18,
+        "source_name": "www.nbcnews.com",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e19",
+        "text": "Question: Will the Green New Deal eliminate gas-powered cars? Answer: The rise of electric vehicles, however, doesn't automatically mean the end of the reign of the gas-powered car.",
+        "char_count": 181,
+        "word_count": 28,
+        "source_name": "www.npr.org",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e20",
+        "text": "Question: How does Joe Biden's plan differ from the Green New Deal? Answer: One difference between Biden\u2019s original climate plan and his new one is the cost. The original plan would have invested $1.7 trillion over 10 years, while this plan proposes spending $300 billion more than that over a shorter period of time. \"All of those are sort of estimates that require a ton of assumptions, and the estimates are only as good as the assumptions you put",
+        "char_count": 450,
+        "word_count": 79,
+        "source_name": "web.archive.org",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e21",
+        "text": "in,\" Gross said. Biden plans to pay for this by raising the corporate income tax rate, increasing taxes on wealthy Americans and using stimulus money. The original plan did not include the goal to achieve a carbon-free pollution power sector by 2035. In addition, the new plan includes a proposal to create an Environmental and Climate Justice Division within the Justice Department. That idea was previously proposed by Democratic Washington Gov.",
+        "char_count": 447,
+        "word_count": 71,
+        "source_name": "web.archive.org",
+        "document_type": "other",
+        "page_number": null
+      },
+      {
+        "chunk_id": "AVD-0496_e22",
+        "text": "Jay Inslee, who made climate change central to his presidential bid. Inslee supports Biden\u2019s new approach.",
+        "char_count": 106,
+        "word_count": 16,
+        "source_name": "web.archive.org",
+        "document_type": "other",
+        "page_number": null
+      }
+    ],
+    "top_k": 4,
+    "run_llm": false
+  },
+  "response": {
+    "success": true,
+    "total_indexed_chunks": 22,
+    "claim_count": 2,
+    "gateway": {
+      "decision": "INSUFFICIENT",
+      "sufficiency_score": 0.2748,
+      "avg_support_score": 0.1648,
+      "avg_reliability_score": 0.355,
+      "coverage_score": 0.8,
+      "max_contradiction_risk": 0.1765,
+      "total_claims": 2,
+      "supported_claims": 0,
+      "partially_supported_claims": 0,
+      "contradicted_claims": 0,
+      "unsupported_claims": 2,
+      "recommended_action": "ABSTAIN_REQUEST_EVIDENCE",
+      "rationale": "Available evidence is too weak or missing to verify the complaint safely. The gateway abstains from a verdict and requests missing proof.",
+      "detected_conflicts": [],
+      "missing_evidence": [
+        "Official tax invoice, purchase receipt, or UPI/bank payment proof"
+      ],
+      "thresholds": {
+        "high_sufficiency": 0.6,
+        "low_sufficiency": 0.4,
+        "contradiction_risk": 0.55
+      }
+    },
+    "claim_assessments": [
+      {
+        "claim": {
+          "claim_id": "claim_1",
+          "text": "This Democratic Party of Joe Biden is pushing the so-called Green New Deal.",
+          "claim_type": "general",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.1664,
+        "contradiction_risk": 0.1765,
+        "best_reliability": 0.38,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "AVD-0496_e9",
+            "text": "Question: Is the Democratic Party of Joe Biden pushing the so-called Green New Deal? Answer: The Sunrise Movement, which supported Vermont Sen. Bernie Sanders in the Democratic primary, in April called on Biden to adopt the frameworks of the Green New Deal. When Biden released the new plan July 14, the group tweeted its support.",
+            "source_name": "www.nbcnews.com",
+            "document_type": "other",
+            "page_number": null,
+            "similarity_score": 0.8241,
+            "reliability_score": 0.33,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "entailment",
+            "entailment_score": 0.4991,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.5009,
+            "combined_score": 0.5537,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "AVD-0496_e16",
+            "text": "Question: Which presidential candidates are proposing the Green New Deal? Answer: Among the candidates who have put out plans along these lines are former Vice President Joe Biden, Sen. Elizabeth Warren of Massachusetts, Sen. Bernie Sanders of Vermont, Sen. Kamala Harris of California, Sen. Cory Booker of New Jersey, South Bend, Indiana, Mayor Pete Buttigieg, former Rep. Beto O\u2019Rourke, and businessman Andrew Yang. The plans differ in scale.",
+            "source_name": "www.nbcnews.com",
+            "document_type": "other",
+            "page_number": null,
+            "similarity_score": 0.6873,
+            "reliability_score": 0.38,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0019,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9824,
+            "combined_score": 0.3741,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "AVD-0496_e10",
+            "text": "Question: What is Joe Biden's plan for the Green New Deal? Answer: Biden\u2019s overarching economic recovery plan, which includes his new climate plan. Biden\u2019s campaign rolled out the Build Back Better agenda recently to address economic recovery for small businesses and families. The new $2 trillion climate plan sets a target for achieving net-zero emissions by 2050, which would balance out the emission and removal of greenhouse gases that warm the",
+            "source_name": "web.archive.org",
+            "document_type": "other",
+            "page_number": null,
+            "similarity_score": 0.6937,
+            "reliability_score": 0.33,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0243,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9657,
+            "combined_score": 0.3656,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "AVD-0496_e1",
+            "text": "Question: Does the Democratic Party of Joe Biden has a 10 year Green New Deal in their party's Manifesto ? Answer: Joe Biden\u2019s Build Back Better plan ensures that \u2013 coming out of this profound public health and economic crisis, and facing the persistent climate crisis \u2013 we are never caught flat-footed again. He will launch a national effort aimed at creating the jobs we need to build a modern, sustainable infrastructure now and deliver an",
+            "source_name": "web.archihttps",
+            "document_type": "other",
+            "page_number": null,
+            "similarity_score": 0.7739,
+            "reliability_score": 0.33,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.1811,
+            "contradiction_score": 0.5347,
+            "neutral_score": 0.4653,
+            "combined_score": 0.2535,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_2",
+          "text": "If given power, they would essentially ban animal agriculture and eliminate gas-powered cars.",
+          "claim_type": "general",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.1632,
+        "contradiction_risk": 0.009,
+        "best_reliability": 0.33,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "AVD-0496_e4",
+            "text": "Question: Does the Democratic Party of Joe Biden plan to essentially ban animal agriculture and eliminate gas-powered cars in 10 years ? Answer: INVEST IN SUSTAINABLE AGRICULTURE AND CONSERVATION Mobilizing the next generation of conservation and resilience workers through a Civilian Climate Corps. Biden will put a new, diverse generation of patriotic Americans to work conserving our public lands, bolstering community resilience, and addressing",
+            "source_name": "web.archihttps",
+            "document_type": "other",
+            "page_number": null,
+            "similarity_score": 0.5302,
+            "reliability_score": 0.33,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "entailment",
+            "entailment_score": 0.8074,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.1926,
+            "combined_score": 0.5433,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "AVD-0496_e19",
+            "text": "Question: Will the Green New Deal eliminate gas-powered cars? Answer: The rise of electric vehicles, however, doesn't automatically mean the end of the reign of the gas-powered car.",
+            "source_name": "www.npr.org",
+            "document_type": "other",
+            "page_number": null,
+            "similarity_score": 0.5525,
+            "reliability_score": 0.33,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0036,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9191,
+            "combined_score": 0.31,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "AVD-0496_e18",
+            "text": "Question: Will the Green New Deal ban animal agriculture? Answer: There is no mention of banning animal agriculture.",
+            "source_name": "www.nbcnews.com",
+            "document_type": "other",
+            "page_number": null,
+            "similarity_score": 0.5741,
+            "reliability_score": 0.3,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0021,
+            "contradiction_score": 0.0301,
+            "neutral_score": 0.9749,
+            "combined_score": 0.296,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "AVD-0496_e15",
+            "text": "agriculture and manufacturing more energy-efficient. The goal is to create millions of new jobs in clean energy and get to net-zero emissions by 2050, not only in the United States, but around the world.",
+            "source_name": "www.nbcnews.com",
+            "document_type": "other",
+            "page_number": null,
+            "similarity_score": 0.4615,
+            "reliability_score": 0.33,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0003,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.4605,
+            "combined_score": 0.2771,
+            "conflict_notes": []
+          }
+        ]
+      }
+    ],
+    "approaches": {
+      "ordinary_llm": {
+        "approach": "ordinary_llm",
+        "label": "Approach 1: Ordinary LLM (No Retrieval)",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": false,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "basic_rag": {
+        "approach": "basic_rag",
+        "label": "Approach 2: Basic RAG Pipeline",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": true,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [
+          "www.nbcnews.com",
+          "web.archihttps",
+          "web.archive.org",
+          "www.nbcnews.com",
+          "www.nbcnews.com",
+          "www.npr.org"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "claimguard": {
+        "approach": "claimguard",
+        "label": "Approach 3: Complete ClaimGuard (with Evidence Sufficiency Gateway)",
+        "assessment": "Gateway Decision: INSUFFICIENT (score=0.27). ClaimGuard abstains from approving or rejecting this claim. Please upload: Official tax invoice, purchase receipt, or UPI/bank payment proof.",
+        "verdict": "INSUFFICIENT",
+        "used_retrieval": true,
+        "used_reliability_scoring": true,
+        "used_nli": true,
+        "used_sufficiency_gateway": true,
+        "citations": [
+          "www.nbcnews.com",
+          "web.archihttps",
+          "www.npr.org"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      }
+    }
+  }
+}

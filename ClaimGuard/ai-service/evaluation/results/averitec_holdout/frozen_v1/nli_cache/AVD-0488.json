@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0488",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Kyle Rittenhouse, shooter in the Kenosha shootings, was a white supremacist.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0488_ans1",
+      "text": "The Anti-Defamation League, which tracks extremist activity, found no indication from Rittenhouse's social media footprint that he is connected to any extremist movements.",
+      "char_count": 171,
+      "word_count": 23,
+      "source_name": "https://web.archive.org/web/20210125231129/https://www.cbsnews.com/news/kyle-rittenhouse-shooting-kenosha-protest-suspect-arrested/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3054286241531372,
+      "entailment": 0.0005903244018554688,
+      "neutral": 0.83251953125,
+      "contradiction": 0.166748046875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 917.58
+}

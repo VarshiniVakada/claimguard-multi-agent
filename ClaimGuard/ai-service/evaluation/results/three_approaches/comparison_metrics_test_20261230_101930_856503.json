@@ -1,0 +1,207 @@
+{
+  "model": "llama3.2:3b",
+  "top_k": 4,
+  "selected_cases": 69,
+  "notes": [
+    "Paired comparison over the same case IDs; synthetic gold labels are unverified.",
+    "Both LLM baselines use the same evaluation-only prompt and temperature 0.1.",
+    "Ordinary LLM receives complaint text only; Basic RAG receives up to six FAISS-retrieved snippets.",
+    "ClaimGuard's frozen gateway provides the structured verdict; Ollama generates its explanation.",
+    "ClaimGuard explanation correctness is not independently scored; this is verdict-level evaluation.",
+    "PARTIAL has no gold class and is a strict mismatch for the supplied dataset.",
+    "Invalid or failed runs are counted as incorrect in failure-inclusive accuracy.",
+    "Unsafe acceptance and per-class F1 from the original evaluator are computed on successful runs; inspect failure counts.",
+    "Latency is in-process wall-clock duration per method, including retrieval/gateway and generation as applicable. It is not FastAPI or frontend latency; cold starts can affect it.",
+    "ClaimGuard gateway may return a valid verdict even if Ollama fails; narrative failure still counts as failed in this full-pipeline benchmark."
+  ],
+  "approaches": {
+    "ordinary_llm": {
+      "attempted_cases": 69,
+      "completed_cases": 69,
+      "failed_cases": 0,
+      "accuracy_on_completed": 0.3333,
+      "accuracy_counting_failures_as_incorrect": 0.3333,
+      "macro_f1_gold_classes": 0.1667,
+      "unsafe_acceptance_rate": 0.0,
+      "abstention_rate": 1.0,
+      "partial_rate": 0.0,
+      "prediction_counts": {
+        "INSUFFICIENT": 69
+      },
+      "per_class": {
+        "CONTRADICTORY": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold_count": 23
+        },
+        "INSUFFICIENT": {
+          "precision": 0.3333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "gold_count": 23
+        },
+        "SUFFICIENT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold_count": 23
+        }
+      },
+      "confusion": {
+        "CONTRADICTORY": {
+          "CONTRADICTORY": 0,
+          "INSUFFICIENT": 23,
+          "PARTIAL": 0,
+          "SUFFICIENT": 0
+        },
+        "INSUFFICIENT": {
+          "CONTRADICTORY": 0,
+          "INSUFFICIENT": 23,
+          "PARTIAL": 0,
+          "SUFFICIENT": 0
+        },
+        "SUFFICIENT": {
+          "CONTRADICTORY": 0,
+          "INSUFFICIENT": 23,
+          "PARTIAL": 0,
+          "SUFFICIENT": 0
+        }
+      },
+      "ollama_successes": 69,
+      "average_local_latency_ms": 9399.75,
+      "selected_cases": 69,
+      "not_attempted_cases": 0,
+      "accuracy_over_selected_cases": 0.3333,
+      "average_generation_ms": 9399.65,
+      "nonpartial_accuracy": 0.3333
+    },
+    "basic_rag": {
+      "attempted_cases": 69,
+      "completed_cases": 69,
+      "failed_cases": 0,
+      "accuracy_on_completed": 0.5942,
+      "accuracy_counting_failures_as_incorrect": 0.5942,
+      "macro_f1_gold_classes": 0.5256,
+      "unsafe_acceptance_rate": 0.087,
+      "abstention_rate": 0.4928,
+      "partial_rate": 0.1449,
+      "prediction_counts": {
+        "SUFFICIENT": 25,
+        "INSUFFICIENT": 34,
+        "PARTIAL": 10
+      },
+      "per_class": {
+        "CONTRADICTORY": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold_count": 23
+        },
+        "INSUFFICIENT": {
+          "precision": 0.5882,
+          "recall": 0.8696,
+          "f1": 0.7018,
+          "gold_count": 23
+        },
+        "SUFFICIENT": {
+          "precision": 0.84,
+          "recall": 0.913,
+          "f1": 0.875,
+          "gold_count": 23
+        }
+      },
+      "confusion": {
+        "CONTRADICTORY": {
+          "CONTRADICTORY": 0,
+          "INSUFFICIENT": 12,
+          "PARTIAL": 8,
+          "SUFFICIENT": 3
+        },
+        "INSUFFICIENT": {
+          "CONTRADICTORY": 0,
+          "INSUFFICIENT": 20,
+          "PARTIAL": 2,
+          "SUFFICIENT": 1
+        },
+        "SUFFICIENT": {
+          "CONTRADICTORY": 0,
+          "INSUFFICIENT": 2,
+          "PARTIAL": 0,
+          "SUFFICIENT": 21
+        }
+      },
+      "ollama_successes": 69,
+      "average_local_latency_ms": 9986.19,
+      "selected_cases": 69,
+      "not_attempted_cases": 0,
+      "accuracy_over_selected_cases": 0.5942,
+      "average_generation_ms": 9425.13,
+      "nonpartial_accuracy": 0.6949
+    },
+    "claimguard": {
+      "attempted_cases": 69,
+      "completed_cases": 69,
+      "failed_cases": 0,
+      "accuracy_on_completed": 0.7826,
+      "accuracy_counting_failures_as_incorrect": 0.7826,
+      "macro_f1_gold_classes": 0.8528,
+      "unsafe_acceptance_rate": 0.0,
+      "abstention_rate": 0.6232,
+      "partial_rate": 0.1884,
+      "prediction_counts": {
+        "SUFFICIENT": 13,
+        "PARTIAL": 13,
+        "CONTRADICTORY": 25,
+        "INSUFFICIENT": 18
+      },
+      "per_class": {
+        "CONTRADICTORY": {
+          "precision": 0.92,
+          "recall": 1.0,
+          "f1": 0.9583,
+          "gold_count": 23
+        },
+        "INSUFFICIENT": {
+          "precision": 1.0,
+          "recall": 0.7826,
+          "f1": 0.878,
+          "gold_count": 23
+        },
+        "SUFFICIENT": {
+          "precision": 1.0,
+          "recall": 0.5652,
+          "f1": 0.7222,
+          "gold_count": 23
+        }
+      },
+      "confusion": {
+        "CONTRADICTORY": {
+          "CONTRADICTORY": 23,
+          "INSUFFICIENT": 0,
+          "PARTIAL": 0,
+          "SUFFICIENT": 0
+        },
+        "INSUFFICIENT": {
+          "CONTRADICTORY": 0,
+          "INSUFFICIENT": 18,
+          "PARTIAL": 5,
+          "SUFFICIENT": 0
+        },
+        "SUFFICIENT": {
+          "CONTRADICTORY": 2,
+          "INSUFFICIENT": 0,
+          "PARTIAL": 8,
+          "SUFFICIENT": 13
+        }
+      },
+      "ollama_successes": 69,
+      "average_local_latency_ms": 19045.96,
+      "selected_cases": 69,
+      "not_attempted_cases": 0,
+      "accuracy_over_selected_cases": 0.7826,
+      "average_generation_ms": 15617.68,
+      "nonpartial_accuracy": 0.9643
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0088",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 2470.63,
+  "ollama_ms": 14631.46,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The HMWSSB staff are distributing one kg bleaching powder and are also demonstrating how to clean the sump. Apart from this, they are also giving chlorine tablets which will be delivered at people’s doorsteps."
+      },
+      {
+        "id": "E2",
+        "quote": "To undertake comprehensive sanitation work to prevent the spread of seasonal and communicable diseases caused by rain water entering water storage tanks."
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim includes all material components supported by the evidence."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The HMWSSB staff are distributing one kg bleaching powder and are also demonstrating how to clean the sump. Apart from this, they are also giving chlorine tablets which will be delivered at people’s doorsteps."
+    },
+    {
+      "id": "E2",
+      "quote": "To undertake comprehensive sanitation work to prevent the spread of seasonal and communicable diseases caused by rain water entering water storage tanks."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 442,
+    "eval_count": 116,
+    "total_duration": 12594331600,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0051",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "Twitter now putting warnings on tweets that are just unedited clips of Biden saying he would end fracking",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0051_ans4",
+      "text": "The warnings would appear on any misleading retweets.",
+      "char_count": 53,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20201101024709/https://blog.twitter.com/en_us/topics/company/2020/2020-election-changes.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5691491961479187,
+      "entailment": 0.0011119842529296875,
+      "neutral": 0.9892578125,
+      "contradiction": 0.009521484375
+    },
+    {
+      "chunk_id": "AVD-0051_ans1",
+      "text": "Twitter automatically warns when the user has not opened and read the item to be re-tweeted. \"Headlines don't tell the whole story,\" the Twitter message says. \"You can read the article on Twitter before Retweeting.\" Twitter announced a set of changes to try to stem the spread of misinformation ahead of the November 3, 2020 presidential election. Among the most significant is a request that users add their own content before retweeting someone else's: (W)e will encourage people to add their own commentary prior to amplifying content by prompting them to Quote Tweet instead of Retweet. People who go to Retweet will be brought to the Quote Tweet composer where they'll be encouraged to comment before sending their Tweet.",
+      "char_count": 726,
+      "word_count": 119,
+      "source_name": "https://web.archive.org/web/20201101032342/https://blog.twitter.com/en_us/topics/company/2020/2020-election-changes.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5272561311721802,
+      "entailment": 0.0055084228515625,
+      "neutral": 0.568359375,
+      "contradiction": 0.426025390625
+    },
+    {
+      "chunk_id": "AVD-0051_ans2",
+      "text": "Twitter announced a set of changes to try to stem the spread of misinformation ahead of the November 3, 2020 presidential election.",
+      "char_count": 131,
+      "word_count": 22,
+      "source_name": "https://web.archive.org/web/20201101024709/https://blog.twitter.com/en_us/topics/company/2020/2020-election-changes.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3982858955860138,
+      "entailment": 0.0005950927734375,
+      "neutral": 0.99755859375,
+      "contradiction": 0.00208282470703125
+    },
+    {
+      "chunk_id": "AVD-0051_ans3",
+      "text": "Among the most significant reasons is a request that users add their own content before retweeting someone else's:",
+      "char_count": 114,
+      "word_count": 18,
+      "source_name": "https://web.archive.org/web/20201101024709/https://blog.twitter.com/en_us/topics/company/2020/2020-election-changes.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2875522971153259,
+      "entailment": 0.004001617431640625,
+      "neutral": 0.98876953125,
+      "contradiction": 0.00730133056640625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 8044.22
+}

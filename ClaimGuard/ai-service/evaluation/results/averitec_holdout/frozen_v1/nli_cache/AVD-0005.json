@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0005",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Republican Matt Gaetz was part of a company that had to pay 75 million in hospice fraud. They stole from dying people.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0005_ans1",
+      "text": "Gaetz is the retired co-founder of VITAS Healthcare Corp., a hospice care provider that comforts patients and their families and preserves their dignity in the face of terminal illness. He was also president of the National Hospice Organization.",
+      "char_count": 245,
+      "word_count": 38,
+      "source_name": "https://erau.edu/gaetz-aerospace-institute/about/don-gaetz",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.564239501953125,
+      "entailment": 0.0017213821411132812,
+      "neutral": 0.047210693359375,
+      "contradiction": 0.951171875
+    },
+    {
+      "chunk_id": "AVD-0005_ans3",
+      "text": "Yes : The lawsuit against the company was filed in 2013 — nine years after Don Gaetz sold the company to Chemed in 2004. It’s true that at least some of the instances were alleged to have occurred before that sale date (dating back to 2002), but it’s worth noting that Don Gaetz was not a party to the lawsuit. At the time of the lawsuit’s filing, he denied that the matters in the complaint related to his work with Vitas.",
+      "char_count": 423,
+      "word_count": 81,
+      "source_name": "https://web.archive.org/web/20210713185816/http://ir.chemed.com/news-releases/news-release-details/roto-rooter-inc-completes-merger-vitas-healthcare-corporation",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4412122368812561,
+      "entailment": 0.04144287109375,
+      "neutral": 0.822265625,
+      "contradiction": 0.1361083984375
+    },
+    {
+      "chunk_id": "AVD-0005_ans2",
+      "text": "In 2004, VITAS was acquired by Roto Rooter's parent company Chemed for $400 million.",
+      "char_count": 84,
+      "word_count": 14,
+      "source_name": "https://www.celebritynetworth.com/richest-politicians/republicans/don-gaetz-net-worth/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.211423859000206,
+      "entailment": 0.024444580078125,
+      "neutral": 0.86962890625,
+      "contradiction": 0.10595703125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4694.04
+}

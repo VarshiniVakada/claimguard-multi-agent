@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0124",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 809.62,
+  "ollama_ms": 9380.7,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Public Health England reports both Covid 19 and influenza statistics in a single report"
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim specifies the UK government, but the evidence only mentions Public Health England."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Public Health England reports both Covid 19 and influenza statistics in a single report"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 343,
+    "eval_count": 59,
+    "total_duration": 7316857000,
+    "done_reason": "stop"
+  }
+}

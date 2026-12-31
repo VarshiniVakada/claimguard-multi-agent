@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0222",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Nigeria’s urban population at the time of independence was approximately 7 million",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0222_ans1",
+      "text": "On 1 October 1960, Nigeria was granted full independence from Great Britain. The country received its Freedom Charter, on 1 October 1960, from Princess Alexandra of Kent, the Queen's representative at the Nigerian independence ceremonies.",
+      "char_count": 238,
+      "word_count": 35,
+      "source_name": "https://artsandculture.google.com/story/remembering-nigeria-s-independence-day-through-past-and-present-places/vQJi5i4ZBtORKA",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5560351610183716,
+      "entailment": 0.0003604888916015625,
+      "neutral": 0.99951171875,
+      "contradiction": 0.00025653839111328125
+    },
+    {
+      "chunk_id": "AVD-0222_ans2",
+      "text": "6.956 million",
+      "char_count": 13,
+      "word_count": 2,
+      "source_name": "https://population.un.org/wup/Download/Files/WUP2018-F03-Urban_Population.xls",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3081510066986084,
+      "entailment": 0.006305694580078125,
+      "neutral": 0.99072265625,
+      "contradiction": 0.0030155181884765625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1791.91
+}

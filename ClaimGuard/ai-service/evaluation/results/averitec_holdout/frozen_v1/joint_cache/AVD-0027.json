@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0027",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1938.84,
+  "ollama_ms": 11211.08,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The clinical efficacy and utility of ivermectin in SARS CoV-2 infected patients are unpredictable at this stage, as we are dealing with a completely novel virus."
+      },
+      {
+        "id": "E2",
+        "quote": "Ivermectin is one of the most important antibiotics discovered."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish ivermectin as a treatment for coronavirus."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The clinical efficacy and utility of ivermectin in SARS CoV-2 infected patients are unpredictable at this stage, as we are dealing with a completely novel virus."
+    },
+    {
+      "id": "E2",
+      "quote": "Ivermectin is one of the most important antibiotics discovered."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 415,
+    "eval_count": 101,
+    "total_duration": 9162052200,
+    "done_reason": "stop"
+  }
+}

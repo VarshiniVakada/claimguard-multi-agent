@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0201",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Other Countries Have Proved that the U.S. FDA Was Wrong to Withdraw Approval Of Hydroxychloroquine as COVID Drug",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0201_ans2",
+      "text": "We have concluded that there is no beneficial effect of hydroxychloroquine in patients hospitalised with COVID-19. We have therefore decided to stop enrolling participants to the hydroxychloroquine arm of the RECOVERY Trial with immediate effect. We are now releasing the preliminary results as they have important implications for patient care and public health.",
+      "char_count": 363,
+      "word_count": 53,
+      "source_name": "https://www.recoverytrial.net/news/statement-from-the-chief-investigators-of-the-randomised-evaluation-of-covid-19-therapy-recovery-trial-on-hydroxychloroquine-5-june-2020-no-clinical-benefit-from-use-of-hydroxychloroquine-in-hospitalised-patients-with-covid-19",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6918792128562927,
+      "entailment": 0.0006527900695800781,
+      "neutral": 0.982421875,
+      "contradiction": 0.016845703125
+    },
+    {
+      "chunk_id": "AVD-0201_ans3",
+      "text": "In this randomized clinical trial, although limited by early termination, there was no clinical benefit of hydroxychloroquine administered daily for 8 weeks as pre-exposure prophylaxis in hospital-based HCWs exposed to patients with COVID-19.",
+      "char_count": 242,
+      "word_count": 33,
+      "source_name": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2771265",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6525803208351135,
+      "entailment": 0.0008530616760253906,
+      "neutral": 0.99560546875,
+      "contradiction": 0.0034198760986328125
+    },
+    {
+      "chunk_id": "AVD-0201_ans1",
+      "text": "These interim trial results show that hydroxychloroquine and lopinavir/ritonavir produce little or no reduction in the mortality of hospitalized COVID-19 patients when compared to standard of care. Solidarity trial investigators will interrupt the trials with immediate effect. For each of the drugs, the interim results do not provide solid evidence of increased mortality.",
+      "char_count": 374,
+      "word_count": 53,
+      "source_name": "https://www.who.int/news/item/04-07-2020-who-discontinues-hydroxychloroquine-and-lopinavir-ritonavir-treatment-arms-for-covid-19",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6236371994018555,
+      "entailment": 0.01305389404296875,
+      "neutral": 0.650390625,
+      "contradiction": 0.336669921875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3660.63
+}

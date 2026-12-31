@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0315",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "The passing of Ruth Bader Ginsburg will have a profound effect on the future of the Supreme Court of America.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0315_ans1",
+      "text": "After Ginsburg’s death, Senate Majority Mitch McConnell released a statement that paid respect to the deceased justice. The statement then demonstrated that McConnell is determined to replace Ginsburg’s empty seat. The duty of nominating new Justices for the Supreme Court falls on the President and must be ratified by the Senate. In his statement, McConnell said: “President Trump’s nominee will receive a vote on the floor of the United States Senate.” McConnell’s words have been controversial for many. Following the death of Justice Antonin Scalia in 2016, President Obama selected a candidate for his replacement. However, Obama’s replacement (Merrick Garland) never became a Justice. McConnell and other Republican Senators would not hold any hearings on the potential new Justice. Their reasoning was that the people ought to choose the next",
+      "char_count": 850,
+      "word_count": 130,
+      "source_name": "https://web.archive.org/web/20210316031824mp_/https://www.republicanleader.senate.gov/newsroom/press-releases/mcconnell-statement-on-the-passing-of-justice-ruth-bader-ginsburg",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5415549278259277,
+      "entailment": 0.001739501953125,
+      "neutral": 0.99560546875,
+      "contradiction": 0.0025882720947265625
+    },
+    {
+      "chunk_id": "AVD-0315_ans2",
+      "text": "not hold any hearings on the potential new Justice. Their reasoning was that the people ought to choose the next Supreme Court Justice by proxy through the upcoming presidential election. That election came and went, with Donald Trump winning and eventually appointing Brett Kavanaugh as the next Justice.",
+      "char_count": 305,
+      "word_count": 48,
+      "source_name": "https://web.archive.org/web/20210316031824mp_/https://www.republicanleader.senate.gov/newsroom/press-releases/mcconnell-statement-on-the-passing-of-justice-ruth-bader-ginsburg",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.396575391292572,
+      "entailment": 0.005924224853515625,
+      "neutral": 0.9931640625,
+      "contradiction": 0.0008378028869628906
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 5180.9
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0183",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "President Trump announces he has tested positive for Covid-19.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0183_ans1",
+      "text": "“This evening I received confirmation that both President Trump and First Lady Melania Trump have tested positive for SARS-CoV-2 virus,”",
+      "char_count": 136,
+      "word_count": 20,
+      "source_name": "https://web.archive.org/web/20210605224745/https://twitter.com/JuddPDeere45/status/1311895390086729728",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.643322229385376,
+      "entailment": 0.35791015625,
+      "neutral": 0.407958984375,
+      "contradiction": 0.234375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 893.59
+}

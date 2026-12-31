@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0498",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Nancy Pelosi says that China would prefer Joe Biden.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0498_ans1",
+      "text": "PELOSI: But the Chinese, they -- what they said is, China would prefer Joe Biden. Whether they do -- that's their conclusion, that they would prefer Joe Biden.",
+      "char_count": 159,
+      "word_count": 28,
+      "source_name": "http://transcripts.cnn.com/TRANSCRIPTS/2008/09/sotu.01.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.9029067158699036,
+      "entailment": 0.96142578125,
+      "neutral": 0.03594970703125,
+      "contradiction": 0.0025768280029296875
+    },
+    {
+      "chunk_id": "AVD-0498_ans3",
+      "text": "Russia is actively working to \"denigrate\" presumptive Democratic presidential nominee Joe Biden, while China views President Donald Trump as \"unpredictable\" and prefers that he not win re-election, according to a new U.S. intelligence assessment.",
+      "char_count": 246,
+      "word_count": 34,
+      "source_name": "https://www.usatoday.com/story/news/politics/2020/08/07/us-intel-russia-working-defeat-biden-china-prefers-trump-loss/3322115001/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5634878873825073,
+      "entailment": 0.0008335113525390625,
+      "neutral": 0.99609375,
+      "contradiction": 0.0029239654541015625
+    },
+    {
+      "chunk_id": "AVD-0498_ans2",
+      "text": "In repsonse to: BASH: OK. So, I want to ask -- I really want to ask you about something different, but it's so important, and that is the security of American elections. A top elections official in the office of the Director of National Intelligence revealed on Friday that Russia is using a range of measures to primarily denigrate former Vice President Joe Biden, while both China and Iran don't want President Trump to win reelection. [09:35:03] You suggested in a statement that the threats posed by these three countries are not equal",
+      "char_count": 539,
+      "word_count": 93,
+      "source_name": "http://transcripts.cnn.com/TRANSCRIPTS/2008/09/sotu.01.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.44134458899497986,
+      "entailment": 0.003513336181640625,
+      "neutral": 0.9931640625,
+      "contradiction": 0.0032711029052734375
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 4680.65
+}

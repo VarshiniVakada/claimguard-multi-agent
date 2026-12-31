@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0077",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "Hunter Biden (son of US president Joe Biden) had 25,000 pics of him torturing and raping children under 10 in China on his laptop.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0077_ans1",
+      "text": "Hunter Biden's laptop was subpoena'd by an FBI agent who workd on child pornography.",
+      "char_count": 84,
+      "word_count": 14,
+      "source_name": "https://twitter.com/atrupar/status/1317849887438966784?s=21",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6168651580810547,
+      "entailment": 0.0003211498260498047,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0021457672119140625
+    },
+    {
+      "chunk_id": "AVD-0077_ans3",
+      "text": "Sen. Ron Johnson is calling on FBI Director Christopher Wray to confirm or deny details regarding a laptop said to have belonged to Democratic presidential nominee Joe Biden's son Hunter Biden. Johnson, R-Wis., said in a letter to Wray obtained by Fox News that a whistleblower contacted his committee on September 24, claiming to possess a laptop that Hunter Biden left at his business, and that he had turned it over to the FBI. Johnson noted that staff immediately asked the FBI to confirm certain details in order to validate the claim, but the bureau said they would not confirm or deny any of the information included in their request.",
+      "char_count": 641,
+      "word_count": 110,
+      "source_name": "https://www.foxnews.com/politics/sen-johnson-presses-wray-on-validity-of-hunter-biden-laptop-claim",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.41458696126937866,
+      "entailment": 0.00025153160095214844,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0007386207580566406
+    },
+    {
+      "chunk_id": "AVD-0077_ans2",
+      "text": "“I don’t want to speculate,” said Sen. Ron Johnson, who nevertheless went on to say, “I’ve heard all kinds of things that I think will probably be revealed over the next few days.”",
+      "char_count": 180,
+      "word_count": 33,
+      "source_name": "https://twitter.com/atrupar/status/1317849887438966784?s=21",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.09455841779708862,
+      "entailment": 0.0010137557983398438,
+      "neutral": 0.98876953125,
+      "contradiction": 0.009979248046875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 5913.77
+}

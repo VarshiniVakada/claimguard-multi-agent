@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0435",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 3483.67,
+  "ollama_ms": 8682.21,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Not according to the Federal Register."
+      },
+      {
+        "id": "E1",
+        "quote": "Trump has no authority to ease social distancing, or to open schools or private businesses,"
+      }
+    ],
+    "reason": "Evidence does not establish all material facts, including the existence of the executive order and the governors' refusal to reopen."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "Not according to the Federal Register."
+    },
+    {
+      "id": "E1",
+      "quote": "Trump has no authority to ease social distancing, or to open schools or private businesses,"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 450,
+    "eval_count": 83,
+    "total_duration": 6626592800,
+    "done_reason": "stop"
+  }
+}

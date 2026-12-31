@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0329",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "24 of every 100 kids in US schools speak Spanish.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0329_ans2",
+      "text": "About 6 in 10 young Hispanics say they use Spanish.",
+      "char_count": 51,
+      "word_count": 10,
+      "source_name": "https://www.pewresearch.org/fact-tank/2018/09/13/key-facts-about-young-latinos/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6977939605712891,
+      "entailment": 0.042083740234375,
+      "neutral": 0.759765625,
+      "contradiction": 0.1982421875
+    },
+    {
+      "chunk_id": "AVD-0329_ans1",
+      "text": "The percentage of public school students in the United States who were English learners was 10.4% in the fall of 2019 and 9.2% in the fall of 2010.",
+      "char_count": 147,
+      "word_count": 28,
+      "source_name": "https://nces.ed.gov/programs/coe/indicator/cgf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4664938449859619,
+      "entailment": 0.0185546875,
+      "neutral": 0.5439453125,
+      "contradiction": 0.437744140625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1467.9
+}

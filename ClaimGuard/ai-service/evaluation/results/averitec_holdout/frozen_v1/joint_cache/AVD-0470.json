@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0470",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2516.28,
+  "ollama_ms": 9073.23,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "said on Friday it has raised more than $100,000 for Rittenhouse’s defense."
+      },
+      {
+        "id": "E2",
+        "quote": "Wisconsin has a Christian crowdfunding site set up for his legal defense with over $80,000 raised!"
+      },
+      {
+        "id": "E3",
+        "quote": "It is a Christian crowdfunding website"
+      }
+    ],
+    "opposing": [],
+    "reason": ""
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "said on Friday it has raised more than $100,000 for Rittenhouse’s defense."
+    },
+    {
+      "id": "E2",
+      "quote": "Wisconsin has a Christian crowdfunding site set up for his legal defense with over $80,000 raised!"
+    },
+    {
+      "id": "E3",
+      "quote": "It is a Christian crowdfunding website"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 433,
+    "eval_count": 90,
+    "total_duration": 7031544500,
+    "done_reason": "stop"
+  }
+}

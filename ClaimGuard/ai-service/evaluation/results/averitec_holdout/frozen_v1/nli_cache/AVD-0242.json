@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0242",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "President Joe Biden is abusing the prescription drug Adderall.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0242_ans1",
+      "text": "Adderall is an addictive prescription Stimulant with effects similar to Meth. Because of its potency and accessibility, the risk of Adderall addiction and abuse is high.",
+      "char_count": 169,
+      "word_count": 26,
+      "source_name": "https://www.addictioncenter.com/stimulants/adderall/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5711151361465454,
+      "entailment": 0.00043463706970214844,
+      "neutral": 0.95166015625,
+      "contradiction": 0.047760009765625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 939.22
+}

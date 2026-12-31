@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0345",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "A Rafale Aircraft crashed during training and two pilots are dead.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0345_ans1",
+      "text": "The indian air force formally inducted five Rafale fighter aircraft on 10th September 2020",
+      "char_count": 90,
+      "word_count": 14,
+      "source_name": "https://www.janes.com/defence-news/news-detail/indian-air-force-formally-inducts-first-five-rafale-fighter-aircraft",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5013971328735352,
+      "entailment": 0.0007786750793457031,
+      "neutral": 0.998046875,
+      "contradiction": 0.0011682510375976562
+    },
+    {
+      "chunk_id": "AVD-0345_ans2",
+      "text": "There is no evidence that any of the planes crashes.",
+      "char_count": 52,
+      "word_count": 10,
+      "source_name": "https://www.janes.com/defence-news/news-detail/indian-air-force-formally-inducts-first-five-rafale-fighter-aircraft",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4154323637485504,
+      "entailment": 3.701448440551758e-05,
+      "neutral": 0.0007977485656738281,
+      "contradiction": 0.9990234375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1259.16
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0291",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1880.56,
+  "ollama_ms": 18225.21,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "We proudly welcome Michael Jordan into the NASCAR family, and look forward to watching Michael, Denny Hamlin and Bubba Wallace compete in 2021."
+      },
+      {
+        "id": "E2",
+        "quote": "This week, Jordan announced that he is joining Denny Hamlin, one of the most lauded drivers in the sport, to form a NASCAR team with Darrell “Bubba” Wallace Jr., the lone Black driver on NASCAR’s top level."
+      }
+    ],
+    "opposing": [],
+    "reason": ""
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "We proudly welcome Michael Jordan into the NASCAR family, and look forward to watching Michael, Denny Hamlin and Bubba Wallace compete in 2021."
+    },
+    {
+      "id": "E2",
+      "quote": "This week, Jordan announced that he is joining Denny Hamlin, one of the most lauded drivers in the sport, to form a NASCAR team with Darrell “Bubba” Wallace Jr., the lone Black driver on NASCAR’s top level."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 437,
+    "eval_count": 120,
+    "total_duration": 16195083600,
+    "done_reason": "stop"
+  }
+}

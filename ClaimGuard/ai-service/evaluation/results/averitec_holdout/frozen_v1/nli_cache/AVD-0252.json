@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0252",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "FAcebook meme shows real stats on Black v White Violence and Police shootings",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0252_ans2",
+      "text": "2, 677 or 80.8% of the total killings",
+      "char_count": 37,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20210602200240/https://ucr.fbi.gov/crime-in-the-u.s/2018/crime-in-the-u.s.-2018/topic-pages/murder#:~:text=In%202018%2C%20the%20estimated%20number,from%20the%20number%20in%202009.",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3076320290565491,
+      "entailment": 0.007801055908203125,
+      "neutral": 0.9248046875,
+      "contradiction": 0.0673828125
+    },
+    {
+      "chunk_id": "AVD-0252_ans3",
+      "text": "16%",
+      "char_count": 3,
+      "word_count": 1,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.1901080459356308,
+      "entailment": 0.0090484619140625,
+      "neutral": 0.462890625,
+      "contradiction": 0.5283203125
+    },
+    {
+      "chunk_id": "AVD-0252_ans1",
+      "text": "The estimated number was 16, 214",
+      "char_count": 32,
+      "word_count": 6,
+      "source_name": "https://web.archive.org/web/20210602200240/https://ucr.fbi.gov/crime-in-the-u.s/2018/crime-in-the-u.s.-2018/topic-pages/murder#:~:text=In%202018%2C%20the%20estimated%20number,from%20the%20number%20in%202009.",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.11223019659519196,
+      "entailment": 0.0033931732177734375,
+      "neutral": 0.1351318359375,
+      "contradiction": 0.861328125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1455.02
+}

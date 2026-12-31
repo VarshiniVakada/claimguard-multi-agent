@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0011",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "Donald Trump, when he thinks of climate change, he says hoax. Well, guess what? Speaking of hoaxes, remember what he said about these increasing violent hurricanes and the frequency? He actually said, maybe we should detonate a nuclear bomb over the Atlantic. By the way, the same stable genius who said the biggest problem we had in the Revolutionary War is we didn’t have enough airports.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0011_ans1",
+      "text": "Trump suggested nuking hurricanes to stop them from hitting U.S",
+      "char_count": 63,
+      "word_count": 10,
+      "source_name": "https://web.archive.org/web/20210212183744/https://www.axios.com/trump-nuclear-bombs-hurricanes-97231f38-2394-4120-a3fa-8c9cf0e3f51c.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.546416163444519,
+      "entailment": 0.03643798828125,
+      "neutral": 0.9453125,
+      "contradiction": 0.018402099609375
+    },
+    {
+      "chunk_id": "AVD-0011_ans2",
+      "text": "He did speak of the congressional army taking all of the airports over, however there were no airports at the time. However he blamed his teleprompter.",
+      "char_count": 151,
+      "word_count": 26,
+      "source_name": "https://www.nbcnews.com/politics/donald-trump/trump-blames-teleprompter-revolutionary-war-airports-flub-n1026931",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3591793477535248,
+      "entailment": 0.01220703125,
+      "neutral": 0.196533203125,
+      "contradiction": 0.79150390625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2807.27
+}

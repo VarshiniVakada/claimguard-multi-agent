@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0201",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 3660.63,
+  "ollama_ms": 330955.13,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "We have concluded that there is no beneficial effect of hydroxychloroquine in patients hospitalised with COVID-19."
+      },
+      {
+        "id": "E2",
+        "quote": "there was no clinical benefit of hydroxychloroquine administered daily for 8 weeks as pre-exposure prophylaxis in hospital-based HCWs exposed to patients with COVID-19."
+      },
+      {
+        "id": "E3",
+        "quote": "the interim results do not provide solid evidence of increased mortality"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence directly refutes approval of hydroxychloroquine as COVID drug."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "We have concluded that there is no beneficial effect of hydroxychloroquine in patients hospitalised with COVID-19."
+    },
+    {
+      "id": "E2",
+      "quote": "there was no clinical benefit of hydroxychloroquine administered daily for 8 weeks as pre-exposure prophylaxis in hospital-based HCWs exposed to patients with COVID-19."
+    },
+    {
+      "id": "E3",
+      "quote": "the interim results do not provide solid evidence of increased mortality"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 550,
+    "eval_count": 133,
+    "total_duration": 328910141800,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "case_id": "AVD-0278",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 3569.0,
+  "ollama_ms": 19285.38,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "De Blasio said in a June 1, 2020, press conference that he was unaware at that time that his daughter had been arrested but that he was proud of her. He also emphasized that her activities were peaceful."
+      },
+      {
+        "id": "E3",
+        "quote": "The booking photo posted by the Sergeants Benevolent Association was removed as it broke social media rules about sharing private information."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "The Mayor commented on NBC News."
+      },
+      {
+        "id": "E4",
+        "quote": "There is no evidence that he said this, and the Fyrefox.com article was proven to be a fake."
+      }
+    ],
+    "reason": "Evidence does not establish all material facts, specifically the claim about the booking photo and the order to stop sharing it."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "De Blasio said in a June 1, 2020, press conference that he was unaware at that time that his daughter had been arrested but that he was proud of her. He also emphasized that her activities were peaceful."
+    },
+    {
+      "id": "E3",
+      "quote": "The booking photo posted by the Sergeants Benevolent Association was removed as it broke social media rules about sharing private information."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "The Mayor commented on NBC News."
+    },
+    {
+      "id": "E4",
+      "quote": "There is no evidence that he said this, and the Fyrefox.com article was proven to be a fake."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 475,
+    "eval_count": 174,
+    "total_duration": 17238851300,
+    "done_reason": "stop"
+  }
+}

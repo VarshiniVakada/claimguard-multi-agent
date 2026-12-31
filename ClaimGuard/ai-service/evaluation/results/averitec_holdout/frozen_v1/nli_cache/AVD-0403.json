@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0403",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Spraying of Naira notes is an offence punishable by imprisonment in Nigeria.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0403_ans1",
+      "text": "Spraying of Naira notes at social occasions or any other place is an offense, according to the CBN Act 2007. Section 21 of the Act prescribes a fine of N50,000 or six months imprisonment or both for anyone found culpable. However, there is no evidence anyone has been arrested and prosecuted for the offence, despite its prevalence in the country.",
+      "char_count": 347,
+      "word_count": 60,
+      "source_name": "https://sabilaw.org/is-it-illegal-to-spray-or-dance-on-naira-notes-money-in-nigeria/#:~:text=Please%20note%20that%20is%20illegal,or%20fine%20of%20N50%2C000.00.",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.850258469581604,
+      "entailment": 0.99462890625,
+      "neutral": 0.0046234130859375,
+      "contradiction": 0.0007834434509277344
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 1390.42
+}

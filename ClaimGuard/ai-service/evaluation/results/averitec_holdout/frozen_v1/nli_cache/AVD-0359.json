@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0359",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Antifa is recruiting people to dress as President Trump supporters and police to riot on Election Day 2020 in the United States",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0359_ans2",
+      "text": "But antifa groups have no plans to protest that day, and the small leftist groups who are planning protests have only dubious connections to the antifa movement.",
+      "char_count": 161,
+      "word_count": 27,
+      "source_name": "https://247sports.com/college/kansas/Board/103734/Contents/November-4thThe-Revolution-Will-NOT-Begin-109811189/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5967651605606079,
+      "entailment": 8.96453857421875e-05,
+      "neutral": 0.01122283935546875,
+      "contradiction": 0.98876953125
+    },
+    {
+      "chunk_id": "AVD-0359_ans1",
+      "text": "A viral image shows a flyer claiming this however it has been deemed a hoax and the date on the flyer is the day after election day.",
+      "char_count": 132,
+      "word_count": 27,
+      "source_name": "https://web.archive.org/web/20210629074357/https://www.lawenforcementtoday.com/is-there-an-antifa-riot-planned-for-the-day-after-the-election/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3131715655326843,
+      "entailment": 0.00034046173095703125,
+      "neutral": 0.029205322265625,
+      "contradiction": 0.970703125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1628.44
+}

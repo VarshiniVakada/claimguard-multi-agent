@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0071",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Dr Anthony Fauci wrote a paper regarding the Spanish Flu and stated that the majority of deaths in 1918-1919 was because of bacterial pneumonia from wearing masks.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0071_ans5",
+      "text": "victims of the so-called Spanish flu, they conclude. “We agree completely that bacterial pneumonia played a major role in the mortality of the 1918 pandemic,” says Anthony Fauci, director of National Institute for Allergy and Infectious Disease in Bethesda, Maryland, and author of another journal article out next month that comes to a similar conclusion.",
+      "char_count": 356,
+      "word_count": 55,
+      "source_name": "https://www.newscientist.com/article/dn14458-bacteria-were-the-real-killers-in-1918-flu-pandemic/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7921808958053589,
+      "entailment": 0.001270294189453125,
+      "neutral": 0.990234375,
+      "contradiction": 0.00864410400390625
+    },
+    {
+      "chunk_id": "AVD-0071_ans4",
+      "text": "Medical and scientific experts now agree that bacteria, not influenza viruses, were the greatest cause of death during the 1918 flu pandemic. Government efforts to gird for the next influenza pandemic – bird flu or otherwise – ought to take notice and stock up on antibiotics, says John Brundage, a medical microbiologist at the Armed Forces Health Surveillance Center in Silver Spring, Maryland. Brundage’s team culled first-hand accounts, medical records and infection patterns from 1918 and 1919. Although a nasty strain of flu virus swept around the world, bacterial pneumonia that came on the heels of mostly mild cases of flu killed the majority of the 20 to 100 million victims of the so-called Spanish flu, they conclude. “We agree completely that bacterial pneumonia played a major role in the",
+      "char_count": 802,
+      "word_count": 130,
+      "source_name": "https://www.newscientist.com/article/dn14458-bacteria-were-the-real-killers-in-1918-flu-pandemic/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7024328112602234,
+      "entailment": 0.0006070137023925781,
+      "neutral": 0.9970703125,
+      "contradiction": 0.002285003662109375
+    },
+    {
+      "chunk_id": "AVD-0071_ans2",
+      "text": "now available online. Therefore, the authors conclude, comprehensive pandemic preparations should include not only efforts to produce new or improved influenza vaccines and antiviral drugs but also provisions to stockpile antibiotics and bacterial vaccines as well. The work presents complementary lines of evidence from the fields of pathology and history of medicine to support this conclusion. \"The weight of evidence we examined from both historical and modern analyses of the 1918 influenza pandemic favors a scenario in which viral damage followed by bacterial pneumonia led to the vast majority of deaths,\" says co-author NIAID Director Anthony S. Fauci, M.D. \"In essence, the virus landed the first blow while bacteria delivered the knockout punch.\" NIAID co-author and pathologist Jeffery Taubenberger, M.D., Ph.D., examined lung tissue samples from 58 soldiers who died",
+      "char_count": 879,
+      "word_count": 130,
+      "source_name": "https://www.nih.gov/news-events/news-releases/bacterial-pneumonia-caused-most-deaths-1918-influenza-pandemic",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6682920455932617,
+      "entailment": 0.0009655952453613281,
+      "neutral": 0.98486328125,
+      "contradiction": 0.014190673828125
+    },
+    {
+      "chunk_id": "AVD-0071_ans1",
+      "text": "The majority of deaths during the influenza pandemic of 1918-1919 were not caused by the influenza virus acting alone, report researchers from the National Institute of Allergy and Infectious Diseases (NIAID), part of the National Institutes of Health. Instead, most victims succumbed to bacterial pneumonia following influenza virus infection. The pneumonia was caused when bacteria that normally inhabit the nose and throat invaded the lungs along a pathway created when the virus destroyed the cells that line the bronchial tubes and lungs. A future influenza pandemic may unfold in a similar manner, say the NIAID authors, whose paper in the Oct. 1 issue of The Journal of Infectious Diseases is now available online. Therefore, the authors conclude, comprehensive pandemic preparations should include not only efforts to produce new or improved",
+      "char_count": 849,
+      "word_count": 130,
+      "source_name": "https://www.nih.gov/news-events/news-releases/bacterial-pneumonia-caused-most-deaths-1918-influenza-pandemic",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6014584302902222,
+      "entailment": 0.0005636215209960938,
+      "neutral": 0.9931640625,
+      "contradiction": 0.006107330322265625
+    },
+    {
+      "chunk_id": "AVD-0071_ans3",
+      "text": "the knockout punch.\" NIAID co-author and pathologist Jeffery Taubenberger, M.D., Ph.D., examined lung tissue samples from 58 soldiers who died of influenza at various U. S. military bases in 1918 and 1919. The samples, preserved in paraffin blocks, were re-cut and stained to allow microscopic evaluation. Examination revealed a spectrum of tissue damage \"ranging from changes characteristic of the primary viral pneumonia and evidence of tissue repair to evidence of severe, acute, secondary bacterial pneumonia,\" says Dr. Taubenberger. In most cases, he adds",
+      "char_count": 560,
+      "word_count": 83,
+      "source_name": "https://www.nih.gov/news-events/news-releases/bacterial-pneumonia-caused-most-deaths-1918-influenza-pandemic",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5417357087135315,
+      "entailment": 0.0004057884216308594,
+      "neutral": 0.99462890625,
+      "contradiction": 0.004795074462890625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 12183.39
+}

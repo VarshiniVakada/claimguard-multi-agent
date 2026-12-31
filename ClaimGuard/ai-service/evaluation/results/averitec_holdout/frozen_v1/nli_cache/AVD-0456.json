@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0456",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "US Cable news channel Fox News is unavailable in Canada due to media legislation.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0456_ans1",
+      "text": "In 2004 the CRTC approved Fox News - 'The Commission approves the addition of the non-Canadian services, Fox News and NFL Network, to its lists of eligible satellite services for distribution on a digital basis.'",
+      "char_count": 212,
+      "word_count": 35,
+      "source_name": "https://crtc.gc.ca/eng/archive/2004/pb2004-88.htm?_ga=2.207427606.447073514.1599668141-1761786067.1599668141",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5487141609191895,
+      "entailment": 0.00028395652770996094,
+      "neutral": 0.00225830078125,
+      "contradiction": 0.99755859375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1349.3
+}

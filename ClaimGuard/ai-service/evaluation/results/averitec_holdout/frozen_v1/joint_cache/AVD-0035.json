@@ -1,0 +1,112 @@
+{
+  "case_id": "AVD-0035",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 5467.44,
+  "ollama_ms": 14019.33,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "NDF is not on the list of terrorist organisations."
+      },
+      {
+        "id": "E2",
+        "quote": "NDF is not on the list of terrorist organisations."
+      },
+      {
+        "id": "E3",
+        "quote": "NDF is not on the list"
+      },
+      {
+        "id": "E4",
+        "quote": "Not on the list"
+      },
+      {
+        "id": "E5",
+        "quote": "Not on list."
+      },
+      {
+        "id": "E6",
+        "quote": "Not on list."
+      },
+      {
+        "id": "E7",
+        "quote": "Not on list."
+      },
+      {
+        "id": "E8",
+        "quote": "Not on list."
+      },
+      {
+        "id": "E9",
+        "quote": "Not on list."
+      },
+      {
+        "id": "E10",
+        "quote": "Not on the list."
+      }
+    ],
+    "opposing": [],
+    "reason": ""
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "NDF is not on the list of terrorist organisations."
+    },
+    {
+      "id": "E2",
+      "quote": "NDF is not on the list of terrorist organisations."
+    },
+    {
+      "id": "E3",
+      "quote": "NDF is not on the list"
+    },
+    {
+      "id": "E4",
+      "quote": "Not on the list"
+    },
+    {
+      "id": "E5",
+      "quote": "Not on list."
+    },
+    {
+      "id": "E6",
+      "quote": "Not on list."
+    },
+    {
+      "id": "E7",
+      "quote": "Not on list."
+    },
+    {
+      "id": "E8",
+      "quote": "Not on list."
+    },
+    {
+      "id": "E9",
+      "quote": "Not on list."
+    },
+    {
+      "id": "E10",
+      "quote": "Not on the list."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 507,
+    "eval_count": 159,
+    "total_duration": 11982877700,
+    "done_reason": "stop"
+  }
+}

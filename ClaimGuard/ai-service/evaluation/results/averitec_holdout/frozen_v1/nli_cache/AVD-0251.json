@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0251",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Indian legendary singer Sripathi Panditaradhyula Balasubrahmanyam's family asked the Tamil Nadu government for help to pay the hospital bills after his death, but it was Vice President Venkaiah Naidu's daughter who stepped in.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0251_ans1",
+      "text": "“There are rumours about the bill amount that was charged and that we had paid something and that there was a balance and that I had asked the state government and that they had not reciprocated and that I gone to the Vice President and that he had reciprocated instantly and also that unless we had paid the balance the hospital were not releasing my dad for the last rituals. Let me say something, this is all a big hogwash,”",
+      "char_count": 427,
+      "word_count": 80,
+      "source_name": "https://www.thenewsminute.com/article/sp-charan-says-hurt-rumours-delhi-stepped-settle-spbs-hospital-bills-134031",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3142630457878113,
+      "entailment": 0.0020236968994140625,
+      "neutral": 0.8115234375,
+      "contradiction": 0.1864013671875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2158.55
+}

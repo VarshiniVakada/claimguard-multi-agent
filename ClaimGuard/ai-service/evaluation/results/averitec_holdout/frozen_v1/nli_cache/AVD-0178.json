@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0178",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "President Trump is not on supplemental oxygen.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0178_ans2",
+      "text": "Trumps doctor says he received supplemental oxygen",
+      "char_count": 50,
+      "word_count": 7,
+      "source_name": "https://web.archive.org/web/20210507080909/https://www.msnbc.com/am-joy/watch/trump-s-doctor-says-he-received-supplemental-oxygen-for-covid-19-93114949748",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7667043805122375,
+      "entailment": 0.0196685791015625,
+      "neutral": 0.0295867919921875,
+      "contradiction": 0.95068359375
+    },
+    {
+      "chunk_id": "AVD-0178_ans1",
+      "text": "Because he tested positive for COVID-19.",
+      "char_count": 40,
+      "word_count": 6,
+      "source_name": "https://web.archive.org/web/20210605224745/https://twitter.com/JuddPDeere45/status/1311895390086729728",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.26592332124710083,
+      "entailment": 0.0030975341796875,
+      "neutral": 0.77001953125,
+      "contradiction": 0.22705078125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 850.95
+}

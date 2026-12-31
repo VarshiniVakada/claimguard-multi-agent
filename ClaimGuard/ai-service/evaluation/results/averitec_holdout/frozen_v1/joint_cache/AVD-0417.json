@@ -1,0 +1,66 @@
+{
+  "case_id": "AVD-0417",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 4086.72,
+  "ollama_ms": 17584.88,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "President Trump’s memorandum to Treasury Secretary Steven Mnuchin ordering that he suspend Social Security taxes for some employers and their employees for the rest of this year..."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E3",
+        "quote": "The temporary payroll tax cut will last from September 1, 2020 until December 31, 2020."
+      },
+      {
+        "id": "E4",
+        "quote": "There would be an automatic contribution from the general fund to provide for Social Security funding."
+      },
+      {
+        "id": "E5",
+        "quote": "It may be permanent."
+      }
+    ],
+    "reason": "Claim does not specify the duration of the planned cut, and evidence indicates a temporary tax cut."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "President Trump’s memorandum to Treasury Secretary Steven Mnuchin ordering that he suspend Social Security taxes for some employers and their employees for the rest of this year..."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E3",
+      "quote": "The temporary payroll tax cut will last from September 1, 2020 until December 31, 2020."
+    },
+    {
+      "id": "E4",
+      "quote": "There would be an automatic contribution from the general fund to provide for Social Security funding."
+    },
+    {
+      "id": "E5",
+      "quote": "It may be permanent."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 472,
+    "eval_count": 148,
+    "total_duration": 15556817300,
+    "done_reason": "stop"
+  }
+}

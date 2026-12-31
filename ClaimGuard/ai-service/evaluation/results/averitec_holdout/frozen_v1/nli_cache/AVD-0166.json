@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0166",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "In 1977 Senate Minority Leader Chuck Schumer had an affair with his daughter best friend from high school.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0166_ans1",
+      "text": "thelastlineofdefense.online website.",
+      "char_count": 36,
+      "word_count": 2,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.00443035364151001,
+      "entailment": 0.0093994140625,
+      "neutral": 0.986328125,
+      "contradiction": 0.004299163818359375
+    },
+    {
+      "chunk_id": "AVD-0166_ans2",
+      "text": "It is a satire news website.",
+      "char_count": 28,
+      "word_count": 6,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": -0.012565769255161285,
+      "entailment": 0.04229736328125,
+      "neutral": 0.94970703125,
+      "contradiction": 0.007904052734375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1386.27
+}

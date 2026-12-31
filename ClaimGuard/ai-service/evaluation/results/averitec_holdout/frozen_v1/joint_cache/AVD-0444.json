@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0444",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 4105.44,
+  "ollama_ms": 9432.26,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Flu cases are reported as estimated prevalence, Covid-19 cases are confirmed cases."
+      },
+      {
+        "id": "E2",
+        "quote": "Because COVID-19 and the flu present very similarly, they are nearly impossible to differentiate based on symptoms alone."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports that COVID-19 and flu present similarly, and accurate diagnosis requires laboratory testing."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Flu cases are reported as estimated prevalence, Covid-19 cases are confirmed cases."
+    },
+    {
+      "id": "E2",
+      "quote": "Because COVID-19 and the flu present very similarly, they are nearly impossible to differentiate based on symptoms alone."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 488,
+    "eval_count": 93,
+    "total_duration": 7388463200,
+    "done_reason": "stop"
+  }
+}

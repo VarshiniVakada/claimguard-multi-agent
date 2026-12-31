@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0323",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1919.05,
+  "ollama_ms": 13003.53,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "President Donald J. Trump declared that a major disaster exists in the State of California and ordered Federal aid to supplement State, tribal, and local recovery efforts in the areas affected by wildfires beginning on August 14, 2020, and continuing"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Trump offered help with firefighting equipment"
+      }
+    ],
+    "reason": "Evidence does not establish Trump nixing aid for California fires."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "President Donald J. Trump declared that a major disaster exists in the State of California and ordered Federal aid to supplement State, tribal, and local recovery efforts in the areas affected by wildfires beginning on August 14, 2020, and continuing"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "Trump offered help with firefighting equipment"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 397,
+    "eval_count": 104,
+    "total_duration": 10937790800,
+    "done_reason": "stop"
+  }
+}

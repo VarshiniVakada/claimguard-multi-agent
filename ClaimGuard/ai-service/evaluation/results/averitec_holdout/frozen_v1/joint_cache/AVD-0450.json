@@ -1,0 +1,52 @@
+{
+  "case_id": "AVD-0450",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 3784.57,
+  "ollama_ms": 12556.71,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "$500 fines to three separate houses of worship that held services over the weekend, city officials said."
+      },
+      {
+        "id": "E2",
+        "quote": "Churchgoers who attended a drive-in service at a church in Greenville, Mississippi, were fined $500 for reportedly violating a curfew order from the mayor."
+      },
+      {
+        "id": "E3",
+        "quote": "$500 fines"
+      }
+    ],
+    "opposing": [],
+    "reason": "The evidence establishes that some US mayors, such as Mayor Lori Lightfoot and Mayor Errick D. Simmons, have issued fines to people for going to church during the COVID-19 pandemic."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "$500 fines to three separate houses of worship that held services over the weekend, city officials said."
+    },
+    {
+      "id": "E2",
+      "quote": "Churchgoers who attended a drive-in service at a church in Greenville, Mississippi, were fined $500 for reportedly violating a curfew order from the mayor."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 522,
+    "eval_count": 138,
+    "total_duration": 10516597800,
+    "done_reason": "stop"
+  }
+}

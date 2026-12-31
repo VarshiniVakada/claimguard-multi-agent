@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0293",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "30% to 40% of Americans will have voted by Oct. 1. 2020",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0293_ans5",
+      "text": "Approximately 240 million people were eligible to vote in the 2020 presidential election and roughly 66.1% of them submitted ballots, totalling about 158 million.",
+      "char_count": 162,
+      "word_count": 24,
+      "source_name": "https://en.wikipedia.org/wiki/Voter_turnout_in_United_States_presidential_elections",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5728176832199097,
+      "entailment": 0.2685546875,
+      "neutral": 0.708984375,
+      "contradiction": 0.0225830078125
+    },
+    {
+      "chunk_id": "AVD-0293_ans2",
+      "text": "According to Michael McDonald, a University of Florida professor who tracks early voting statistics: Early Voting Continues at Record Pace with 3.3 million voted The headline continues to be the unprecedented 3.3 million people who have already voted. At a similar point in time before the 2016 election, I was tracking only 74,836 people who voted.",
+      "char_count": 349,
+      "word_count": 56,
+      "source_name": "https://electproject.github.io/Early-Vote-2020G/Early_Vote_Analysis_10_4.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5448175072669983,
+      "entailment": 0.0078582763671875,
+      "neutral": 0.99072265625,
+      "contradiction": 0.0014781951904296875
+    },
+    {
+      "chunk_id": "AVD-0293_ans1",
+      "text": "In 2016, more than 41 percent of all ballots were cast before Election Day.",
+      "char_count": 75,
+      "word_count": 14,
+      "source_name": "https://www.eac.gov/news/2017/06/29/newly-released-2016-election-administration-and-voting-survey-provides-snapshot",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5042431354522705,
+      "entailment": 0.0074462890625,
+      "neutral": 0.86279296875,
+      "contradiction": 0.1300048828125
+    },
+    {
+      "chunk_id": "AVD-0293_ans3",
+      "text": "There is thus nothing in these data to change my preliminary estimate of 150 million voters in the 2020 general election.",
+      "char_count": 121,
+      "word_count": 21,
+      "source_name": "https://electproject.github.io/Early-Vote-2020G/Early_Vote_Analysis_10_4.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.41513147950172424,
+      "entailment": 0.00853729248046875,
+      "neutral": 0.986328125,
+      "contradiction": 0.004955291748046875
+    },
+    {
+      "chunk_id": "AVD-0293_ans4",
+      "text": "3.3 million of 150 million is 2.2 %.",
+      "char_count": 36,
+      "word_count": 8,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.27835583686828613,
+      "entailment": 0.0113983154296875,
+      "neutral": 0.98193359375,
+      "contradiction": 0.006534576416015625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 4944.94
+}

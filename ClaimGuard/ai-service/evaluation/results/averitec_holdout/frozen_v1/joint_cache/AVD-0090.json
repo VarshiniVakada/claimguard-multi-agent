@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0090",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2451.98,
+  "ollama_ms": 10596.11,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The 2008 study does not mention masks and had nothing to do with masks"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "there is no evidence to support this and it has not been mentioned in any studies."
+      }
+    ],
+    "reason": "Evidence contradicts claim about face masks causing bacterial pneumonia"
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The 2008 study does not mention masks and had nothing to do with masks"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "there is no evidence to support this and it has not been mentioned in any studies."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 440,
+    "eval_count": 81,
+    "total_duration": 8556353100,
+    "done_reason": "stop"
+  }
+}

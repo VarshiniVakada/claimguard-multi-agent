@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0247",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "A “new virus” disease called Novel Bunya V!rus that is caused by ticks is diagnosed as severe fever with thrombocytopenia syndrome (SFTS) is spreading in China.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0247_ans1",
+      "text": "No Severe fever with thrombocytopenia syndrome (SFTS) is a tickborne infection caused by the SFTS virus (SFTSV, also known as Huaiyangshan banyangvirus), which was identified in China in 2009 (1) and afterward in South Korea (2), Japan (3), and Vietnam (4).",
+      "char_count": 257,
+      "word_count": 41,
+      "source_name": "https://wwwnc.cdc.gov/eid/article/26/7/20-0104_article",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7823681831359863,
+      "entailment": 0.068603515625,
+      "neutral": 0.301513671875,
+      "contradiction": 0.6298828125
+    },
+    {
+      "chunk_id": "AVD-0247_ans2",
+      "text": "Since being discovered in 2009, the number of SFTS cases in East Asia has risen rapidly.",
+      "char_count": 88,
+      "word_count": 16,
+      "source_name": "https://wwwnc.cdc.gov/eid/article/26/7/20-0104_article",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.47720029950141907,
+      "entailment": 0.0040435791015625,
+      "neutral": 0.99462890625,
+      "contradiction": 0.0013322830200195312
+    },
+    {
+      "chunk_id": "AVD-0247_ans3",
+      "text": "first reported in China in 2009. Since then, infections were reported in China and elsewhere in East Asia over the past decade.”",
+      "char_count": 128,
+      "word_count": 22,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.40562689304351807,
+      "entailment": 0.00136566162109375,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0008802413940429688
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3941.7
+}

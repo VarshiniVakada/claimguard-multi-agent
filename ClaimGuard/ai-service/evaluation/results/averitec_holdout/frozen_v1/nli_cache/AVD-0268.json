@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0268",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Pennsylvania ballots will be rejected without outer and inner envelopes.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0268_ans1",
+      "text": "As soon as the voter receives the ballot, the voter should: Read the instructions carefully. Fill out the ballot, being sure to follow instructions on how to mark selections. Seal the ballot in the white inner secrecy envelope that says, \"official ballot.\" Make sure not to make any stray marks on the envelope. Then seal the inner secrecy envelope in the pre-addressed outer return envelope where the voter must sign. Complete and sign the voter's declaration on the outside of the outer return envelope. § If the ballot is not enclosed in both envelopes, it will not be counted. § If the voter does not sign the outer envelope, the ballot will not be counted.",
+      "char_count": 661,
+      "word_count": 115,
+      "source_name": "https://www.media.pa.gov/Pages/State-details.aspx?newsid=406",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5429299473762512,
+      "entailment": 0.002044677734375,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0003981590270996094
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2491.03
+}

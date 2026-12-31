@@ -1,0 +1,74 @@
+{
+  "case_id": "AVD-0419",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 3887.42,
+  "ollama_ms": 25457.13,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The “Age of Consent” is the minimum age at which a person may consent to participation in sexual intercourse."
+      },
+      {
+        "id": "E4",
+        "quote": "This is the age at which an individual can legally consent to sexual intercourse under any circumstances"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "The age of consent in the United States ranges from 16 to 18 years old depending on the state, meaning that a person 15 years of age or younger cannot legally consent to sexual contact."
+      },
+      {
+        "id": "E3",
+        "quote": "No, there is not a uniform age of consent. Each state enacts its owns laws which set the age of consent."
+      },
+      {
+        "id": "E5",
+        "quote": "Federal law makes it criminal to engage in a sexual act with another person who is between the age of 12 and 16 if they are at least four years younger than you."
+      }
+    ],
+    "reason": "Claim does not specify a uniform age of consent across all U.S. states."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The “Age of Consent” is the minimum age at which a person may consent to participation in sexual intercourse."
+    },
+    {
+      "id": "E4",
+      "quote": "This is the age at which an individual can legally consent to sexual intercourse under any circumstances"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "The age of consent in the United States ranges from 16 to 18 years old depending on the state, meaning that a person 15 years of age or younger cannot legally consent to sexual contact."
+    },
+    {
+      "id": "E3",
+      "quote": "No, there is not a uniform age of consent. Each state enacts its owns laws which set the age of consent."
+    },
+    {
+      "id": "E5",
+      "quote": "Federal law makes it criminal to engage in a sexual act with another person who is between the age of 12 and 16 if they are at least four years younger than you."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 519,
+    "eval_count": 216,
+    "total_duration": 23376188200,
+    "done_reason": "stop"
+  }
+}

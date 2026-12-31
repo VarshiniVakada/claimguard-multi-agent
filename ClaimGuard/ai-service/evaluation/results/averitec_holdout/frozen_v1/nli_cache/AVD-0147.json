@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0147",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Right after a time where we're going through a pandemic that lost 22 million jobs at the height, we've already added back 11.6 million jobs.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0147_ans2",
+      "text": "From March to April 2020, more than 22.7 million Americans lost their jobs,",
+      "char_count": 75,
+      "word_count": 13,
+      "source_name": "https://web.archive.org/web/20210415044925/https://fred.stlouisfed.org/series/payems",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.640318751335144,
+      "entailment": 0.0008916854858398438,
+      "neutral": 0.9970703125,
+      "contradiction": 0.00199127197265625
+    },
+    {
+      "chunk_id": "AVD-0147_ans1",
+      "text": "January 2020",
+      "char_count": 12,
+      "word_count": 2,
+      "source_name": "https://www.aha.org/news/headline/2020-01-31-us-declares-coronavirus-public-health-emergency-cdc-updates-guidance",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2184264212846756,
+      "entailment": 0.0009603500366210938,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0019378662109375
+    },
+    {
+      "chunk_id": "AVD-0147_ans3",
+      "text": "12,445,532.",
+      "char_count": 11,
+      "word_count": 1,
+      "source_name": "https://web.archive.org/web/20210415193015/https://www.dol.gov/ui/data.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.026828348636627197,
+      "entailment": 0.019256591796875,
+      "neutral": 0.95068359375,
+      "contradiction": 0.0302581787109375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2183.98
+}

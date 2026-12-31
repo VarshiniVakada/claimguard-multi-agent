@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0407",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Willie Obiano, the Governor of Anambra State in Nigeria, procured over 100 SUVs as gifts for Anambra state traditional monarchs.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0407_ans3",
+      "text": "The handover ceremony which took place at Dr Alex Ekwueme Square Awka, had all the beneficiaries in attendance including the Chairman Anambra state Traditional Rulers Council, Igwe Nnaemeka Achebe who is also the Chairman South East Traditional Rulers Council.",
+      "char_count": 260,
+      "word_count": 39,
+      "source_name": "http://www.absradiotv.com/2020/09/06/stakeholders-react-to-presentation-of-vehicles-to-anambra-traditional-rulers-by-obiano/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4004928469657898,
+      "entailment": 0.00022876262664794922,
+      "neutral": 0.998046875,
+      "contradiction": 0.0016756057739257812
+    },
+    {
+      "chunk_id": "AVD-0407_ans2",
+      "text": "The handover ceremony took place at Dr Alex Ekwueme Square, Awka",
+      "char_count": 64,
+      "word_count": 11,
+      "source_name": "http://www.absradiotv.com/2020/09/06/stakeholders-react-to-presentation-of-vehicles-to-anambra-traditional-rulers-by-obiano/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.21318428218364716,
+      "entailment": 0.0006699562072753906,
+      "neutral": 0.998046875,
+      "contradiction": 0.0011548995971679688
+    },
+    {
+      "chunk_id": "AVD-0407_ans1",
+      "text": "The ceremony was covered in the media",
+      "char_count": 37,
+      "word_count": 7,
+      "source_name": "http://www.absradiotv.com/2020/09/06/stakeholders-react-to-presentation-of-vehicles-to-anambra-traditional-rulers-by-obiano/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.0893094539642334,
+      "entailment": 0.0004115104675292969,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0005397796630859375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3115.94
+}

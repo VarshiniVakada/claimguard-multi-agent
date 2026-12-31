@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0121",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "A law called The Flora and Fauna Act classified aboriginal people as animals until Australian voters overturned it in the 1960s.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0121_ans5",
+      "text": "The myth that the Constitution included a reference to the Aboriginal people under a “flora and fauna” section is entirely erroneous. The words “flora and fauna” do not appear anywhere in the Constitution, nor did they prior to 1967. There was no “Flora and Fauna Act” either. No legislation referred to or classified the Aboriginal people in such terms.",
+      "char_count": 354,
+      "word_count": 59,
+      "source_name": "https://web.archive.org/web/20190617152451/http://blogs.usyd.edu.au/cru/2015/06/indigenous_recognition_and_con.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7075262069702148,
+      "entailment": 0.00527191162109375,
+      "neutral": 0.95458984375,
+      "contradiction": 0.0399169921875
+    },
+    {
+      "chunk_id": "AVD-0121_ans4",
+      "text": "These depictions of Aboriginal people were dehumanising, positioning them as non-people and non-citizens. For example, in a 1929 report of the Royal Commission on the Constitution of the Commonwealth, there is a chapter called 'Aborigines, Fauna and Flora, Fisheries and Forestry', which represents Aboriginal people as not fully human (Byrnand 2015). Aboriginal academic Marcia Langton was recently quoted as saying that while Aboriginal people were not officially classified by the colonial state as fauna, their treatment by the state was nonetheless akin to that of animals (Das 2018)",
+      "char_count": 588,
+      "word_count": 88,
+      "source_name": "https://www.researchgate.net/publication/280397463_Reconfiguring_History_The_Flora_and_Fauna_Act_and_other_myths_of_Australian_legislation",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6265835165977478,
+      "entailment": 0.003429412841796875,
+      "neutral": 0.99267578125,
+      "contradiction": 0.003910064697265625
+    },
+    {
+      "chunk_id": "AVD-0121_ans1",
+      "text": "Flora and Fauna Guarantee Act 1988",
+      "char_count": 34,
+      "word_count": 6,
+      "source_name": "https://www.forestsandreserves.vic.gov.au/__data/assets/pdf_file/0026/29168/Flora-and-Fauna-Guarantee-Act-1988.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.522668719291687,
+      "entailment": 0.0002161264419555664,
+      "neutral": 0.0059051513671875,
+      "contradiction": 0.99365234375
+    },
+    {
+      "chunk_id": "AVD-0121_ans3",
+      "text": "But not until the Constitution was amended in 1967.",
+      "char_count": 51,
+      "word_count": 9,
+      "source_name": "http://ergo.slv.vic.gov.au/explore-history/fight-rights/indigenous-rights/1967-referendum",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2807917594909668,
+      "entailment": 0.0025310516357421875,
+      "neutral": 0.9521484375,
+      "contradiction": 0.045440673828125
+    },
+    {
+      "chunk_id": "AVD-0121_ans2",
+      "text": "The word is not included in the act.",
+      "char_count": 36,
+      "word_count": 8,
+      "source_name": "https://www.forestsandreserves.vic.gov.au/__data/assets/pdf_file/0026/29168/Flora-and-Fauna-Guarantee-Act-1988.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2549060583114624,
+      "entailment": 0.0027713775634765625,
+      "neutral": 0.9775390625,
+      "contradiction": 0.0198974609375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 7928.21
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0375",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2850.07,
+  "ollama_ms": 10932.34,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "and found them to be untrue."
+      },
+      {
+        "id": "E2",
+        "quote": "Windstorms of that magnitude don’t usually happen until winter,"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports the claim that police and the FBI have investigated and found unfounded claims about the wildfires."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "and found them to be untrue."
+    },
+    {
+      "id": "E2",
+      "quote": "Windstorms of that magnitude don’t usually happen until winter,"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 477,
+    "eval_count": 75,
+    "total_duration": 8863934300,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0043",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "An 'anti-Black Lives Matter' flag replaced the American flag behind President Trump during a Waukesha campaign rally.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0043_ans1",
+      "text": "The Blue Lives Matter Flag is said to have racist symbolism which is anti Black Lives Matter.",
+      "char_count": 93,
+      "word_count": 17,
+      "source_name": "https://www.reformer.com/opinion/letters/letter-racist-symbolism-behind-the-blue-lives-matter-flag/article_ebf0cd26-2791-513a-8372-96edf1c48ae4.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6687377691268921,
+      "entailment": 0.0007014274597167969,
+      "neutral": 0.9970703125,
+      "contradiction": 0.00225067138671875
+    },
+    {
+      "chunk_id": "AVD-0043_ans2",
+      "text": "A large Blue Lives Matter Flag was behind the podium on which Donald Trump spoke at during the Waukesha rally.",
+      "char_count": 110,
+      "word_count": 20,
+      "source_name": "https://web.archive.org/web/20210525130943im_/https://www.gannett-cdn.com/-mm-/2887f5d7d58a75a6437c45e987fd994202334aff/c=0-156-3000-1844/local/-/media/2020/10/17/Rockford/ghows_gallery_ei-IR-201019800-593e424c.jpg?width=660&height=372&fit=crop&format=pjpg&auto=webp",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6225614547729492,
+      "entailment": 0.0006284713745117188,
+      "neutral": 0.004077911376953125,
+      "contradiction": 0.9951171875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1521.93
+}

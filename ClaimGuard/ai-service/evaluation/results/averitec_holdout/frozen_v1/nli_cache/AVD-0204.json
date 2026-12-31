@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0204",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Nigeria’s urban population at independence was approximately 7 million.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0204_ans1",
+      "text": "There are multiple definitions of what constitutes urban…, and they are no comparable. It is estimated that nearly two-thirds of countries utilize an administrative definition to classify urban areas, but almost all of them add an additional element such as population size, density, economic occupation or urban functions to characterize urban settings. Another 49 countries utilize only population size and density, but this number doubles when it is used in conjunction with other criteria. Things are made more complicated when analyzing population thresholds used by countries. While Denmark or Iceland define urban locals when they have only 200 inhabitants or more, The Netherlands and Nigeria fix a threshold of 20,000, Mali opts for 30,000 inhabitants, and Japan’s cities known as shi refer to population of 50,000 inhabitants or more.",
+      "char_count": 844,
+      "word_count": 129,
+      "source_name": "https://www.un.org/en/development/desa/population/events/pdf/expert/27/papers/II/paper-Moreno-final.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.490596204996109,
+      "entailment": 0.00791168212890625,
+      "neutral": 0.98779296875,
+      "contradiction": 0.004505157470703125
+    },
+    {
+      "chunk_id": "AVD-0204_ans2",
+      "text": "In 1960, Nigeria was granted political independence as a sovereign state under the 1960 Constitution which provided for a parliamentary system of government, 3 regions (Northern, Eastern and Western Regions), a bicameral legislative framework at the federal (Senate and House of Representatives) and regional levels (House of Assembly and House of Chiefs) with the legislative powers of government delineated into three categories or lists – exclusive, concurrent and residual.",
+      "char_count": 477,
+      "word_count": 69,
+      "source_name": "https://guardian.ng/life/the-fight-for-nigerian-independence/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.43660080432891846,
+      "entailment": 0.0004115104675292969,
+      "neutral": 0.99951171875,
+      "contradiction": 0.00029349327087402344
+    },
+    {
+      "chunk_id": "AVD-0204_ans3",
+      "text": "6.956 million.",
+      "char_count": 14,
+      "word_count": 2,
+      "source_name": "https://population.un.org/wup/Download/Files/WUP2018-F03-Urban_Population.xls",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3927586078643799,
+      "entailment": 0.003475189208984375,
+      "neutral": 0.994140625,
+      "contradiction": 0.00238800048828125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 6704.68
+}

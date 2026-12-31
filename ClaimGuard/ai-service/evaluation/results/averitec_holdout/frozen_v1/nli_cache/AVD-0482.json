@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0482",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Donald Trump said: \"When asked if he supports cutting police funding, Joe Biden replied, ‘Yes, absolutely.’\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0482_ans1",
+      "text": "Biden has said \"I don't support defunding the police,\"",
+      "char_count": 54,
+      "word_count": 9,
+      "source_name": "https://web.archive.org/web/20210119033709/https://www.cbsnews.com/news/biden-federal-aid-police-epartments-defunding/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6879320740699768,
+      "entailment": 0.0001653432846069336,
+      "neutral": 0.0005660057067871094,
+      "contradiction": 0.99951171875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1134.8
+}

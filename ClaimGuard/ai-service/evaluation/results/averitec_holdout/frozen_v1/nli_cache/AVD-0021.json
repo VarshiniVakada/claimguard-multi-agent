@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0021",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Viral video purportedly shows Pakistani opposition MPs chanted ‘Modi, Modi’ (India's PM) inside the Pakistani Parliament",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0021_ans1",
+      "text": "A detailed report of the proceedings are detailed in a report in the Dawn, there is no mention of people shouting Modi Modi. But people did shout 'voting, voting'",
+      "char_count": 162,
+      "word_count": 29,
+      "source_name": "https://www.dawn.com/news/1587131",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5671514272689819,
+      "entailment": 0.0014772415161132812,
+      "neutral": 0.990234375,
+      "contradiction": 0.00824737548828125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1242.77
+}

@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0432",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 4507.7,
+  "ollama_ms": 14318.33,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The order does not allow the White House to “take over” electrical grids."
+      },
+      {
+        "id": "E2",
+        "quote": "This oversight is in addition to the federal oversight."
+      },
+      {
+        "id": "E3",
+        "quote": "Federal Energy Regulatory Commission (FERC) imposes mandatory reliability standards on all generation and transmission owners that tie into power grid."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish all material facts, specifically the scope of the executive order and the White House's role in the electrical grids."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The order does not allow the White House to “take over” electrical grids."
+    },
+    {
+      "id": "E2",
+      "quote": "This oversight is in addition to the federal oversight."
+    },
+    {
+      "id": "E3",
+      "quote": "Federal Energy Regulatory Commission (FERC) imposes mandatory reliability standards on all generation and transmission owners that tie into power grid."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 547,
+    "eval_count": 120,
+    "total_duration": 12275574600,
+    "done_reason": "stop"
+  }
+}

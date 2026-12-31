@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0148",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1302.21,
+  "ollama_ms": 11045.9,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "cost 300,000 jobs"
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim is supported by a single evidence with a direct quote."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "cost 300,000 jobs"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 368,
+    "eval_count": 47,
+    "total_duration": 8995072500,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0490",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Kenosha police allowed Kyle Rittenhouse to walk away after he killed two protesters and injured a third with an AR-15-style rifle.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0490_ans3",
+      "text": "Kenosha Police Chief Daniel Miskinis defended his department’s actions in an Aug. 28, 2020 news conference, saying the police in the vehicles didn’t see Rittenhouse as a threat and wouldn’t have heard yelling from the crowd over other noise. He said officers were more focused on the injuries and what happened down the street.",
+      "char_count": 327,
+      "word_count": 54,
+      "source_name": "https://web.archive.org/web/20210127064022/https://www.jsonline.com/story/news/local/milwaukee/2020/08/28/kenosha-protest-shootings-police-update-jacob-blake-rittenhouse/5660649002/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5791832208633423,
+      "entailment": 0.0254058837890625,
+      "neutral": 0.84375,
+      "contradiction": 0.130859375
+    },
+    {
+      "chunk_id": "AVD-0490_ans1",
+      "text": "According to eyewitness videos and the criminal complaint, Rittenhouse shot and killed Rosenbaum in a parking lot after Rosenbaum chased him and tried to grab his gun. Rittenhouse then began running slowly down the street, but tripped and fell as a crowd began to follow him. While he was on the ground, Huber approached him with a skateboard in one hand and reached for Rittenhouse’s gun with the other. Rittenhouse fired one round that hit Huber in the chest and killed him. Rittenhouse sat up and pointed his gun at Grosskreutz, who took a step back but then moved toward Rittenhouse. He fired a shot that hit Grosskreutz in the arm.",
+      "char_count": 636,
+      "word_count": 111,
+      "source_name": "https://web.archive.org/web/20210127064022/https://www.jsonline.com/story/news/crime/2020/08/27/kyle-rittenhouse-charged-shooting-killing-jacob-blake-protesters/5651016002/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5440640449523926,
+      "entailment": 0.0010900497436523438,
+      "neutral": 0.6533203125,
+      "contradiction": 0.345458984375
+    },
+    {
+      "chunk_id": "AVD-0490_ans2",
+      "text": "Afterward, video footage showed Rittenhouse approaching police vehicles with his hands raised. Several vehicles passed him after he waved toward the first. A voice can be heard yelling, \"Hey, he just shot them! Hey, dude right here just shot them!\" Another voice on a police loudspeaker is heard saying, \"Someone injured, straight ahead.\"",
+      "char_count": 338,
+      "word_count": 53,
+      "source_name": "https://web.archive.org/web/20210127064022/https://www.jsonline.com/story/news/2020/08/26/kenosha-shooting-details-videos-show-scenes-wisconsin-protest/3442031001/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5279979705810547,
+      "entailment": 0.005672454833984375,
+      "neutral": 0.46044921875,
+      "contradiction": 0.5341796875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 6015.3
+}

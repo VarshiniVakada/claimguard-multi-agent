@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0164",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 5666.39,
+  "ollama_ms": 9983.79,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "plugging videos from the conspiracy group QAnon"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E4",
+        "quote": "QAnon is a nonsensical and evidence-free mega-conspiracy theory"
+      }
+    ],
+    "reason": "Evidence does not establish that Radio Quebec is a conspiracy network banned by Facebook."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "plugging videos from the conspiracy group QAnon"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E4",
+      "quote": "QAnon is a nonsensical and evidence-free mega-conspiracy theory"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 580,
+    "eval_count": 76,
+    "total_duration": 7963660000,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "case_id": "AVD-0131",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 6906.8,
+  "ollama_ms": 10206.71,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E2",
+        "quote": "She’s an Indian MP representing the Bharatiya Janata Party for the state of Chandigarh."
+      },
+      {
+        "id": "E4",
+        "quote": "In August 2017 and January 2018."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E3",
+        "quote": "There is no record of her saying this."
+      }
+    ],
+    "reason": "Evidence does not establish all material facts."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E4",
+      "quote": "In August 2017 and January 2018."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E3",
+      "quote": "There is no record of her saying this."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 535,
+    "eval_count": 96,
+    "total_duration": 8146725900,
+    "done_reason": "stop"
+  }
+}

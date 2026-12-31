@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0256",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 2051.78,
+  "ollama_ms": 10841.08,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Amy Coney Barrett fought to undermine health care for millions in her attack on the Affordable Care Act, and publicly criticized Chief Justice John Roberts for his decision to uphold the law."
+      },
+      {
+        "id": "E2",
+        "quote": "Barrett criticized Chief Justice Roberts for his opinion in NFIB v. Sebelius, which upheld the ACA against a constitutional challenge, saying he “pushed the Affordable Care Act beyond its plausible meaning to save the statute."
+      }
+    ],
+    "opposing": [],
+    "reason": ""
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Amy Coney Barrett fought to undermine health care for millions in her attack on the Affordable Care Act, and publicly criticized Chief Justice John Roberts for his decision to uphold the law."
+    },
+    {
+      "id": "E2",
+      "quote": "Barrett criticized Chief Justice Roberts for his opinion in NFIB v. Sebelius, which upheld the ACA against a constitutional challenge, saying he “pushed the Affordable Care Act beyond its plausible meaning to save the statute."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 434,
+    "eval_count": 117,
+    "total_duration": 8784175600,
+    "done_reason": "stop"
+  }
+}

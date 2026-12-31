@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0031",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Paul Pogba, who plays for Manchester United and the French national team, retired from international football in response to French President Macron’s comments on Islamist terrorism.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0031_ans1",
+      "text": "I am appalled, angry, shocked and some ‘media’ sources use me to make total fake headlines in the sensible subject of French current events and adding my religion and the French National Team to the pot,” Pogba posted on Instagram. “I am taking legal action against the publishers and spreaders of these 100% Fake News,” he added.",
+      "char_count": 330,
+      "word_count": 57,
+      "source_name": "https://punchng.com/pogba-denies-quitting-france-team-over-macrons-comment/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.38876640796661377,
+      "entailment": 8.684396743774414e-05,
+      "neutral": 0.007801055908203125,
+      "contradiction": 0.9921875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1587.29
+}

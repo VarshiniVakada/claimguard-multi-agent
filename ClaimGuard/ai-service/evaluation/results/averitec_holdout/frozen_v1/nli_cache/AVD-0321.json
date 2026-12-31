@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0321",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "The White House blocked a plan to send facemasks to every household in April 2020.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0321_ans1",
+      "text": "The only thing about Moynihan’s claim that is incorrect is the typo “facemarks.” It is terrifyingly clear that the federal government had a plan to ship face masks to every household in the U.S to battle a pandemic that would eventually kill more than 200,000 people. But cautious optimism caused the plan to be sidelined. For better or worse, this claim is legit.",
+      "char_count": 364,
+      "word_count": 63,
+      "source_name": "https://twitter.com/donmoyn/status/1306614873502224385",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4808766543865204,
+      "entailment": 0.003604888916015625,
+      "neutral": 0.99560546875,
+      "contradiction": 0.001010894775390625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1645.85
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0207",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 863.78,
+  "ollama_ms": 10742.17,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "No, There is not enough information. No answer could be found."
+      },
+      {
+        "id": "E1",
+        "quote": "No, There is not enough information. No answer could be found."
+      }
+    ],
+    "reason": "Evidence does not establish all material facts."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "No, There is not enough information. No answer could be found."
+    },
+    {
+      "id": "E1",
+      "quote": "No, There is not enough information. No answer could be found."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 340,
+    "eval_count": 72,
+    "total_duration": 8689655600,
+    "done_reason": "stop"
+  }
+}

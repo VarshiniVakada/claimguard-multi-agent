@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0402",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1940.48,
+  "ollama_ms": 16090.89,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Masks serve primarily to reduce the emissions of virus-laden droplets by people when they cough, sneeze, sing, talk or simply breathe, but they can also help prevent the inhalation of droplets by the person wearing them."
+      },
+      {
+        "id": "E2",
+        "quote": "Large respiratory droplets -- which act like projectiles before being pulled toward the ground by gravity -- are thought to be the main driver of SARS-CoV-2 transmission"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish that masks do not help prevent the spread of coronavirus."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Masks serve primarily to reduce the emissions of virus-laden droplets by people when they cough, sneeze, sing, talk or simply breathe, but they can also help prevent the inhalation of droplets by the person wearing them."
+    },
+    {
+      "id": "E2",
+      "quote": "Large respiratory droplets -- which act like projectiles before being pulled toward the ground by gravity -- are thought to be the main driver of SARS-CoV-2 transmission"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 429,
+    "eval_count": 133,
+    "total_duration": 14007981400,
+    "done_reason": "stop"
+  }
+}

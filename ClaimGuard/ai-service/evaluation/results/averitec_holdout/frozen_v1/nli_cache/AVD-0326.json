@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0326",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Joe Biden was the first in his family to go to college.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0326_ans1",
+      "text": "He was a maternal great-grandfather of Joe Biden, the 46th and current president of the United States.",
+      "char_count": 102,
+      "word_count": 17,
+      "source_name": "https://www.wikiwand.com/en/Edward_Francis_Blewitt",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.696997880935669,
+      "entailment": 0.00030803680419921875,
+      "neutral": 0.99658203125,
+      "contradiction": 0.0028934478759765625
+    },
+    {
+      "chunk_id": "AVD-0326_ans2",
+      "text": "Blewitt attended Lafayette College, US, serving as class president, and earned a Bachelor of Science degree in civil engineering in 1879.",
+      "char_count": 137,
+      "word_count": 21,
+      "source_name": "https://www.wikiwand.com/en/Edward_Francis_Blewitt",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4652504026889801,
+      "entailment": 0.0001583099365234375,
+      "neutral": 0.0084381103515625,
+      "contradiction": 0.9912109375
+    },
+    {
+      "chunk_id": "AVD-0326_ans3",
+      "text": "One",
+      "char_count": 3,
+      "word_count": 1,
+      "source_name": "https://www.washingtonpost.com/investigations/echoes-of-bidens-1987-plagiarism-scandal-continue-to-reverberate/2019/06/05/dbaf3716-7292-11e9-9eb4-0828f5389013_story.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.04097411036491394,
+      "entailment": 0.0006222724914550781,
+      "neutral": 0.9990234375,
+      "contradiction": 0.00040984153747558594
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1932.32
+}

@@ -1,0 +1,49 @@
+{
+  "case_id": "AVD-0190",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1820.5,
+  "ollama_ms": 18488.95,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "If he said he would create 550 million new jobs, it likely would have been picked up by media outlets, yet none appear to have done so on Oct. 2 or any other date."
+      },
+      {
+        "id": "E2",
+        "quote": "There is no record of Biden making the remark on Oct. 2. It appears to be a misrepresentation of Biden saying in Michigan that he wants to create 5 million new manufacturing and technology jobs."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "There is no record of Biden making the remark on Oct. 2. It appears to be a misrepresentation of Biden saying in Michigan that he wants to create 5 million new manufacturing and technology jobs."
+      }
+    ],
+    "reason": "Evidence directly refutes a material component of the claim."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "If he said he would create 550 million new jobs, it likely would have been picked up by media outlets, yet none appear to have done so on Oct. 2 or any other date."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 428,
+    "eval_count": 179,
+    "total_duration": 16457234000,
+    "done_reason": "stop"
+  }
+}

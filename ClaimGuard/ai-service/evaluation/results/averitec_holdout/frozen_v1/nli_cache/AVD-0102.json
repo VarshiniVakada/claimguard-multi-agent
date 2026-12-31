@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0102",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "The Tanishq jewellery store in Gandhidham, Gujarat, India was attacked following a negative reaction to an advertisement.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0102_ans2",
+      "text": "No \"attack\" as such took place however staff members were threatened and requested to apologise for the advertisement resulting in an apology note being displayed at the store.",
+      "char_count": 176,
+      "word_count": 28,
+      "source_name": "https://web.archive.org/web/20210524224630/https://www.ndtv.com/india-news/threats-made-at-tanishq-store-in-gujarat-police-patrolling-area-cops-2309886",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5929929614067078,
+      "entailment": 0.00011372566223144531,
+      "neutral": 0.0017137527465820312,
+      "contradiction": 0.998046875
+    },
+    {
+      "chunk_id": "AVD-0102_ans3",
+      "text": "2 people, and they forced the staff to put out an apology",
+      "char_count": 57,
+      "word_count": 12,
+      "source_name": "https://twitter.com/vimoh/status/1316447085210734592",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.20435063540935516,
+      "entailment": 0.0016088485717773438,
+      "neutral": 0.99560546875,
+      "contradiction": 0.0029697418212890625
+    },
+    {
+      "chunk_id": "AVD-0102_ans1",
+      "text": "The advert showed an interfaith couple.",
+      "char_count": 39,
+      "word_count": 6,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.18893077969551086,
+      "entailment": 0.0007061958312988281,
+      "neutral": 0.99609375,
+      "contradiction": 0.003055572509765625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 5565.18
+}

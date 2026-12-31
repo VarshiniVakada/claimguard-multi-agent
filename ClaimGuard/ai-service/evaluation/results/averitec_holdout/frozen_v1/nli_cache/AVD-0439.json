@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0439",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "In Massachusetts, \"anybody can go vote for anybody so long as they have their information. … They're not even checking IDs at the polling stations.\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0439_ans3",
+      "text": "Massachusetts does not require everyone to show a government-issued photo ID in order to vote, but there are some instances when people will be asked to show identification before voting.",
+      "char_count": 187,
+      "word_count": 30,
+      "source_name": "https://web.archive.org/web/20201124094740/https://votingrights.news21.com/article/election-fraud/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7098789215087891,
+      "entailment": 0.0035610198974609375,
+      "neutral": 0.2349853515625,
+      "contradiction": 0.76123046875
+    },
+    {
+      "chunk_id": "AVD-0439_ans1",
+      "text": "No it is illegal: Section 26: Illegal voting or attempt to vote Section 26. Whoever, knowing that he is not a qualified voter in any place, wilfully votes or attempts to vote therein; whoever votes or attempts to vote more than once on his own name, his name having been registered more than once; whoever votes or attempts to vote in more than one voting precinct or town, his name having been registered in more than one voting precinct or town; whoever votes or attempts to vote in any name other than his own, or knowingly casts or attempts to cast more than one ballot at one time of balloting; or whoever votes or attempts to vote otherwise illegally, shall be punished by a fine of not more than ten",
+      "char_count": 706,
+      "word_count": 130,
+      "source_name": "https://web.archive.org/web/20210213033850/https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter56/Section26",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.44024521112442017,
+      "entailment": 0.01204681396484375,
+      "neutral": 0.86962890625,
+      "contradiction": 0.11822509765625
+    },
+    {
+      "chunk_id": "AVD-0439_ans2",
+      "text": "or whoever votes or attempts to vote otherwise illegally, shall be punished by a fine of not more than ten thousand dollars or by imprisonment for not more than five years, or both.",
+      "char_count": 181,
+      "word_count": 33,
+      "source_name": "https://web.archive.org/web/20210213033850/https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter56/Section26",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.31664130091667175,
+      "entailment": 0.004528045654296875,
+      "neutral": 0.15576171875,
+      "contradiction": 0.83984375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 7002.76
+}

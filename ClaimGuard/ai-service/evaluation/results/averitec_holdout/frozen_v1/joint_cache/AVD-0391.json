@@ -1,0 +1,58 @@
+{
+  "case_id": "AVD-0391",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1392.24,
+  "ollama_ms": 14949.04,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Major League Baseball gave up its tax-exempt status in 2007."
+      },
+      {
+        "id": "E3",
+        "quote": "The league voluntarily gave up their tax-exempt status in 2015."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "NBA league office has never been classified as tax-exempt."
+      }
+    ],
+    "reason": "Evidence directly refutes material components of the claim."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Major League Baseball gave up its tax-exempt status in 2007."
+    },
+    {
+      "id": "E3",
+      "quote": "The league voluntarily gave up their tax-exempt status in 2015."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "NBA league office has never been classified as tax-exempt."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 392,
+    "eval_count": 99,
+    "total_duration": 12926377800,
+    "done_reason": "stop"
+  }
+}

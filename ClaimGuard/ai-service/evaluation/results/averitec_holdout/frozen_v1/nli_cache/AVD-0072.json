@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0072",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "India's imports from China increased by 27% during the period April-August 2020.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0072_ans2",
+      "text": "For the seven months of 2020, India’s imports from China have reached USD 32.2 billion. However, It is still down by 24.7% year-on-year, mainly because of the record slump in April and May.",
+      "char_count": 189,
+      "word_count": 33,
+      "source_name": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-imports-from-china",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7492566108703613,
+      "entailment": 0.00044465065002441406,
+      "neutral": 0.0011386871337890625,
+      "contradiction": 0.99853515625
+    },
+    {
+      "chunk_id": "AVD-0072_ans4",
+      "text": "Imports from China decline by 27.63% during April-August 2020: Piyush Goyal \"India's imports from China have declined by 27.63 per cent during April-August, 2020-21 over the corresponding period of the previous year,\"",
+      "char_count": 217,
+      "word_count": 32,
+      "source_name": "https://www.businesstoday.in/current/economy-politics/imports-from-china-decline-by-27-63-during-april-august-2020-piyush-goyal/story/416674.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7273130416870117,
+      "entailment": 0.001316070556640625,
+      "neutral": 0.001071929931640625,
+      "contradiction": 0.99755859375
+    },
+    {
+      "chunk_id": "AVD-0072_ans3",
+      "text": "India’s imports from China had fallen to a record low of USD 3.2 billion both in the months of April and May, coinciding with the pandemic induced lockdowns. Imports subsequently rose to USD 4.8 billion in June and further to USD 5.6 billion in July, almost back to the pre-lockdown level of USD 5.8 billion reported in March. It was mainly due to increased import of Chinese medical supplies.",
+      "char_count": 393,
+      "word_count": 69,
+      "source_name": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-imports-from-china",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6771060228347778,
+      "entailment": 0.0009636878967285156,
+      "neutral": 0.01026153564453125,
+      "contradiction": 0.98876953125
+    },
+    {
+      "chunk_id": "AVD-0072_ans1",
+      "text": "Despite working out several feasible options to protect the trade industry, the India-China trade faced a decline of 12.4 per cent in the initial two months of COVID-19. The Economic Times and Global Times reported that from January to February, India’s imports from China were as less as US$ 9.5 billion and India’s exports to China had dropped by US$ 2.5 billion (inferred from the Chinese Customs Data). Though the imports and the exports have dropped, the trade deficit is still significant.",
+      "char_count": 495,
+      "word_count": 82,
+      "source_name": "https://www.cppr.in/wp-content/uploads/2020/07/CPPR-CSS-working-paper-003-2020.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6573624610900879,
+      "entailment": 0.002819061279296875,
+      "neutral": 0.96337890625,
+      "contradiction": 0.033599853515625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 6446.34
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0331",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Ventura County election officials are reducing voting locations in order to limit in-person voter turnout.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0331_ans1",
+      "text": "Reductions in voting stations are across the board some examples are Sacramento County opened 84 vote centers for the March primary, but has only secured 39 sites for the November election. In Santa Barbara, officials are reducing the number of in-person voting sites from 86 to 25.",
+      "char_count": 282,
+      "word_count": 47,
+      "source_name": "https://web.archive.org/web/20201231224227/https://www.kqed.org/news/11832331/newsom-signs-plan-for-polling-place-changes-in-face-of-pandemic",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.648952066898346,
+      "entailment": 0.01082611083984375,
+      "neutral": 0.9736328125,
+      "contradiction": 0.0156402587890625
+    },
+    {
+      "chunk_id": "AVD-0331_ans2",
+      "text": "Facing the uncertainty of an election conducted during the COVID-19 pandemic, state officials are encouraging vote-by-mail and sending every California voter a ballot",
+      "char_count": 166,
+      "word_count": 23,
+      "source_name": "https://web.archive.org/web/20201231224227/https://www.kqed.org/news/11832331/newsom-signs-plan-for-polling-place-changes-in-face-of-pandemic",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5089961290359497,
+      "entailment": 0.0010232925415039062,
+      "neutral": 0.99609375,
+      "contradiction": 0.003116607666015625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2069.53
+}

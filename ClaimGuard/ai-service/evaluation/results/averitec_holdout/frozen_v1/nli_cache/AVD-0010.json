@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0010",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "You see the number today? 33.1 GDP. The biggest in the history of our country by almost triple, right? Almost triple. Now it’s very much bigger than any GDP we’ve ever had. You have to go back to the 1950s, and then it’s less than half. This is the greatest number, 33.1 percent.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0010_ans1",
+      "text": "28.1 percent in 1953",
+      "char_count": 20,
+      "word_count": 4,
+      "source_name": "https://www.stlouisfed.org/on-the-economy/2017/april/us-manufacturing-really-declining",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5250124931335449,
+      "entailment": 0.58935546875,
+      "neutral": 0.37158203125,
+      "contradiction": 0.039276123046875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1322.14
+}

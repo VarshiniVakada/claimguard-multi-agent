@@ -1,0 +1,54 @@
+{
+  "case_id": "AVD-0243",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 5155.95,
+  "ollama_ms": 17142.42,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "I think if you count all the cases of minimally symptomatic or asymptomatic infection, that probably brings the mortality down to around 1% which means this is 10 times more lethal than the seasonal flu."
+      },
+      {
+        "id": "E3",
+        "quote": "Approximately 1-2%"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Seasonal flu kills about 0.1% of infected people, depending on the strain."
+      }
+    ],
+    "reason": "Evidence supports the claim that COVID-19 is more lethal than seasonal flu, with mortality rates of 1% and 1-2%, respectively."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E3",
+      "quote": "Approximately 1-2%"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "Seasonal flu kills about 0.1% of infected people, depending on the strain."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 492,
+    "eval_count": 143,
+    "total_duration": 15112404900,
+    "done_reason": "stop"
+  }
+}

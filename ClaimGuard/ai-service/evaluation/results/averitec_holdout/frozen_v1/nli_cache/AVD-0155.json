@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0155",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "COVID-19 had caused zero deaths in people under 20.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0155_ans1",
+      "text": "There has been 168 deaths in people below the age of 20",
+      "char_count": 55,
+      "word_count": 12,
+      "source_name": "https://web.archive.org/web/20210118053623/https://covid.cdc.gov/covid-data-tracker/#demographics",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5490906834602356,
+      "entailment": 0.00021016597747802734,
+      "neutral": 0.00041794776916503906,
+      "contradiction": 0.99951171875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 802.71
+}

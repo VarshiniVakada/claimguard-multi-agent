@@ -1,0 +1,339 @@
+{
+  "case_id": "CG-0341",
+  "expected_label": "CONTRADICTORY",
+  "complaint_text": "My pressure cooker purchase from Nila Consumer Goods cost ₹2499. After delivery in Hyderabad, the product description did not match the item. I contacted the seller and want a refund review under the seller's stated policy.",
+  "evidence": [
+    {
+      "evidence_id": "0341-E1",
+      "file_name": "purchase_or_order_record.txt",
+      "evidence_type": "Purchase or order record",
+      "evidence_text": "Record CGORD100379. Seller: Nila Consumer Goods. Product: pressure cooker. Amount: INR 2499. Recorded purchase/delivery date: 2025-01-02."
+    },
+    {
+      "evidence_id": "0341-E2",
+      "file_name": "second_record.txt",
+      "evidence_type": "Amount discrepancy",
+      "evidence_text": "Separate record for CGORD100379. Seller: Nila Consumer Goods. Product: pressure cooker. Amount: INR 2499. Recorded purchase/delivery date: 2026-02-05. Invoice summary states INR 2499; payment ledger extract states INR 2999. The amount paid needs reconciliation."
+    },
+    {
+      "evidence_id": "0341-E3",
+      "file_name": "consumer_statement.txt",
+      "evidence_type": "Consumer statement",
+      "evidence_text": "Consumer reports that the product description did not match the item. The consumer identifies order CGORD100379 and requests a refund review under the seller's stated policy."
+    }
+  ],
+  "latency_ms": 3375.07,
+  "response": {
+    "success": true,
+    "total_indexed_chunks": 3,
+    "claim_count": 3,
+    "gateway": {
+      "decision": "INSUFFICIENT",
+      "sufficiency_score": 0.3884,
+      "avg_support_score": 0.1407,
+      "avg_reliability_score": 0.42,
+      "coverage_score": 0.8,
+      "max_contradiction_risk": 0.0015,
+      "total_claims": 3,
+      "supported_claims": 0,
+      "partially_supported_claims": 0,
+      "contradicted_claims": 0,
+      "unsupported_claims": 3,
+      "recommended_action": "ABSTAIN_REQUEST_EVIDENCE",
+      "rationale": "Available evidence is too weak or missing to verify the complaint safely. The gateway abstains from a verdict and requests missing proof.",
+      "detected_conflicts": [],
+      "missing_evidence": [
+        "Official tax invoice, purchase receipt, or UPI/bank payment proof",
+        "Authorized service center inspection report or timestamped defect photos"
+      ],
+      "thresholds": {
+        "high_sufficiency": 0.6,
+        "low_sufficiency": 0.4,
+        "contradiction_risk": 0.55
+      }
+    },
+    "claim_assessments": [
+      {
+        "claim": {
+          "claim_id": "claim_1",
+          "text": "My pressure cooker purchase from Nila Consumer Goods cost ₹2499.",
+          "claim_type": "purchase",
+          "entities": {
+            "order_ids": [],
+            "amounts": [
+              "₹2499"
+            ],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.225,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.42,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0341-E2_1",
+            "text": "Separate record for CGORD100379. Seller: Nila Consumer Goods. Product: pressure cooker. Amount: INR 2499. Recorded purchase/delivery date: 2026-02-05. Invoice summary states INR 2499; payment ledger extract states INR 2999. The amount paid needs reconciliation.",
+            "source_name": "0341-E2_second_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.7128,
+            "reliability_score": 0.42,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.002,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9947,
+            "combined_score": 0.3971,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0341-E1_1",
+            "text": "Record CGORD100379. Seller: Nila Consumer Goods. Product: pressure cooker. Amount: INR 2499. Recorded purchase/delivery date: 2025-01-02.",
+            "source_name": "0341-E1_purchase_or_order_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.7658,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.002,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9947,
+            "combined_score": 0.3911,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0341-E3_1",
+            "text": "Consumer reports that the product description did not match the item. The consumer identifies order CGORD100379 and requests a refund review under the seller's stated policy.",
+            "source_name": "0341-E3_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.2213,
+            "reliability_score": 0.33,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9693,
+            "combined_score": 0.193,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_2",
+          "text": "After delivery in Hyderabad, the product description did not match the item.",
+          "claim_type": "defect",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": [
+              "did not match"
+            ]
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.078,
+        "contradiction_risk": 0.0015,
+        "best_reliability": 0.42,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0341-E3_1",
+            "text": "Consumer reports that the product description did not match the item. The consumer identifies order CGORD100379 and requests a refund review under the seller's stated policy.",
+            "source_name": "0341-E3_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.5899,
+            "reliability_score": 0.33,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0015,
+            "contradiction_score": 0.0045,
+            "neutral_score": 0.994,
+            "combined_score": 0.3208,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0341-E2_1",
+            "text": "Separate record for CGORD100379. Seller: Nila Consumer Goods. Product: pressure cooker. Amount: INR 2499. Recorded purchase/delivery date: 2026-02-05. Invoice summary states INR 2499; payment ledger extract states INR 2999. The amount paid needs reconciliation.",
+            "source_name": "0341-E2_second_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.264,
+            "reliability_score": 0.42,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0013,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9744,
+            "combined_score": 0.2398,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0341-E1_1",
+            "text": "Record CGORD100379. Seller: Nila Consumer Goods. Product: pressure cooker. Amount: INR 2499. Recorded purchase/delivery date: 2025-01-02.",
+            "source_name": "0341-E1_purchase_or_order_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.2674,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0013,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9245,
+            "combined_score": 0.2165,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_3",
+          "text": "I contacted the seller.",
+          "claim_type": "general",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.1192,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.42,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0341-E3_1",
+            "text": "Consumer reports that the product description did not match the item. The consumer identifies order CGORD100379 and requests a refund review under the seller's stated policy.",
+            "source_name": "0341-E3_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.4277,
+            "reliability_score": 0.33,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "entailment",
+            "entailment_score": 0.5429,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.4571,
+            "combined_score": 0.4281,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0341-E2_1",
+            "text": "Separate record for CGORD100379. Seller: Nila Consumer Goods. Product: pressure cooker. Amount: INR 2499. Recorded purchase/delivery date: 2026-02-05. Invoice summary states INR 2499; payment ledger extract states INR 2999. The amount paid needs reconciliation.",
+            "source_name": "0341-E2_second_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.3337,
+            "reliability_score": 0.42,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.2826,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.992,
+            "combined_score": 0.3486,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0341-E1_1",
+            "text": "Record CGORD100379. Seller: Nila Consumer Goods. Product: pressure cooker. Amount: INR 2499. Recorded purchase/delivery date: 2025-01-02.",
+            "source_name": "0341-E1_purchase_or_order_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.3179,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.2826,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.992,
+            "combined_score": 0.3185,
+            "conflict_notes": []
+          }
+        ]
+      }
+    ],
+    "approaches": {
+      "ordinary_llm": {
+        "approach": "ordinary_llm",
+        "label": "Approach 1: Ordinary LLM (No Retrieval)",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": false,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "basic_rag": {
+        "approach": "basic_rag",
+        "label": "Approach 2: Basic RAG Pipeline",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": true,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [
+          "0341-E1_purchase_or_order_record.txt",
+          "0341-E2_second_record.txt",
+          "0341-E3_consumer_statement.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "claimguard": {
+        "approach": "claimguard",
+        "label": "Approach 3: Complete ClaimGuard (with Evidence Sufficiency Gateway)",
+        "assessment": "Gateway Decision: INSUFFICIENT (score=0.39). ClaimGuard abstains from approving or rejecting this claim. Please upload: Official tax invoice, purchase receipt, or UPI/bank payment proof; Authorized service center inspection report or timestamped defect photos.",
+        "verdict": "INSUFFICIENT",
+        "used_retrieval": true,
+        "used_reliability_scoring": true,
+        "used_nli": true,
+        "used_sufficiency_gateway": true,
+        "citations": [
+          "0341-E2_second_record.txt",
+          "0341-E1_purchase_or_order_record.txt",
+          "0341-E3_consumer_statement.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      }
+    }
+  }
+}

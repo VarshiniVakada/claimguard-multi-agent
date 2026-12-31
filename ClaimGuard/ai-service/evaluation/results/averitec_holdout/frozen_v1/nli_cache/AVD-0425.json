@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0425",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Voters in North Carolina can send their Mail-in vote and then go to the polling place to vote again to check that their mail-in vote has been counted.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0425_ans2",
+      "text": "North Carolina offers a few ways to check the status of your absentee by-mail ballot without leaving your home. Voters can: Check your voter record at the State Board’s Voter Search Tool to find out whether your ballot was accepted by your county board of elections. This information will appear in the voter record after a ballot has been accepted. Sign up for BallotTrax, when it launches in the next few days, to track your ballot through the system. BallotTrax is a new service that will allow voters to track their ballot through the mail and confirm receipt by the county board of elections, much like they can track their online order or pizza delivery. When it launches, a link will be available at NCSBE.gov. Contact your county board of",
+      "char_count": 746,
+      "word_count": 130,
+      "source_name": "https://web.archive.org/web/20210422202739/https://www.ncsbe.gov/news/press-releases/2020/09/03/message-karen-brinson-bell-nc-voters",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7307471036911011,
+      "entailment": 0.04754638671875,
+      "neutral": 0.1619873046875,
+      "contradiction": 0.79052734375
+    },
+    {
+      "chunk_id": "AVD-0425_ans3",
+      "text": "online order or pizza delivery. When it launches, a link will be available at NCSBE.gov. Contact your county board of elections if you have questions about your ballot status.",
+      "char_count": 175,
+      "word_count": 29,
+      "source_name": "https://web.archive.org/web/20210422202739/https://www.ncsbe.gov/news/press-releases/2020/09/03/message-karen-brinson-bell-nc-voters",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6486465334892273,
+      "entailment": 0.00485992431640625,
+      "neutral": 0.99169921875,
+      "contradiction": 0.0032825469970703125
+    },
+    {
+      "chunk_id": "AVD-0425_ans1",
+      "text": "It is illegal to vote twice in an election. N.C.G.S. § 163-275(7) makes it a Class I felony for a voter, “with intent to commit a fraud to register or vote at more than one precinct or more than one time…in the same primary or election.” Attempting to vote twice in an election or soliciting someone to do so also is a violation of North Carolina law.",
+      "char_count": 351,
+      "word_count": 67,
+      "source_name": "https://web.archive.org/web/20210422202739/https://www.ncsbe.gov/news/press-releases/2020/09/03/message-karen-brinson-bell-nc-voters",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5724765062332153,
+      "entailment": 0.0007276535034179688,
+      "neutral": 0.00414276123046875,
+      "contradiction": 0.9951171875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 7133.82
+}

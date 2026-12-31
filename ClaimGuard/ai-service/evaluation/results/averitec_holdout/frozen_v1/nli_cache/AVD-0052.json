@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0052",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "People who do not vote for the Bharatiya Janata Party (BJP) in the 2020 elections will not get the COVID vaccine free of cost.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0052_ans1",
+      "text": "A senior BJP leader denied the claims and said the party had plans according to their manifesto to vaccinate everyone",
+      "char_count": 117,
+      "word_count": 20,
+      "source_name": "https://web-archive-org.translate.goog/web/20210121222119/https://www.jagran.com/elections/bihar-vidhan-sabha-nirmala-sitharaman-said-the-promise-of-free-covid-vaccine-in-bihar-election-manifesto-is-absolutely-correct-20947267.html?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-US&_x_tr_pto=wapp",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5733931064605713,
+      "entailment": 0.01549530029296875,
+      "neutral": 0.857421875,
+      "contradiction": 0.1270751953125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 997.19
+}

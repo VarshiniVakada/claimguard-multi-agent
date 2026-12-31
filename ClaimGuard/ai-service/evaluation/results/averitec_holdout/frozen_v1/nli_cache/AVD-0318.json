@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0318",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Turkish-backed armed groups did not commit human rights violations in the Syrian conflict",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0318_ans3",
+      "text": "False, Turkey did the human rights violation in Syria. U.N. reports documents kidnappings, illegal population transfers, killings and theft of property by Turkish-backed armed groups in northern Syria of Kurdish families.",
+      "char_count": 221,
+      "word_count": 31,
+      "source_name": "https://www.youtube.com/watch?v=JtwGvgAnaPE",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.759604811668396,
+      "entailment": 0.003047943115234375,
+      "neutral": 0.0019550323486328125,
+      "contradiction": 0.9951171875
+    },
+    {
+      "chunk_id": "AVD-0318_ans1",
+      "text": "The UN High Commissioner for Human Rights has urged Turkey to launch an immediate independent investigation into violations and abuses committed in parts of north, northwest and northeast Syria, which are under the control of its forces and affiliated armed groups.",
+      "char_count": 265,
+      "word_count": 41,
+      "source_name": "https://news.un.org/en/story/2020/09/1072752",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5683736205101013,
+      "entailment": 0.0008168220520019531,
+      "neutral": 0.0094146728515625,
+      "contradiction": 0.98974609375
+    },
+    {
+      "chunk_id": "AVD-0318_ans2",
+      "text": "The Office of the High Commissioner for Human Rights (UN Human Rights) is the leading UN entity on human rights. We represent the world's commitment to the promotion and protection of the full range of human rights and freedoms set out in the Universal Declaration of Human Rights.",
+      "char_count": 281,
+      "word_count": 48,
+      "source_name": "https://web.archive.org/web/20210528012509/https://www.ohchr.org/EN/AboutUs/Pages/WhoWeAre.aspx",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.21079149842262268,
+      "entailment": 0.0018825531005859375,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0008153915405273438
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2793.58
+}

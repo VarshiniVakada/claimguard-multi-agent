@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0299",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "MPs are not following workplace Covid guidance by wearing masks.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0299_ans2",
+      "text": "Amid Coronavirus fears, many MPs arrived at the Parliament wearing protective masks and were seen using sanitisers before shaking hands.",
+      "char_count": 136,
+      "word_count": 20,
+      "source_name": "https://www.gonewsindia.com/latest-news/news-and-politic/mps-wear-masks-use-sanitisers-as-coronavirus-fear-enters-parliament1-10071",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.557429313659668,
+      "entailment": 0.0010471343994140625,
+      "neutral": 0.005290985107421875,
+      "contradiction": 0.99365234375
+    },
+    {
+      "chunk_id": "AVD-0299_ans1",
+      "text": "No, Face coverings are not mandatory in offices, though are required for customers and staff in some businesses that are customer facing such as banks, building societies, post offices, premises providing professional, legal or financial services, estate agents and auction houses. Staff in these settings must wear face coverings when in areas that are open to the public",
+      "char_count": 372,
+      "word_count": 58,
+      "source_name": "https://web.archive.org/web/20201101035947/https://assets.publishing.service.gov.uk/media/5eb97e7686650c278d4496ea/working-safely-during-covid-19-offices-contact-centres-151020.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3581666946411133,
+      "entailment": 0.0024204254150390625,
+      "neutral": 0.98974609375,
+      "contradiction": 0.007617950439453125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2321.2
+}

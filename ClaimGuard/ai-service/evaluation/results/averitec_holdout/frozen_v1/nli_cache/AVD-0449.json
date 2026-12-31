@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0449",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "Kyle Rittenhouse failed to appear at his court hearing in Lake County, Illinois, on 28th August 2020 and was given an extra month to comply.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0449_ans1",
+      "text": "Rittenhouse did not appear during the livestreamed hearing. Lee Filas, spokesman for the Lake County state’s attorney, said Rittenhouse plans to hire Los Angeles-based attorney John Pierce and that Rittenhouse’s presence at Friday's hearing had been waived",
+      "char_count": 256,
+      "word_count": 37,
+      "source_name": "https://www.fox32chicago.com/news/extradition-hearing-for-kyle-rittenhouse-delayed-attorney-says-teen-acted-in-self-defense",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6033878922462463,
+      "entailment": 0.00469970703125,
+      "neutral": 0.97998046875,
+      "contradiction": 0.01525115966796875
+    },
+    {
+      "chunk_id": "AVD-0449_ans2",
+      "text": "A judge agreed Friday to delay for a month a decision on whether a 17-year-old from Illinois should be returned to Wisconsin to face charges. The judge in Waukegan, Illinois, postponed Kyle Rittenhouse's extradition hearing to Sept. 25 during a brief video conference that was streamed online. Rittenhouse asked for the delay in order to have time to hire a private attorney.",
+      "char_count": 375,
+      "word_count": 62,
+      "source_name": "https://www.fox32chicago.com/news/extradition-hearing-for-kyle-rittenhouse-delayed-attorney-says-teen-acted-in-self-defense",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5407938957214355,
+      "entailment": 0.00714111328125,
+      "neutral": 0.98681640625,
+      "contradiction": 0.005828857421875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2810.59
+}

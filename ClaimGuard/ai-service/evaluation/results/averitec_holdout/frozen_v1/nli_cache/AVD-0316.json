@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0316",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The fastest Supreme Court justice ever confirmed in the U.S. was 47 days.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0316_ans1",
+      "text": "John Paul Stevens waited the fewest number of days (19)—followed by the most recent nominee to the Court, Amy Coney Barrett (27).61",
+      "char_count": 131,
+      "word_count": 22,
+      "source_name": "https://web.archive.org/web/20210710011712/https://www.fas.org/sgp/crs/misc/R44234.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5875540971755981,
+      "entailment": 0.00495147705078125,
+      "neutral": 0.0255126953125,
+      "contradiction": 0.9697265625
+    },
+    {
+      "chunk_id": "AVD-0316_ans2",
+      "text": "Overall, the average number of days from nomination to final Senate vote is 68.2 days (or approximately 2.2 months), while the median is 69.0 days.62 Of the 9 Justices currently serving on the Court, the average number of days from nomination to final Senate vote is 72.1 days (or approximately 2.4 months), while the median is 73.0 days. Among the current Justices, Amy Coney Barrett waited the fewest number of days from nomination to confirmation (27), while Clarence Thomas waited the greatest number of days (99).",
+      "char_count": 518,
+      "word_count": 86,
+      "source_name": "https://web.archive.org/web/20210710011712/https://www.fas.org/sgp/crs/misc/R44234.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4744598865509033,
+      "entailment": 0.006595611572265625,
+      "neutral": 0.1527099609375,
+      "contradiction": 0.8408203125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3734.0
+}

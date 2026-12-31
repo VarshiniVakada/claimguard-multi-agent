@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0270",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "Sunil Gavaskar said that \"Virat Kohli has only trained against Anushka [Sharma]'s balls during the lockdown\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0270_ans2",
+      "text": "(Virat Kohli) didn’t get a chance to undertake the necessary practice. When the lockdown happened, he only practised against Anushka [Sharma]'s bowling,",
+      "char_count": 152,
+      "word_count": 22,
+      "source_name": "https://web.archive.org/web/20210501172710/https://www.indiatoday.in/sports/ipl-2020/story/sunil-gavaskar-clarifies-comments-on-virat-kohli-anushka-sharma-during-ipl-2020-match-6-1725431-2020-09-25",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7865058183670044,
+      "entailment": 0.87744140625,
+      "neutral": 0.12127685546875,
+      "contradiction": 0.0012884140014648438
+    },
+    {
+      "chunk_id": "AVD-0270_ans1",
+      "text": "He [Kohli] didn’t get a chance to undertake the necessary practice. He knows that the more he practices, he’ll improve. When the lockdown happened, he only practised against Anuskha’s bowling, we have seen the video, but nothing is going to come of that",
+      "char_count": 253,
+      "word_count": 43,
+      "source_name": "https://web.archive.org/web/20210501172710/https://www.indiatoday.in/sports/ipl-2020/story/sunil-gavaskar-clarifies-comments-on-virat-kohli-anushka-sharma-during-ipl-2020-match-6-1725431-2020-09-25",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6841286420822144,
+      "entailment": 0.54345703125,
+      "neutral": 0.44970703125,
+      "contradiction": 0.00699615478515625
+    },
+    {
+      "chunk_id": "AVD-0270_ans3",
+      "text": "Gavaskar was referring to a video clip that went viral after it was posted on a Kohli fan page. In the video, Kohli can be seen bowling to Anushka before taking to the stumps. The video then shows Anushka bowling to him.",
+      "char_count": 220,
+      "word_count": 42,
+      "source_name": "https://web.archive.org/web/20210621225218/https://indianexpress.com/article/sports/ipl/sunil-gavaskar-creates-controversy-with-comment-on-virat-kohli-and-anushka-sharma-6610086/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6551774740219116,
+      "entailment": 0.0031223297119140625,
+      "neutral": 0.55029296875,
+      "contradiction": 0.446533203125
+    },
+    {
+      "chunk_id": "AVD-0270_ans5",
+      "text": "Speaking with India Today, Gavaskar said, “Firstly, I would like to say it again. Where am I blaming her? I am not blaming her. I am only saying that the video said that she was bowling to Virat. Virat has played only that bowling during the lockdown period. It’s a tennis ball, fun game that people have to pass time during the lockdown. That’s all. Where am I blaming her for Virat’s failures?”",
+      "char_count": 396,
+      "word_count": 73,
+      "source_name": "https://web.archive.org/web/20201120034404/https://www.youtube.com/watch?v=etdAOkiKvBI&feature=youtu.be",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5138735771179199,
+      "entailment": 0.057525634765625,
+      "neutral": 0.7666015625,
+      "contradiction": 0.17578125
+    },
+    {
+      "chunk_id": "AVD-0270_ans4",
+      "text": "Anushka Sharma, India captain Virat Kohli's wife, has criticised Sunil Gavaskar for his \"distasteful\" commentary on Thursday and \"accusing a wife for her husband's game\".",
+      "char_count": 170,
+      "word_count": 25,
+      "source_name": "https://web.archive.org/web/20201117063920/https://www.espncricinfo.com/story/_/id/29967286/virat-kohli-wife-slams-sunil-gavaskar-distasteful-commentary",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5090817213058472,
+      "entailment": 0.003582000732421875,
+      "neutral": 0.66552734375,
+      "contradiction": 0.330810546875
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 7169.64
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0088",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Hyderabad Metropolitan Water Supply and Sewerage Board (HMWSSB) is delivering 1kg bleaching powder, chlorine tablets to people’s doorsteps",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0088_ans1",
+      "text": "The claim was confirmed by the official Twitter account of HMWSSB. It said the HMWSSB staff are distributing one kg bleaching powder and are also demonstrating how to clean the sump. Apart from this, they are also giving chlorine tablets which will be delivered at people’s doorsteps.",
+      "char_count": 284,
+      "word_count": 47,
+      "source_name": "https://twitter.com/HMWSSBOnline/status/1316990400146464768?ref_src=twsrc%5Etfw",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8085203766822815,
+      "entailment": 0.91796875,
+      "neutral": 0.08026123046875,
+      "contradiction": 0.0018787384033203125
+    },
+    {
+      "chunk_id": "AVD-0088_ans2",
+      "text": "To undertake comprehensive sanitation work to prevent the spread of seasonal and communicable diseases caused by rain water entering water storage tanks.",
+      "char_count": 153,
+      "word_count": 22,
+      "source_name": "https://www.thehansindia.com/news/cities/hyderabad/ktr-inspects-relief-ops-in-hyderabad-651438",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4040745496749878,
+      "entailment": 0.0006923675537109375,
+      "neutral": 0.998046875,
+      "contradiction": 0.0010786056518554688
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 2470.63
+}

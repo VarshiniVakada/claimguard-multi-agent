@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0483",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "Donald trump said: \"Joe Biden recently raised his hand on the debate stage and promised he was going to give it away, your health care dollars to illegal immigrants, which is going to bring massive number of immigrants into our country.\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0483_ans1",
+      "text": "When asked by Guthrie if he would provide federally supported health coverage to undocumented immigrants, Biden quickly corrected her. \"You cannot let people who are sick, no matter where they come from, no matter what their status, go uncovered. You can’t do that. It’s just going to be taken care of. Period. You have to. It’s the humane thing to do,” he insisted.",
+      "char_count": 366,
+      "word_count": 63,
+      "source_name": "https://khn.org/morning-breakout/all-democratic-candidates-support-health-care-for-undocumented-immigrants-we-do-ourselves-no-favors-when-millions-cant-access-care/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.599501371383667,
+      "entailment": 0.0004584789276123047,
+      "neutral": 0.99609375,
+      "contradiction": 0.003368377685546875
+    },
+    {
+      "chunk_id": "AVD-0483_ans2",
+      "text": "Equitable coverage for undocumented immigrants makes financial sense. The federal government already covers urgent care, which is very expensive. The Emergency Medical Treatment and Active Labor Act (EMTALA) requires hospitals to stabilize all low-income individuals with life-threatening conditions, and Emergency Medicaid covers emergency services for immigrants who would otherwise qualify for Medicaid but for their immigration status. Thus, undocumented patients often receive care much later in the course of diseases, as documented in a study of New York City public hospitals. Often, individuals return repeatedly to emergency departments for the same condition. By delaying needed care, undocumented persons face serious, more costly, health conditions in the long term. Shifting toward prevention and early diagnosis and treatment would avoid or reduce costs over time. Thus, expanding coverage for undocumented immigrants could",
+      "char_count": 938,
+      "word_count": 130,
+      "source_name": "https://jamanetwork.com/channels/health-forum/fullarticle/2759639",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3617943525314331,
+      "entailment": 0.1060791015625,
+      "neutral": 0.89013671875,
+      "contradiction": 0.003589630126953125
+    },
+    {
+      "chunk_id": "AVD-0483_ans3",
+      "text": "prevention and early diagnosis and treatment would avoid or reduce costs over time. Thus, expanding coverage for undocumented immigrants could save costs over all.",
+      "char_count": 163,
+      "word_count": 24,
+      "source_name": "https://jamanetwork.com/channels/health-forum/fullarticle/2759639",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3338816165924072,
+      "entailment": 0.002899169921875,
+      "neutral": 0.7685546875,
+      "contradiction": 0.2286376953125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 7966.19
+}

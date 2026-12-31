@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0404",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "53 Johannes Ramokhoase street Pretoria is a human trafficking hotspot.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0404_ans1",
+      "text": "“A series of social media posts depicting a building in Pretoria being used as a centre for human trafficking is fake news,” the police said in a statement. “The building, which is on Johannes Ramokhoase Street, Pretoria CBD is in fact a residential building accommodating policemen and women. Therefore, the posts suggesting that this building is being used for criminal activities is misleading and untrue.”",
+      "char_count": 409,
+      "word_count": 65,
+      "source_name": "https://www.saps.gov.za/newsroom/msspeechdetail.php?nid=28140",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5841193199157715,
+      "entailment": 0.0013751983642578125,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0017766952514648438
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1937.38
+}

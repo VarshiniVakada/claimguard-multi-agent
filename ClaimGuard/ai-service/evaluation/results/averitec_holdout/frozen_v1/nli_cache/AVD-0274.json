@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0274",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "George Soros connected to U-Haul operated by antifa activists distributed “shields, weapons & black bloc” to protesters in Louisville, Ky.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0274_ans4",
+      "text": "George Soros runs Open Society-U.S.",
+      "char_count": 35,
+      "word_count": 5,
+      "source_name": "https://web.archive.org/web/20210312064639/https://www.opensocietyfoundations.org/who-we-are/programs/open-society-us",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5160406827926636,
+      "entailment": 0.0032253265380859375,
+      "neutral": 0.9248046875,
+      "contradiction": 0.0721435546875
+    },
+    {
+      "chunk_id": "AVD-0274_ans1",
+      "text": "Videos and images show a U-Haul truck distributing supplies to people protesting the fatal police shooting of Breonna Taylor in Louisville, Ky in Sept. of 2020?",
+      "char_count": 160,
+      "word_count": 26,
+      "source_name": "https://web.archive.org/web/20210228155812/https://twitter.com/ShelbyTalcott/status/1308829371185139712",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.41518163681030273,
+      "entailment": 0.0012836456298828125,
+      "neutral": 0.96337890625,
+      "contradiction": 0.035247802734375
+    },
+    {
+      "chunk_id": "AVD-0274_ans2",
+      "text": "supplies such as signs, shields, water etc",
+      "char_count": 42,
+      "word_count": 7,
+      "source_name": "https://web.archive.org/web/20210228155812/https://twitter.com/ShelbyTalcott/status/1308829371185139712",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.22214752435684204,
+      "entailment": 0.0018491744995117188,
+      "neutral": 0.97119140625,
+      "contradiction": 0.0270233154296875
+    },
+    {
+      "chunk_id": "AVD-0274_ans3",
+      "text": "Holly Zoller, who works at The Bail Project, rented the truck",
+      "char_count": 61,
+      "word_count": 11,
+      "source_name": "https://timetofreeamerica.com/blm-soros/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.10165204107761383,
+      "entailment": 0.018798828125,
+      "neutral": 0.791015625,
+      "contradiction": 0.1903076171875
+    },
+    {
+      "chunk_id": "AVD-0274_ans5",
+      "text": "The most recent tax filing shows none of its funding money came from the Open Society Foundations",
+      "char_count": 97,
+      "word_count": 17,
+      "source_name": "https://web.archive.org/web/20201015182020/https://projects.propublica.org/nonprofits/organizations/814985512/201921019349300812/full",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.09615640342235565,
+      "entailment": 0.004528045654296875,
+      "neutral": 0.8310546875,
+      "contradiction": 0.1641845703125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3993.75
+}

@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0175",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 937.48,
+  "ollama_ms": 11377.14,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "“The prolonged use of medical masks can be uncomfortable. However, it does not lead to CO2 intoxication nor oxygen deficiency,”"
+      }
+    ],
+    "reason": "Evidence does not establish a link between face mask use and permanent neurological damage."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "“The prolonged use of medical masks can be uncomfortable. However, it does not lead to CO2 intoxication nor oxygen deficiency,”"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 358,
+    "eval_count": 69,
+    "total_duration": 9362877400,
+    "done_reason": "stop"
+  }
+}

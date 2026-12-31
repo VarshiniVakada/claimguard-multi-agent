@@ -1,0 +1,60 @@
+{
+  "case_id": "AVD-0075",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 5977.76,
+  "ollama_ms": 19311.87,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E2",
+        "quote": "This email is fake, and any news reports that speak to its validity are false."
+      },
+      {
+        "id": "E3",
+        "quote": "She continues to have our full support."
+      },
+      {
+        "id": "E4",
+        "quote": "the Iowa Farm Bureau Federation (IFBF)"
+      },
+      {
+        "id": "E2",
+        "quote": "Iowa farmers know Senator Joni Ernst understands agriculture and works tirelessly to increase the economic opportunities for Iowa farmers and rural America,"
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim is supported by evidence that Joni Ernst has the full support of the Iowa Farm Bureau, including quotes from the organization itself."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "This email is fake, and any news reports that speak to its validity are false."
+    },
+    {
+      "id": "E4",
+      "quote": "the Iowa Farm Bureau Federation (IFBF)"
+    },
+    {
+      "id": "E2",
+      "quote": "Iowa farmers know Senator Joni Ernst understands agriculture and works tirelessly to increase the economic opportunities for Iowa farmers and rural America,"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 644,
+    "eval_count": 138,
+    "total_duration": 17274960500,
+    "done_reason": "stop"
+  }
+}

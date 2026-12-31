@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0127",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Ulysses S. Grant, commander of the Union Army during the American Civil War, was a slave owner.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0127_ans1",
+      "text": "he did briefly own a man named William Jones, whom he set free in March 1959.",
+      "char_count": 77,
+      "word_count": 16,
+      "source_name": "https://web.archive.org/web/20200903014642/https://pastexplore.files.wordpress.com/2015/06/william-jones-manumission.jpg",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3695842921733856,
+      "entailment": 0.02728271484375,
+      "neutral": 0.96923828125,
+      "contradiction": 0.003246307373046875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 984.81
+}

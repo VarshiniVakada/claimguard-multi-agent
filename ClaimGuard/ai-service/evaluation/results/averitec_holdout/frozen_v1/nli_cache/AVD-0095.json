@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0095",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Saved by the Bell actor, Dustin Diamond died in a prison riot.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0095_ans1",
+      "text": "Dustin Diamond passed away February 1, 2021 in Cape Coral, Florida, USA.",
+      "char_count": 72,
+      "word_count": 12,
+      "source_name": "https://www.imdb.com/name/nm0224616/bio",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6398322582244873,
+      "entailment": 0.0003902912139892578,
+      "neutral": 0.95361328125,
+      "contradiction": 0.046142578125
+    },
+    {
+      "chunk_id": "AVD-0095_ans2",
+      "text": "Stage 4 small cell carcinoma",
+      "char_count": 28,
+      "word_count": 5,
+      "source_name": "https://www.imdb.com/name/nm0224616/bio",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.04047316312789917,
+      "entailment": 0.00033020973205566406,
+      "neutral": 0.99755859375,
+      "contradiction": 0.002094268798828125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1070.93
+}

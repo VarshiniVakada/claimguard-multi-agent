@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0033",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "The New York post Endorsed Donald trumps bid for re-election.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0033_ans1",
+      "text": "The New York Post endorses President Donald J. Trump for re-election.",
+      "char_count": 69,
+      "word_count": 11,
+      "source_name": "https://web.archive.org/web/20210119183455/https://nypost.com/2020/10/26/the-new-york-post-endorses-president-donald-j-trump-for-re-election/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.862545371055603,
+      "entailment": 0.9951171875,
+      "neutral": 0.004169464111328125,
+      "contradiction": 0.0004916191101074219
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 850.99
+}

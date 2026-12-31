@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0139",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Fly swatters are now available on Joe Biden's online store.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0139_ans1",
+      "text": "The campaign is offering a $10 \"Truth over Flies Fly Swatter,\" on its campaign website. The site warned that the item ships within 14 days.",
+      "char_count": 139,
+      "word_count": 25,
+      "source_name": "https://web.archive.org/web/20221031110313/https://images-prod.misbar.com/articlebody/investigation_pkhkhj53i.jpg",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6072874665260315,
+      "entailment": 0.01079559326171875,
+      "neutral": 0.978515625,
+      "contradiction": 0.01080322265625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1176.04
+}

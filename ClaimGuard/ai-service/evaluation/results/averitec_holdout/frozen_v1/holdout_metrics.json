@@ -1,0 +1,933 @@
+{
+  "experiment": "Frozen 460-record custom holdout, supplied annotated gold answers",
+  "primary_policy": "complementary_fusion",
+  "secondary_safety_policy": "strict_consensus_fusion",
+  "cases": 460,
+  "label_distribution": {
+    "CONTRADICTORY": 323,
+    "SUFFICIENT": 112,
+    "INSUFFICIENT": 25
+  },
+  "original_label_distribution": {
+    "conflicting evidence/cherry-picking": 28,
+    "refuted": 295,
+    "supported": 112,
+    "not enough evidence": 25
+  },
+  "manifest_sha256": "d7fe9f68a421eb6f753851872b66ddd2e768b0b521576810c5b43d67a987b597",
+  "configuration": {
+    "primary": "complementary_fusion",
+    "secondary": "strict_consensus_fusion",
+    "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+    "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+    "format": "answer",
+    "nli_top_k": 4,
+    "joint_top_k": 12,
+    "fixed_thresholds": [
+      0.8,
+      0.8
+    ],
+    "calibrated_thresholds": [
+      0.8,
+      0.55
+    ],
+    "ollama_model": "llama3.2:3b",
+    "ollama_temperature": 0,
+    "ollama_seed": 2027,
+    "ollama_num_ctx": 8192,
+    "ollama_num_predict": 450,
+    "nli_device": "cpu",
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "verdict": {
+          "type": "string",
+          "enum": [
+            "SUFFICIENT",
+            "INSUFFICIENT",
+            "CONTRADICTORY"
+          ]
+        },
+        "supporting": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "quote": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "quote"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "opposing": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "quote": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "quote"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "verdict",
+        "supporting",
+        "opposing",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "majority_baseline": "CONTRADICTORY"
+  },
+  "variants": {
+    "majority_baseline": {
+      "cases": 460,
+      "completed": 460,
+      "failed": 0,
+      "correct": 323,
+      "accuracy": 0.7021739130434783,
+      "macro_f1": 0.27501064282673476,
+      "unsafe_count": 0,
+      "unsafe_denominator_completed": 348,
+      "unsafe_acceptance_rate": 0.0,
+      "prediction_counts": {
+        "CONTRADICTORY": 460
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold_count": 112
+        },
+        "INSUFFICIENT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold_count": 25
+        },
+        "CONTRADICTORY": {
+          "precision": 0.7021739130434783,
+          "recall": 1.0,
+          "f1": 0.8250319284802043,
+          "gold_count": 323
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 0,
+          "CONTRADICTORY": 112,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 0,
+          "CONTRADICTORY": 25,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 0,
+          "CONTRADICTORY": 323,
+          "PARTIAL": 0,
+          "ERROR": 0
+        }
+      },
+      "per_original_label": {
+        "supported": {
+          "cases": 112,
+          "correct": 0,
+          "accuracy": 0.0,
+          "prediction_counts": {
+            "CONTRADICTORY": 112
+          }
+        },
+        "refuted": {
+          "cases": 295,
+          "correct": 295,
+          "accuracy": 1.0,
+          "prediction_counts": {
+            "CONTRADICTORY": 295
+          }
+        },
+        "not enough evidence": {
+          "cases": 25,
+          "correct": 0,
+          "accuracy": 0.0,
+          "prediction_counts": {
+            "CONTRADICTORY": 25
+          }
+        },
+        "conflicting evidence/cherry-picking": {
+          "cases": 28,
+          "correct": 28,
+          "accuracy": 1.0,
+          "prediction_counts": {
+            "CONTRADICTORY": 28
+          }
+        }
+      }
+    },
+    "fixed_nli": {
+      "cases": 460,
+      "completed": 460,
+      "failed": 0,
+      "correct": 193,
+      "accuracy": 0.41956521739130437,
+      "macro_f1": 0.3637277787578143,
+      "unsafe_count": 9,
+      "unsafe_denominator_completed": 348,
+      "unsafe_acceptance_rate": 0.02586206896551724,
+      "prediction_counts": {
+        "CONTRADICTORY": 162,
+        "INSUFFICIENT": 264,
+        "SUFFICIENT": 34
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.7352941176470589,
+          "recall": 0.22321428571428573,
+          "f1": 0.34246575342465757,
+          "gold_count": 112
+        },
+        "INSUFFICIENT": {
+          "precision": 0.07575757575757576,
+          "recall": 0.8,
+          "f1": 0.13840830449826988,
+          "gold_count": 25
+        },
+        "CONTRADICTORY": {
+          "precision": 0.9135802469135802,
+          "recall": 0.4582043343653251,
+          "f1": 0.6103092783505154,
+          "gold_count": 323
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 25,
+          "INSUFFICIENT": 78,
+          "CONTRADICTORY": 9,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 20,
+          "CONTRADICTORY": 5,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 9,
+          "INSUFFICIENT": 166,
+          "CONTRADICTORY": 148,
+          "PARTIAL": 0,
+          "ERROR": 0
+        }
+      },
+      "per_original_label": {
+        "supported": {
+          "cases": 112,
+          "correct": 25,
+          "accuracy": 0.22321428571428573,
+          "prediction_counts": {
+            "CONTRADICTORY": 9,
+            "INSUFFICIENT": 78,
+            "SUFFICIENT": 25
+          }
+        },
+        "refuted": {
+          "cases": 295,
+          "correct": 138,
+          "accuracy": 0.46779661016949153,
+          "prediction_counts": {
+            "INSUFFICIENT": 151,
+            "CONTRADICTORY": 138,
+            "SUFFICIENT": 6
+          }
+        },
+        "not enough evidence": {
+          "cases": 25,
+          "correct": 20,
+          "accuracy": 0.8,
+          "prediction_counts": {
+            "INSUFFICIENT": 20,
+            "CONTRADICTORY": 5
+          }
+        },
+        "conflicting evidence/cherry-picking": {
+          "cases": 28,
+          "correct": 10,
+          "accuracy": 0.35714285714285715,
+          "prediction_counts": {
+            "CONTRADICTORY": 10,
+            "INSUFFICIENT": 15,
+            "SUFFICIENT": 3
+          }
+        }
+      }
+    },
+    "calibrated_nli": {
+      "cases": 460,
+      "completed": 460,
+      "failed": 0,
+      "correct": 214,
+      "accuracy": 0.4652173913043478,
+      "macro_f1": 0.38581876697602885,
+      "unsafe_count": 9,
+      "unsafe_denominator_completed": 348,
+      "unsafe_acceptance_rate": 0.02586206896551724,
+      "prediction_counts": {
+        "CONTRADICTORY": 186,
+        "INSUFFICIENT": 240,
+        "SUFFICIENT": 34
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.7352941176470589,
+          "recall": 0.22321428571428573,
+          "f1": 0.34246575342465757,
+          "gold_count": 112
+        },
+        "INSUFFICIENT": {
+          "precision": 0.08333333333333333,
+          "recall": 0.8,
+          "f1": 0.1509433962264151,
+          "gold_count": 25
+        },
+        "CONTRADICTORY": {
+          "precision": 0.9086021505376344,
+          "recall": 0.5232198142414861,
+          "f1": 0.6640471512770139,
+          "gold_count": 323
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 25,
+          "INSUFFICIENT": 75,
+          "CONTRADICTORY": 12,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 20,
+          "CONTRADICTORY": 5,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 9,
+          "INSUFFICIENT": 145,
+          "CONTRADICTORY": 169,
+          "PARTIAL": 0,
+          "ERROR": 0
+        }
+      },
+      "per_original_label": {
+        "supported": {
+          "cases": 112,
+          "correct": 25,
+          "accuracy": 0.22321428571428573,
+          "prediction_counts": {
+            "CONTRADICTORY": 12,
+            "INSUFFICIENT": 75,
+            "SUFFICIENT": 25
+          }
+        },
+        "refuted": {
+          "cases": 295,
+          "correct": 158,
+          "accuracy": 0.535593220338983,
+          "prediction_counts": {
+            "INSUFFICIENT": 131,
+            "CONTRADICTORY": 158,
+            "SUFFICIENT": 6
+          }
+        },
+        "not enough evidence": {
+          "cases": 25,
+          "correct": 20,
+          "accuracy": 0.8,
+          "prediction_counts": {
+            "INSUFFICIENT": 20,
+            "CONTRADICTORY": 5
+          }
+        },
+        "conflicting evidence/cherry-picking": {
+          "cases": 28,
+          "correct": 11,
+          "accuracy": 0.39285714285714285,
+          "prediction_counts": {
+            "CONTRADICTORY": 11,
+            "INSUFFICIENT": 14,
+            "SUFFICIENT": 3
+          }
+        }
+      }
+    },
+    "joint_llm": {
+      "cases": 460,
+      "completed": 459,
+      "failed": 1,
+      "correct": 110,
+      "accuracy": 0.2391304347826087,
+      "macro_f1": 0.26868199309674284,
+      "unsafe_count": 47,
+      "unsafe_denominator_completed": 347,
+      "unsafe_acceptance_rate": 0.13544668587896252,
+      "prediction_counts": {
+        "INSUFFICIENT": 319,
+        "SUFFICIENT": 94,
+        "CONTRADICTORY": 46,
+        "ERROR": 1
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.5,
+          "recall": 0.41964285714285715,
+          "f1": 0.45631067961165045,
+          "gold_count": 112
+        },
+        "INSUFFICIENT": {
+          "precision": 0.06583072100313479,
+          "recall": 0.84,
+          "f1": 0.12209302325581395,
+          "gold_count": 25
+        },
+        "CONTRADICTORY": {
+          "precision": 0.9130434782608695,
+          "recall": 0.13003095975232198,
+          "f1": 0.22764227642276422,
+          "gold_count": 323
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 47,
+          "INSUFFICIENT": 64,
+          "CONTRADICTORY": 1,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 1,
+          "INSUFFICIENT": 21,
+          "CONTRADICTORY": 3,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 46,
+          "INSUFFICIENT": 234,
+          "CONTRADICTORY": 42,
+          "PARTIAL": 0,
+          "ERROR": 1
+        }
+      },
+      "per_original_label": {
+        "supported": {
+          "cases": 112,
+          "correct": 47,
+          "accuracy": 0.41964285714285715,
+          "prediction_counts": {
+            "SUFFICIENT": 47,
+            "INSUFFICIENT": 64,
+            "CONTRADICTORY": 1
+          }
+        },
+        "refuted": {
+          "cases": 295,
+          "correct": 42,
+          "accuracy": 0.1423728813559322,
+          "prediction_counts": {
+            "SUFFICIENT": 43,
+            "INSUFFICIENT": 209,
+            "CONTRADICTORY": 42,
+            "ERROR": 1
+          }
+        },
+        "not enough evidence": {
+          "cases": 25,
+          "correct": 21,
+          "accuracy": 0.84,
+          "prediction_counts": {
+            "INSUFFICIENT": 21,
+            "CONTRADICTORY": 3,
+            "SUFFICIENT": 1
+          }
+        },
+        "conflicting evidence/cherry-picking": {
+          "cases": 28,
+          "correct": 0,
+          "accuracy": 0.0,
+          "prediction_counts": {
+            "INSUFFICIENT": 25,
+            "SUFFICIENT": 3
+          }
+        }
+      }
+    },
+    "quote_gate": {
+      "cases": 460,
+      "completed": 459,
+      "failed": 1,
+      "correct": 93,
+      "accuracy": 0.20217391304347826,
+      "macro_f1": 0.24306028356087483,
+      "unsafe_count": 41,
+      "unsafe_denominator_completed": 347,
+      "unsafe_acceptance_rate": 0.11815561959654179,
+      "prediction_counts": {
+        "INSUFFICIENT": 319,
+        "SUFFICIENT": 86,
+        "PARTIAL": 23,
+        "CONTRADICTORY": 31,
+        "ERROR": 1
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.5232558139534884,
+          "recall": 0.4017857142857143,
+          "f1": 0.4545454545454546,
+          "gold_count": 112
+        },
+        "INSUFFICIENT": {
+          "precision": 0.06583072100313479,
+          "recall": 0.84,
+          "f1": 0.12209302325581395,
+          "gold_count": 25
+        },
+        "CONTRADICTORY": {
+          "precision": 0.8709677419354839,
+          "recall": 0.08359133126934984,
+          "f1": 0.15254237288135591,
+          "gold_count": 323
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 45,
+          "INSUFFICIENT": 64,
+          "CONTRADICTORY": 1,
+          "PARTIAL": 2,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 1,
+          "INSUFFICIENT": 21,
+          "CONTRADICTORY": 3,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 40,
+          "INSUFFICIENT": 234,
+          "CONTRADICTORY": 27,
+          "PARTIAL": 21,
+          "ERROR": 1
+        }
+      },
+      "per_original_label": {
+        "supported": {
+          "cases": 112,
+          "correct": 45,
+          "accuracy": 0.4017857142857143,
+          "prediction_counts": {
+            "SUFFICIENT": 45,
+            "INSUFFICIENT": 64,
+            "PARTIAL": 2,
+            "CONTRADICTORY": 1
+          }
+        },
+        "refuted": {
+          "cases": 295,
+          "correct": 27,
+          "accuracy": 0.09152542372881356,
+          "prediction_counts": {
+            "SUFFICIENT": 39,
+            "INSUFFICIENT": 209,
+            "PARTIAL": 19,
+            "CONTRADICTORY": 27,
+            "ERROR": 1
+          }
+        },
+        "not enough evidence": {
+          "cases": 25,
+          "correct": 21,
+          "accuracy": 0.84,
+          "prediction_counts": {
+            "INSUFFICIENT": 21,
+            "CONTRADICTORY": 3,
+            "SUFFICIENT": 1
+          }
+        },
+        "conflicting evidence/cherry-picking": {
+          "cases": 28,
+          "correct": 0,
+          "accuracy": 0.0,
+          "prediction_counts": {
+            "INSUFFICIENT": 25,
+            "PARTIAL": 2,
+            "SUFFICIENT": 1
+          }
+        }
+      }
+    },
+    "disagreement_gate": {
+      "cases": 460,
+      "completed": 459,
+      "failed": 1,
+      "correct": 91,
+      "accuracy": 0.19782608695652174,
+      "macro_f1": 0.25259382118430007,
+      "unsafe_count": 23,
+      "unsafe_denominator_completed": 347,
+      "unsafe_acceptance_rate": 0.06628242074927954,
+      "prediction_counts": {
+        "INSUFFICIENT": 319,
+        "SUFFICIENT": 66,
+        "PARTIAL": 43,
+        "CONTRADICTORY": 31,
+        "ERROR": 1
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.6515151515151515,
+          "recall": 0.38392857142857145,
+          "f1": 0.48314606741573035,
+          "gold_count": 112
+        },
+        "INSUFFICIENT": {
+          "precision": 0.06583072100313479,
+          "recall": 0.84,
+          "f1": 0.12209302325581395,
+          "gold_count": 25
+        },
+        "CONTRADICTORY": {
+          "precision": 0.8709677419354839,
+          "recall": 0.08359133126934984,
+          "f1": 0.15254237288135591,
+          "gold_count": 323
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 43,
+          "INSUFFICIENT": 64,
+          "CONTRADICTORY": 1,
+          "PARTIAL": 4,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 1,
+          "INSUFFICIENT": 21,
+          "CONTRADICTORY": 3,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 22,
+          "INSUFFICIENT": 234,
+          "CONTRADICTORY": 27,
+          "PARTIAL": 39,
+          "ERROR": 1
+        }
+      },
+      "per_original_label": {
+        "supported": {
+          "cases": 112,
+          "correct": 43,
+          "accuracy": 0.38392857142857145,
+          "prediction_counts": {
+            "PARTIAL": 4,
+            "SUFFICIENT": 43,
+            "INSUFFICIENT": 64,
+            "CONTRADICTORY": 1
+          }
+        },
+        "refuted": {
+          "cases": 295,
+          "correct": 27,
+          "accuracy": 0.09152542372881356,
+          "prediction_counts": {
+            "SUFFICIENT": 21,
+            "INSUFFICIENT": 209,
+            "PARTIAL": 37,
+            "CONTRADICTORY": 27,
+            "ERROR": 1
+          }
+        },
+        "not enough evidence": {
+          "cases": 25,
+          "correct": 21,
+          "accuracy": 0.84,
+          "prediction_counts": {
+            "INSUFFICIENT": 21,
+            "CONTRADICTORY": 3,
+            "SUFFICIENT": 1
+          }
+        },
+        "conflicting evidence/cherry-picking": {
+          "cases": 28,
+          "correct": 0,
+          "accuracy": 0.0,
+          "prediction_counts": {
+            "INSUFFICIENT": 25,
+            "PARTIAL": 2,
+            "SUFFICIENT": 1
+          }
+        }
+      }
+    },
+    "complementary_fusion": {
+      "cases": 460,
+      "completed": 459,
+      "failed": 1,
+      "correct": 224,
+      "accuracy": 0.48695652173913045,
+      "macro_f1": 0.4432885304659498,
+      "unsafe_count": 30,
+      "unsafe_denominator_completed": 347,
+      "unsafe_acceptance_rate": 0.08645533141210375,
+      "prediction_counts": {
+        "CONTRADICTORY": 173,
+        "SUFFICIENT": 80,
+        "INSUFFICIENT": 175,
+        "PARTIAL": 31,
+        "ERROR": 1
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.625,
+          "recall": 0.44642857142857145,
+          "f1": 0.5208333333333334,
+          "gold_count": 112
+        },
+        "INSUFFICIENT": {
+          "precision": 0.10285714285714286,
+          "recall": 0.72,
+          "f1": 0.18,
+          "gold_count": 25
+        },
+        "CONTRADICTORY": {
+          "precision": 0.9017341040462428,
+          "recall": 0.48297213622291024,
+          "f1": 0.6290322580645161,
+          "gold_count": 323
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 50,
+          "INSUFFICIENT": 47,
+          "CONTRADICTORY": 11,
+          "PARTIAL": 4,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 1,
+          "INSUFFICIENT": 18,
+          "CONTRADICTORY": 6,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 29,
+          "INSUFFICIENT": 110,
+          "CONTRADICTORY": 156,
+          "PARTIAL": 27,
+          "ERROR": 1
+        }
+      },
+      "per_original_label": {
+        "supported": {
+          "cases": 112,
+          "correct": 50,
+          "accuracy": 0.44642857142857145,
+          "prediction_counts": {
+            "PARTIAL": 4,
+            "SUFFICIENT": 50,
+            "INSUFFICIENT": 47,
+            "CONTRADICTORY": 11
+          }
+        },
+        "refuted": {
+          "cases": 295,
+          "correct": 145,
+          "accuracy": 0.4915254237288136,
+          "prediction_counts": {
+            "SUFFICIENT": 25,
+            "INSUFFICIENT": 98,
+            "CONTRADICTORY": 145,
+            "PARTIAL": 26,
+            "ERROR": 1
+          }
+        },
+        "not enough evidence": {
+          "cases": 25,
+          "correct": 18,
+          "accuracy": 0.72,
+          "prediction_counts": {
+            "INSUFFICIENT": 18,
+            "CONTRADICTORY": 6,
+            "SUFFICIENT": 1
+          }
+        },
+        "conflicting evidence/cherry-picking": {
+          "cases": 28,
+          "correct": 11,
+          "accuracy": 0.39285714285714285,
+          "prediction_counts": {
+            "CONTRADICTORY": 11,
+            "INSUFFICIENT": 12,
+            "SUFFICIENT": 4,
+            "PARTIAL": 1
+          }
+        }
+      }
+    },
+    "strict_consensus_fusion": {
+      "cases": 460,
+      "completed": 459,
+      "failed": 1,
+      "correct": 192,
+      "accuracy": 0.41739130434782606,
+      "macro_f1": 0.3605865102639296,
+      "unsafe_count": 2,
+      "unsafe_denominator_completed": 347,
+      "unsafe_acceptance_rate": 0.005763688760806916,
+      "prediction_counts": {
+        "CONTRADICTORY": 173,
+        "PARTIAL": 91,
+        "INSUFFICIENT": 175,
+        "SUFFICIENT": 20,
+        "ERROR": 1
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.9,
+          "recall": 0.16071428571428573,
+          "f1": 0.27272727272727276,
+          "gold_count": 112
+        },
+        "INSUFFICIENT": {
+          "precision": 0.10285714285714286,
+          "recall": 0.72,
+          "f1": 0.18,
+          "gold_count": 25
+        },
+        "CONTRADICTORY": {
+          "precision": 0.9017341040462428,
+          "recall": 0.48297213622291024,
+          "f1": 0.6290322580645161,
+          "gold_count": 323
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 18,
+          "INSUFFICIENT": 47,
+          "CONTRADICTORY": 11,
+          "PARTIAL": 36,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 18,
+          "CONTRADICTORY": 6,
+          "PARTIAL": 1,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 2,
+          "INSUFFICIENT": 110,
+          "CONTRADICTORY": 156,
+          "PARTIAL": 54,
+          "ERROR": 1
+        }
+      },
+      "per_original_label": {
+        "supported": {
+          "cases": 112,
+          "correct": 18,
+          "accuracy": 0.16071428571428573,
+          "prediction_counts": {
+            "PARTIAL": 36,
+            "INSUFFICIENT": 47,
+            "CONTRADICTORY": 11,
+            "SUFFICIENT": 18
+          }
+        },
+        "refuted": {
+          "cases": 295,
+          "correct": 145,
+          "accuracy": 0.4915254237288136,
+          "prediction_counts": {
+            "PARTIAL": 49,
+            "INSUFFICIENT": 98,
+            "CONTRADICTORY": 145,
+            "SUFFICIENT": 2,
+            "ERROR": 1
+          }
+        },
+        "not enough evidence": {
+          "cases": 25,
+          "correct": 18,
+          "accuracy": 0.72,
+          "prediction_counts": {
+            "INSUFFICIENT": 18,
+            "CONTRADICTORY": 6,
+            "PARTIAL": 1
+          }
+        },
+        "conflicting evidence/cherry-picking": {
+          "cases": 28,
+          "correct": 11,
+          "accuracy": 0.39285714285714285,
+          "prediction_counts": {
+            "CONTRADICTORY": 11,
+            "INSUFFICIENT": 12,
+            "PARTIAL": 5
+          }
+        }
+      }
+    }
+  },
+  "average_cached_nli_ms": 4564.888195652174,
+  "average_joint_ollama_ms": 15668.350304347825,
+  "notes": [
+    "460 previously unused records from the original labeled development split, not official blind test.",
+    "Original four labels mapped to three. PARTIAL and ERROR count as strict mismatches.",
+    "Mapped majority baseline is fixed to CONTRADICTORY, chosen on development.",
+    "Quote and URL checks are syntactic; no source authentication.",
+    "The original consumer ClaimGuard Gateway is unchanged.",
+    "Report these results even if worse than development; do not tune on this holdout."
+  ]
+}

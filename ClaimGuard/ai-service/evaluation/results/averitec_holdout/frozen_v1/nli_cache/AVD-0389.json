@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0389",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Rhea Chakrabortys father Indrajit Chakraborty said ‘I Should Die, No Father Can Bear Injustice On His Daughter’.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0389_ans1",
+      "text": "The tweet waas made by an imposter account which used to be called @WeWantRahuI",
+      "char_count": 79,
+      "word_count": 14,
+      "source_name": "https://archive.ph/2Cpq5",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.08368588984012604,
+      "entailment": 0.004405975341796875,
+      "neutral": 0.953125,
+      "contradiction": 0.042327880859375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 925.04
+}

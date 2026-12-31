@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0348",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Tourism, lockdown key to deep New Zealand recession.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0348_ans2",
+      "text": "With the GDP set to be announced on Thursday many economists are predicting it to be worse than Australia due to New Zealand's lockdown being stricter than our neighbours across the ditch. Our strong dependence on tourism is also a factor with Robertson saying it can make up between 7-8% of our GDP. \"This will be the worst quarter New Zealand has seen\" Robertson says this was always going to be the case due to the strategy the government took to eliminate Covid-19.",
+      "char_count": 469,
+      "word_count": 83,
+      "source_name": "https://web.archive.org/web/20200920074235/https://www.iheart.com/podcast/211-heather-du-plessis-allan-24837940/episode/grant-robertson-this-will-be-the-71437888/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5835700035095215,
+      "entailment": 0.2451171875,
+      "neutral": 0.73779296875,
+      "contradiction": 0.0171356201171875
+    },
+    {
+      "chunk_id": "AVD-0348_ans1",
+      "text": "Tourism accounts for 5.8% of New Zealand's GDP and industries supporting tourism accounts for 4%",
+      "char_count": 96,
+      "word_count": 15,
+      "source_name": "https://web.archive.org/web/20201207180306mp_/https://www.stats.govt.nz/topics/economy",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5698654651641846,
+      "entailment": 0.0003273487091064453,
+      "neutral": 0.00876617431640625,
+      "contradiction": 0.99072265625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2917.29
+}

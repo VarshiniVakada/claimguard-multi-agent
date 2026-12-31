@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0127",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 984.81,
+  "ollama_ms": 9375.23,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "he did briefly own a man named William Jones, whom he set free in March 1959."
+      }
+    ],
+    "opposing": [],
+    "reason": "The evidence establishes that Grant owned a slave, William Jones, and freed him."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "he did briefly own a man named William Jones, whom he set free in March 1959."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 356,
+    "eval_count": 64,
+    "total_duration": 7289951800,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0303",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Two Sigma Investments is owned by George Soros.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0303_ans1",
+      "text": "David Siegel and John Overdeck, cofounders of the $28 billion Two Sigma Investments",
+      "char_count": 83,
+      "word_count": 13,
+      "source_name": "https://www.businessinsider.com/richest-hedge-fund-managers-in-america-2015-9?r=US&IR=T",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6550861597061157,
+      "entailment": 0.0005869865417480469,
+      "neutral": 0.431396484375,
+      "contradiction": 0.56787109375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 800.21
+}

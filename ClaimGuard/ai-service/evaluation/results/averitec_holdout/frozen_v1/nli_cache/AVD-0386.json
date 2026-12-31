@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0386",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "$400,000 ... is more money than I’ve ever made” in a year",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0386_ans1",
+      "text": "2013: $407,009 2017: $11,031,309 2018: $4,580,437",
+      "char_count": 49,
+      "word_count": 6,
+      "source_name": "https://www.taxnotes.com/presidential-tax-returns",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.40099912881851196,
+      "entailment": 0.005077362060546875,
+      "neutral": 0.56298828125,
+      "contradiction": 0.43212890625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1028.06
+}

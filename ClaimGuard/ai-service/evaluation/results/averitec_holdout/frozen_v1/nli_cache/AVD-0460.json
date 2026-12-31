@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0460",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "In 2018, South African police service officers were accused of 217 cases of torture and 3,661 cases of assault.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0460_ans1",
+      "text": "270 cases in the 2018/2019 year",
+      "char_count": 31,
+      "word_count": 6,
+      "source_name": "https://web.archive.org/web/20210307093430/http://www.ipid.gov.za/sites/default/files/documents/121764%20IPID%20Annual%20Report%20FULL.pdf#page=38",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4020785689353943,
+      "entailment": 0.01071929931640625,
+      "neutral": 0.76171875,
+      "contradiction": 0.2276611328125
+    },
+    {
+      "chunk_id": "AVD-0460_ans2",
+      "text": "3, 835 cases",
+      "char_count": 12,
+      "word_count": 3,
+      "source_name": "https://web.archive.org/web/20210307093430/http://www.ipid.gov.za/sites/default/files/documents/121764%20IPID%20Annual%20Report%20FULL.pdf#page=38",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.31019341945648193,
+      "entailment": 0.00502777099609375,
+      "neutral": 0.9921875,
+      "contradiction": 0.0028476715087890625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1142.45
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0182",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "The ex-Prime Minister of India Lal Bahadur Shastri took a loan to buy a car.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0182_ans1",
+      "text": "Shastri applied for a Rs 5,000 loan which was sanctioned the same day.",
+      "char_count": 70,
+      "word_count": 13,
+      "source_name": "https://web.archive.org/web/20201109040706/https://economictimes.indiatimes.com/news/politics-and-nation/when-lal-bahadur-shashtris-widow-had-to-repay-a-rs-5000-pnb-loan-from-her-pension/articleshow/63009549.cms",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5641300678253174,
+      "entailment": 0.0013208389282226562,
+      "neutral": 0.998046875,
+      "contradiction": 0.0008749961853027344
+    },
+    {
+      "chunk_id": "AVD-0182_ans2",
+      "text": "The former PM's family was looking for a drive. After enquiries by VS Venkatraman, the special assistant to the PM, the Shastris came to know that a new Fiat would cost them around Rs 12,000. The family, however, had only Rs 7,000 in the bank.",
+      "char_count": 243,
+      "word_count": 45,
+      "source_name": "https://web.archive.org/web/20201109040706/https://economictimes.indiatimes.com/news/politics-and-nation/when-lal-bahadur-shashtris-widow-had-to-repay-a-rs-5000-pnb-loan-from-her-pension/articleshow/63009549.cms",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5312504768371582,
+      "entailment": 0.40625,
+      "neutral": 0.56982421875,
+      "contradiction": 0.024139404296875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2058.45
+}

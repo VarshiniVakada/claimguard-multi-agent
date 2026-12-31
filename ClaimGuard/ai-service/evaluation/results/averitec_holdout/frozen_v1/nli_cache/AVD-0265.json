@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0265",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Donald Trump has not appoointed any black federal judges.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0265_ans2",
+      "text": "U.S. Magistrate Judge Stephanie Dawkins Davis of Flint, a former federal prosecutor for 18 years who Trump appointed in March to sit on the U.S. District Court for the Eastern District of Michigan, was unanimously confirmed by voice vote.",
+      "char_count": 238,
+      "word_count": 39,
+      "source_name": "https://eu.detroitnews.com/story/news/politics/2019/12/19/senate-approves-trumps-first-black-female-judge-nominee/2703482001/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3995065689086914,
+      "entailment": 0.00023376941680908203,
+      "neutral": 0.0872802734375,
+      "contradiction": 0.91259765625
+    },
+    {
+      "chunk_id": "AVD-0265_ans1",
+      "text": "234 judges",
+      "char_count": 10,
+      "word_count": 2,
+      "source_name": "https://web.archive.org/web/20210120011940/https://www.heritage.org/judicialtracker",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.35916417837142944,
+      "entailment": 0.0006175041198730469,
+      "neutral": 0.9951171875,
+      "contradiction": 0.004364013671875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1643.84
+}

@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0134",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 10027.88,
+  "ollama_ms": 7240.08,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Claim that Labour reversed 4,400 health worker cuts is not supported by evidence, which states a reduction of 4142 FTE with dollar savings equal to 1004 full-time-equivalent positions."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 651,
+    "eval_count": 61,
+    "total_duration": 5215047900,
+    "done_reason": "stop"
+  }
+}

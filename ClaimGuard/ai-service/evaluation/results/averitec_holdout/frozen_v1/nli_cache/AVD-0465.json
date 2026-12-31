@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0465",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The number of North American bison has been reduced to only twenty-seven individuals due to colonizers.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0465_ans4",
+      "text": "Through ongoing conservation work, bison are recovering from a low of fewer than 1,000 individuals. Today, 19 herds in 12 states roam the American Plains",
+      "char_count": 153,
+      "word_count": 25,
+      "source_name": "https://www.nps.gov/subjects/bison/index.htm",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7410237789154053,
+      "entailment": 7.331371307373047e-05,
+      "neutral": 0.00510406494140625,
+      "contradiction": 0.99462890625
+    },
+    {
+      "chunk_id": "AVD-0465_ans3",
+      "text": "in the late 1800s these bison were almost entirely driven to extinction with less than 1,000 individual animals remaining. A census conducted in 1905 indicated that there were 835 wild bison and 256 bison in captivity at that time.",
+      "char_count": 231,
+      "word_count": 39,
+      "source_name": "https://www.nature.org/en-us/about-us/where-we-work/united-states/oklahoma/stories-in-oklahoma/bison-history/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7378966808319092,
+      "entailment": 0.0008373260498046875,
+      "neutral": 0.10382080078125,
+      "contradiction": 0.8955078125
+    },
+    {
+      "chunk_id": "AVD-0465_ans2",
+      "text": "remaining bison to live, thrive and multiply. Today their numbers have rebounded to around 350,000—about 1% of their original herd size—but enough to keep them out of the dangers of extinction.",
+      "char_count": 193,
+      "word_count": 31,
+      "source_name": "https://www.nature.org/en-us/about-us/where-we-work/united-states/oklahoma/stories-in-oklahoma/bison-history/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.690428614616394,
+      "entailment": 3.331899642944336e-05,
+      "neutral": 0.0008225440979003906,
+      "contradiction": 0.9990234375
+    },
+    {
+      "chunk_id": "AVD-0465_ans5",
+      "text": "Today, bison numbers have rebounded somewhat, and about 500,000 bison live on preserves and ranches where they are raised for their meat.",
+      "char_count": 137,
+      "word_count": 22,
+      "source_name": "https://www.nationalgeographic.com/animals/mammals/facts/american-bison",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6046991348266602,
+      "entailment": 3.4928321838378906e-05,
+      "neutral": 0.0005202293395996094,
+      "contradiction": 0.99951171875
+    },
+    {
+      "chunk_id": "AVD-0465_ans1",
+      "text": "It is estimated that 30 million bison were wandering the plains when Columbus landed on the eastern shores. However, in the late 1800s these bison were almost entirely driven to extinction with less than 1,000 individual animals remaining. A census conducted in 1905 indicated that there were 835 wild bison and 256 bison in captivity at that time. Sanctuaries, zoos and parks were safe havens for these special animals and helped to sustain and increase their population size. The first national preserve for bison was founded in 1907 near Cache, OK and later became the Wichita Mountains National Wildlife Refuge. Years later, hunting laws and other protective measures allowed the remaining bison to live, thrive and multiply. Today their numbers have rebounded to around 350,000—about 1% of their original herd",
+      "char_count": 814,
+      "word_count": 130,
+      "source_name": "https://www.nature.org/en-us/about-us/where-we-work/united-states/oklahoma/stories-in-oklahoma/bison-history/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6006235480308533,
+      "entailment": 0.0002758502960205078,
+      "neutral": 0.003742218017578125,
+      "contradiction": 0.99609375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 5834.54
+}

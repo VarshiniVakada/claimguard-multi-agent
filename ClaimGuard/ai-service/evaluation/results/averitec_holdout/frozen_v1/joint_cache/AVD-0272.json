@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0272",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 1683.54,
+  "ollama_ms": 13718.5,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "We submitted initially a budget of 720 million pesos ($14.8 million), which is the same budget as what we had last year."
+      },
+      {
+        "id": "E1",
+        "quote": "But what the DBM approved was only 679 million pesos."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the claim that the budget was a \"multi-billion dollar budget\"."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "We submitted initially a budget of 720 million pesos ($14.8 million), which is the same budget as what we had last year."
+    },
+    {
+      "id": "E1",
+      "quote": "But what the DBM approved was only 679 million pesos."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 410,
+    "eval_count": 95,
+    "total_duration": 11681552100,
+    "done_reason": "stop"
+  }
+}

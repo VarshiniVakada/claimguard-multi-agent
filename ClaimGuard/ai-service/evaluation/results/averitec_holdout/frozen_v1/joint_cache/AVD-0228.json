@@ -1,0 +1,60 @@
+{
+  "case_id": "AVD-0228",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2756.58,
+  "ollama_ms": 16250.74,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "As per the 2011 census, there are 54.72% of Hindus in the total population of Kerala, India."
+      },
+      {
+        "id": "E4",
+        "quote": "As per the 2011 census, Christians are the minority at 18.38%."
+      },
+      {
+        "id": "E5",
+        "quote": "18.38% according to a 2011 census"
+      },
+      {
+        "id": "E6",
+        "quote": "2011"
+      }
+    ],
+    "opposing": [],
+    "reason": "The evidence establishes that Hindus are not a minority in Kerala, as Christians are the minority at 18.38%."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "As per the 2011 census, there are 54.72% of Hindus in the total population of Kerala, India."
+    },
+    {
+      "id": "E4",
+      "quote": "As per the 2011 census, Christians are the minority at 18.38%."
+    },
+    {
+      "id": "E5",
+      "quote": "18.38% according to a 2011 census"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 470,
+    "eval_count": 134,
+    "total_duration": 14227421700,
+    "done_reason": "stop"
+  }
+}

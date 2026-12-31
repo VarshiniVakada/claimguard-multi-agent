@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0385",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1324.49,
+  "ollama_ms": 11518.71,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Brazil single-handedly accounted for over a third of all loss of humid tropical primary forests worldwide, with more primary forest lost than any other tropical country in 2019."
+      },
+      {
+        "id": "E1",
+        "quote": "Outside of 2016 and 2017, when forest fires resulted in unprecedented forest loss, 2019 was Brazil’s worst year for primary forests in 13 years."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence states Brazil lost more primary forest than any other country, contradicting the claim that it preserves its native forests better."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Brazil single-handedly accounted for over a third of all loss of humid tropical primary forests worldwide, with more primary forest lost than any other tropical country in 2019."
+    },
+    {
+      "id": "E1",
+      "quote": "Outside of 2016 and 2017, when forest fires resulted in unprecedented forest loss, 2019 was Brazil’s worst year for primary forests in 13 years."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 395,
+    "eval_count": 131,
+    "total_duration": 9442909100,
+    "done_reason": "stop"
+  }
+}

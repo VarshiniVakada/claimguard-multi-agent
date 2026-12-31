@@ -1,0 +1,5 @@
+﻿case_id,original_label,expected,predicted,evidence_chunks,sufficiency_score,latency_ms,error
+AVD-0496,refuted,CONTRADICTORY,INSUFFICIENT,22,0.2748,99199.33,
+AVD-0054,supported,SUFFICIENT,INSUFFICIENT,1,0.3503,2254.55,
+AVD-0224,not enough evidence,INSUFFICIENT,INSUFFICIENT,1,0.3821,2232.42,
+AVD-0354,conflicting evidence/cherry-picking,CONTRADICTORY,INSUFFICIENT,2,0.3417,2510.65,

@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0106",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "President Trump said Anthony Fauci said, “This is not a threat. This is not a problem. Don’t worry about it.” when talking about the pandemic",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0106_ans1",
+      "text": "“right now at this moment” the risk was “low” and there was “no need” for people “to change anything that you’re doing on a day-by-day basis.” But he added that “this could change,” that people needed to be wary of “community spread,” and that it could develop into a “major outbreak.”",
+      "char_count": 285,
+      "word_count": 51,
+      "source_name": "https://www.factcheck.org/2020/04/trump-misquotes-fauci-on-coronavirus-threat/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4314853250980377,
+      "entailment": 0.0260009765625,
+      "neutral": 0.1627197265625,
+      "contradiction": 0.81103515625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1817.57
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0474",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Donald Trump says Biden \"is even talking about taking the wall down.\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0474_ans1",
+      "text": "In a RNC night speech on the 27th August 2020 he said 'The Biden plan would eliminate America’s borders in the middle of a global pandemic. And he is even talking about taking the wall down. How about that?'",
+      "char_count": 207,
+      "word_count": 39,
+      "source_name": "https://www.rev.com/blog/transcripts/donald-trump-2020-rnc-night-4-speech-transcript",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7413889169692993,
+      "entailment": 0.06524658203125,
+      "neutral": 0.91552734375,
+      "contradiction": 0.0191650390625
+    },
+    {
+      "chunk_id": "AVD-0474_ans3",
+      "text": "There is no evidence that Biden plans to take any US border wall down, only stop construction. The Biden administration plans to 'End the “National Emergency” designation that redirects congressionally appropriated funds for the Department of Defense to build a wall along the southern border.'",
+      "char_count": 294,
+      "word_count": 45,
+      "source_name": "https://joebiden.com/wp-content/uploads/2020/08/UNITY-TASK-FORCE-RECOMMENDATIONS.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6791563034057617,
+      "entailment": 0.0006570816040039062,
+      "neutral": 0.99267578125,
+      "contradiction": 0.00661468505859375
+    },
+    {
+      "chunk_id": "AVD-0474_ans2",
+      "text": "Democrats will rescind President Trump’s fabricated “National Emergency,” which siphons funding away from our men and women in uniform to construct an unnecessary, wasteful, and ineffective wall on the southern border. He did not say that any",
+      "char_count": 242,
+      "word_count": 37,
+      "source_name": "https://joebiden.com/wp-content/uploads/2020/08/UNITY-TASK-FORCE-RECOMMENDATIONS.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5183064937591553,
+      "entailment": 0.1263427734375,
+      "neutral": 0.654296875,
+      "contradiction": 0.2193603515625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2652.36
+}

@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0202",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2068.91,
+  "ollama_ms": 10222.68,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "that he and first lady Melania had tested positive for Covid 19 on 1st October 2020"
+      },
+      {
+        "id": "E2",
+        "quote": "that he had tested positive for Covid 19 on 1st October 2020"
+      },
+      {
+        "id": "E3",
+        "quote": "he received confirmation of the positive tests on Thursday evening."
+      }
+    ],
+    "opposing": [],
+    "reason": "The evidence does not confirm that Melania Trump tested positive for COVID-19."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "that he and first lady Melania had tested positive for Covid 19 on 1st October 2020"
+    },
+    {
+      "id": "E2",
+      "quote": "that he had tested positive for Covid 19 on 1st October 2020"
+    },
+    {
+      "id": "E3",
+      "quote": "he received confirmation of the positive tests on Thursday evening."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 431,
+    "eval_count": 108,
+    "total_duration": 8165040800,
+    "done_reason": "stop"
+  }
+}

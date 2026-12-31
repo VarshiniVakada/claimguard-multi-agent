@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0369",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Muslim candidates can qualify with lower marks than others in the UPCS (i.e. Union Public Service Commission for recruitment to higher Civil Services of the Government of India) exam",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0369_ans1",
+      "text": "No. Cut off marks for the UPCS exam are not based on religion but social and economic factors.",
+      "char_count": 94,
+      "word_count": 18,
+      "source_name": "https://upsc.gov.in/sites/default/files/Cut_Off_Marks_CS2019_Eng.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6721879839897156,
+      "entailment": 0.01953125,
+      "neutral": 0.974609375,
+      "contradiction": 0.005863189697265625
+    },
+    {
+      "chunk_id": "AVD-0369_ans2",
+      "text": "UPSC conducts competitive exams to fill-in various civil service vacancies for the government of India. The UPSC conducts the Civil Services Examination (CSE), popularly known as IAS (Indian Administrative Service) exam, in two phases namely- UPSC Prelims and UPSC Mains. The prelims exam comprises objective-type questions, while the questions asked in mains need descriptive and essay-type answering.",
+      "char_count": 402,
+      "word_count": 57,
+      "source_name": "https://www.indiatoday.in/education-today/featurephilia/story/upsc-civil-services-exam-12033-2016-06-02",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4960169792175293,
+      "entailment": 0.001674652099609375,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0007166862487792969
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3016.15
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0314",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "English Playwright William Shakespeare’s plays are the work of Amelia Bassano, a black woman who died unpublished and in poverty.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0314_ans2",
+      "text": "Amelia Bassano also known as Aemilia Lanyer (b. 1569–d. 1645) was one of the first women in England to publish her original literary compositions.",
+      "char_count": 146,
+      "word_count": 24,
+      "source_name": "https://web.archive.org/web/20210121084700/https://www.oxfordbibliographies.com/view/document/obo-9780195399301/obo-9780195399301-0434.xml",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6575774550437927,
+      "entailment": 0.00017786026000976562,
+      "neutral": 0.01335906982421875,
+      "contradiction": 0.986328125
+    },
+    {
+      "chunk_id": "AVD-0314_ans1",
+      "text": "There is no evidence that someone else wrote Shakespeare's plays",
+      "char_count": 64,
+      "word_count": 10,
+      "source_name": "https://journals.sagepub.com/doi/pdf/10.1177/2158244018823465",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5170669555664062,
+      "entailment": 4.89354133605957e-05,
+      "neutral": 0.0030574798583984375,
+      "contradiction": 0.9970703125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2017.79
+}

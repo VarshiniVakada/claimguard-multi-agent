@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0500",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The first night of the US Republican National Convention had 128.4 million viewers",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0500_ans4",
+      "text": "An estimated 17 million people tuned in to watch the first night of the 2020 Republican National Convention on Monday, August 24.",
+      "char_count": 129,
+      "word_count": 22,
+      "source_name": "https://web.archive.org/web/20201106220001/https://www.nielsen.com/us/en/press-releases/2020/media-advisory-first-night-of-2020-republican-national-convention-draws-17-million-viewers/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7956048250198364,
+      "entailment": 0.0011425018310546875,
+      "neutral": 0.001811981201171875,
+      "contradiction": 0.9970703125
+    },
+    {
+      "chunk_id": "AVD-0500_ans3",
+      "text": "An estimated 17 million people tuned in to watch the first night of the 2020 Republican National Convention on Monday, August 24",
+      "char_count": 128,
+      "word_count": 22,
+      "source_name": "https://www.nielsen.com/news-center/2020/media-advisory-first-night-of-2020-republican-national-convention-draws-17-million-viewers/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7896642684936523,
+      "entailment": 0.0008077621459960938,
+      "neutral": 0.0015001296997070312,
+      "contradiction": 0.99755859375
+    },
+    {
+      "chunk_id": "AVD-0500_ans1",
+      "text": "Night one of the Republican convention was broadcast on cable and television networks",
+      "char_count": 85,
+      "word_count": 13,
+      "source_name": "https://en.wikipedia.org/wiki/2020_Republican_National_Convention#Broadcast_and_media_coverage",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7117369771003723,
+      "entailment": 0.0006031990051269531,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0004057884216308594
+    },
+    {
+      "chunk_id": "AVD-0500_ans2",
+      "text": "The Nielsen company who statistically estimates the number of Americans watching TV and the demographic breakdown of viewers",
+      "char_count": 124,
+      "word_count": 18,
+      "source_name": "https://en.wikipedia.org/wiki/Nielsen_Holdings",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.37311381101608276,
+      "entailment": 0.0011959075927734375,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0011281967163085938
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2024.28
+}

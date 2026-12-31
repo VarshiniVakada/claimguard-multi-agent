@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0421",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 3444.46,
+  "ollama_ms": 7806.46,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Evidence does not establish the claim that the Sturgis Rally resulted in no more positive Covid results than the rest of the state, as E2 states 124 cases among South Dakota residents who got sick after attending the rally, implying a higher rate among attendees."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 484,
+    "eval_count": 72,
+    "total_duration": 5751683300,
+    "done_reason": "stop"
+  }
+}

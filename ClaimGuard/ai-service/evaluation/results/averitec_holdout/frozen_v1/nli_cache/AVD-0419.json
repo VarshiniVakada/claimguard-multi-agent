@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0419",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "People are trying to lower the legal age of consent to four years old in the U.S.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0419_ans3",
+      "text": "The “Age of Consent” is the minimum age at which a person may consent to participation in sexual intercourse.",
+      "char_count": 109,
+      "word_count": 19,
+      "source_name": "https://www.bhwlawfirm.com/legal-age-consent-united-states-map/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6314514875411987,
+      "entailment": 0.00012385845184326172,
+      "neutral": 0.99951171875,
+      "contradiction": 0.00039267539978027344
+    },
+    {
+      "chunk_id": "AVD-0419_ans4",
+      "text": "The age of consent in the United States ranges from 16 to 18 years old depending on the state, meaning that a person 15 years of age or younger cannot legally consent to sexual contact.",
+      "char_count": 185,
+      "word_count": 35,
+      "source_name": "https://www.bhwlawfirm.com/legal-age-consent-united-states-map/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5698007345199585,
+      "entailment": 0.0001513957977294922,
+      "neutral": 0.99951171875,
+      "contradiction": 0.0003807544708251953
+    },
+    {
+      "chunk_id": "AVD-0419_ans2",
+      "text": "No, there is not a uniform age of consent. Each state enacts its owns laws which set the age of consent.",
+      "char_count": 104,
+      "word_count": 21,
+      "source_name": "https://www.bhwlawfirm.com/legal-age-consent-united-states-map/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5573867559432983,
+      "entailment": 0.00015532970428466797,
+      "neutral": 0.99951171875,
+      "contradiction": 0.00032067298889160156
+    },
+    {
+      "chunk_id": "AVD-0419_ans1",
+      "text": "This is the age at which an individual can legally consent to sexual intercourse under any circumstances",
+      "char_count": 104,
+      "word_count": 17,
+      "source_name": "https://web.archive.org/web/20210721124829/https://aspe.hhs.gov/report/statutory-rape-guide-state-laws-and-reporting-requirements-summary-current-state-laws/sexual-intercourse-minors",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5530720949172974,
+      "entailment": 0.00013148784637451172,
+      "neutral": 0.99951171875,
+      "contradiction": 0.0005469322204589844
+    },
+    {
+      "chunk_id": "AVD-0419_ans5",
+      "text": "Federal law makes it criminal to engage in a sexual act with another person who is between the age of 12 and 16 if they are at least four years younger than you.",
+      "char_count": 161,
+      "word_count": 33,
+      "source_name": "https://www.legalmatch.com/law-library/article/statutory-rape-the-age-of-consent.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.48167484998703003,
+      "entailment": 0.00020575523376464844,
+      "neutral": 0.99951171875,
+      "contradiction": 0.0004138946533203125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3887.42
+}

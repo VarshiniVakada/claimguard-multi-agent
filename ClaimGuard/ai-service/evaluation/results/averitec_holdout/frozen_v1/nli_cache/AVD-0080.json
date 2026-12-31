@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0080",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Anthony Weiner’s laptop contained proof Hillary Clinton & her associates are involved in child trafficking & paedophilia",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0080_ans1",
+      "text": "It was examined by the FBI in regards to a sexting incident.",
+      "char_count": 60,
+      "word_count": 12,
+      "source_name": "https://edition.cnn.com/2016/11/06/politics/comey-tells-congress-fbi-has-not-changed-conclusions/index.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.42585277557373047,
+      "entailment": 0.00029277801513671875,
+      "neutral": 0.08148193359375,
+      "contradiction": 0.91796875
+    },
+    {
+      "chunk_id": "AVD-0080_ans2",
+      "text": "The probe is considered over with regard to Clinton.",
+      "char_count": 52,
+      "word_count": 9,
+      "source_name": "https://edition.cnn.com/2016/11/06/politics/comey-tells-congress-fbi-has-not-changed-conclusions/index.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3244768977165222,
+      "entailment": 0.0003993511199951172,
+      "neutral": 0.95849609375,
+      "contradiction": 0.041290283203125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1280.47
+}

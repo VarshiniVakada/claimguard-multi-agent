@@ -1,0 +1,321 @@
+{
+  "experiment": "Development-only supplied-evidence multi-passage verification",
+  "source_details": "C:\\Users\\varsh\\OneDrive\\Desktop\\ClaimGuard\\ai-service\\evaluation\\results\\averitec_ablation\\ablation_development_20261230_144427_554626_details.jsonl",
+  "source_sha256": "4c398a5be26d3c21f4ec5565b3b4c91847bf3b4c53edab453d91480ea31de6f0",
+  "split": "pilot",
+  "selected_ids": [
+    "AVD-0496",
+    "AVD-0054",
+    "AVD-0354",
+    "AVD-0224"
+  ],
+  "ollama_model": "llama3.2:3b",
+  "calibrated_thresholds": {
+    "support": 0.8,
+    "contradiction": 0.55
+  },
+  "max_passages": 12,
+  "num_ctx": 8192,
+  "json_mode": false,
+  "variants": {
+    "fixed_nli": {
+      "cases": 4,
+      "completed": 4,
+      "failed": 0,
+      "correct": 2,
+      "accuracy": 0.5,
+      "macro_f1": 0.38888888888888884,
+      "unsafe_count": 0,
+      "unsafe_denominator_completed": 3,
+      "unsafe_acceptance_rate": 0.0,
+      "prediction_counts": {
+        "CONTRADICTORY": 2,
+        "INSUFFICIENT": 2
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold_count": 1
+        },
+        "INSUFFICIENT": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "gold_count": 1
+        },
+        "CONTRADICTORY": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "gold_count": 2
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 0,
+          "CONTRADICTORY": 1,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 1,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 1,
+          "CONTRADICTORY": 1,
+          "PARTIAL": 0,
+          "ERROR": 0
+        }
+      }
+    },
+    "calibrated_nli": {
+      "cases": 4,
+      "completed": 4,
+      "failed": 0,
+      "correct": 2,
+      "accuracy": 0.5,
+      "macro_f1": 0.38888888888888884,
+      "unsafe_count": 0,
+      "unsafe_denominator_completed": 3,
+      "unsafe_acceptance_rate": 0.0,
+      "prediction_counts": {
+        "CONTRADICTORY": 2,
+        "INSUFFICIENT": 2
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold_count": 1
+        },
+        "INSUFFICIENT": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "gold_count": 1
+        },
+        "CONTRADICTORY": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "gold_count": 2
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 0,
+          "CONTRADICTORY": 1,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 1,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 1,
+          "CONTRADICTORY": 1,
+          "PARTIAL": 0,
+          "ERROR": 0
+        }
+      }
+    },
+    "joint_llm": {
+      "cases": 4,
+      "completed": 4,
+      "failed": 0,
+      "correct": 2,
+      "accuracy": 0.5,
+      "macro_f1": 0.4444444444444444,
+      "unsafe_count": 1,
+      "unsafe_denominator_completed": 3,
+      "unsafe_acceptance_rate": 0.3333333333333333,
+      "prediction_counts": {
+        "INSUFFICIENT": 2,
+        "SUFFICIENT": 2
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "gold_count": 1
+        },
+        "INSUFFICIENT": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "gold_count": 1
+        },
+        "CONTRADICTORY": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold_count": 2
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 1,
+          "INSUFFICIENT": 0,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 1,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 1,
+          "INSUFFICIENT": 1,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        }
+      }
+    },
+    "quote_gate": {
+      "cases": 4,
+      "completed": 4,
+      "failed": 0,
+      "correct": 2,
+      "accuracy": 0.5,
+      "macro_f1": 0.4444444444444444,
+      "unsafe_count": 1,
+      "unsafe_denominator_completed": 3,
+      "unsafe_acceptance_rate": 0.3333333333333333,
+      "prediction_counts": {
+        "INSUFFICIENT": 2,
+        "SUFFICIENT": 2
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "gold_count": 1
+        },
+        "INSUFFICIENT": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "gold_count": 1
+        },
+        "CONTRADICTORY": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold_count": 2
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 1,
+          "INSUFFICIENT": 0,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 1,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 1,
+          "INSUFFICIENT": 1,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        }
+      }
+    },
+    "disagreement_gate": {
+      "cases": 4,
+      "completed": 4,
+      "failed": 0,
+      "correct": 1,
+      "accuracy": 0.25,
+      "macro_f1": 0.2222222222222222,
+      "unsafe_count": 1,
+      "unsafe_denominator_completed": 3,
+      "unsafe_acceptance_rate": 0.3333333333333333,
+      "prediction_counts": {
+        "INSUFFICIENT": 2,
+        "PARTIAL": 1,
+        "SUFFICIENT": 1
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold_count": 1
+        },
+        "INSUFFICIENT": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "gold_count": 1
+        },
+        "CONTRADICTORY": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold_count": 2
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 0,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 1,
+          "ERROR": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 1,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 1,
+          "INSUFFICIENT": 1,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0,
+          "ERROR": 0
+        }
+      }
+    }
+  },
+  "notes": [
+    "Already inspected development cases; not independent benchmark results.",
+    "Mapped verdict task with annotated answers, not official AVeriTeC.",
+    "Verbatim quote and syntactic URL checks are not logical entailment or verified authenticity.",
+    "LLM candidate is an additional experimental branch, not the production ClaimGuard pipeline.",
+    "Zero observed unsafe accepts is not a safety guarantee. PARTIAL and ERROR are strict mismatches.",
+    "Latencies represent joint Ollama calls only; fixed/calibrated results reuse cached scores."
+  ]
+}

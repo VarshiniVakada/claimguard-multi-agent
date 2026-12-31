@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0018",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "All USA Ballots Arriving After Election Day Will Be Thrown Out",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0018_ans2",
+      "text": "Your mail-in ballot must be mailed or dropped in a drop off box location location by 8 pm on Election Day, November 3. If you mail your ballot, it must be postmarked on or before November 3, 2020 to be counted.",
+      "char_count": 210,
+      "word_count": 41,
+      "source_name": "https://elections.maryland.gov/elections/2020/index.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5795454978942871,
+      "entailment": 0.005435943603515625,
+      "neutral": 0.9873046875,
+      "contradiction": 0.00710296630859375
+    },
+    {
+      "chunk_id": "AVD-0018_ans4",
+      "text": "Absentee ballots must be postmarked by Nov. 3 and received by Nov. 13.",
+      "char_count": 70,
+      "word_count": 13,
+      "source_name": "https://projects.fivethirtyeight.com/how-to-vote-2020/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5100687146186829,
+      "entailment": 0.01358795166015625,
+      "neutral": 0.95263671875,
+      "contradiction": 0.034027099609375
+    },
+    {
+      "chunk_id": "AVD-0018_ans3",
+      "text": "Numbered Memorandum 2020-22 (“Memo 2020-22”), the policy at issue in this case, makes two accommodations in light of the COVID-19 pandemic and “[d]ue to current delays with mail sent with the U.S. Postal Service.” Memo 2020-22, at 1. First, it extends the deadline by which timely mailed ballots must be received in order to be counted from three days after Election Day to nine days; and, second, it expands the mechanisms by which officials can determine the date on which an absentee ballot was mailed. Memo 2020-22, at 1.",
+      "char_count": 525,
+      "word_count": 89,
+      "source_name": "https://oag.dc.gov/sites/default/files/2020-10/Wise-v-Circosta-Amicus.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4799046814441681,
+      "entailment": 0.00035190582275390625,
+      "neutral": 0.0144195556640625,
+      "contradiction": 0.9853515625
+    },
+    {
+      "chunk_id": "AVD-0018_ans1",
+      "text": "November 3, 2020.",
+      "char_count": 17,
+      "word_count": 3,
+      "source_name": "https://elections.maryland.gov/elections/2020/index.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.25430524349212646,
+      "entailment": 0.00765228271484375,
+      "neutral": 0.8740234375,
+      "contradiction": 0.11810302734375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 6899.89
+}

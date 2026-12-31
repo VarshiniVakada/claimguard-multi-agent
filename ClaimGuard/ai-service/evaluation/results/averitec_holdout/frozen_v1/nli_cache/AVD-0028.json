@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0028",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Sleeping under a mosquito bed net treated (or not treated) with insecticide is ineffective and harmful to human health.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0028_ans1",
+      "text": "Sleeping under a bed net reduces the risk of man-vector contact as mosquitoes bite at night and is thus an effective preventive measure.",
+      "char_count": 136,
+      "word_count": 23,
+      "source_name": "http://vikaspedia.in/health/diseases/vector-borne-diseases/treatment-and-use-of-insecticide-treated-mosquito-nets",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8425214886665344,
+      "entailment": 0.0001571178436279297,
+      "neutral": 0.0026149749755859375,
+      "contradiction": 0.9970703125
+    },
+    {
+      "chunk_id": "AVD-0028_ans2",
+      "text": "Insecticides used for mosquito nets are not harmful to people, if used correctly. Direct skin contact with the insecticide on a still wet net may cause a tingling sensation on the skin. This is not harmful, even for small children.",
+      "char_count": 231,
+      "word_count": 40,
+      "source_name": "http://vikaspedia.in/health/diseases/vector-borne-diseases/treatment-and-use-of-insecticide-treated-mosquito-nets",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6620990037918091,
+      "entailment": 0.0037403106689453125,
+      "neutral": 0.230224609375,
+      "contradiction": 0.76611328125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2096.04
+}

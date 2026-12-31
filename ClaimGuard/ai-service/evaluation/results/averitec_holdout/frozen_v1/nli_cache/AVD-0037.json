@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0037",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Speaker Robin Vos lost a Republican-held seat in the 2018 election for the first time.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0037_ans2",
+      "text": "Republicans lost just one seat in the Assembly.",
+      "char_count": 47,
+      "word_count": 8,
+      "source_name": "https://www.cbs58.com/news/vos-emerges-as-wisconsin-republican-leader-as-walker-gets-ready-to-step-down",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.471211314201355,
+      "entailment": 0.000347137451171875,
+      "neutral": 0.9990234375,
+      "contradiction": 0.00046181678771972656
+    },
+    {
+      "chunk_id": "AVD-0037_ans3",
+      "text": "Democrats blamed the gerrymandered legislative maps that Vos helped create and has defended against legal challenge",
+      "char_count": 115,
+      "word_count": 16,
+      "source_name": "https://www.cbs58.com/news/vos-emerges-as-wisconsin-republican-leader-as-walker-gets-ready-to-step-down",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.24374434351921082,
+      "entailment": 0.0012331008911132812,
+      "neutral": 0.9873046875,
+      "contradiction": 0.011444091796875
+    },
+    {
+      "chunk_id": "AVD-0037_ans1",
+      "text": "they are a republican.",
+      "char_count": 22,
+      "word_count": 4,
+      "source_name": "https://www.fox6now.com/news/boss-vos-as-walker-exits-robin-vos-ready-to-become-most-powerful-republican-in-wisconsin",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1996859312057495,
+      "entailment": 0.0058746337890625,
+      "neutral": 0.9501953125,
+      "contradiction": 0.04412841796875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1790.16
+}

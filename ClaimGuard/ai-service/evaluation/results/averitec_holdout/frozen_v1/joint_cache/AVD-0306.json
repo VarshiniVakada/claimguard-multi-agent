@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0306",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 2542.62,
+  "ollama_ms": 11442.7,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Soviet cosmonaut Vladimir Komarov crashed into the ground when the main parachute on his Soyuz 1 descent capsule failed to open."
+      },
+      {
+        "id": "E2",
+        "quote": "Komarov's charred remains were uncovered and displayed during his funeral."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes Komarov's death in space and the display of his remains."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Soviet cosmonaut Vladimir Komarov crashed into the ground when the main parachute on his Soyuz 1 descent capsule failed to open."
+    },
+    {
+      "id": "E2",
+      "quote": "Komarov's charred remains were uncovered and displayed during his funeral."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 451,
+    "eval_count": 94,
+    "total_duration": 9414044300,
+    "done_reason": "stop"
+  }
+}

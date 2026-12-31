@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0323",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Trump nixes aid for California fires but offers help to Putin for Siberian wildfires.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0323_ans1",
+      "text": "President Donald J. Trump declared that a major disaster exists in the State of California and ordered Federal aid to supplement State, tribal, and local recovery efforts in the areas affected by wildfires beginning on August 14, 2020, and continuing",
+      "char_count": 250,
+      "word_count": 40,
+      "source_name": "https://web.archive.org/web/20201030051612/https://www.whitehouse.gov/briefings-statements/president-donald-j-trump-approves-california-disaster-declaration-082220/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6655470728874207,
+      "entailment": 0.00010305643081665039,
+      "neutral": 0.00043463706970214844,
+      "contradiction": 0.99951171875
+    },
+    {
+      "chunk_id": "AVD-0323_ans2",
+      "text": "Trump offered help with firefighting equipment",
+      "char_count": 46,
+      "word_count": 6,
+      "source_name": "https://www.youtube.com/watch?v=FfLHxxVj3MI&feature=youtu.be&ab_channel=VOANews",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6606101393699646,
+      "entailment": 0.001434326171875,
+      "neutral": 0.1060791015625,
+      "contradiction": 0.892578125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1919.05
+}

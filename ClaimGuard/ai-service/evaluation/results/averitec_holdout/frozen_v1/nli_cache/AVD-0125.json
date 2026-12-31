@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0125",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "PTFE Sprayed On Blue Masks Causes Symptoms Similar To COVID-19",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0125_ans1",
+      "text": "The common ear to ear face masks are made using Polypropylene not Polytetrafluoroethylene (PTFE)",
+      "char_count": 96,
+      "word_count": 14,
+      "source_name": "https://web.archive.org/web/20220411022706/https://www.amazon.com/Disposable-3-Ply-Polypropylene-Elastic-Loops/dp/B08972H6RL",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3438025116920471,
+      "entailment": 0.0009899139404296875,
+      "neutral": 0.98291015625,
+      "contradiction": 0.015899658203125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 810.07
+}

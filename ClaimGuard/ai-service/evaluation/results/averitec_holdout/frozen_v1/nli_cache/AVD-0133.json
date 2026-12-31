@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0133",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Swiss Squash player Ambre Allinckx’s refuses to play in India due to safety reasons",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0133_ans1",
+      "text": "Ambre’s parents have now released a statement denying that they were concerned about her safety in the country – or that that was the reason why she skipped the championship.",
+      "char_count": 174,
+      "word_count": 30,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.332877516746521,
+      "entailment": 0.00473785400390625,
+      "neutral": 0.98388671875,
+      "contradiction": 0.01129150390625
+    },
+    {
+      "chunk_id": "AVD-0133_ans2",
+      "text": "Her parents stated that they decided not to send Ambre to this year Junior World Championship for two reasons. She is still young as she turned 16 in March. She played the European U-17 Team this year and will play World Junior in the next 2 years. Last year, at the season end, she was very tired so we didn’t want to physically over charge her.",
+      "char_count": 346,
+      "word_count": 66,
+      "source_name": "https://indianexpress.com/article/sports/sport-others/there-wasnt-any-safety-concerns-in-india-swiss-squash-players-ambre-allinckx-parents-clarify-5270280/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.29700398445129395,
+      "entailment": 0.005924224853515625,
+      "neutral": 0.97705078125,
+      "contradiction": 0.0172119140625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2778.18
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0119",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1433.77,
+  "ollama_ms": 11480.1,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "has indicated that large majorities across the Arab world have disapproved of any normalisation process with Israel."
+      },
+      {
+        "id": "E2",
+        "quote": "89% of Arabs believe that Israel poses a threat to the security and stability of the region."
+      }
+    ],
+    "reason": "Evidence directly contradicts claim that most Arab citizens support normalization with Israel."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "has indicated that large majorities across the Arab world have disapproved of any normalisation process with Israel."
+    },
+    {
+      "id": "E2",
+      "quote": "89% of Arabs believe that Israel poses a threat to the security and stability of the region."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 391,
+    "eval_count": 92,
+    "total_duration": 9427532200,
+    "done_reason": "stop"
+  }
+}

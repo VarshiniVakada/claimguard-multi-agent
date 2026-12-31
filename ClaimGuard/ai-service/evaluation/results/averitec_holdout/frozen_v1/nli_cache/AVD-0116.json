@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0116",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "More people who wear masks become sick with COVID-19 compared to non-mask wearers",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0116_ans3",
+      "text": "216 People reported always wearing a mask.",
+      "char_count": 42,
+      "word_count": 7,
+      "source_name": "https://web.archive.org/web/20210712155847im_/https://healthfeedback.org/wp-content/uploads/2020/10/fisher-et-al_cdc-_table-1.png",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5073184967041016,
+      "entailment": 0.0006365776062011719,
+      "neutral": 0.998046875,
+      "contradiction": 0.0013647079467773438
+    },
+    {
+      "chunk_id": "AVD-0116_ans1",
+      "text": "There were 314 participants in the study. 154 had tested positive for COVID-19 (case-patients), while 160 had tested negative for COVID-19 (control participants).",
+      "char_count": 162,
+      "word_count": 23,
+      "source_name": "https://web.archive.org/web/20210712155847im_/https://healthfeedback.org/wp-content/uploads/2020/10/fisher-et-al_cdc-_table-1.png",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.46928870677948,
+      "entailment": 0.0103912353515625,
+      "neutral": 0.9833984375,
+      "contradiction": 0.006206512451171875
+    },
+    {
+      "chunk_id": "AVD-0116_ans2",
+      "text": "11 People reported never wearing a mask.",
+      "char_count": 40,
+      "word_count": 7,
+      "source_name": "https://web.archive.org/web/20210712155847im_/https://healthfeedback.org/wp-content/uploads/2020/10/fisher-et-al_cdc-_table-1.png",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.36648520827293396,
+      "entailment": 0.0007071495056152344,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0016813278198242188
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2197.76
+}

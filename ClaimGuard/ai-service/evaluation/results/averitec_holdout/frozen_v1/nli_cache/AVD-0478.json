@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0478",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Joe Biden had not condemned the violence and looting during protests in Kenosha, Wisconsin by 27th August 2020",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0478_ans1",
+      "text": "25th/26th August 2020 Two people were killed and a third was injured in a shooting Tuesday night during protests in Kenosha, the city's Police Department confirmed early Wednesday. It was the third night of protests over the police shooting of Jacob Blake.",
+      "char_count": 256,
+      "word_count": 42,
+      "source_name": "https://www.wpr.org/2-killed-1-injured-shooting-during-protests-kenosha",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.41366803646087646,
+      "entailment": 0.004734039306640625,
+      "neutral": 0.994140625,
+      "contradiction": 0.00115966796875
+    },
+    {
+      "chunk_id": "AVD-0478_ans2",
+      "text": "26/08/2020 Once again, a Black man — Jacob Blake — was shot by the police. In front of his children. It makes me sick. Is this the country we want to be? Needless violence won’t heal us. We need to end the violence — and peacefully come together to demand justice.",
+      "char_count": 264,
+      "word_count": 51,
+      "source_name": "https://twitter.com/JoeBiden/status/1298697722304888833",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.19758617877960205,
+      "entailment": 0.01523590087890625,
+      "neutral": 0.98291015625,
+      "contradiction": 0.0016460418701171875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 6074.8
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0119",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Most Arab citizens support normalization with Israel.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0119_ans2",
+      "text": "An opinion poll conducted by Qatar-run Arab Center for Research and Policy Studies (ACRPS), has indicated that large majorities across the Arab world have disapproved of any normalisation process with Israel.",
+      "char_count": 208,
+      "word_count": 31,
+      "source_name": "https://www.trtworld.com/magazine/arab-majorities-overwhelmingly-oppose-any-normalisation-with-israel-40385",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6955589056015015,
+      "entailment": 0.0003161430358886719,
+      "neutral": 0.0005168914794921875,
+      "contradiction": 0.9990234375
+    },
+    {
+      "chunk_id": "AVD-0119_ans1",
+      "text": "89% of Arabs believe that Israel poses a threat to the security and stability of the region.",
+      "char_count": 92,
+      "word_count": 17,
+      "source_name": "https://www.dohainstitute.org/en/Lists/ACRPS-PDFDocumentLibrary/Arab-Opinion-Index-2019-2020-Inbreef-English-Version.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5574148893356323,
+      "entailment": 0.0002644062042236328,
+      "neutral": 0.0017786026000976562,
+      "contradiction": 0.998046875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1433.77
+}

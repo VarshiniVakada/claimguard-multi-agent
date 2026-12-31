@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0206",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Nigeria’s urban population at independence was approximately 7 million.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0206_ans2",
+      "text": "For the share of Nigeria’s population classified as urban in 1960, Dr Thomas Spoorenberg directed us to the latest estimate from the World Urbanization Prospects: The 2018 Revision. This was prepared by the UN’s department of economic and social affairs. Spoorenberg is the population affairs officer in the department’s population estimates and projection section. The report estimates Nigeria’s 1960 urban population at 6.96 million.",
+      "char_count": 435,
+      "word_count": 64,
+      "source_name": "https://web.archive.org/web/20210604144738/https://population.un.org/wup/Download/Files/WUP2018-F03-Urban_Population.xls",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6376477479934692,
+      "entailment": 0.004425048828125,
+      "neutral": 0.99267578125,
+      "contradiction": 0.0028705596923828125
+    },
+    {
+      "chunk_id": "AVD-0206_ans1",
+      "text": "October 1st 1960",
+      "char_count": 16,
+      "word_count": 3,
+      "source_name": "https://www.globalcitizen.org/en/content/facts-to-know-about-nigeria-independence/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.09893681108951569,
+      "entailment": 0.001445770263671875,
+      "neutral": 0.998046875,
+      "contradiction": 0.000576019287109375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2717.57
+}

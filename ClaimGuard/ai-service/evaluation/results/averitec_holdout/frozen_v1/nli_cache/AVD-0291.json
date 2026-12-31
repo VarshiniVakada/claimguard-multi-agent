@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0291",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Basketball superstar Michael Jordan is joining NASCAR as a team owner.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0291_ans2",
+      "text": "(21/09/2020 NASCAR on Twitter: We proudly welcome Michael Jordan into the NASCAR family, and look forward to watching Michael, Denny Hamlin and Bubba Wallace compete in 2021.",
+      "char_count": 174,
+      "word_count": 27,
+      "source_name": "https://twitter.com/NASCAR/status/1308213140983820288",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6556167006492615,
+      "entailment": 0.0012359619140625,
+      "neutral": 0.98828125,
+      "contradiction": 0.01071929931640625
+    },
+    {
+      "chunk_id": "AVD-0291_ans1",
+      "text": "(25/09/2020)This week, Jordan announced that he is joining Denny Hamlin, one of the most lauded drivers in the sport, to form a NASCAR team with Darrell “Bubba” Wallace Jr., the lone Black driver on NASCAR’s top level.",
+      "char_count": 218,
+      "word_count": 37,
+      "source_name": "https://www.nytimes.com/2020/09/25/sports/autoracing/nascar-jordan-bubba-wallace.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6282674074172974,
+      "entailment": 0.276123046875,
+      "neutral": 0.703125,
+      "contradiction": 0.0207977294921875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1880.56
+}

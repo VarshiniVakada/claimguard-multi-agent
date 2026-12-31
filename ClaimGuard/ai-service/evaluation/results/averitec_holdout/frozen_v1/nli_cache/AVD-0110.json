@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0110",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "18-year-old man was recently killed by Trinamool Congress workers in West Bengal for supporting BJP",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0110_ans2",
+      "text": "A post on Twitter by Home Minister Amit Shah dated May 30, 2018, expressing condolence for Trilochan Mahatob shows that the killing took place in 2018 and not in 2020",
+      "char_count": 166,
+      "word_count": 30,
+      "source_name": "https://web.archive.org/web/20210408060958/https://twitter.com/AmitShah/status/1001824928998547457",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4904809594154358,
+      "entailment": 0.004772186279296875,
+      "neutral": 0.9931640625,
+      "contradiction": 0.002040863037109375
+    },
+    {
+      "chunk_id": "AVD-0110_ans5",
+      "text": "On putting the picture through Google Reverse Image Search, a fact checking website found the same picture in a news article on DNA dated June 24, 2018. The picture description stated that Trilochan Mahato’s body was found hanging from a tree.",
+      "char_count": 243,
+      "word_count": 41,
+      "source_name": "https://www.dnaindia.com/india/report-one-arrested-in-west-bengal-bjp-member-s-murder-case-in-purulia-2628761",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.23068904876708984,
+      "entailment": 0.002468109130859375,
+      "neutral": 0.978515625,
+      "contradiction": 0.0191650390625
+    },
+    {
+      "chunk_id": "AVD-0110_ans1",
+      "text": "June 1 2018",
+      "char_count": 11,
+      "word_count": 3,
+      "source_name": "https://web.archive.org/web/20180602210033/https://www.indiatoday.in/india/story/bjp-workers-protest-at-banga-bhavan-in-delhi-against-murder-of-party-youth-in-wb-1247679-2018-06-01",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.015291765332221985,
+      "entailment": 0.0017518997192382812,
+      "neutral": 0.99462890625,
+      "contradiction": 0.0033931732177734375
+    },
+    {
+      "chunk_id": "AVD-0110_ans4",
+      "text": "4th October 2020",
+      "char_count": 16,
+      "word_count": 3,
+      "source_name": "https://web.archive.org/web/20220819224107im_/https://newsmobile.in/wp-content/uploads/2020/10/screenshot-www.indiatoday.in-2020.10.13-00_42_37-1.png",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": -0.0008807461708784103,
+      "entailment": 0.002185821533203125,
+      "neutral": 0.9912109375,
+      "contradiction": 0.00649261474609375
+    },
+    {
+      "chunk_id": "AVD-0110_ans3",
+      "text": "See source attachment",
+      "char_count": 21,
+      "word_count": 3,
+      "source_name": "https://web.archive.org/web/20220819224107im_/https://newsmobile.in/wp-content/uploads/2020/10/screenshot-www.indiatoday.in-2020.10.13-00_42_37-1.png",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": -0.02632628008723259,
+      "entailment": 0.0017518997192382812,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0014047622680664062
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 4280.38
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0390",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "The cardinal and unforgivable sin of a French magazine Charlie Hebdo in insulting the holy face of the Prophet once again revealed the hatred and hostility of the political and cultural institutions of the Western world against Islam and the Muslim community.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0390_ans3",
+      "text": "Charlie Hebdo was introduced in 1970 after another publication, Hara-Kiri, was banned for mocking the death of former French President Charles de Gaulle. Much of Hara-Kiri’s staff simply migrated to the new publication, which was named in reference to Charlie Brown comics. Hebdo is short for hebdomadaire which means weekly in French. Though the publication has never found wide circulation, it quickly made a name for itself thanks to its incendiary cartoons, which took shots at high-profile figures, including the far right, politicians and celebrities, and religions of all kinds. Just last month, an edition featured a cartoon of the Virgin Mary, spread-eagled, giving birth to Jesus.",
+      "char_count": 690,
+      "word_count": 107,
+      "source_name": "https://time.com/3657256/charlie-hebdo-paris-attack/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6386818289756775,
+      "entailment": 0.0090484619140625,
+      "neutral": 0.970703125,
+      "contradiction": 0.020111083984375
+    },
+    {
+      "chunk_id": "AVD-0390_ans1",
+      "text": "Well, we are aware that a French magazine published cartoons featuring a figure resembling the Prophet Muhammad, and obviously, we have questions about the judgment of publishing something like this. We know that these images will be deeply offensive to many and have the potential to be inflammatory. But we’ve spoken repeatedly about the importance of upholding the freedom of expression that is enshrined in our Constitution. In other words, we don’t question the right of something like this to be published; we just question the judgment behind the decision to publish it. And I think that that’s our view about the video that was produced in this country and has caused so much offense in the Muslim world.",
+      "char_count": 712,
+      "word_count": 119,
+      "source_name": "https://obamawhitehouse.archives.gov/the-press-office/2012/09/19/press-briefing-press-secretary-jay-carney-91912",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5119811296463013,
+      "entailment": 0.0023517608642578125,
+      "neutral": 0.98876953125,
+      "contradiction": 0.009124755859375
+    },
+    {
+      "chunk_id": "AVD-0390_ans2",
+      "text": "“Anything that can hurt the convictions of someone else, in particular religious convictions, should be avoided. Freedom of expression should be exercised in a spirit of responsibility.”",
+      "char_count": 186,
+      "word_count": 27,
+      "source_name": "https://time.com/3657256/charlie-hebdo-paris-attack/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.38984018564224243,
+      "entailment": 0.0032062530517578125,
+      "neutral": 0.99462890625,
+      "contradiction": 0.00206756591796875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 7183.15
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0053",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "President Ferdinand Marcos and Dr. Jose Rizal established and founded the WORLD BANK and International Monetary Fund.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0053_ans1",
+      "text": "Ferdinand Marcos was president of the Philippines from 1965 to 1986.",
+      "char_count": 68,
+      "word_count": 11,
+      "source_name": "https://web.archive.org/web/20201113200103/http://www.officialgazette.gov.ph/featured/the-fall-of-the-dictatorship/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.49907299876213074,
+      "entailment": 0.0005588531494140625,
+      "neutral": 0.96435546875,
+      "contradiction": 0.03515625
+    },
+    {
+      "chunk_id": "AVD-0053_ans3",
+      "text": "On the World Bank’s website and the IMF’s website, it states both entities were conceived and established in 1944, following the Bretton Woods agreement on a global economic framework post-World War II.",
+      "char_count": 202,
+      "word_count": 32,
+      "source_name": "https://web.archive.org/web/20210127061518/https://www.worldbank.org/en/about/archives/history#:~:text=Conceived%20in%201944%20at%20the,1947%20for%20post%2Dwar%20reconstruction",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4807817339897156,
+      "entailment": 0.00189208984375,
+      "neutral": 0.07391357421875,
+      "contradiction": 0.92431640625
+    },
+    {
+      "chunk_id": "AVD-0053_ans2",
+      "text": "Filipino nationalist Jose Rizal was executed in 1896. His death fueled nationalist sentiment against Spanish colonial rule.",
+      "char_count": 123,
+      "word_count": 17,
+      "source_name": "https://web.archive.org/web/20210127061518/https://www.biography.com/political-figure/jos%C3%A9-rizal",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.42104047536849976,
+      "entailment": 7.325410842895508e-05,
+      "neutral": 0.0021419525146484375,
+      "contradiction": 0.99755859375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2490.19
+}

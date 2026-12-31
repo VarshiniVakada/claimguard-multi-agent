@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0063",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Scientific American magazine warned that 5G technology is not safe.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0063_ans3",
+      "text": "There is no convincing reason – either in theory or according to hard evidence – that 5G technology, by design, could present novel risks to any living thing's health, human or otherwise. Nevertheless, comparisons with weapons based on similar electromagnetic frequencies, apprehension over new technology, or the dangers of radiation mean some remain concerned. Based on reasonable assessments of research to date, regulatory bodies around the globe conclude the spectrum and intensity of radiation utilised by the technology fall well within safe standards",
+      "char_count": 558,
+      "word_count": 83,
+      "source_name": "https://www.sciencealert.com/5g-harm",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7093050479888916,
+      "entailment": 0.0024967193603515625,
+      "neutral": 0.45263671875,
+      "contradiction": 0.544921875
+    },
+    {
+      "chunk_id": "AVD-0063_ans1",
+      "text": "The weight of scientific evidence has not linked exposure to radio frequency Energy from mobile devices with any known health problems. The Federal Communications Commission (FCC), in consultation with numerous other federal agencies, including the Environmental Protection Agency, the Food and Drug Administration, and the Occupational Safety and Health Administration, maintains safety standards. The FCC explains that its standards “incorporate prudent margins of safety.” It explains further that “radio frequency emissions from antennas used for cellular and PCS transmissions result in exposure levels on the ground that are typically thousands of times below safety limits.” The FCC provides information about the safety of RF emissions from cellular base stations. The World Health Organization (WHO) established an International Electromagnetic Fields Project (IEFP) to provide information on health risks, establish research needs",
+      "char_count": 940,
+      "word_count": 130,
+      "source_name": "https://www.cityofsacramento.org/Smart-City/5G/Is-It-Safe",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.48201897740364075,
+      "entailment": 0.0013990402221679688,
+      "neutral": 0.99658203125,
+      "contradiction": 0.0021915435791015625
+    },
+    {
+      "chunk_id": "AVD-0063_ans2",
+      "text": "World Health Organization (WHO) established an International Electromagnetic Fields Project (IEFP) to provide information on health risks, establish research needs and support efforts to harmonize RF exposure standards. The project website provides additional information on RF exposure and mobile phone use.",
+      "char_count": 308,
+      "word_count": 41,
+      "source_name": "https://www.cityofsacramento.org/Smart-City/5G/Is-It-Safe",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3072572350502014,
+      "entailment": 0.0003485679626464844,
+      "neutral": 0.9970703125,
+      "contradiction": 0.002605438232421875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 6267.39
+}

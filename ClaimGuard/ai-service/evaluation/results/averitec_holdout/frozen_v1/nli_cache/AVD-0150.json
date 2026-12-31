@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0150",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "They [the Democrats] want to ... ban fracking.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0150_ans2",
+      "text": "Democratic leader Joe Biden has promised at various times to enforce a policy of “no new fracking”",
+      "char_count": 98,
+      "word_count": 17,
+      "source_name": "https://www.forbes.com/sites/davidblackmon/2020/07/11/joe-biden-tries-to-clean-up-his-fracking-problem-in-pennsylvania/?sh=57eff2dd6df7",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6404784917831421,
+      "entailment": 0.35693359375,
+      "neutral": 0.63916015625,
+      "contradiction": 0.0037174224853515625
+    },
+    {
+      "chunk_id": "AVD-0150_ans3",
+      "text": "Joe Biden once again attempted to clarify his stance on the use of fracking to extract natural gas. “I am not banning fracking,” he said. “Let me say that again: I am not banning fracking.”",
+      "char_count": 189,
+      "word_count": 35,
+      "source_name": "https://grist.org/politics/why-wont-biden-ban-fracking-speech-pennsylvania/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6319876909255981,
+      "entailment": 0.0006189346313476562,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0004856586456298828
+    },
+    {
+      "chunk_id": "AVD-0150_ans1",
+      "text": "Fracking — or hydraulic fracturing — is used to improve the flow of gas from formations that are difficult to access due to depth and rock compositionShale in particular is a rock formation that is very difficult for gas to flow through. So in order to make a well economic, the well has to be stimulated and hydraulic fracturing is a method that is done to achieve that,Shale in particular is a rock formation that is very difficult for gas to flow through. So in order to make a well economic, the well has to be stimulated and hydraulic fracturing is a method that is done to achieve that,",
+      "char_count": 592,
+      "word_count": 109,
+      "source_name": "https://www.abc.net.au/science/articles/2013/12/04/3861669.htm",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4677234888076782,
+      "entailment": 0.00024378299713134766,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0005483627319335938
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 4983.05
+}

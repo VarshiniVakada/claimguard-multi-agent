@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0416",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Raj Thackeray tweeted \"On 9 September, Hindu lioness Kangana Ranaut will be given a grand welcome in Maharashtra’s capital, Mumbai.\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0416_ans3",
+      "text": "His official twitter account is @RajThackeray.",
+      "char_count": 46,
+      "word_count": 6,
+      "source_name": "https://twitter.com/RajThackeray?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4696272611618042,
+      "entailment": 0.0017948150634765625,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0009007453918457031
+    },
+    {
+      "chunk_id": "AVD-0416_ans2",
+      "text": "The official account is @RajThackeray. @IrajThackeray29 is an impersonator account.",
+      "char_count": 83,
+      "word_count": 10,
+      "source_name": "https://twitter.com/RajThackeray?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2960490584373474,
+      "entailment": 0.004421234130859375,
+      "neutral": 0.83154296875,
+      "contradiction": 0.1641845703125
+    },
+    {
+      "chunk_id": "AVD-0416_ans4",
+      "text": "On Twitter account @IRajThackeray29",
+      "char_count": 35,
+      "word_count": 4,
+      "source_name": "https://web.archive.org/web/20201231161753/https://images.thequint.com/thequint%2F2020-09%2F7051a017-b952-4349-8b28-04967b56eb4e%2F1.JPG?auto=format%2Ccompress",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2735598087310791,
+      "entailment": 0.05401611328125,
+      "neutral": 0.93994140625,
+      "contradiction": 0.00601959228515625
+    },
+    {
+      "chunk_id": "AVD-0416_ans1",
+      "text": "@IrajThackeray29",
+      "char_count": 16,
+      "word_count": 1,
+      "source_name": "https://web.archive.org/web/20220905062408/https://images.thequint.com/thequint/2020-09/7051a017-b952-4349-8b28-04967b56eb4e/1.JPG?auto=format%2Ccompress",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.14752286672592163,
+      "entailment": 0.030731201171875,
+      "neutral": 0.91552734375,
+      "contradiction": 0.0535888671875
+    },
+    {
+      "chunk_id": "AVD-0416_ans5",
+      "text": "The blue check mark was always intended to help steer people to know when they looking at more authentic voices or the official accounts for high-profile people or organizations.",
+      "char_count": 178,
+      "word_count": 29,
+      "source_name": "https://techcrunch.com/2020/03/21/twitter-prioritizes-blue-check-verifications-to-confirm-experts-on-covid-19-and-the-novel-coronavirus/?guccounter=1",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": -0.011915767565369606,
+      "entailment": 0.0240325927734375,
+      "neutral": 0.97021484375,
+      "contradiction": 0.00588226318359375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3798.34
+}

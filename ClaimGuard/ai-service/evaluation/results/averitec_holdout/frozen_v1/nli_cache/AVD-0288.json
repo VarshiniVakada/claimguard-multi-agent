@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0288",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Judge Amy Barret said \"gays have a right to be discriminated against because they are against Gods wishes and won't be allowed Heaven\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0288_ans3",
+      "text": "It’s never appropriate for a judge to impose that judge’s personal convictions, whether they derive from faith or anywhere else on the law.” — 2017 confirmation hearing.",
+      "char_count": 169,
+      "word_count": 27,
+      "source_name": "https://apnews.com/article/ruth-bader-ginsburg-us-supreme-court-courts-laws-texas-0565aa9c19f4f28e3bc793646180d5b5",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3697189688682556,
+      "entailment": 7.534027099609375e-05,
+      "neutral": 0.0015544891357421875,
+      "contradiction": 0.99853515625
+    },
+    {
+      "chunk_id": "AVD-0288_ans1",
+      "text": "No mention of this quote on any media or official websites.",
+      "char_count": 59,
+      "word_count": 11,
+      "source_name": "https://www.politico.com/news/2020/09/19/amy-coney-barrett-what-you-need-to-know-418378",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.24784323573112488,
+      "entailment": 0.0023593902587890625,
+      "neutral": 0.755859375,
+      "contradiction": 0.2415771484375
+    },
+    {
+      "chunk_id": "AVD-0288_ans2",
+      "text": "on marriage and family founded on the indissoluble commitment of a man and a woman—provide a sure guide to the Christian life",
+      "char_count": 125,
+      "word_count": 22,
+      "source_name": "https://eppc.org/synodletter/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.23255270719528198,
+      "entailment": 0.004932403564453125,
+      "neutral": 0.943359375,
+      "contradiction": 0.05145263671875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2529.74
+}

@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0426",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 3877.35,
+  "ollama_ms": 13654.85,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E2",
+        "quote": "The conservative-leaning Fox News Channel will soon be coming to Canadian digital television channels."
+      },
+      {
+        "id": "E3",
+        "quote": "It has the Canadian Radio-televison and Telecommunications Commission Act."
+      },
+      {
+        "id": "E1",
+        "quote": "FOX News Channel is currently available internationally via the providers listed below. Inc. Canada"
+      }
+    ],
+    "opposing": [],
+    "reason": ""
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "The conservative-leaning Fox News Channel will soon be coming to Canadian digital television channels."
+    },
+    {
+      "id": "E3",
+      "quote": "It has the Canadian Radio-televison and Telecommunications Commission Act."
+    },
+    {
+      "id": "E1",
+      "quote": "FOX News Channel is currently available internationally via the providers listed below. Inc. Canada"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 477,
+    "eval_count": 91,
+    "total_duration": 11638464200,
+    "done_reason": "stop"
+  }
+}

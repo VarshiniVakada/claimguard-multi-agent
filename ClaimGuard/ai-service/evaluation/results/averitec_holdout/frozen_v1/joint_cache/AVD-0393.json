@@ -1,0 +1,68 @@
+{
+  "case_id": "AVD-0393",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 5153.49,
+  "ollama_ms": 20604.53,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "This causes the red and orange colored sky."
+      },
+      {
+        "id": "E2",
+        "quote": "That's a phenomenon called Mie scattering, and it's why skies turn orange and red due to wildfire smoke (it doesn't have to do with the color of the flames themselves)."
+      },
+      {
+        "id": "E3",
+        "quote": "their has smoke accumulated in the sky, casting many regions in creepy, apocalyptic shades of orange and red."
+      },
+      {
+        "id": "E4",
+        "quote": "The other colors continue on their way to your eyes. This is why sunsets are often yellow, orange, and red.”"
+      },
+      {
+        "id": "E5",
+        "quote": ""
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim is supported by evidence describing the phenomenon of Mie scattering and its effect on the color of the sky."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "This causes the red and orange colored sky."
+    },
+    {
+      "id": "E2",
+      "quote": "That's a phenomenon called Mie scattering, and it's why skies turn orange and red due to wildfire smoke (it doesn't have to do with the color of the flames themselves)."
+    },
+    {
+      "id": "E3",
+      "quote": "their has smoke accumulated in the sky, casting many regions in creepy, apocalyptic shades of orange and red."
+    },
+    {
+      "id": "E4",
+      "quote": "The other colors continue on their way to your eyes. This is why sunsets are often yellow, orange, and red.”"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 614,
+    "eval_count": 178,
+    "total_duration": 18576620900,
+    "done_reason": "stop"
+  }
+}

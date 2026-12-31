@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0306",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Photo Showing the remains of Vladimir Komarov, a man who fell from space, in 1967.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0306_ans1",
+      "text": "On April 24th, 1967 Space claimed its first victim. Soviet cosmonaut Vladimir Komarov crashed into the ground when the main parachute on his Soyuz 1 descent capsule failed to open. He became the first cosmonaut to fly into space twice and the first man to die while on a space mission (Apollo 1 tragedy happened 3 months earlier during the ground test).",
+      "char_count": 353,
+      "word_count": 62,
+      "source_name": "https://wonderdome.co.uk/cosmonaut-vladimir-komarov-soyuz/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6878528594970703,
+      "entailment": 0.98486328125,
+      "neutral": 0.01410675048828125,
+      "contradiction": 0.0012197494506835938
+    },
+    {
+      "chunk_id": "AVD-0306_ans2",
+      "text": "Komarov's charred remains were uncovered and displayed during his funeral. The largest recognizable part of his body was his heel bone.",
+      "char_count": 135,
+      "word_count": 21,
+      "source_name": "https://www.vice.com/en/article/aeeyep/when-soyuz-1-fell-to-earth",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.526366114616394,
+      "entailment": 0.0040283203125,
+      "neutral": 0.99267578125,
+      "contradiction": 0.003307342529296875
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 2542.62
+}

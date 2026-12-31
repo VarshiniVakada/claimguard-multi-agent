@@ -1,0 +1,64 @@
+{
+  "case_id": "AVD-0348",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2917.29,
+  "ollama_ms": 24107.94,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "With the GDP set to be announced on Thursday many economists are predicting it to be worse than Australia due to New Zealand's lockdown being stricter than our neighbours across the ditch."
+      },
+      {
+        "id": "E1",
+        "quote": "Our strong dependence on tourism is also a factor with Robertson saying it can make up between 7-8% of our GDP."
+      },
+      {
+        "id": "E1",
+        "quote": "\"This will be the worst quarter New Zealand has seen\" Robertson says this was always going to be the case due to the strategy the government took to eliminate Covid-19."
+      },
+      {
+        "id": "E2",
+        "quote": "Tourism accounts for 5.8% of New Zealand's GDP and industries supporting tourism accounts for 4%"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the claim that the lockdown was the key to the recession, as it only mentions the lockdown being stricter than Australia's and the strong dependence on tourism, but does not directly link the lockdown to the recession."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "With the GDP set to be announced on Thursday many economists are predicting it to be worse than Australia due to New Zealand's lockdown being stricter than our neighbours across the ditch."
+    },
+    {
+      "id": "E1",
+      "quote": "Our strong dependence on tourism is also a factor with Robertson saying it can make up between 7-8% of our GDP."
+    },
+    {
+      "id": "E1",
+      "quote": "\"This will be the worst quarter New Zealand has seen\" Robertson says this was always going to be the case due to the strategy the government took to eliminate Covid-19."
+    },
+    {
+      "id": "E2",
+      "quote": "Tourism accounts for 5.8% of New Zealand's GDP and industries supporting tourism accounts for 4%"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 453,
+    "eval_count": 215,
+    "total_duration": 22057572300,
+    "done_reason": "stop"
+  }
+}

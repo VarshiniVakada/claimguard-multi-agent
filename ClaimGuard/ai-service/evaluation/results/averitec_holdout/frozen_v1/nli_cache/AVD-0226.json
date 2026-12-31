@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0226",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "There was a 40% drop in oil prices in Nigeria in 2020.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0226_ans1",
+      "text": "In July 2020, Group operating revenue as compared to June 2020, increased by 11.00% or N34.62Billion to stand at N349.35Billion. Likewise, expenditure for the month increased by 5.24% or N16.39Billion, at N328.99Billion.",
+      "char_count": 220,
+      "word_count": 32,
+      "source_name": "https://web.archive.org/web/20210526202243/https://www.nnpcgroup.com/NNPCDocuments/Performance%20Data/FullReports/NNPC%20Monthly%20Financial%20and%20Operations%20Report%20for%20the%20Month%20of%20July%202020.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.25827327370643616,
+      "entailment": 0.00021779537200927734,
+      "neutral": 0.998046875,
+      "contradiction": 0.00194549560546875
+    },
+    {
+      "chunk_id": "AVD-0226_ans2",
+      "text": "He doesn't state a date or time.",
+      "char_count": 32,
+      "word_count": 7,
+      "source_name": "https://web.archive.org/web/20210118154309/https://www.channelstv.com/2020/10/01/nigeria-at-60-president-buharis-independence-anniversary-speech-full-text/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": -0.005369894206523895,
+      "entailment": 0.004550933837890625,
+      "neutral": 0.990234375,
+      "contradiction": 0.00514984130859375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2158.48
+}

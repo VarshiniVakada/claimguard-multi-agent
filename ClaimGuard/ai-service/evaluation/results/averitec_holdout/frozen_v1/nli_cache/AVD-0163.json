@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0163",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The Democratic party has spent the last three and a half years trying to overturn the results of the last US election.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0163_ans1",
+      "text": "...but the Democrats called for Trumps impeachment, starting with the Mueller investigation.",
+      "char_count": 92,
+      "word_count": 12,
+      "source_name": "https://www.pbs.org/newshour/politics/trump-impeached-house-democrats-say-no-one-is-above-the-law",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3389365077018738,
+      "entailment": 0.004138946533203125,
+      "neutral": 0.99169921875,
+      "contradiction": 0.0039215087890625
+    },
+    {
+      "chunk_id": "AVD-0163_ans3",
+      "text": "In historic vote, Trump acquitted of impeachment charges.",
+      "char_count": 57,
+      "word_count": 8,
+      "source_name": "https://www.washingtonpost.com/politics/in-historic-vote-trump-acquitted-of-impeachment-charges/2020/02/05/8b7ea90e-4832-11ea-ab15-b5df3261b710_story.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.24623654782772064,
+      "entailment": 0.0013332366943359375,
+      "neutral": 0.99755859375,
+      "contradiction": 0.001270294189453125
+    },
+    {
+      "chunk_id": "AVD-0163_ans4",
+      "text": "Trump with the men who would replace him – Vice President Mike Pence on the left and House Speaker Paul Ryan on the left.",
+      "char_count": 121,
+      "word_count": 24,
+      "source_name": "https://theconversation.com/why-trump-hasnt-been-impeached-and-likely-wont-be-100081",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.18033921718597412,
+      "entailment": 0.0014047622680664062,
+      "neutral": 0.99267578125,
+      "contradiction": 0.00585174560546875
+    },
+    {
+      "chunk_id": "AVD-0163_ans2",
+      "text": "President Donald Trump was impeached by the U.S. House of Representatives Wednesday night, becoming only the third American chief executive to be formally charged under the Constitution’s ultimate remedy for high crimes and misdemeanors.",
+      "char_count": 237,
+      "word_count": 34,
+      "source_name": "https://www.pbs.org/newshour/politics/trump-impeached-house-democrats-say-no-one-is-above-the-law",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1272183656692505,
+      "entailment": 0.00122833251953125,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0016727447509765625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3121.21
+}

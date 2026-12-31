@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0194",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Two E-6B Mercury planes were deployed because of US President Trump's positive COVID-19 test.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0194_ans1",
+      "text": "The planes, which have various nicknames, can be used as command centers and can launch land-based intercontinental ballistic missiles. But that’s not what they were doing at the time.",
+      "char_count": 184,
+      "word_count": 29,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.3112780451774597,
+      "entailment": 0.0009317398071289062,
+      "neutral": 0.93603515625,
+      "contradiction": 0.063232421875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1097.1
+}

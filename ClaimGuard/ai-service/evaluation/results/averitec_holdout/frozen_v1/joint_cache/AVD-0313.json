@@ -1,0 +1,44 @@
+{
+  "case_id": "AVD-0313",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 802.99,
+  "ollama_ms": 6578.91,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "No Many people predicted this."
+      },
+      {
+        "id": "E1",
+        "quote": ""
+      }
+    ],
+    "reason": "Evidence does not establish that John Cammo was the only one to predict this."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "No Many people predicted this."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 338,
+    "eval_count": 58,
+    "total_duration": 4526215700,
+    "done_reason": "stop"
+  }
+}

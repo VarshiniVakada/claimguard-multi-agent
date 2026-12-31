@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0197",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Video shared to make misleading claim that Hathras victim’s family did her last rites",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0197_ans1",
+      "text": "Hathras, Uttar Pradesh: A 20-year-old woman, who died on Tuesday in Delhi two weeks after she was gang-raped and tortured in Uttar Pradesh's Hathras, was cremated by policemen last night, allegedly as her family and relatives were locked up in their homes. A disturbing sequence of events captured in overnight visuals shows the family arguing with cops, female relatives throwing themselves on the hood of the ambulance carrying the body and a mother weeping helplessly as cops insist on taking her daughter straight to cremation, without allowing a last look.",
+      "char_count": 561,
+      "word_count": 90,
+      "source_name": "https://www.ndtv.com/india-news/up-hathras-rape-victim-cremated-by-cops-family-begged-to-pay-last-respects-2303004",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6368023157119751,
+      "entailment": 0.98486328125,
+      "neutral": 0.00452423095703125,
+      "contradiction": 0.01065826416015625
+    },
+    {
+      "chunk_id": "AVD-0197_ans3",
+      "text": "The woman died at Delhi's Safdarjung Hospital. She had suffered multiple fractures, paralysis and a deep gash in her tongue in the assault that drew parallels to the 2012 Nirbhaya gang-rape",
+      "char_count": 189,
+      "word_count": 31,
+      "source_name": "https://www.ndtv.com/india-news/up-hathras-rape-victim-cremated-by-cops-family-begged-to-pay-last-respects-2303004?pfrom=home-topscroll",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.44785991311073303,
+      "entailment": 0.0023555755615234375,
+      "neutral": 0.99560546875,
+      "contradiction": 0.001903533935546875
+    },
+    {
+      "chunk_id": "AVD-0197_ans2",
+      "text": "Reports about forced cremation At 2.30 am, the UP police forcibly cremated the victim’s body after locking her family in their home, reported NDTV. The police reportedly formed a human chain around the cremation to prevent anyone from approaching the ground.",
+      "char_count": 258,
+      "word_count": 41,
+      "source_name": "https://www.idiva.com/opinions/ideas/up-police-forcibly-cremated-hathras-rape-victims-body/18013702",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.38352635502815247,
+      "entailment": 0.0833740234375,
+      "neutral": 0.88427734375,
+      "contradiction": 0.032318115234375
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 4839.61
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0217",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "52% of Nigeria’s current population lives in urban areas",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0217_ans1",
+      "text": "52%",
+      "char_count": 3,
+      "word_count": 1,
+      "source_name": "https://population.un.org/wup/Download/Files/WUP2018-F09-Urbanization_Rate.xls",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.33097389340400696,
+      "entailment": 0.0014543533325195312,
+      "neutral": 0.998046875,
+      "contradiction": 0.000476837158203125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 638.04
+}

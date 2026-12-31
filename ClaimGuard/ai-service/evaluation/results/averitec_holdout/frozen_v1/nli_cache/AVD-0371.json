@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0371",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "Government of India has imposed taxes on all school books",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0371_ans1",
+      "text": "119. 4901 Printed books, including Braille books Nil tax",
+      "char_count": 56,
+      "word_count": 9,
+      "source_name": "https://gstcouncil.gov.in/sites/default/files/ready-reckoner/CGST%20rates%20for%20Goods%20under%20different%20Notifications%20%20as%20amended%20from%20time%20to%20time.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.40979528427124023,
+      "entailment": 0.00015735626220703125,
+      "neutral": 0.0013284683227539062,
+      "contradiction": 0.99853515625
+    },
+    {
+      "chunk_id": "AVD-0371_ans3",
+      "text": "154. 4820 Registers, account books, order books, receipt books, letter pads, memorandum pads, diaries and similar articles, blotting-pads, binders (loose-leaf or other), folders, file covers, manifold business forms, interleaved carbon sets and other articles of stationary, of paper or paperboard; and book covers, of paper or paperboard [other than note books and exercise books] 9%",
+      "char_count": 384,
+      "word_count": 55,
+      "source_name": "https://gstcouncil.gov.in/sites/default/files/ready-reckoner/CGST%20rates%20for%20Goods%20under%20different%20Notifications%20%20as%20amended%20from%20time%20to%20time.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.27127164602279663,
+      "entailment": 0.0023365020751953125,
+      "neutral": 0.95361328125,
+      "contradiction": 0.0438232421875
+    },
+    {
+      "chunk_id": "AVD-0371_ans2",
+      "text": "123. 4820 Exercise book, graph book, & laboratory note book and notebooks 6%",
+      "char_count": 76,
+      "word_count": 13,
+      "source_name": "https://gstcouncil.gov.in/sites/default/files/ready-reckoner/CGST%20rates%20for%20Goods%20under%20different%20Notifications%20%20as%20amended%20from%20time%20to%20time.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.13609129190444946,
+      "entailment": 0.0029125213623046875,
+      "neutral": 0.84619140625,
+      "contradiction": 0.15087890625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3816.91
+}

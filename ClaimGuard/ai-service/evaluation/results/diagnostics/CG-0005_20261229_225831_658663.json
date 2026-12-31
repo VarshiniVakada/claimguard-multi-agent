@@ -1,0 +1,26 @@
+{
+  "case_id": "CG-0005",
+  "expected_label": "SUFFICIENT",
+  "complaint_text": "My laptop purchase from Nila Consumer Goods cost ₹8999. After delivery in Pune, the display developed lines. I contacted the seller and want repair or replacement under the applicable terms.",
+  "evidence": [
+    {
+      "evidence_id": "0005-E1",
+      "file_name": "purchase_invoice.txt",
+      "evidence_type": "Purchase invoice",
+      "evidence_text": "Invoice CGORD139595. Seller: Nila Consumer Goods. Item: laptop. Amount paid: INR 8999. Invoice date: 2025-01-05. Order reference: CGORD139595."
+    },
+    {
+      "evidence_id": "0005-E2",
+      "file_name": "delivery_or_transaction_proof.txt",
+      "evidence_type": "Transaction or delivery record",
+      "evidence_text": "Order CGORD139595 for laptop. Payment status: captured. Delivery record date: 2026-02-08. Delivery city: Pune. The record is linked to the same order reference."
+    },
+    {
+      "evidence_id": "0005-E3",
+      "file_name": "issue_or_service_record.txt",
+      "evidence_type": "Issue or service record",
+      "evidence_text": "Customer support case for order CGORD139595. Consumer reported: the display developed lines. Report date: 2026-04-14. The record identifies the same product and order. Requested action: repair or replacement under the applicable terms."
+    }
+  ],
+  "error": "URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+}

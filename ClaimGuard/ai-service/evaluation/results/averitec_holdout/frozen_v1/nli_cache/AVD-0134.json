@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0134",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Labour reversed the 4,400 health health worker cuts by the LNP.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0134_ans3",
+      "text": "[Health Minister Lawrence Springborg] said the total number of Queensland Health redundancies, 2754, was revealed on Friday, along with an explanation that the initial scale of proposed job cuts had been reduced. “These changes create personal uncertainty for our health workers, but now there are false claims of a further round of job losses that are not correct,” he said in a statement. “In my public statement on Friday, I reported that in dollar terms the budgetary starting point for these changes was a reduction of $326 million or state-wide FTE [full-time-equivalent] savings of 4142. “I reported that at the end of the process, the monetary target will be achieved with an overall staff reduction of 2754 FTE.” Mr Springborg's office said the raw figure of 4142 was reduced by",
+      "char_count": 787,
+      "word_count": 130,
+      "source_name": "https://web.archive.org/web/20210807011005/https://www.brisbanetimes.com.au/national/queensland/government-in-a-spin-over-health-cuts-20120912-25rte.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5268892645835876,
+      "entailment": 0.0006012916564941406,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0017099380493164062
+    },
+    {
+      "chunk_id": "AVD-0134_ans1",
+      "text": "Labor party Health Minister in Queensland, Australia.",
+      "char_count": 53,
+      "word_count": 7,
+      "source_name": "https://www.abc.net.au/news/2020-08-21/coronavirus-queensland-health-minister-peter-dutton-border-youth/12578866",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4482525587081909,
+      "entailment": 0.0004763603210449219,
+      "neutral": 0.9990234375,
+      "contradiction": 0.000270843505859375
+    },
+    {
+      "chunk_id": "AVD-0134_ans4",
+      "text": "with an overall staff reduction of 2754 FTE.” Mr Springborg's office said the raw figure of 4142 was reduced by dollar savings equal to 1004 full-time-equivalent positions. These savings comprised funding set aside for positions not yet created. “A further 384 positions were added to accommodate growth, a fact I detailed in a press conference on Sunday,” Mr Springborg said.",
+      "char_count": 376,
+      "word_count": 60,
+      "source_name": "https://web.archive.org/web/20210807011005/https://www.brisbanetimes.com.au/national/queensland/government-in-a-spin-over-health-cuts-20120912-25rte.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.25838595628738403,
+      "entailment": 0.0004341602325439453,
+      "neutral": 0.984375,
+      "contradiction": 0.01499176025390625
+    },
+    {
+      "chunk_id": "AVD-0134_ans5",
+      "text": "on the 11th of sept",
+      "char_count": 19,
+      "word_count": 5,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.06635184586048126,
+      "entailment": 0.0005984306335449219,
+      "neutral": 0.9990234375,
+      "contradiction": 0.00033855438232421875
+    },
+    {
+      "chunk_id": "AVD-0134_ans2",
+      "text": "Yes, on September 11th 2012.",
+      "char_count": 28,
+      "word_count": 5,
+      "source_name": "https://web.archive.org/web/20210807011005/https://www.brisbanetimes.com.au/national/queensland/government-in-a-spin-over-health-cuts-20120912-25rte.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.0604434534907341,
+      "entailment": 0.0014085769653320312,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0010738372802734375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 10027.88
+}

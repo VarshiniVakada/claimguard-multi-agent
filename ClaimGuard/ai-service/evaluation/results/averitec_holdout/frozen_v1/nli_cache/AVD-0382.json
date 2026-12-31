@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0382",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Nita Ambani is to give Rs 200 crore for Kangana Ranaut’s new studio",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0382_ans1",
+      "text": "No results show this as happening.",
+      "char_count": 34,
+      "word_count": 6,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.028107900172472,
+      "entailment": 0.0008039474487304688,
+      "neutral": 0.92236328125,
+      "contradiction": 0.07708740234375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 696.36
+}

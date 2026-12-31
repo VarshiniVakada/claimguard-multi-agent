@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0024",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Joe Biden wants to ban fracking",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0024_ans1",
+      "text": "hes never said he opposes it.",
+      "char_count": 29,
+      "word_count": 6,
+      "source_name": "https://web.archive.org/web/20210710174744/https://www.rev.com/blog/transcripts/donald-trump-joe-biden-final-presidential-debate-transcript-2020",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2618715763092041,
+      "entailment": 0.00012493133544921875,
+      "neutral": 0.053009033203125,
+      "contradiction": 0.94677734375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 655.61
+}

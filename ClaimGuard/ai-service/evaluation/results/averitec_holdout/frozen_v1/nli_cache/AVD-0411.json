@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0411",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Maharashtra Navnirman Sena (MNS) chief Raj Thackeray has come forward in support of Bollywood actress Kangana Ranaut and would welcome her back to Mumbai, India.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0411_ans2",
+      "text": "@RajThackeray",
+      "char_count": 13,
+      "word_count": 1,
+      "source_name": "https://twitter.com/RajThackeray?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4333682656288147,
+      "entailment": 0.0019626617431640625,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0005025863647460938
+    },
+    {
+      "chunk_id": "AVD-0411_ans1",
+      "text": "From the twitter account @thackerayoffic on Sep 4 2020.",
+      "char_count": 55,
+      "word_count": 9,
+      "source_name": "https://archive.ph/cJ3vf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.42824381589889526,
+      "entailment": 0.0013208389282226562,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0015172958374023438
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1581.26
+}

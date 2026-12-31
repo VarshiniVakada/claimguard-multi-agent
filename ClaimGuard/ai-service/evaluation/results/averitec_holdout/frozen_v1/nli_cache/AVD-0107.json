@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0107",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Amy Coney Barrett, associate justice of the Supreme Court of the United States, said during her Supreme Court confirmation hearing that she was not using notes because she has seven kids and is used to stupid questions.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0107_ans1",
+      "text": "Sen. John Cornyn, R-Texas, said it was \"impressive\" that Supreme Court nominee Amy Coney Barrett was referring to zero notes at her confirmation hearing.",
+      "char_count": 153,
+      "word_count": 24,
+      "source_name": "https://web.archive.org/web/20201025202540/https://www.msnbc.com/msnbc/watch/republican-senator-asks-amy-coney-barrett-to-show-her-blank-notepad-at-confirmation-hearing-93753413784",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5493806600570679,
+      "entailment": 0.00033545494079589844,
+      "neutral": 0.99609375,
+      "contradiction": 0.0034656524658203125
+    },
+    {
+      "chunk_id": "AVD-0107_ans2",
+      "text": "She said \"The letterhead says United States Senate,\"",
+      "char_count": 52,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20201116021137/https://www.usatoday.com/story/news/politics/2020/10/13/confirmation-hearings-viral-moments-amy-coney-barretts-blan-and-sen-whitehouses-presentation/3640887001/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.31151241064071655,
+      "entailment": 0.004779815673828125,
+      "neutral": 0.748046875,
+      "contradiction": 0.247314453125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2163.35
+}

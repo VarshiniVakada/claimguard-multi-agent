@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0233",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Uttar Pradesh Chief Minister Yogi Adityanath said ‘our job is to save cows, not women.’",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0233_ans4",
+      "text": "\"Rumour times is a satire and humour website. The website publishes rumours with humour (Translated to English)\" reads the website.",
+      "char_count": 131,
+      "word_count": 20,
+      "source_name": "https://www.rumourtimes.com/p/terms-conditions.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1589660495519638,
+      "entailment": 0.03143310546875,
+      "neutral": 0.92333984375,
+      "contradiction": 0.045196533203125
+    },
+    {
+      "chunk_id": "AVD-0233_ans2",
+      "text": "It was first published on a website called rumourtimes.com",
+      "char_count": 58,
+      "word_count": 9,
+      "source_name": "https://www.facebook.com/search/top?q=%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A5%80%20%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0%20%E0%A4%95%E0%A4%BE%20%E0%A4%95%E0%A4%BE%E0%A4%AE%20%E0%A4%97%E0%A4%BE%E0%A4%AF%20%E0%A4%AC%E0%A4%9A%E0%A4%BE%E0%A4%A8%E0%A4%BE%20%E0%A4%B9%E0%A5%88%2C%20%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A5%80%20%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.11904036998748779,
+      "entailment": 0.0014657974243164062,
+      "neutral": 0.990234375,
+      "contradiction": 0.0081329345703125
+    },
+    {
+      "chunk_id": "AVD-0233_ans1",
+      "text": "It was first published on a website called rhumortimes.com",
+      "char_count": 58,
+      "word_count": 9,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.05016477406024933,
+      "entailment": 0.0016469955444335938,
+      "neutral": 0.9892578125,
+      "contradiction": 0.00890350341796875
+    },
+    {
+      "chunk_id": "AVD-0233_ans3",
+      "text": "It is a satirical website",
+      "char_count": 25,
+      "word_count": 5,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.04539205878973007,
+      "entailment": 0.00372314453125,
+      "neutral": 0.9873046875,
+      "contradiction": 0.0091552734375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2554.98
+}

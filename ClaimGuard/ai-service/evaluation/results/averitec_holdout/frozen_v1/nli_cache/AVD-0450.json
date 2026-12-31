@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0450",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Some US mayors are fining people for going to church during the COVID-19 pandemic.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0450_ans1",
+      "text": "Following through with Mayor Lori Lightfoot’s promise to take action against churches that violate social distancing rules, the Chicago Police Department issued $500 fines to three separate houses of worship that held services over the weekend, city officials said.",
+      "char_count": 265,
+      "word_count": 39,
+      "source_name": "https://web.archive.org/web/20210624060531/https://www.chicagotribune.com/coronavirus/ct-coronavirus-chicago-churches-fines-lightfoot-willie-wilson-20200521-y4mcdqlydjehdkzjbeh7rmhc4e-story.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.38506537675857544,
+      "entailment": 0.95263671875,
+      "neutral": 0.046905517578125,
+      "contradiction": 0.0006465911865234375
+    },
+    {
+      "chunk_id": "AVD-0450_ans2",
+      "text": "GREENVILLE, Miss. — Churchgoers who attended a drive-in service at a church in Greenville, Mississippi, were fined $500 for reportedly violating a curfew order from the mayor.",
+      "char_count": 175,
+      "word_count": 27,
+      "source_name": "https://web.archive.org/web/20210802155626/https://www.wreg.com/news/coronavirus/mississippi-churchgoers-fined-500-while-attending-drive-in-service/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3381947875022888,
+      "entailment": 0.697265625,
+      "neutral": 0.3017578125,
+      "contradiction": 0.0007643699645996094
+    },
+    {
+      "chunk_id": "AVD-0450_ans3",
+      "text": "Mayor Errick D. Simmons’ made a Statement Regarding Greenville City Council April 7, 2020 - In an effort to move forward in an united front, the City will not require anyone to pay the fines issued on April 7th for the violations of the city council order. Although I am accused of seeking national attention by a political leader, my record is clear on my intent and love for this City.",
+      "char_count": 387,
+      "word_count": 71,
+      "source_name": "https://web.archive.org/web/20210624125324if_/https://files.constantcontact.com/b25064bb701/8479c2d6-c982-4c89-a11b-2f94b20b64a6.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2474079728126526,
+      "entailment": 0.00322723388671875,
+      "neutral": 0.9931640625,
+      "contradiction": 0.0034122467041015625
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 3784.57
+}

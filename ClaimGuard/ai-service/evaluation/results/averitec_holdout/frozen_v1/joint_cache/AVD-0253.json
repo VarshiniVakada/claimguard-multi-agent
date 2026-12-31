@@ -1,0 +1,52 @@
+{
+  "case_id": "AVD-0253",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2149.07,
+  "ollama_ms": 30038.89,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Her husband, David Wong-Tung, was a company director of Oravida."
+      },
+      {
+        "id": "E2",
+        "quote": "Wong-Tung stood down from the board of Oravida NZ in 2017."
+      },
+      {
+        "id": "E3",
+        "quote": "28/09/2020"
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim is supported by evidence of Judith Collins' connection to Oravida through her husband."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Her husband, David Wong-Tung, was a company director of Oravida."
+    },
+    {
+      "id": "E2",
+      "quote": "Wong-Tung stood down from the board of Oravida NZ in 2017."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 411,
+    "eval_count": 106,
+    "total_duration": 27916635900,
+    "done_reason": "stop"
+  }
+}

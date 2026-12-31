@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0313",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "John Cammo was the only one to predict that President Trump would be infected with Covid-19.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0313_ans1",
+      "text": "No Many people predicted this.",
+      "char_count": 30,
+      "word_count": 5,
+      "source_name": "https://twitter.com/search?q=%22trump%20gets%20infected%22%20until%3A2020-10-01&src=typed_query&f=live",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.35721006989479065,
+      "entailment": 0.0015926361083984375,
+      "neutral": 0.267333984375,
+      "contradiction": 0.73095703125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 802.99
+}

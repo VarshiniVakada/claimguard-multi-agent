@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0156",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Trump said 'there were fine people on both sides' in far-right protests.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0156_ans1",
+      "text": "He made the remarks in the wake of a Unite the Right rally in Charlottesville, Virginia, in 2017, when he said, “You also had some very fine people on both sides.”",
+      "char_count": 163,
+      "word_count": 31,
+      "source_name": "https://www.vox.com/2019/4/26/18517980/trump-unite-the-right-racism-defense-charlottesville",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6662431955337524,
+      "entailment": 0.88232421875,
+      "neutral": 0.11676025390625,
+      "contradiction": 0.0007228851318359375
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 1222.91
+}

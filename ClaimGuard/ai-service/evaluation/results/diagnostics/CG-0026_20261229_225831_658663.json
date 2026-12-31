@@ -1,0 +1,26 @@
+{
+  "case_id": "CG-0026",
+  "expected_label": "SUFFICIENT",
+  "complaint_text": "I ordered a smart television from Prism Appliances for ₹8999 in Hyderabad. The order was delivered on 2025-05-23. I reported that the speaker stopped working. I am requesting a review of the reported product defect.",
+  "evidence": [
+    {
+      "evidence_id": "0026-E1",
+      "file_name": "purchase_invoice.txt",
+      "evidence_type": "Purchase invoice",
+      "evidence_text": "Invoice CGORD305894. Seller: Prism Appliances. Item: smart television. Amount paid: INR 8999. Invoice date: 2026-04-20. Order reference: CGORD305894."
+    },
+    {
+      "evidence_id": "0026-E2",
+      "file_name": "delivery_or_transaction_proof.txt",
+      "evidence_type": "Transaction or delivery record",
+      "evidence_text": "Order CGORD305894 for smart television. Payment status: captured. Delivery record date: 2025-05-23. Delivery city: Hyderabad. The record is linked to the same order reference."
+    },
+    {
+      "evidence_id": "0026-E3",
+      "file_name": "issue_or_service_record.txt",
+      "evidence_type": "Issue or service record",
+      "evidence_text": "Customer support case for order CGORD305894. Consumer reported: the speaker stopped working. Report date: 2025-07-02. The record identifies the same product and order. Requested action: a review of the reported product defect."
+    }
+  ],
+  "error": "URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+}

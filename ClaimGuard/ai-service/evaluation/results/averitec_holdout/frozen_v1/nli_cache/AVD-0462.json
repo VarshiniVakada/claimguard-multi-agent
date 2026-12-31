@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0462",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "All India Institute of Medical Sciences Nursing Officer Recruitment Common Eligibility Test 2020 was postponed.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0462_ans1",
+      "text": "All India Institute of Medical Sciences Nursing Officer Recruitment Common Eligibility Test 2020 was postponed.",
+      "char_count": 111,
+      "word_count": 15,
+      "source_name": "https://www.aiimsexams.org/pdf/Notice%20Postponed%2028.08.20.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 1.0,
+      "entailment": 0.9951171875,
+      "neutral": 0.004001617431640625,
+      "contradiction": 0.0010862350463867188
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 982.22
+}

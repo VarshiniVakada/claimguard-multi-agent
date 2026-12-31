@@ -1,0 +1,66 @@
+{
+  "case_id": "AVD-0073",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 7736.76,
+  "ollama_ms": 17673.57,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E2",
+        "quote": "Chief Pius O. Akinyelure ​Member, NNPC Board Mrs Hadiza Coomassie Secretary to the Corporation ​and Legal Adviser Sen. Magnus Abe Member,NNPC Board Dr. Tajuddeen Umar ​Member, ​NNPC Board Mallam Mohammed Lawal Member, NNPC Board Mrs Lami Onayi Ahmed Member, NNPC Board Ahmed Aliyu ​Member, ​NNPC Board"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E3",
+        "quote": "There is no suggestion that a board member is a known daughter of Buhari."
+      },
+      {
+        "id": "E5",
+        "quote": "None of his children's names appear on the list of previous board members."
+      },
+      {
+        "id": "E6",
+        "quote": "None of his children's names appear on the list of board members."
+      }
+    ],
+    "reason": "Claim about specific daughter being a board member contradicts evidence of no known children on board"
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "Chief Pius O. Akinyelure ​Member, NNPC Board Mrs Hadiza Coomassie Secretary to the Corporation ​and Legal Adviser Sen. Magnus Abe Member,NNPC Board Dr. Tajuddeen Umar ​Member, ​NNPC Board Mallam Mohammed Lawal Member, NNPC Board Mrs Lami Onayi Ahmed Member, NNPC Board Ahmed Aliyu ​Member, ​NNPC Board"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E3",
+      "quote": "There is no suggestion that a board member is a known daughter of Buhari."
+    },
+    {
+      "id": "E5",
+      "quote": "None of his children's names appear on the list of previous board members."
+    },
+    {
+      "id": "E6",
+      "quote": "None of his children's names appear on the list of board members."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 667,
+    "eval_count": 202,
+    "total_duration": 15635496000,
+    "done_reason": "stop"
+  }
+}

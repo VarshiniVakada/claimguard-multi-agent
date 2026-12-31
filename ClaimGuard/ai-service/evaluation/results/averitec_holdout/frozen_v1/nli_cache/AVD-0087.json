@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0087",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Donald Trump Jr. said, “My father doesn’t need to rape women. It’s more likely a woman would rape him. That’s how popular he is.”",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0087_ans2",
+      "text": "No, the link below shows all of his deleted tweets and this is not among them.",
+      "char_count": 78,
+      "word_count": 16,
+      "source_name": "https://polititweet.org/tweets?account=39344374&deleted=True",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.25818657875061035,
+      "entailment": 0.00616455078125,
+      "neutral": 0.85107421875,
+      "contradiction": 0.142822265625
+    },
+    {
+      "chunk_id": "AVD-0087_ans1",
+      "text": "Senator Perdue of Georgia, is in a highly watched senate race against his opponent, Jon Ossoff. He is here to discuss his race, the general election and the treatment of Judge Amy Coney Barrett by his democrat colleagues",
+      "char_count": 220,
+      "word_count": 38,
+      "source_name": "https://www.iheart.com/podcast/51-the-sean-hannity-show-24392822/episode/theres-a-battle-in-georgia-72611843/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.07804715633392334,
+      "entailment": 0.01526641845703125,
+      "neutral": 0.95849609375,
+      "contradiction": 0.026458740234375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2385.33
+}

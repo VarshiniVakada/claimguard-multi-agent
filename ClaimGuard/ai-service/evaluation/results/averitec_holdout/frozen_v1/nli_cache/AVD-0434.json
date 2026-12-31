@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0434",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "US President Trump canceled Bill Gates’ project known as ID2020",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0434_ans4",
+      "text": "As of the date of this claim, ID2020 was still active",
+      "char_count": 53,
+      "word_count": 11,
+      "source_name": "https://id2020.org/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.49976080656051636,
+      "entailment": 0.0001074671745300293,
+      "neutral": 0.0013685226440429688,
+      "contradiction": 0.99853515625
+    },
+    {
+      "chunk_id": "AVD-0434_ans1",
+      "text": "ID2020 is an alliance committed to improving lives through digital identity. They bring together multinational institutions, nonprofits, philanthropies, businesses, and governments to set the technical standards for a safe, secure, and interoperable digital identity that is owned and controlled by the user. They fund high-impact pilot projects that bring digital identity to vulnerable populations, and use the data generated to find scalable solutions and inform public policy.",
+      "char_count": 480,
+      "word_count": 67,
+      "source_name": "https://medium.com/id2020",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4105530381202698,
+      "entailment": 0.0003116130828857422,
+      "neutral": 0.09063720703125,
+      "contradiction": 0.9091796875
+    },
+    {
+      "chunk_id": "AVD-0434_ans2",
+      "text": "Dakota Gruener is ID2020's executive director, she launched the ID2020 Alliance program",
+      "char_count": 87,
+      "word_count": 12,
+      "source_name": "https://www.devex.com/news/opinion-the-case-for-good-digital-identity-95906",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.32341140508651733,
+      "entailment": 7.748603820800781e-05,
+      "neutral": 0.0040130615234375,
+      "contradiction": 0.99609375
+    },
+    {
+      "chunk_id": "AVD-0434_ans3",
+      "text": "Founding partners of the program include Microsoft and Gavi, which is where the Gates connection comes in. Gates co-founded Microsoft, and Gavi receives funding from the Bill and Melinda Gates Foundation.",
+      "char_count": 204,
+      "word_count": 31,
+      "source_name": "https://web.archive.org/web/20210713014529/https://id2020.org/alliance",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2891756296157837,
+      "entailment": 0.000629425048828125,
+      "neutral": 0.475341796875,
+      "contradiction": 0.52392578125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4559.67
+}

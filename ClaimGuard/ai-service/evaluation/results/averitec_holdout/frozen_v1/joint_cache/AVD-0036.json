@@ -1,0 +1,54 @@
+{
+  "case_id": "AVD-0036",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1650.43,
+  "ollama_ms": 35273.95,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The suggestion that COVID-19 is a deliberately planned pandemic is false."
+      },
+      {
+        "id": "E1",
+        "quote": "There is no indication or publicly available evidence suggesting that the coronavirus was \\"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "COVID-19 is believed to have spread from an animal to a person much like MERS and SARS."
+      }
+    ],
+    "reason": "Evidence directly refutes a material component of the claim: \"The suggestion that COVID-19 is a deliberately planned pandemic is false.\""
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The suggestion that COVID-19 is a deliberately planned pandemic is false."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "COVID-19 is believed to have spread from an animal to a person much like MERS and SARS."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 410,
+    "eval_count": 123,
+    "total_duration": 33186565700,
+    "done_reason": "stop"
+  }
+}

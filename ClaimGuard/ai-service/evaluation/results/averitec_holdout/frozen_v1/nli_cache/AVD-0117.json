@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0117",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Joe Biden said “You know, we have to come together. That’s why I’m running. I’m running as a proud Democrat for the Senate. So vote! Vote!”",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0117_ans1",
+      "text": "The video is deceptively edited and misleading. In context, Biden was talking about running for office as a \"proud Democrat\" throughout his career. The remarks were confusing because he used the present tense while talking about running for the Senate, but the Facebook video cut him off mid sentence.Biden actually said: \"I’m running as a proud Democrat for the Senate, when I had run as a proud Democrat for vice president, and I’m running as a proud Democrat for president. But I promise you this. I will govern as an American president … So vote! Vote!\" We rate this Facebook post Mostly False.",
+      "char_count": 598,
+      "word_count": 103,
+      "source_name": "https://www.youtube.com/watch?v=WqS4m-8B4IQ",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5825503468513489,
+      "entailment": 0.0419921875,
+      "neutral": 0.9501953125,
+      "contradiction": 0.0077667236328125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2543.47
+}

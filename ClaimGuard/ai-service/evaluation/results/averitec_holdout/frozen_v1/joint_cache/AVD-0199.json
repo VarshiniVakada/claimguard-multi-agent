@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0199",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 627.21,
+  "ollama_ms": 7381.04,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "206 million people"
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim's population figure matches the evidence's figure."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "206 million people"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 328,
+    "eval_count": 42,
+    "total_duration": 5354833000,
+    "done_reason": "stop"
+  }
+}

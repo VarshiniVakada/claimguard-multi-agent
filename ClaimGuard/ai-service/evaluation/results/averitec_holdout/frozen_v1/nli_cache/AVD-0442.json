@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0442",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Hooligans from the Muslim community were behind the desecration of Goddess Kali Idol in a Bengal Temple in West Bengal's Murshidabad district by burning it.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0442_ans2",
+      "text": "...temple committee secretary Sukhdev Bajpai said, \"Nothing has been stolen from the temple as is being claimed by some people. It is most likely that the idol of Goddess Kali caught fire by accident. We have not filed any FIR since we do not suspect foul play.\"",
+      "char_count": 262,
+      "word_count": 47,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.5790181159973145,
+      "entailment": 0.00048661231994628906,
+      "neutral": 0.36962890625,
+      "contradiction": 0.6298828125
+    },
+    {
+      "chunk_id": "AVD-0442_ans1",
+      "text": "The West Bengal Police confirmed on Twitter that the claim was fake.",
+      "char_count": 68,
+      "word_count": 12,
+      "source_name": "https://twitter.com/WBPolice/status/1301074197976768512?ref_src=twsrc%5Etfw",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2515046298503876,
+      "entailment": 0.0014448165893554688,
+      "neutral": 0.99169921875,
+      "contradiction": 0.006740570068359375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2573.86
+}

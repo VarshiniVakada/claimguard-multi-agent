@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0241",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1579.68,
+  "ollama_ms": 12695.06,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Joe Biden against President Donald Trump"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "None of the questions had been shared with the commission or the two candidates."
+      }
+    ],
+    "reason": "Evidence does not establish all material facts, specifically the advance receipt of questions."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Joe Biden against President Donald Trump"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "None of the questions had been shared with the commission or the two candidates."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 382,
+    "eval_count": 72,
+    "total_duration": 10652669800,
+    "done_reason": "stop"
+  }
+}

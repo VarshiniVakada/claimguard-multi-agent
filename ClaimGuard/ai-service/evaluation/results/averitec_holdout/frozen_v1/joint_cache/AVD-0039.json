@@ -1,0 +1,44 @@
+{
+  "case_id": "AVD-0039",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1022.2,
+  "ollama_ms": 9682.23,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "He is still alive."
+      },
+      {
+        "id": "E2",
+        "quote": "25/10/2020"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence directly refutes claim that Hunter Biden has died."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "He is still alive."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 347,
+    "eval_count": 60,
+    "total_duration": 7638204900,
+    "done_reason": "stop"
+  }
+}

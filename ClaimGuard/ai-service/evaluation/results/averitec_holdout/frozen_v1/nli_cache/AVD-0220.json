@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0220",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "For a cumulative 29 of Nigeria's 60 years of existence as a nation, it has been under military rule.’",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0220_ans1",
+      "text": "The military dictatorship in Nigeria was a period when members of the Nigerian Armed Forces held power in Nigeria from 1966 to 1999 with an interregnum from 1979 to 1983.",
+      "char_count": 170,
+      "word_count": 30,
+      "source_name": "https://en.wikipedia.org/wiki/Military_dictatorship_in_Nigeria",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.694685697555542,
+      "entailment": 0.57958984375,
+      "neutral": 0.1400146484375,
+      "contradiction": 0.280517578125
+    },
+    {
+      "chunk_id": "AVD-0220_ans2",
+      "text": "29",
+      "char_count": 2,
+      "word_count": 1,
+      "source_name": "https://en.wikipedia.org/wiki/Military_dictatorship_in_Nigeria",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.0948587954044342,
+      "entailment": 0.0012769699096679688,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0014820098876953125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1636.7
+}

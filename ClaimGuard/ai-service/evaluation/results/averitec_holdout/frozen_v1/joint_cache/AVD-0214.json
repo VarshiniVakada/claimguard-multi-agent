@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0214",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1324.27,
+  "ollama_ms": 7401.4,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "1st October 1960"
+      },
+      {
+        "id": "E2",
+        "quote": "1966-1979"
+      },
+      {
+        "id": "E3",
+        "quote": "1983-1999"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes all material components of the claim."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "1st October 1960"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 376,
+    "eval_count": 69,
+    "total_duration": 5330443000,
+    "done_reason": "stop"
+  }
+}

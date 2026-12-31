@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0431",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "US President Trump opened a complaint platform to report censorship on Facebook, Twitter and YouTube.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0431_ans1",
+      "text": "Donald Trump has long accused social media platforms like Facebook, Twitter, and YouTube of political bias. On Wednesday, his White House launched a new online form that allows members of the public to report political bias in their content moderation decisions.",
+      "char_count": 262,
+      "word_count": 41,
+      "source_name": "https://arstechnica.com/tech-policy/2019/05/white-house-unveils-new-tool-to-report-censorship-by-social-media-giants/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6307812929153442,
+      "entailment": 0.9677734375,
+      "neutral": 0.013031005859375,
+      "contradiction": 0.0193328857421875
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 1131.1
+}

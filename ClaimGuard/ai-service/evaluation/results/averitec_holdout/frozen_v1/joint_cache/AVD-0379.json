@@ -1,0 +1,61 @@
+{
+  "case_id": "AVD-0379",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 8361.49,
+  "ollama_ms": 12048.7,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Kasab never demanded biryani and was never served by the government."
+      },
+      {
+        "id": "E4",
+        "quote": "For 30 years, you (Congress) have been feeding them (terrorists) biryani"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": ""
+      },
+      {
+        "id": "E3",
+        "quote": ""
+      },
+      {
+        "id": "E5",
+        "quote": ""
+      }
+    ],
+    "reason": "Evidence directly refutes a material component of the claim that Kasab was fed biryani."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Kasab never demanded biryani and was never served by the government."
+    },
+    {
+      "id": "E4",
+      "quote": "For 30 years, you (Congress) have been feeding them (terrorists) biryani"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 708,
+    "eval_count": 117,
+    "total_duration": 9996620900,
+    "done_reason": "stop"
+  }
+}

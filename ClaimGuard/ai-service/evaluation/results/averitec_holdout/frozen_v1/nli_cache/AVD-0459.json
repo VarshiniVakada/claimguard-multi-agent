@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0459",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "The South African Police Service kills three times more people per capita than the United States police force",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0459_ans2",
+      "text": "in 2017-18 there were 436 deaths as a result of police action.",
+      "char_count": 62,
+      "word_count": 12,
+      "source_name": "https://web.archive.org/web/20210506185434/https://journalistsresource.org/politics-and-government/deaths-police-custody-united-states/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.503653883934021,
+      "entailment": 0.004261016845703125,
+      "neutral": 0.9736328125,
+      "contradiction": 0.02191162109375
+    },
+    {
+      "chunk_id": "AVD-0459_ans1",
+      "text": "These numbers have not been gathered or released to the public yet. Congress passed the Death in Custody Reporting Act of 2013, which went into effect in December 2014, but federal officials have not yet gathered the data and made it public.",
+      "char_count": 241,
+      "word_count": 42,
+      "source_name": "https://web.archive.org/web/20210506185434/https://journalistsresource.org/politics-and-government/deaths-police-custody-united-states/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.26556941866874695,
+      "entailment": 0.0004780292510986328,
+      "neutral": 0.99853515625,
+      "contradiction": 0.0009160041809082031
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1949.21
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0319",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 1743.54,
+  "ollama_ms": 11204.42,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "He went to little Eureka College in Illinois."
+      },
+      {
+        "id": "E2",
+        "quote": "He received his Bachelor of Arts (BA) from the University of Delaware in Newark in 1965."
+      },
+      {
+        "id": "E2",
+        "quote": "He received his Doctor of Jurisprudence (JD) from Syracuse University in New York state in 1968."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish that Biden is the first person without an Ivy League degree to be elected president."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "He received his Doctor of Jurisprudence (JD) from Syracuse University in New York state in 1968."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 431,
+    "eval_count": 119,
+    "total_duration": 9156727500,
+    "done_reason": "stop"
+  }
+}

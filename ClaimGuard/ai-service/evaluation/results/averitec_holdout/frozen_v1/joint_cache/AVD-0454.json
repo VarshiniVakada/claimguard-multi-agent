@@ -1,0 +1,58 @@
+{
+  "case_id": "AVD-0454",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 4498.58,
+  "ollama_ms": 10041.42,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "As of May 31, the U.S. owed WHO $203 million in outstanding assessed contribution fees, according to a WHO status report."
+      },
+      {
+        "id": "E2",
+        "quote": "Because he felt they weren't being accountable"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E3",
+        "quote": "No answer could be found as the website quoted in the article is no longer available."
+      }
+    ],
+    "reason": "Evidence does not establish the specific instruction to halt funding."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "As of May 31, the U.S. owed WHO $203 million in outstanding assessed contribution fees, according to a WHO status report."
+    },
+    {
+      "id": "E2",
+      "quote": "Because he felt they weren't being accountable"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E3",
+      "quote": "No answer could be found as the website quoted in the article is no longer available."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 477,
+    "eval_count": 108,
+    "total_duration": 7984504200,
+    "done_reason": "stop"
+  }
+}

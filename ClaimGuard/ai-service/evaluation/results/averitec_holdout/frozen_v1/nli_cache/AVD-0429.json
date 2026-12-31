@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0429",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "More cops have died from COVID this year than have been killed on patrol.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0429_ans1",
+      "text": "COVID-19 Line-of-Duty Deaths While COVID-19 is without a doubt a public health crisis, it is also a public safety crisis. The FOP knew at the beginning of the pandemic that law enforcement officers on the front lines combating this pandemic—more than 90% of whom will be responding from local and State agencies—would be increasingly vulnerable to contracting the virus. COVID-19 makes no distinction between age, race or gender. As we had feared, the virus has claimed the lives of many, and now includes a growing number of law enforcement officers. Please Note: The following list has been compiled using media and news reports of law enforcement officers who have died due to COVID-19. The numbers listed include all reported COVID-19 deaths—not all have been verified. The FOP’s goal is to",
+      "char_count": 794,
+      "word_count": 130,
+      "source_name": "https://web.archivehttps://fopcovid19.org/news/covid-19-line-of-duty-deaths/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.6588306427001953,
+      "entailment": 0.00261688232421875,
+      "neutral": 0.96875,
+      "contradiction": 0.028564453125
+    },
+    {
+      "chunk_id": "AVD-0429_ans2",
+      "text": "due to COVID-19. The numbers listed include all reported COVID-19 deaths—not all have been verified. The FOP’s goal is to maintain an accurate and up-to-date list and is working around the clock to support our members as we all respond to the national pandemic. To ensure that every officer is accounted for, if you are aware of an officer that has died in the line of duty due to COVID-19, please feel free to send an email to Mark McDonald with the officer’s information and a link to either a media report or obituary. If you have any questions or concerns, please feel free to reach out to us via email at media@fop.net. Total Deaths (As of June 18, 2021) 493 State Alabama 6 Alaska 0 American Samoa 0 Arizona",
+      "char_count": 713,
+      "word_count": 130,
+      "source_name": "https://web.archivehttps://fopcovid19.org/news/covid-19-line-of-duty-deaths/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.6350793242454529,
+      "entailment": 0.08477783203125,
+      "neutral": 0.58203125,
+      "contradiction": 0.333251953125
+    },
+    {
+      "chunk_id": "AVD-0429_ans3",
+      "text": "email at media@fop.net. Total Deaths (As of June 18, 2021) 493 State Alabama 6 Alaska 0 American Samoa 0 Arizona 11 Arkansas 3 California 49 Colorado 3 Connecticut 1 Delaware 0 Florida 30 Georgia 23 Guam 2 Hawaii 0 Idaho 0 Illinois 13 Indiana 3 Iowa 2 Kansas 6 Kentucky 5 Louisiana 25 Maine 0 Maryland 6 Massachusetts 5 Michigan 12 Minnesota 1 Mississippi 4 Missouri 4 Montana 1 Nebraska 2 Nevada 2 New Hampshire 0 New Jersey 18 New Mexico 0 New York 44 North Carolina 16 North Dakota 0 Ohio 14 Oklahoma 4 Oregon 0 Pennsylvania 16 Puerto Rico 7 Rhode Island",
+      "char_count": 557,
+      "word_count": 104,
+      "source_name": "https://web.archivehttps://fopcovid19.org/news/covid-19-line-of-duty-deaths/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.33835652470588684,
+      "entailment": 0.01015472412109375,
+      "neutral": 0.94970703125,
+      "contradiction": 0.040313720703125
+    },
+    {
+      "chunk_id": "AVD-0429_ans5",
+      "text": "No, it looks like this claim refers to another article.",
+      "char_count": 55,
+      "word_count": 10,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.13539595901966095,
+      "entailment": 0.00926971435546875,
+      "neutral": 0.458740234375,
+      "contradiction": 0.5322265625
+    },
+    {
+      "chunk_id": "AVD-0429_ans4",
+      "text": "Biden gave a speech in Pittsburgh on August 31 2020 but the article does not mention firefighters or visiting their location.",
+      "char_count": 125,
+      "word_count": 21,
+      "source_name": "https://www.politico.com/news/2020/08/31/joe-biden-speech-riots-looters-405981",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.09134496748447418,
+      "entailment": 0.0097808837890625,
+      "neutral": 0.59375,
+      "contradiction": 0.396484375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 10701.06
+}

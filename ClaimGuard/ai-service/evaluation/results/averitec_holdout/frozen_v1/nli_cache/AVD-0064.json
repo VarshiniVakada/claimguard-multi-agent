@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0064",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Officer who wore Trump 2020 mask to polls to face disciplinary action",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0064_ans1",
+      "text": "Miami Mayor Francis Suarez confirmed that the officer had breached department policy by promoting a political candidate.",
+      "char_count": 120,
+      "word_count": 17,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.4758703112602234,
+      "entailment": 0.0008606910705566406,
+      "neutral": 0.951171875,
+      "contradiction": 0.048095703125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 773.47
+}

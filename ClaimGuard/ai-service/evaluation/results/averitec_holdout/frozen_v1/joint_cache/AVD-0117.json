@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0117",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2543.47,
+  "ollama_ms": 14718.66,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "\"I’m running as a proud Democrat for the Senate, when I had run as a proud Democrat for vice president, and I’m running as a proud Democrat for president.\""
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "\"You know, we have to come together. That’s why I’m running. I’m running as a proud Democrat for the Senate. So vote! Vote!\""
+      }
+    ],
+    "reason": "Evidence directly refutes a material component of the claim, specifically the exact quote used in the claim versus the corrected quote from the evidence."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 475,
+    "eval_count": 134,
+    "total_duration": 12691925300,
+    "done_reason": "stop"
+  }
+}

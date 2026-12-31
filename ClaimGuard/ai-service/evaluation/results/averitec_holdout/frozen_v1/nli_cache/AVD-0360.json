@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0360",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Netflix tweets that its content is \"mostly pedophilia-free\" in response to criticism over its streaming of \"Cuties\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0360_ans1",
+      "text": "Netflix is catching some serious flak on social media today around their upcoming original film Cuties — most of which likely could have been avoided. Cuties, a film from French-Senegalese director Maïmouna Doucouré, made its debut in January at the 2020 Sundance Film Festival. Decider was there in Park City for the screening, and our Senior Film Reporter Anna Menta filed a review of Cuties, calling it a “coming-of-age film that will speak volumes to anyone who has lived through the agonizingly confusing time that is girlhood.” Earlier this week, Netflix announced the premiere date of Cuties (September 9) and released the trailer for the film, which immediately set off a firestorm of criticism from hordes of angry keyboard warriors —most of whom, we assume, have yet to actually see",
+      "char_count": 792,
+      "word_count": 130,
+      "source_name": "https://decider.com/2020/08/20/netflix-cuties-controversy/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.47061464190483093,
+      "entailment": 0.0018711090087890625,
+      "neutral": 0.99609375,
+      "contradiction": 0.0019235610961914062
+    },
+    {
+      "chunk_id": "AVD-0360_ans3",
+      "text": "of the outrage economy on both sides of the political spectrum — the word “twerking” has been a loaded term. Combining that term with the precocious age of the film’s primary protagonist, an 11-year-old girl, left the rabid (and scarily thriving) QAnon community foaming at the mouth; it was the cultural equivalent of throwing red meat to Joe Exotic’s menagerie of underfed tigers. The movie’s TV-MA rating further incited Twitter users to accuse Netflix of making “child porn,” of being run “by a bunch of pedophiles,” and much worse. (We don’t even want to imagine what’s being said on Parlor.) Presumably realizing that they were under fire, Net",
+      "char_count": 649,
+      "word_count": 108,
+      "source_name": "https://decider.com/2020/08/20/netflix-cuties-controversy/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3988783657550812,
+      "entailment": 0.0033855438232421875,
+      "neutral": 0.9951171875,
+      "contradiction": 0.0013256072998046875
+    },
+    {
+      "chunk_id": "AVD-0360_ans5",
+      "text": "No, this never appeared on their Twitter feed",
+      "char_count": 45,
+      "word_count": 8,
+      "source_name": "https://twitter.com/netflix",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3395276367664337,
+      "entailment": 0.0002982616424560547,
+      "neutral": 0.01001739501953125,
+      "contradiction": 0.98974609375
+    },
+    {
+      "chunk_id": "AVD-0360_ans4",
+      "text": "Babylon Bee The Babylon Bee is the world's best satire site, totally inerrant in all its truth claims. We write satire about Christian stuff, political stuff, and everyday life.",
+      "char_count": 177,
+      "word_count": 29,
+      "source_name": "https://web.archive.org/web/20201021110742/https://babylonbee.com/news/netflix-responds-to-backlash-clarifies-its-content-is-mostly-not-pedophilia",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.26566988229751587,
+      "entailment": 0.0038547515869140625,
+      "neutral": 0.994140625,
+      "contradiction": 0.00196075439453125
+    },
+    {
+      "chunk_id": "AVD-0360_ans2",
+      "text": "a firestorm of criticism from hordes of angry keyboard warriors —most of whom, we assume, have yet to actually see the movie— who found some fresh ammunition for the culture wars. The first part of the problem arose from the language that Netflix used to describe the film on their official movie page, as well as YouTube. That language read: Amy, 11, becomes fascinated with a twerking dance crew. Hoping to join them, she starts to explore her femininity, defying her family’s traditions. Ever since Miley Cyrus set the world aflame in 2013 by bringing the twerking dance craze into the mainstream — putting “cultural appropriation” directly into the crosshairs of the outrage economy on both sides of the political spectrum — the word “twerking” has been a loaded term.",
+      "char_count": 772,
+      "word_count": 130,
+      "source_name": "https://decider.com/2020/08/20/netflix-cuties-controversy/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2532249689102173,
+      "entailment": 0.002368927001953125,
+      "neutral": 0.99365234375,
+      "contradiction": 0.00412750244140625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 12431.28
+}

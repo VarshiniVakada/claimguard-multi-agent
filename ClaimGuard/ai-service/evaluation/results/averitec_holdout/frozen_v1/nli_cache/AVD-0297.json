@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0297",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The family or Justine Damond received a $55 million settlement after she was gunned down by a Minneapolis police officer.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0297_ans1",
+      "text": "$US20 million",
+      "char_count": 13,
+      "word_count": 2,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.36632001399993896,
+      "entailment": 0.0003037452697753906,
+      "neutral": 0.0033588409423828125,
+      "contradiction": 0.99609375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 800.3
+}

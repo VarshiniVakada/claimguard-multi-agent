@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0219",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "52% of Nigeria’s current population lives in urban areas.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0219_ans1",
+      "text": "The UN's department of economic and social affairs estimates Nigeria's urban population at 107.11 million as of 2020.",
+      "char_count": 117,
+      "word_count": 18,
+      "source_name": "https://web.archive.org/web/20210604144738/https://population.un.org/wup/Download/Files/WUP2018-F03-Urban_Population.xls",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7407230138778687,
+      "entailment": 0.0186004638671875,
+      "neutral": 0.97900390625,
+      "contradiction": 0.002483367919921875
+    },
+    {
+      "chunk_id": "AVD-0219_ans2",
+      "text": "The UN's department of economic and social affairs estimates Nigeria's urban population at 99.04 million as of 2020.",
+      "char_count": 116,
+      "word_count": 18,
+      "source_name": "https://web.archive.org/web/20210604144741/https://population.un.org/wup/Download/Files/WUP2018-F04-Rural_Population.xls",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7206663489341736,
+      "entailment": 0.0300750732421875,
+      "neutral": 0.9658203125,
+      "contradiction": 0.00412750244140625
+    },
+    {
+      "chunk_id": "AVD-0219_ans4",
+      "text": "51.96%",
+      "char_count": 6,
+      "word_count": 1,
+      "source_name": "https://web.archive.org/web/20210604144741/https://population.un.org/wup/Download/Files/WUP2018-F04-Rural_Population.xls",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3912128210067749,
+      "entailment": 0.001293182373046875,
+      "neutral": 0.998046875,
+      "contradiction": 0.0007905960083007812
+    },
+    {
+      "chunk_id": "AVD-0219_ans3",
+      "text": "An estimated population of 206.15 million.",
+      "char_count": 42,
+      "word_count": 6,
+      "source_name": "https://web.archive.org/web/20210604144741/https://population.un.org/wup/Download/Files/WUP2018-F04-Rural_Population.xls",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3855762183666229,
+      "entailment": 0.0006022453308105469,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0004019737243652344
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2071.53
+}

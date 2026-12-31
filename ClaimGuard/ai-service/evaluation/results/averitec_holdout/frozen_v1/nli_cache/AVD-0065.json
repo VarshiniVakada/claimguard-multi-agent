@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0065",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Eric Trump, Donald J. Trump Jr., and Ivanka Trump are banned from ever operating a charity again because they stole donations for children with cancer.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0065_ans2",
+      "text": "The settlements also include mandatory training requirements for Donald Trump Jr., Ivanka Trump, and Eric Trump, which means they can still operate charities under the terms of the settlement.",
+      "char_count": 192,
+      "word_count": 29,
+      "source_name": "https://web.archive.org/web/20210623203945/https://ag.ny.gov/press-release/2019/ag-james-secures-court-order-against-donald-j-trump-trump-children-and-trump",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5329832434654236,
+      "entailment": 6.198883056640625e-05,
+      "neutral": 0.0006442070007324219,
+      "contradiction": 0.99951171875
+    },
+    {
+      "chunk_id": "AVD-0065_ans1",
+      "text": "New York Attorney General Letitia James today announced that the New York Supreme Court ordered Donald J. Trump to pay $2 million in damages for improperly using charitable assets to intervene in the 2016 presidential primaries and further his own political interests. The award is part of Attorney General James’ lawsuit against the Donald J. Trump Foundation and its directors — Mr. Trump, Donald Trump Jr., Ivanka Trump, and Eric Trump.",
+      "char_count": 439,
+      "word_count": 71,
+      "source_name": "https://web.archive.org/web/20210623203945/https://ag.ny.gov/press-release/2019/ag-james-secures-court-order-against-donald-j-trump-trump-children-and-trump",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.44201600551605225,
+      "entailment": 0.00029850006103515625,
+      "neutral": 0.99267578125,
+      "contradiction": 0.00698089599609375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2976.02
+}

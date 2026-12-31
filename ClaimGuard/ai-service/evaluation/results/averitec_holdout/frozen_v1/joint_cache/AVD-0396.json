@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0396",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 5196.16,
+  "ollama_ms": 28015.21,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "appreciate the fact-checkers who have already debunked the claim and pointed out that the message was being shared long before anyone put my name on it."
+      },
+      {
+        "id": "E2",
+        "quote": "OK, I have gotten a few questions about a Facebook post going around that says I wrote it. I'm not sure how or why my name ended up on the post, but it ain't from me."
+      }
+    ],
+    "opposing": [],
+    "reason": "The evidence establishes that Bubba Watson denied writing the post and that it was being shared before his name was associated with it."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "appreciate the fact-checkers who have already debunked the claim and pointed out that the message was being shared long before anyone put my name on it."
+    },
+    {
+      "id": "E2",
+      "quote": "OK, I have gotten a few questions about a Facebook post going around that says I wrote it. I'm not sure how or why my name ended up on the post, but it ain't from me."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 541,
+    "eval_count": 136,
+    "total_duration": 25975989500,
+    "done_reason": "stop"
+  }
+}

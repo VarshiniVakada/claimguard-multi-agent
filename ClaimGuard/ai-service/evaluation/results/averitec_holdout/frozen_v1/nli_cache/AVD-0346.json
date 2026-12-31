@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0346",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The Indian UPSC examination is discriminatory in favour of Muslim candidates.(Sudarshan News Editor-in-Chief, Suresh Chavhanke, 11 September, 2020, UPSC Jihad Par Ab Tak Ka Sabse Bada Khulasa (The Biggest Expose of All Time on UPSC Jihad)",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0346_ans1",
+      "text": "The Union Public Service Commission, commonly abbreviated as UPSC, is India's premier central recruitment agency for recruitment of all the Group 'A' officers under Government of India.",
+      "char_count": 185,
+      "word_count": 27,
+      "source_name": "https://en.wikipedia.org/wiki/Union_Public_Service_Commission",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5521625280380249,
+      "entailment": 0.0007948875427246094,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0015964508056640625
+    },
+    {
+      "chunk_id": "AVD-0346_ans2",
+      "text": "The word \"Muslim\" is only mentioned under History, Paper II, in the context of a subject under the heading, SYLLABI FOR THE EXAMINATION.",
+      "char_count": 136,
+      "word_count": 23,
+      "source_name": "https://upsc.gov.in/sites/default/files/Notification-CSPE_2020_N_Engl.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3938562870025635,
+      "entailment": 0.005352020263671875,
+      "neutral": 0.95068359375,
+      "contradiction": 0.043731689453125
+    },
+    {
+      "chunk_id": "AVD-0346_ans3",
+      "text": "For the Indian Administrative Service, the Indian Foreign Service and the Indian Police Service, a candidate must be a citizen of India. (2) For other services, a candidate must be either:— (a) a citizen of India, or (b) a subject of Nepal, or (c) a subject of Bhutan, or (d) a Tibetan refugee who came over to India before 1st January, 1962 with the intention of permanently settling in India, or (e) a person of Indian origin who has migrated from Pakistan, Burma, Sri Lanka, East African countries of Kenya, Uganda, the United Republic of Tanzania, Zambia, Malawi, Zaire, Ethiopia and Vietnam with the intention of permanently settling in India",
+      "char_count": 647,
+      "word_count": 110,
+      "source_name": "https://upsc.gov.in/sites/default/files/Notification-CSPE_2020_N_Engl.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.37410253286361694,
+      "entailment": 0.00278472900390625,
+      "neutral": 0.9912109375,
+      "contradiction": 0.005859375
+    },
+    {
+      "chunk_id": "AVD-0346_ans5",
+      "text": "Candidates belonging to the Scheduled Castes and the Scheduled Tribes and the Other Backward Classes who are also covered under any other clauses of Rule 6(b) above, viz. those coming under the category of Ex-servicemen, Persons of Benchmark Disabilities [viz. (a) blindness and low vision; (b) deaf and hard of hearing; (c) locomotor disability including cerebral palsy, leprosy cured, dwarfism, acid attack victims and muscular dystrophy; (d) autism, intellectual disability, specific learning disability and mental illness; and (e) multiple disabilities from amongst persons under clauses (a) to (d) including deaf-blindness etc.] will be eligible for grant of cumulative age-relaxation under both the categories.",
+      "char_count": 716,
+      "word_count": 103,
+      "source_name": "https://upsc.gov.in/sites/default/files/Notification-CSPE_2020_N_Engl.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3322591483592987,
+      "entailment": 0.00212860107421875,
+      "neutral": 0.98681640625,
+      "contradiction": 0.0112152099609375
+    },
+    {
+      "chunk_id": "AVD-0346_ans4",
+      "text": "(a) A candidate must have attained the age of 21 years and must not have attained the age of 32 years on the 1st of August, 2020 i.e., he must have been born not earlier than 2nd August, 1988 and not later than 1st August, 1999. Necessary action to make corresponding changes in respective Rules/Regulations pertaining to various services is being taken separately. (b) The upper age-limit prescribed above will be relaxable:... ...up to a maximum of three years in the case of candidates belonging to Other Backward Classes who are eligible to avail of reservation applicable to such candidates;",
+      "char_count": 596,
+      "word_count": 100,
+      "source_name": "https://upsc.gov.in/sites/default/files/Notification-CSPE_2020_N_Engl.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2791701555252075,
+      "entailment": 0.0016946792602539062,
+      "neutral": 0.9951171875,
+      "contradiction": 0.0033130645751953125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 12988.38
+}

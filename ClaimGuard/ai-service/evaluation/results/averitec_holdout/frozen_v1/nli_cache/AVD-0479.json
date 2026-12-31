@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0479",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Duterte has signed order to open nuclear power plant.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0479_ans1",
+      "text": "An order to \"conduct a study for the adoption of a National Position on a Nuclear Energy Program… Review the existing legal framework, study the viability of nuclear energy, and recommend the necessary steps in the utilization of nuclear energy, as well as existing facilities such as but not limited to the Bataan Nuclear Power Plant”",
+      "char_count": 335,
+      "word_count": 56,
+      "source_name": "https://www.officialgazette.gov.ph/downloads/2020/07jul/20200724-EO-116-RRD.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4981897175312042,
+      "entailment": 0.00559234619140625,
+      "neutral": 0.96630859375,
+      "contradiction": 0.028045654296875
+    },
+    {
+      "chunk_id": "AVD-0479_ans3",
+      "text": "A RESOLUTION DIRECTING THE COMMITTEE ON ENERGY TO CONDUCT AN INQUIRY, IN AID OF LEGISLATION, TO DETERMINE THE OPERABILITY AND UTILIZATION OF THE BATAAN NUCLEAR POWER PLANT (BNPP) AS AN ENERGY SOURCE OF THE COUNTRY",
+      "char_count": 213,
+      "word_count": 35,
+      "source_name": "https://www.congress.gov.ph/legisdocs/?v=billsresults#18",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4817090630531311,
+      "entailment": 0.0008077621459960938,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0015134811401367188
+    },
+    {
+      "chunk_id": "AVD-0479_ans2",
+      "text": "A RESOLUTION DIRECTING THE APPROPRIATE COMMITTEE OF THE HOUSE OF REPRESENTATIVES, TO CONDUCT AN INQUIRY, IN AID OF LEGISLATION, ON THE POSSIBILITY OF USING THE BATAAN NUCLEAR POWER PLANT (BNPP) AS A SOURCE OF POWER IN ORDER TO DECREASE THE COST OF ELECTRICITY RATES",
+      "char_count": 265,
+      "word_count": 44,
+      "source_name": "https://www.congress.gov.ph/legisdocs/?v=billsresults#18",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4730597734451294,
+      "entailment": 0.00095367431640625,
+      "neutral": 0.99755859375,
+      "contradiction": 0.001277923583984375
+    },
+    {
+      "chunk_id": "AVD-0479_ans4",
+      "text": "None.",
+      "char_count": 5,
+      "word_count": 1,
+      "source_name": "http://legacy.senate.gov.ph/lis/leg_sys.aspx?congress=19&type=bill&p=1",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": -0.01481491606682539,
+      "entailment": 0.0007581710815429688,
+      "neutral": 0.3349609375,
+      "contradiction": 0.6640625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3812.9
+}

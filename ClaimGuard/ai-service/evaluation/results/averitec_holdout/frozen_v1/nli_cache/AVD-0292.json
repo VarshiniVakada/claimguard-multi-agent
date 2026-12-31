@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0292",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Ruth Bader Ginsburg waged an \"active campaign\" to repeal the Mann Act and to lower the age of consent for sex",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0292_ans1",
+      "text": "In \"Sex Bias in the U.S. Code\", Ginsburg criticized the Mann Act for vague wording and bias against women.",
+      "char_count": 106,
+      "word_count": 19,
+      "source_name": "https://eagleforum.org/psr/psrnov81.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6528560519218445,
+      "entailment": 0.00033473968505859375,
+      "neutral": 0.984375,
+      "contradiction": 0.0151214599609375
+    },
+    {
+      "chunk_id": "AVD-0292_ans3",
+      "text": "Ginsburg argued that the language of the laws around rape and statutory rape should be made sex-neutral but did not recommend age of consent to be lowered.",
+      "char_count": 155,
+      "word_count": 27,
+      "source_name": "https://eagleforum.org/era/SexBiasBook/SexBiasBook.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5562242865562439,
+      "entailment": 5.9545040130615234e-05,
+      "neutral": 0.0023593902587890625,
+      "contradiction": 0.99755859375
+    },
+    {
+      "chunk_id": "AVD-0292_ans2",
+      "text": "In \"Sex Bias in the U.S. Code\", Ginsburg wanted the language of the Act to be changed to be sex-neutral and more specific.",
+      "char_count": 122,
+      "word_count": 23,
+      "source_name": "https://eagleforum.org/era/SexBiasBook/SexBiasBook.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5536923408508301,
+      "entailment": 0.00016164779663085938,
+      "neutral": 0.01461029052734375,
+      "contradiction": 0.9853515625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2289.22
+}

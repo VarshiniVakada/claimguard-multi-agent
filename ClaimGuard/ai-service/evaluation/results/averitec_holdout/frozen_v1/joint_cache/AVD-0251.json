@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0251",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 2158.55,
+  "ollama_ms": 30251.88,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "“There are rumours about the bill amount that was charged and that we had paid something and that there was a balance and that I had asked the state government and that they had not reciprocated and that I gone to the Vice President and that he had reciprocated instantly and also that unless we had paid the balance the hospital were not releasing my dad for the last rituals. Let me say something, this is all a big hogwash,”"
+      }
+    ],
+    "reason": "Evidence does not establish who stepped in to help the family, only that the speaker had asked the state government and the Vice President."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "“There are rumours about the bill amount that was charged and that we had paid something and that there was a balance and that I had asked the state government and that they had not reciprocated and that I gone to the Vice President and that he had reciprocated instantly and also that unless we had paid the balance the hospital were not releasing my dad for the last rituals. Let me say something, this is all a big hogwash,”"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 452,
+    "eval_count": 143,
+    "total_duration": 28208530600,
+    "done_reason": "stop"
+  }
+}

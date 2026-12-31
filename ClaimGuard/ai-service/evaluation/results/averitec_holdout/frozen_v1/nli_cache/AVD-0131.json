@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0131",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Kirron Kher, BJP’s Chandigarh MP, said “Rape is part of Indian culture and tradition. We cannot stop it!”",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0131_ans3",
+      "text": "In August 2017, BJP member Ramveer Bhatti's had said parents should take care of their girls. “Children should come home on time, why stay out at night?\" he said. Responding to fellow partyman's statement, Kher had said, “Why is there danger at night and not during the day? They should tell boys not to go out at night.” In 2018 she said: “Such incidents have been taking place since forever, only change in mindset can bring about change. Change in society starts from within a family,”",
+      "char_count": 488,
+      "word_count": 86,
+      "source_name": "https://zeenews.india.com/haryana/change-in-mindset-starts-within-family-kirron-kher-on-haryana-rape-cases-2075310.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.44058293104171753,
+      "entailment": 0.035064697265625,
+      "neutral": 0.78955078125,
+      "contradiction": 0.175537109375
+    },
+    {
+      "chunk_id": "AVD-0131_ans1",
+      "text": "She's an Indian MP representing the Bharatiya Janata Party for the state of Chandigarh.",
+      "char_count": 87,
+      "word_count": 14,
+      "source_name": "https://www.india.gov.in/my-government/indian-parliament/kirron-kher",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2712380886077881,
+      "entailment": 0.0021648406982421875,
+      "neutral": 0.99365234375,
+      "contradiction": 0.00403594970703125
+    },
+    {
+      "chunk_id": "AVD-0131_ans4",
+      "text": "There is no record of her saying this.",
+      "char_count": 38,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20201028195759/https://www.aninews.in/news/national/general-news/change-of-mindset-can-end-rape-culture-kirron-kher201801221526160001/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.12790316343307495,
+      "entailment": 0.0009646415710449219,
+      "neutral": 0.97216796875,
+      "contradiction": 0.0266265869140625
+    },
+    {
+      "chunk_id": "AVD-0131_ans2",
+      "text": "In August 2017 and January 2018.",
+      "char_count": 32,
+      "word_count": 6,
+      "source_name": "https://zeenews.india.com/haryana/change-in-mindset-starts-within-family-kirron-kher-on-haryana-rape-cases-2075310.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.023067206144332886,
+      "entailment": 0.003345489501953125,
+      "neutral": 0.9951171875,
+      "contradiction": 0.00148773193359375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 6906.8
+}

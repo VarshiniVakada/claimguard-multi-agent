@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0277",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Due to coronavirus schools and colleges have been closed and because of this, the education of students has been affected. The government is providing free laptops to all the students so that they can complete their education and also give exams with the help of the internet",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0277_ans1",
+      "text": "There is no record of this ever being said/offered.",
+      "char_count": 51,
+      "word_count": 9,
+      "source_name": "https://www.india.gov.in/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.03185763210058212,
+      "entailment": 0.0010156631469726562,
+      "neutral": 0.986328125,
+      "contradiction": 0.01265716552734375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1137.49
+}

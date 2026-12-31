@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0099",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1592.01,
+  "ollama_ms": 17174.05,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Apple has decided to leave them out the box?"
+      },
+      {
+        "id": "E2",
+        "quote": "Apple says it is removing those accessories to lessen iPhone packaging, reduce carbon emissions, and cut back on the mining and use of materials used to make these items."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports the claim that the iPhone 12 will not come with earphones and a charging adapter."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Apple has decided to leave them out the box?"
+    },
+    {
+      "id": "E2",
+      "quote": "Apple says it is removing those accessories to lessen iPhone packaging, reduce carbon emissions, and cut back on the mining and use of materials used to make these items."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 381,
+    "eval_count": 98,
+    "total_duration": 15148219400,
+    "done_reason": "stop"
+  }
+}

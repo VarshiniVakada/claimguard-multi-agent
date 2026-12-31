@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0025",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Germany’s Foreign Minister Heiko Maas said that Thailand’s King Maha Vajiralongkorn didn’t do anything illegal while at his German residence.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0025_ans2",
+      "text": "Maas told parliament. \"We have made it clear that politics concerning Thailand should not be conducted from German soil,\"",
+      "char_count": 121,
+      "word_count": 19,
+      "source_name": "https://www.smh.com.au/world/asia/unusual-if-not-illegal-germany-says-thai-king-cannot-rule-from-there-20201009-p563kd.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5541015863418579,
+      "entailment": 0.00229644775390625,
+      "neutral": 0.98583984375,
+      "contradiction": 0.01178741455078125
+    },
+    {
+      "chunk_id": "AVD-0025_ans3",
+      "text": "German Foreign Minister Heiko Maas: 'I am also watching what the Thai king gets up to in Germany.'",
+      "char_count": 98,
+      "word_count": 18,
+      "source_name": "https://web.archive.org/web/20201107142547/https://www.dw.com/en/german-foreign-minister-heiko-maas-i-am-also-watching-what-the-thai-king-gets-up-to-in-germany/av-55399648",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.51101154088974,
+      "entailment": 0.0014476776123046875,
+      "neutral": 0.99169921875,
+      "contradiction": 0.0070648193359375
+    },
+    {
+      "chunk_id": "AVD-0025_ans1",
+      "text": "He is accused of conducting politics from the European country, where he spends much of his time.",
+      "char_count": 97,
+      "word_count": 17,
+      "source_name": "https://www.smh.com.au/world/asia/unusual-if-not-illegal-germany-says-thai-king-cannot-rule-from-there-20201009-p563kd.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.24997775256633759,
+      "entailment": 0.0046539306640625,
+      "neutral": 0.95166015625,
+      "contradiction": 0.043609619140625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2321.13
+}

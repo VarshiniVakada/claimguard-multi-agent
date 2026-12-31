@@ -1,0 +1,62 @@
+{
+  "case_id": "AVD-0406",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2400.06,
+  "ollama_ms": 14216.32,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E2",
+        "quote": "@RajThackeray"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "Advanced search on Twitter for mentions of Kangana Ranaut on @RajThackeray found no results."
+      },
+      {
+        "id": "E3",
+        "quote": "@RealThackeray"
+      },
+      {
+        "id": "E4",
+        "quote": "A search on twitter found that the handle @RealThackeray no longer exists."
+      }
+    ],
+    "reason": "Evidence on the same material fact conflicts, specifically about the existence of the handle @RajThackeray and its relation to @RealThackeray."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "@RajThackeray"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "Advanced search on Twitter for mentions of Kangana Ranaut on @RajThackeray found no results."
+    },
+    {
+      "id": "E4",
+      "quote": "A search on twitter found that the handle @RealThackeray no longer exists."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 425,
+    "eval_count": 135,
+    "total_duration": 12177279700,
+    "done_reason": "stop"
+  }
+}

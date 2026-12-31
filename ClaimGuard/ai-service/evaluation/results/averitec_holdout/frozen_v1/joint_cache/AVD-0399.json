@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0399",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1117.15,
+  "ollama_ms": 8088.95,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "consulting a doctor from your home and getting medicines delivered has become second nature to many Indians"
+      },
+      {
+        "id": "E2",
+        "quote": "Telemedicine, which is a method of providing medical care remotely, usually through video chat"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports all material components of the claim."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "consulting a doctor from your home and getting medicines delivered has become second nature to many Indians"
+    },
+    {
+      "id": "E2",
+      "quote": "Telemedicine, which is a method of providing medical care remotely, usually through video chat"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 370,
+    "eval_count": 80,
+    "total_duration": 6039317700,
+    "done_reason": "stop"
+  }
+}

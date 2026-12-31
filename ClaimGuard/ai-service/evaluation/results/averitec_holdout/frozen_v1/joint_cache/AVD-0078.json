@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0078",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 4582.86,
+  "ollama_ms": 10886.48,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E2",
+        "quote": "2 thirds attributed to covid leaves 1 third for all other causes of excess death."
+      },
+      {
+        "id": "E3",
+        "quote": "Between March and August, 2020 the U.S. recorded 1,336,561 deaths,"
+      },
+      {
+        "id": "E5",
+        "quote": "225,530 were 'excess' deaths"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes the proportion of excess deaths not attributed to COVID-19 and the total number of excess deaths."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "2 thirds attributed to covid leaves 1 third for all other causes of excess death."
+    },
+    {
+      "id": "E3",
+      "quote": "Between March and August, 2020 the U.S. recorded 1,336,561 deaths,"
+    },
+    {
+      "id": "E5",
+      "quote": "225,530 were 'excess' deaths"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 524,
+    "eval_count": 112,
+    "total_duration": 8824747700,
+    "done_reason": "stop"
+  }
+}

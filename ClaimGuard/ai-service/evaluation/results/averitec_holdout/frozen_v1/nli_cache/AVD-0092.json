@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0092",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "A message will be sent to your phone claiming to show that the Covid19 curve is flattening in India, But It will contain a malicious file",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0092_ans1",
+      "text": "The viral message read: “Cyber threat They are going to start circulating a video on WhatsApp that shows how the Covid19 curve is flattening in India. The file is called “India is doing it”, do not open it or see it, it hacks your phone in 10 seconds and it cannot be stopped in any way. Pass the information on to your family and friends. Now they also said it on TV news.”",
+      "char_count": 374,
+      "word_count": 73,
+      "source_name": "https://web.archive.org/web/20210722135957/https://www.facebook.com/permalink.php?story_fbid=191881042463649&id=108068724178215",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.745537519454956,
+      "entailment": 0.99658203125,
+      "neutral": 0.0027618408203125,
+      "contradiction": 0.0006804466247558594
+    },
+    {
+      "chunk_id": "AVD-0092_ans2",
+      "text": "We started our investigation by running keywords such as ‘Covid19 curve’, ‘flattening in India’, ‘India is doing it’, ‘WhatsApp’, through a Google search. We didn’t find any authentic report or bulletin on any TV channel as mentioned in the viral message.In conclusion, it is safe to say that the viral message in circulation is FAKE and should not be taken seriously.Actually there was no viral message .",
+      "char_count": 405,
+      "word_count": 67,
+      "source_name": "https://www.thequint.com/news/webqoof/india-is-doing-it-video-will-hack-your-phone-hoax-message",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6410162448883057,
+      "entailment": 0.038543701171875,
+      "neutral": 0.95654296875,
+      "contradiction": 0.005115509033203125
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 3194.75
+}

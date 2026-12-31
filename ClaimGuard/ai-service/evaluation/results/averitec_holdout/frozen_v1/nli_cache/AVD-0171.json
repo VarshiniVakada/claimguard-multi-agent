@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0171",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "U.S. President Donald Trump has departed Walter Reed hospital just a few days after testing positive for COVID-19.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0171_ans1",
+      "text": "The claim is true. Trump’s infection has led to wide-spread speculation on how his campaign for re-election will continue, or, if he develops severe symptoms, whether or not he should continue to govern at all. Due to his age (the President is 73) and weight, he does fall within a group of high-risk patients.",
+      "char_count": 310,
+      "word_count": 54,
+      "source_name": "https://twitter.com/PressSec45/status/1313522747432148993",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4929937720298767,
+      "entailment": 0.0033702850341796875,
+      "neutral": 0.99560546875,
+      "contradiction": 0.000995635986328125
+    },
+    {
+      "chunk_id": "AVD-0171_ans3",
+      "text": "October 6th 2020",
+      "char_count": 16,
+      "word_count": 3,
+      "source_name": "https://web.archive.org/web/20201011172409mp_/https://twitter.com/PressSec/status/1313522747432148993/photo/1",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.11085425317287445,
+      "entailment": 0.005794525146484375,
+      "neutral": 0.93896484375,
+      "contradiction": 0.055145263671875
+    },
+    {
+      "chunk_id": "AVD-0171_ans2",
+      "text": "October 2nd 2020",
+      "char_count": 16,
+      "word_count": 3,
+      "source_name": "https://web.archive.org/web/20220913152747/https://www.nytimes.com/2020/10/02/us/politics/trump-covid.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.10140395164489746,
+      "entailment": 0.006275177001953125,
+      "neutral": 0.93310546875,
+      "contradiction": 0.060516357421875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3592.7
+}

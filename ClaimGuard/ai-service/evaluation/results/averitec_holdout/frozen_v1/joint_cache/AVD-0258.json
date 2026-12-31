@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0258",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 6885.07,
+  "ollama_ms": 17277.31,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E3",
+        "quote": "Immediately after the trial, Judge Hennessy sentenced Myers, 42 of Hughesville, to 1 year of active incarceration to be served at the Charles County Detention Center."
+      },
+      {
+        "id": "E2",
+        "quote": "Less than a week later, on March 27, 2020, officers responded back to Myers’ residence for another report of a party exceeding fifty people. Officers told Myers to disband the party, but again he was argumentative claiming he and his guests had the right to congregate."
+      },
+      {
+        "id": "E1",
+        "quote": "Count 2 –Failure to Comply with an Emergency Order Guilty 1 year in jail and $5,000 fine 3 years unsupervised probation"
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim is supported by evidence of Myers' conviction and sentence for throwing parties."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E3",
+      "quote": "Immediately after the trial, Judge Hennessy sentenced Myers, 42 of Hughesville, to 1 year of active incarceration to be served at the Charles County Detention Center."
+    },
+    {
+      "id": "E2",
+      "quote": "Less than a week later, on March 27, 2020, officers responded back to Myers’ residence for another report of a party exceeding fifty people. Officers told Myers to disband the party, but again he was argumentative claiming he and his guests had the right to congregate."
+    },
+    {
+      "id": "E1",
+      "quote": "Count 2 –Failure to Comply with an Emergency Order Guilty 1 year in jail and $5,000 fine 3 years unsupervised probation"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 780,
+    "eval_count": 187,
+    "total_duration": 15227206900,
+    "done_reason": "stop"
+  }
+}

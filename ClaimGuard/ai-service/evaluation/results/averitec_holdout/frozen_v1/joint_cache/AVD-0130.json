@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0130",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 6647.08,
+  "ollama_ms": 16655.52,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "The claim requires evidence that Black Lives Matter and Antifa endorsed Joe Biden, but the provided evidence only shows a connection between these organizations and the Democratic Party's fundraising platforms (ActBlue and WinRed)."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 661,
+    "eval_count": 60,
+    "total_duration": 14465120500,
+    "done_reason": "stop"
+  }
+}

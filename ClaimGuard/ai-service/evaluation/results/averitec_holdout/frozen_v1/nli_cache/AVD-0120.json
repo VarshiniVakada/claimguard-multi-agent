@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0120",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The PHE has began to combine Covid-19 and influenza statistics to make the numbers look worse.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0120_ans2",
+      "text": "The PHE document does not combine influenza and Covid-19 statistics",
+      "char_count": 67,
+      "word_count": 10,
+      "source_name": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/925324/Weekly_Flu_and_COVID-19_report_W41_FINAL.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8462775349617004,
+      "entailment": 0.0003349781036376953,
+      "neutral": 0.9775390625,
+      "contradiction": 0.0220947265625
+    },
+    {
+      "chunk_id": "AVD-0120_ans1",
+      "text": "The PHE document documents has influenza and Covid-19 numbers in the same document",
+      "char_count": 82,
+      "word_count": 13,
+      "source_name": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/925324/Weekly_Flu_and_COVID-19_report_W41_FINAL.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.77598637342453,
+      "entailment": 0.0009617805480957031,
+      "neutral": 0.99658203125,
+      "contradiction": 0.002429962158203125
+    },
+    {
+      "chunk_id": "AVD-0120_ans3",
+      "text": "The new report does contain combined data on the number of “acute respiratory infection incidents” (two or more lab confirmed cases or a suspected outbreak) reported by PHE Health Protection Teams, just as previous reports did before. These are presented as a total figure, before being broken down to show the figure for Covid-19 specifically.",
+      "char_count": 344,
+      "word_count": 55,
+      "source_name": "https://web.archive.org/web/20210119235843/https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/923668/Weekly_COVID19_Surveillance_Report_week_40.pdf#page=15",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6745738387107849,
+      "entailment": 0.0016937255859375,
+      "neutral": 0.994140625,
+      "contradiction": 0.0041046142578125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3383.0
+}

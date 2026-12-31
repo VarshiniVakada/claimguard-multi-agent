@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0200",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "For a cumulative 29 of Nigeria's 60 years of existence as a nation, Nigeria has been under military rule.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0200_ans1",
+      "text": "1966 and lasted 13 years",
+      "char_count": 24,
+      "word_count": 5,
+      "source_name": "https://web.archive.org/web/20211109064318/https://www.jstor.org/stable/421646",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2886265814304352,
+      "entailment": 0.012725830078125,
+      "neutral": 0.97998046875,
+      "contradiction": 0.00714874267578125
+    },
+    {
+      "chunk_id": "AVD-0200_ans2",
+      "text": "1983 for 16 years, ending in 1999",
+      "char_count": 33,
+      "word_count": 7,
+      "source_name": "https://www.britannica.com/place/Nigeria/Military-regimes-1983-99",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.17009791731834412,
+      "entailment": 0.004669189453125,
+      "neutral": 0.98974609375,
+      "contradiction": 0.005535125732421875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1168.76
+}

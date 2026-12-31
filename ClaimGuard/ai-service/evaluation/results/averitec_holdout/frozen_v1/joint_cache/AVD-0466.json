@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0466",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2168.0,
+  "ollama_ms": 11133.29,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "\"Blake is accused in the criminal complaint, which was obtained by The Post, of breaking into the home of a woman he knew and sexually assaulting her.\""
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Source found on website below does not mention sexual assault."
+      },
+      {
+        "id": "E3",
+        "quote": "It is not mentioned directly but from the context it is clear she was an adult, not a minor"
+      }
+    ],
+    "reason": "Evidence does not establish the age of the alleged victim as a minor."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "Source found on website below does not mention sexual assault."
+    },
+    {
+      "id": "E3",
+      "quote": "It is not mentioned directly but from the context it is clear she was an adult, not a minor"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 430,
+    "eval_count": 120,
+    "total_duration": 9106124100,
+    "done_reason": "stop"
+  }
+}

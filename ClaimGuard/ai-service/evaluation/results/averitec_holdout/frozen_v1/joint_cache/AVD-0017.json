@@ -1,0 +1,66 @@
+{
+  "case_id": "AVD-0017",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2115.8,
+  "ollama_ms": 23547.1,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Surgical face masks significantly reduced detection of influenza virus RNA in respiratory droplets and coronavirus RNA in aerosols, with a trend toward reduced detection of coronavirus RNA in respiratory droplets."
+      },
+      {
+        "id": "E1",
+        "quote": "Our results indicate that surgical face masks could prevent transmission of human coronaviruses and influenza viruses from symptomatic individuals."
+      },
+      {
+        "id": "E2",
+        "quote": "the (CDC) and the World Health Organization now recommended cloth masks for the general public,"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "but earlier in the pandemic, both organizations recommended just the opposite."
+      }
+    ],
+    "reason": "Evidence on aerosol transmission of COVID 19 directly conflicts with evidence on prevention of transmission of human coronaviruses and influenza viruses."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Surgical face masks significantly reduced detection of influenza virus RNA in respiratory droplets and coronavirus RNA in aerosols, with a trend toward reduced detection of coronavirus RNA in respiratory droplets."
+    },
+    {
+      "id": "E1",
+      "quote": "Our results indicate that surgical face masks could prevent transmission of human coronaviruses and influenza viruses from symptomatic individuals."
+    },
+    {
+      "id": "E2",
+      "quote": "the (CDC) and the World Health Organization now recommended cloth masks for the general public,"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "but earlier in the pandemic, both organizations recommended just the opposite."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 441,
+    "eval_count": 170,
+    "total_duration": 21503454900,
+    "done_reason": "stop"
+  }
+}

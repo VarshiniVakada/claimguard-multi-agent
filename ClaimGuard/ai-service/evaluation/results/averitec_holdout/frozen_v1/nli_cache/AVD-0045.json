@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0045",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Deliberately infecting children to COVID-19 at “pox parties” could be a good way to help create herd immunity against COVID-19 without a vaccine.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0045_ans3",
+      "text": "Scientists refer to herd immunity as a dangerous fallacy that is unsupported by scientific evidence",
+      "char_count": 99,
+      "word_count": 15,
+      "source_name": "https://web.archive.org/web/20201201224234/https://secure.jbs.elsevierhealth.com/action/consumeSsoCookie?redirectUri=https%3A%2F%2Fwww.thelancet.com%2Faction%2FconsumeSharedSessionAction%3FSERVER%3DWZ6myaEXBLF%252B9vQ18y9JMw%253D%253D%26MAID%3DTSoTVMTupZ%252FD37sdGKDXfw%253D%253D%26JSESSIONID%3DaaadVfLNuRc7B8uvBTFyx%26ORIGIN%3D412177833%26RD%3DRD&code=null&acw=Secure;SameSite=None&utt=",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.48971307277679443,
+      "entailment": 0.003170013427734375,
+      "neutral": 0.87548828125,
+      "contradiction": 0.1214599609375
+    },
+    {
+      "chunk_id": "AVD-0045_ans1",
+      "text": "CDC strongly recommends against hosting or participating in these events",
+      "char_count": 72,
+      "word_count": 10,
+      "source_name": "https://web.archive.org/web/20201125111456/https://www.cdc.gov/chickenpox/about/transmission.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3369588851928711,
+      "entailment": 9.59634780883789e-05,
+      "neutral": 0.001251220703125,
+      "contradiction": 0.99853515625
+    },
+    {
+      "chunk_id": "AVD-0045_ans2",
+      "text": "A complication that has more recently been observed in children can be severe and dangerous. Called multisystem inflammatory syndrome in children (MIS-C), it can lead to life-threatening problems with the heart and other organs in the body. Early reports compare it to Kawasaki disease, an inflammatory illness that can lead to heart problems",
+      "char_count": 342,
+      "word_count": 53,
+      "source_name": "https://web.archive.org/web/20201202080005/https://www.health.harvard.edu/diseases-and-conditions/coronavirus-outbreak-and-kids",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.19270552694797516,
+      "entailment": 0.0009188652038574219,
+      "neutral": 0.0562744140625,
+      "contradiction": 0.94287109375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3855.36
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0114",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Congress MP Rahul Gandhi has been listed as the seventh most educated leader by Forbes.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0114_ans1",
+      "text": "“Mr. Rahul Gandhi is number 7 in the world’s most educated leader survey in Forbes list, ” the Facebook post read.",
+      "char_count": 114,
+      "word_count": 21,
+      "source_name": "https://web.archive.org/web/20201205044110/https://www.facebook.com/raju.talluri.56/posts/1217613125288233",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8531994223594666,
+      "entailment": 0.9111328125,
+      "neutral": 0.08819580078125,
+      "contradiction": 0.0007534027099609375
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 915.09
+}

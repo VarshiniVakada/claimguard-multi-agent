@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0259",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "ERROR",
+  "quote_gate": "ERROR",
+  "disagreement_gate": "ERROR",
+  "complementary_fusion": "ERROR",
+  "strict_consensus_fusion": "ERROR",
+  "nli_ms": 11942.61,
+  "ollama_ms": 63131.81,
+  "error": "ValueError: Model response truncated.",
+  "verifier": null,
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 928,
+    "eval_count": 450,
+    "total_duration": 61089174800,
+    "done_reason": "length"
+  }
+}

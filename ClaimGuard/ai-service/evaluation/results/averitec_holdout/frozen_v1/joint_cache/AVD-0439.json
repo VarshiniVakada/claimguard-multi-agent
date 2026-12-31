@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0439",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 7002.76,
+  "ollama_ms": 15652.32,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Massachusetts does not require everyone to show a government-issued photo ID in order to vote, but there are some instances when people will be asked to show identification before voting."
+      },
+      {
+        "id": "E2",
+        "quote": "Whoever, knowing that he is not a qualified voter in any place, wilfully votes or attempts to vote therein;"
+      },
+      {
+        "id": "E3",
+        "quote": "or whoever votes or attempts to vote otherwise illegally, shall be punished by a fine of not more than ten thousand dollars or by imprisonment for not more than five years, or both."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish all material facts, including the lack of ID checks at polling stations."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Massachusetts does not require everyone to show a government-issued photo ID in order to vote, but there are some instances when people will be asked to show identification before voting."
+    },
+    {
+      "id": "E2",
+      "quote": "Whoever, knowing that he is not a qualified voter in any place, wilfully votes or attempts to vote therein;"
+    },
+    {
+      "id": "E3",
+      "quote": "or whoever votes or attempts to vote otherwise illegally, shall be punished by a fine of not more than ten thousand dollars or by imprisonment for not more than five years, or both."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 586,
+    "eval_count": 157,
+    "total_duration": 13595980700,
+    "done_reason": "stop"
+  }
+}

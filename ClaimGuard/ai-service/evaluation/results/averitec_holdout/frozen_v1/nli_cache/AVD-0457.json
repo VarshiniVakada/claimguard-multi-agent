@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0457",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "idol of goddess Kali was burnt in West bengals Murshidabad by the muslim community.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0457_ans1",
+      "text": "As stated by mandir committee it was a fire accident.",
+      "char_count": 53,
+      "word_count": 10,
+      "source_name": "https://twitter.com/MurshidabadPol1/status/1300910335038164995",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4009849429130554,
+      "entailment": 0.0008630752563476562,
+      "neutral": 0.99560546875,
+      "contradiction": 0.0033283233642578125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 782.68
+}

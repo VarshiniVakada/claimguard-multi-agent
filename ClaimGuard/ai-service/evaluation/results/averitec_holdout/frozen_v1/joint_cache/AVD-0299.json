@@ -1,0 +1,58 @@
+{
+  "case_id": "AVD-0299",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2321.2,
+  "ollama_ms": 13681.37,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Amid Coronavirus fears, many MPs arrived at the Parliament wearing protective masks and were seen using sanitisers before shaking hands."
+      },
+      {
+        "id": "E2",
+        "quote": "Face coverings are not mandatory in offices, though are required for customers and staff in some businesses that are customer facing"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Staff in these settings must wear face coverings when in areas that are open to the public"
+      }
+    ],
+    "reason": "Evidence directly refutes the claim that MPs are not following workplace Covid guidance by wearing masks."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Amid Coronavirus fears, many MPs arrived at the Parliament wearing protective masks and were seen using sanitisers before shaking hands."
+    },
+    {
+      "id": "E2",
+      "quote": "Face coverings are not mandatory in offices, though are required for customers and staff in some businesses that are customer facing"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "Staff in these settings must wear face coverings when in areas that are open to the public"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 429,
+    "eval_count": 130,
+    "total_duration": 11606701800,
+    "done_reason": "stop"
+  }
+}

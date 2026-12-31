@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0304",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "There is a double standard in how Senate Republicans handled the confirmations for Obama's and Trump's high court picks.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0304_ans3",
+      "text": "When Obama chose Garland, of the U. S. Court of Appeals for the District of Columbia Circuit, as his nominee a month later, Republicans vowed to block the nomination on the basis that it was too close to the 2016 presidential election approximately eight months later, USA TODAY reported. Obama had roughly 10 months left in his term.",
+      "char_count": 334,
+      "word_count": 58,
+      "source_name": "https://web.archive.org/web/20210615044526/https://www.usatoday.com/story/news/2016/03/16/gop-senators-vow-not-consider-garland-fill-supreme-court-vacancy/81856428/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.37482982873916626,
+      "entailment": 0.35009765625,
+      "neutral": 0.64306640625,
+      "contradiction": 0.00693511962890625
+    },
+    {
+      "chunk_id": "AVD-0304_ans2",
+      "text": "There was a hearing but it was confirmed eight days before the election.",
+      "char_count": 72,
+      "word_count": 13,
+      "source_name": "https://web.archive.org/web/20210615044526/https://www.usatoday.com/story/news/politics/2020/10/15/amy-coney-barrett-senators-hear-experts-character-witnesses/3654473001/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.37303704023361206,
+      "entailment": 0.00237274169921875,
+      "neutral": 0.99609375,
+      "contradiction": 0.00139617919921875
+    },
+    {
+      "chunk_id": "AVD-0304_ans4",
+      "text": "Obama had 10 months left in his term when he announced Merrick Garland as his Supreme Court nominee",
+      "char_count": 99,
+      "word_count": 18,
+      "source_name": "https://web.archive.org/web/20210615044526/https://www.usatoday.com/story/news/2016/03/16/gop-senators-vow-not-consider-garland-fill-supreme-court-vacancy/81856428/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3075766861438751,
+      "entailment": 0.0023441314697265625,
+      "neutral": 0.99658203125,
+      "contradiction": 0.0011415481567382812
+    },
+    {
+      "chunk_id": "AVD-0304_ans1",
+      "text": "Trump had over 100 days left in office when he nominated Amy Coney Barrett",
+      "char_count": 74,
+      "word_count": 14,
+      "source_name": "https://web.archive.org/web/20211021070000/https://www.usatoday.com/story/news/politics/2020/10/15/amy-coney-barrett-senators-hear-experts-character-witnesses/3654473001/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.22437164187431335,
+      "entailment": 0.00415802001953125,
+      "neutral": 0.994140625,
+      "contradiction": 0.0015306472778320312
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 4330.99
+}

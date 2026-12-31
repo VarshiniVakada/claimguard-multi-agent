@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0392",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Schools have resumed in New Brunswick, Canada despite the COVID-19 pandemic",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0392_ans3",
+      "text": "In New Brunswick, classes resumed in early September, as in many other parts of the country. The number of positive cases in the province is relatively low compared to other provinces in the country: as of September 10, 2020, 193 people were confirmed to have contracted the virus, of which 188 recovered and 2 died. Returning to the classroom requires increased monitoring of precautions and guidelines, which vary from one province or territory to another.",
+      "char_count": 458,
+      "word_count": 75,
+      "source_name": "https://web.archive.org/web/20210118140806/https://www2.gnb.ca/content/gnb/en/departments/health/news/news_release.2020.09.0476.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7260574102401733,
+      "entailment": 0.99658203125,
+      "neutral": 0.0027008056640625,
+      "contradiction": 0.000514984130859375
+    },
+    {
+      "chunk_id": "AVD-0392_ans4",
+      "text": "The WHO still showed Covid as 'pandemic'' at the end of September 2020, and beyond.",
+      "char_count": 83,
+      "word_count": 15,
+      "source_name": "https://www.who.int/docs/default-source/coronaviruse/situation-reports/20200928-weekly-epi-update.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4395669102668762,
+      "entailment": 0.01056671142578125,
+      "neutral": 0.8662109375,
+      "contradiction": 0.1234130859375
+    },
+    {
+      "chunk_id": "AVD-0392_ans1",
+      "text": "They closed due to the COVID-19 pandemic, to avoid spreading the virus.",
+      "char_count": 71,
+      "word_count": 12,
+      "source_name": "https://www.science.org/content/article/does-closing-schools-slow-spread-novel-coronavirus",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.425864577293396,
+      "entailment": 7.236003875732422e-05,
+      "neutral": 0.0024871826171875,
+      "contradiction": 0.99755859375
+    },
+    {
+      "chunk_id": "AVD-0392_ans2",
+      "text": "Early September 2020",
+      "char_count": 20,
+      "word_count": 3,
+      "source_name": "https://web.archive.org/web/20210118140806/https://www2.gnb.ca/content/gnb/en/corporate/promo/education-and-early-childhood-development-covid-19.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1622522622346878,
+      "entailment": 0.01032257080078125,
+      "neutral": 0.9853515625,
+      "contradiction": 0.004364013671875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 5173.35
+}

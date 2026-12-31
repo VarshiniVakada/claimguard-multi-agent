@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0041",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Rock musician Jon Bon Jovi performed for 12 people and 7 pumpkins at a campaign event for Democratic presidential nominee Joe Biden in Pennsylvania.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0041_ans1",
+      "text": "Rock star Jon Bon Jovi gave a small concert at a drive-in rally in eastern Pennsylvania for Joe Biden on Saturday, performing three songs and praising Biden's response to the coronavirus.",
+      "char_count": 187,
+      "word_count": 31,
+      "source_name": "https://web.archive.org/web/20210119213354/https://www.nbcphiladelphia.com/news/politics/decision-2020/bon-jovi-plays-at-biden-event-after-candidate-visits-bucks-county/2572756/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.783523440361023,
+      "entailment": 0.0005459785461425781,
+      "neutral": 0.9990234375,
+      "contradiction": 0.00024962425231933594
+    },
+    {
+      "chunk_id": "AVD-0041_ans2",
+      "text": "About 230 cars with people were in attendance",
+      "char_count": 45,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20210120012518/https://www.pennlive.com/news/2020/10/joe-biden-works-pennsylvania-saturday-with-stops-in-the-vote-rich-philly-burbs-and-reddening-luzerne-county-which-broke-for-trump-in-2016.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2421043962240219,
+      "entailment": 0.0023345947265625,
+      "neutral": 0.99658203125,
+      "contradiction": 0.0012445449829101562
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1834.94
+}

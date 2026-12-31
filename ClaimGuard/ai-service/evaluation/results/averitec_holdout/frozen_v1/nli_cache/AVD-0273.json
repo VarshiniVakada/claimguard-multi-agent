@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0273",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The State of Massachusetts committed voter fraud by deleting over one million ballot images during the 2020 Presidential Election.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0273_ans1",
+      "text": "by destroying over 1 million “ballots.”",
+      "char_count": 39,
+      "word_count": 6,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.44665655493736267,
+      "entailment": 0.0011701583862304688,
+      "neutral": 0.9970703125,
+      "contradiction": 0.001682281494140625
+    },
+    {
+      "chunk_id": "AVD-0273_ans3",
+      "text": "Debra O’Malley, a spokesperson for the Secretary of the Commonwealth of Massachusetts William Galvin, said “Ballots are sealed and stored in each local election official’s vault until that retention period has expired.",
+      "char_count": 218,
+      "word_count": 32,
+      "source_name": "https://www.reuters.com/article/uk-factcheck-election-ballot-massachuset-idUSKBN26N2AF",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4374292492866516,
+      "entailment": 0.00013077259063720703,
+      "neutral": 0.0238189697265625,
+      "contradiction": 0.97607421875
+    },
+    {
+      "chunk_id": "AVD-0273_ans2",
+      "text": "USC 20701 Every officer of election to retain all records and papers which come into his possession relating to any application, registration, payment of poll tax, or other act requisite to voting in such election",
+      "char_count": 213,
+      "word_count": 35,
+      "source_name": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title52-section20701&num=0&edition=prelim",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3427708148956299,
+      "entailment": 0.0020732879638671875,
+      "neutral": 0.7158203125,
+      "contradiction": 0.2822265625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2423.24
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0492",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Joe Biden wants to end school choice.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0492_ans1",
+      "text": "Families who can afford it often choose their traditional public schools by moving to or buying a house in their desired school district. For many families, that option is enough. But there are many more ways for families to choose the best educational setting for their kids. School choice options: Education Savings Accounts (ESAs), School Vouchers, Tax-Credit Scholarships, Individual Tax Credits and Deductions, Charter Schools, Magnet Schools, Inter/Intra-District Public School Choice, Homeschooling, Hybrid Homeschooling, Online learning, Personalized Learning & Learning Pods, Microschooling, Town tuitioning.",
+      "char_count": 617,
+      "word_count": 84,
+      "source_name": "https://web.archive.org/web/20210514131142/https://www.edchoice.org/school-choice/types-of-school-choice/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.41767287254333496,
+      "entailment": 0.00020372867584228516,
+      "neutral": 0.98583984375,
+      "contradiction": 0.01386260986328125
+    },
+    {
+      "chunk_id": "AVD-0492_ans2",
+      "text": "Yes, and they support all of them apart from vouchers.",
+      "char_count": 54,
+      "word_count": 10,
+      "source_name": "https://joebiden.com/education/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.18394026160240173,
+      "entailment": 0.0005698204040527344,
+      "neutral": 0.93408203125,
+      "contradiction": 0.06536865234375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3431.23
+}

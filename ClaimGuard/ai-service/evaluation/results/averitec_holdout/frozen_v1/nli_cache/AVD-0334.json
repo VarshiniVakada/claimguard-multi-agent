@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0334",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Development Control Department of the Abuja Metropolitan Management Council (AMMC), an agency of the Federal Capital Territory Administration (FCTA)of Nigeria, in 2020 marked 37 Estates for demolition.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0334_ans1",
+      "text": "This is something that happened in 2013 which resulted in FCTA, demolishing some structures in Mpape community and Minanuel Estate along the Airport Road, It also went ahead to publish a list of 37 other estates to be demolished.",
+      "char_count": 229,
+      "word_count": 39,
+      "source_name": "https://web.archive.org/web/20210516194435/https://www.vanguardngr.com/2013/02/why-abuja-demolition-must-go-on-fct-dep-director-of-devt-control/amp/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5545328855514526,
+      "entailment": 0.0183258056640625,
+      "neutral": 0.43896484375,
+      "contradiction": 0.54296875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1360.31
+}

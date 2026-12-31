@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0015",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Jammu and Kashmir (J&K) in Pakistan/India was removed from the United Nations (UN) list of “unresolved disputes”.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0015_ans2",
+      "text": "“However, the point is Jammu & Kashmir has never been an item on the agenda of the Security Council. It has always been “India-Pakistan question”. Further, since the last formal meeting of the Council on this agenda item also took place in November 1965, even this is listed in a separate category by the Secretary-General in his regular report on the list of items seized by the Council. The India/Pakistan question is listed in a separate category of items which have not been considered in the last 3 years",
+      "char_count": 509,
+      "word_count": 89,
+      "source_name": "https://web.archive.org/web/20210608054144/https://www.undocs.org/en/S/2020/10/Add.40",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5769456624984741,
+      "entailment": 0.0107421875,
+      "neutral": 0.681640625,
+      "contradiction": 0.307861328125
+    },
+    {
+      "chunk_id": "AVD-0015_ans1",
+      "text": "The first Indo-Pakistan war, in 1947-1948, split Jammu and Kashmir in two, with both countries since claiming ownership over the entire territory. As such, Kashmir is both the cause and consequence of war and hostilities between the two nuclear-armed states",
+      "char_count": 257,
+      "word_count": 40,
+      "source_name": "https://www.crisisgroup.org/asia/south-asia/kashmir/310-raising-stakes-jammu-and-kashmir",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5111427307128906,
+      "entailment": 0.00048613548278808594,
+      "neutral": 0.024658203125,
+      "contradiction": 0.97509765625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3812.33
+}

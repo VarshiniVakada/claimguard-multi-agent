@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0241",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Democratic presidential nominee Joe Biden received the questions for the first presidential debate in advance.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0241_ans1",
+      "text": "It was Joe Biden against President Donald Trump",
+      "char_count": 47,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20201030213212/https://www.cbsnews.com/news/presidential-debate-trump-biden-time-channel-online-watch-2020-09-29/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4405832588672638,
+      "entailment": 0.002017974853515625,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0006260871887207031
+    },
+    {
+      "chunk_id": "AVD-0241_ans3",
+      "text": "None of the questions had been shared with the commission or the two candidates.",
+      "char_count": 80,
+      "word_count": 14,
+      "source_name": "https://web.archive.org/web/20201029122313/https://www.youtube.com/watch?v=ofkPfm3tFxo",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.34605368971824646,
+      "entailment": 9.971857070922852e-05,
+      "neutral": 0.021209716796875,
+      "contradiction": 0.978515625
+    },
+    {
+      "chunk_id": "AVD-0241_ans2",
+      "text": "September 28th 2020",
+      "char_count": 19,
+      "word_count": 3,
+      "source_name": "https://web.archive.org/web/20201030213212/https://www.cbsnews.com/news/presidential-debate-trump-biden-time-channel-online-watch-2020-09-29/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.11687593162059784,
+      "entailment": 0.001255035400390625,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0015439987182617188
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1579.68
+}

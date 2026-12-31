@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0324",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Donald Trump is in federal court trying to do away with the Affordable Care Act, 100 million people with preexisting conditions like your mom would not have to pay more for their insurance under now.”",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0324_ans1",
+      "text": "The Affordable Care Act (ACA) provides individuals and families greater access to affordable health insurance options including medical, dental, vision, and other types of health insurance that may not otherwise be available. Under the ACA: You may be able to purchase health care coverage through a state or federal marketplace that offers a choice of plans. Insurers can't refuse coverage based on gender or a pre-existing condition. There are no lifetime or annual limits on coverage. Young adults can stay on their family’s insurance plan until age 26. Seniors who hit the Medicare Prescription Drug Plan coverage gap or \"donut hole\" can get a discount on medications.",
+      "char_count": 672,
+      "word_count": 107,
+      "source_name": "https://www.usa.gov/finding-health-insurance",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5542128682136536,
+      "entailment": 0.0016927719116210938,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0008711814880371094
+    },
+    {
+      "chunk_id": "AVD-0324_ans2",
+      "text": "The Trump administration yesterday asked the Supreme Court to repeal the Affordable Care Act (ACA, also known as Obamacare) stating \"the entire ACA act must fall,\" hours after Republican state attorneys general, the coalition challenging the law, filed its briefs in the case. Overturning the ACA was a key campaign rallying point for President Trump in 2016 and Republican lawmakers have largely opposed the law since its inception in 2010.",
+      "char_count": 441,
+      "word_count": 70,
+      "source_name": "https://www.ajmc.com/view/republican-attorneys-general-file-briefs-to-repeal-aca",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.54230797290802,
+      "entailment": 0.036376953125,
+      "neutral": 0.9580078125,
+      "contradiction": 0.0054779052734375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 4647.88
+}

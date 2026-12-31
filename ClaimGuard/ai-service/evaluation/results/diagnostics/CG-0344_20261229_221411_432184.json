@@ -1,0 +1,264 @@
+{
+  "case_id": "CG-0344",
+  "expected_label": "CONTRADICTORY",
+  "complaint_text": "I am raising a complaint about order CGORD124136. The water purifier supplied by Aarav Retail cost ₹8999; the product description did not match the item. Please consider a refund review under the seller's stated policy.",
+  "evidence": [
+    {
+      "evidence_id": "0344-E1",
+      "file_name": "purchase_or_order_record.txt",
+      "evidence_type": "Purchase or order record",
+      "evidence_text": "Record CGORD124136. Seller: Aarav Retail. Product: water purifier. Amount: INR 8999. Recorded purchase/delivery date: 2026-10-08."
+    },
+    {
+      "evidence_id": "0344-E2",
+      "file_name": "second_record.txt",
+      "evidence_type": "Refund status discrepancy",
+      "evidence_text": "Separate record for CGORD124136. Seller: Aarav Retail. Product: water purifier. Amount: INR 8999. Recorded purchase/delivery date: 2025-11-11. Seller message says refund completed; payment record shows no corresponding credit as of 2025-01-17. Refund status needs verification."
+    },
+    {
+      "evidence_id": "0344-E3",
+      "file_name": "consumer_statement.txt",
+      "evidence_type": "Consumer statement",
+      "evidence_text": "Consumer reports that the product description did not match the item. The consumer identifies order CGORD124136 and requests a refund review under the seller's stated policy."
+    }
+  ],
+  "latency_ms": 3400.26,
+  "response": {
+    "success": true,
+    "total_indexed_chunks": 3,
+    "claim_count": 2,
+    "gateway": {
+      "decision": "INSUFFICIENT",
+      "sufficiency_score": 0.3948,
+      "avg_support_score": 0.1815,
+      "avg_reliability_score": 0.38,
+      "coverage_score": 0.8,
+      "max_contradiction_risk": 0.0014,
+      "total_claims": 2,
+      "supported_claims": 0,
+      "partially_supported_claims": 0,
+      "contradicted_claims": 0,
+      "unsupported_claims": 2,
+      "recommended_action": "ABSTAIN_REQUEST_EVIDENCE",
+      "rationale": "Available evidence is too weak or missing to verify the complaint safely. The gateway abstains from a verdict and requests missing proof.",
+      "detected_conflicts": [],
+      "missing_evidence": [
+        "Official tax invoice, purchase receipt, or UPI/bank payment proof"
+      ],
+      "thresholds": {
+        "high_sufficiency": 0.6,
+        "low_sufficiency": 0.4,
+        "contradiction_risk": 0.55
+      }
+    },
+    "claim_assessments": [
+      {
+        "claim": {
+          "claim_id": "claim_1",
+          "text": "I am raising a complaint about order CGORD124136.",
+          "claim_type": "general",
+          "entities": {
+            "order_ids": [
+              "order CGORD124136"
+            ],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.168,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.38,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0344-E3_1",
+            "text": "Consumer reports that the product description did not match the item. The consumer identifies order CGORD124136 and requests a refund review under the seller's stated policy.",
+            "source_name": "0344-E3_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.6227,
+            "reliability_score": 0.33,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.029,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9385,
+            "combined_score": 0.3421,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0344-E2_1",
+            "text": "Separate record for CGORD124136. Seller: Aarav Retail. Product: water purifier. Amount: INR 8999. Recorded purchase/delivery date: 2025-11-11. Seller message says refund completed; payment record shows no corresponding credit as of 2025-01-17. Refund status needs verification.",
+            "source_name": "0344-E2_second_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.4542,
+            "reliability_score": 0.38,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.01,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.7885,
+            "combined_score": 0.295,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0344-E1_1",
+            "text": "Record CGORD124136. Seller: Aarav Retail. Product: water purifier. Amount: INR 8999. Recorded purchase/delivery date: 2026-10-08.",
+            "source_name": "0344-E1_purchase_or_order_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.339,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0071,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.7885,
+            "combined_score": 0.2433,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_2",
+          "text": "The water purifier supplied by Aarav Retail cost ₹8999; the product description did not match the item.",
+          "claim_type": "general",
+          "entities": {
+            "order_ids": [],
+            "amounts": [
+              "₹8999"
+            ],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.195,
+        "contradiction_risk": 0.0014,
+        "best_reliability": 0.38,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0344-E1_1",
+            "text": "Record CGORD124136. Seller: Aarav Retail. Product: water purifier. Amount: INR 8999. Recorded purchase/delivery date: 2026-10-08.",
+            "source_name": "0344-E1_purchase_or_order_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.7661,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0016,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9834,
+            "combined_score": 0.3911,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0344-E2_1",
+            "text": "Separate record for CGORD124136. Seller: Aarav Retail. Product: water purifier. Amount: INR 8999. Recorded purchase/delivery date: 2025-11-11. Seller message says refund completed; payment record shows no corresponding credit as of 2025-01-17. Refund status needs verification.",
+            "source_name": "0344-E2_second_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.646,
+            "reliability_score": 0.38,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0016,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9834,
+            "combined_score": 0.3596,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0344-E3_1",
+            "text": "Consumer reports that the product description did not match the item. The consumer identifies order CGORD124136 and requests a refund review under the seller's stated policy.",
+            "source_name": "0344-E3_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.2913,
+            "reliability_score": 0.33,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0016,
+            "contradiction_score": 0.0041,
+            "neutral_score": 0.9943,
+            "combined_score": 0.2165,
+            "conflict_notes": []
+          }
+        ]
+      }
+    ],
+    "approaches": {
+      "ordinary_llm": {
+        "approach": "ordinary_llm",
+        "label": "Approach 1: Ordinary LLM (No Retrieval)",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": false,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "basic_rag": {
+        "approach": "basic_rag",
+        "label": "Approach 2: Basic RAG Pipeline",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": true,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [
+          "0344-E3_consumer_statement.txt",
+          "0344-E2_second_record.txt",
+          "0344-E1_purchase_or_order_record.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "claimguard": {
+        "approach": "claimguard",
+        "label": "Approach 3: Complete ClaimGuard (with Evidence Sufficiency Gateway)",
+        "assessment": "Gateway Decision: INSUFFICIENT (score=0.39). ClaimGuard abstains from approving or rejecting this claim. Please upload: Official tax invoice, purchase receipt, or UPI/bank payment proof.",
+        "verdict": "INSUFFICIENT",
+        "used_retrieval": true,
+        "used_reliability_scoring": true,
+        "used_nli": true,
+        "used_sufficiency_gateway": true,
+        "citations": [
+          "0344-E3_consumer_statement.txt",
+          "0344-E2_second_record.txt",
+          "0344-E1_purchase_or_order_record.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      }
+    }
+  }
+}

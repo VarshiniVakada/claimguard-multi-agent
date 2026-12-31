@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0128",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Dr. Anthony Fauci said of Trump’s pandemic response, “I can’t imagine that … anybody could be doing more.”",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0128_ans1",
+      "text": "Fauci says he was taken out of context in new Trump campaign ad touting coronavirus response. \"In my nearly five decades of public service, I have never publicly endorsed any political candidate. The comments attributed to me without my permission in the GOP campaign ad were taken out of context from a broad statement I made months ago about the efforts of federal public health officials,\" Fauci said in a statement provided exclusively to CNN when asked if he agreed to be featured in the ad.",
+      "char_count": 496,
+      "word_count": 86,
+      "source_name": "https://web.archive.org/web/20210516223549/https://www.cnn.com/2020/10/11/politics/fauci-trump-campaign-ad-out-of-context/index.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5578651428222656,
+      "entailment": 0.07220458984375,
+      "neutral": 0.62890625,
+      "contradiction": 0.298828125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2113.9
+}

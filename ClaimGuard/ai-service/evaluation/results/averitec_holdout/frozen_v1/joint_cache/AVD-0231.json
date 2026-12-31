@@ -1,0 +1,45 @@
+{
+  "case_id": "AVD-0231",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 5459.37,
+  "ollama_ms": 46749.43,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "“(Mr Trump) has actually done some quite recent stuff with Israel and UAE and so actually that’s better than war, don’t you think?,”"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "it's"
+      }
+    ],
+    "reason": "Evidence on same material fact conflicts, with E1 supporting the claim and E2 contradicting it by implying a different meaning."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "“(Mr Trump) has actually done some quite recent stuff with Israel and UAE and so actually that’s better than war, don’t you think?,”"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 554,
+    "eval_count": 97,
+    "total_duration": 44714016900,
+    "done_reason": "stop"
+  }
+}

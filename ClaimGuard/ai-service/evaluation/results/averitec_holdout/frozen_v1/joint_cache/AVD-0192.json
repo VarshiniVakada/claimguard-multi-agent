@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0192",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1264.38,
+  "ollama_ms": 11444.74,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Severe reactions are more likely in people with other co morbidities, but amongst healthy adults, severe side effects are very rare"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish all material facts regarding the safety of flu shots."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Severe reactions are more likely in people with other co morbidities, but amongst healthy adults, severe side effects are very rare"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 382,
+    "eval_count": 68,
+    "total_duration": 9382994600,
+    "done_reason": "stop"
+  }
+}

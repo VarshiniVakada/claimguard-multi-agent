@@ -1,0 +1,64 @@
+{
+  "case_id": "AVD-0071",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 12183.39,
+  "ollama_ms": 26062.07,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "“We agree completely that bacterial pneumonia played a major role in the mortality of the 1918 pandemic,”"
+      },
+      {
+        "id": "E4",
+        "quote": "The majority of deaths during the influenza pandemic of 1918-1919 were not caused by the influenza virus acting alone, report researchers from the National Institute of Allergy and Infectious Diseases (NIAID), part of the National Institutes of Health. Instead, most victims succumbed to bacterial pneumonia following influenza virus infection."
+      },
+      {
+        "id": "E2",
+        "quote": "bacterial pneumonia that came on the heels of mostly mild cases of flu killed the majority of the 20 to 100 million victims of the so-called Spanish flu, they conclude."
+      },
+      {
+        "id": "E3",
+        "quote": "\"The weight of evidence we examined from both historical and modern analyses of the 1918 influenza pandemic favors a scenario in which viral damage followed by bacterial pneumonia led to the vast majority of deaths,\" says co-author NIAID Director Anthony S. Fauci, M.D. \"In essence, the virus landed the first blow while bacteria delivered the knockout punch.\""
+      }
+    ],
+    "opposing": [],
+    "reason": "The evidence supports that bacterial pneumonia, not wearing masks, was the cause of majority of deaths in 1918-1919."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "“We agree completely that bacterial pneumonia played a major role in the mortality of the 1918 pandemic,”"
+    },
+    {
+      "id": "E4",
+      "quote": "The majority of deaths during the influenza pandemic of 1918-1919 were not caused by the influenza virus acting alone, report researchers from the National Institute of Allergy and Infectious Diseases (NIAID), part of the National Institutes of Health. Instead, most victims succumbed to bacterial pneumonia following influenza virus infection."
+    },
+    {
+      "id": "E2",
+      "quote": "bacterial pneumonia that came on the heels of mostly mild cases of flu killed the majority of the 20 to 100 million victims of the so-called Spanish flu, they conclude."
+    },
+    {
+      "id": "E3",
+      "quote": "\"The weight of evidence we examined from both historical and modern analyses of the 1918 influenza pandemic favors a scenario in which viral damage followed by bacterial pneumonia led to the vast majority of deaths,\" says co-author NIAID Director Anthony S. Fauci, M.D. \"In essence, the virus landed the first blow while bacteria delivered the knockout punch.\""
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 1071,
+    "eval_count": 277,
+    "total_duration": 24004898300,
+    "done_reason": "stop"
+  }
+}

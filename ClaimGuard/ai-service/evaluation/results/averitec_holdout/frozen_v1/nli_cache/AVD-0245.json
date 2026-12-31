@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0245",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Claims that there were links between Trumps 2016 election campaign and Russia were part of a hoax that Hilary Clinton was behind.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0245_ans1",
+      "text": "It was assessed that Russian President Vladimir Putin ordered an influence campaign in 2016 aimed at the US presidential election. Russia’s goals were to undermine public faith in the US democratic process, denigrate Secretary Clinton, and harm her electability and potential presidency. It was further assessed that Putin and the Russian Government developed a clear preference for President-elect Trump.",
+      "char_count": 405,
+      "word_count": 59,
+      "source_name": "https://web.archive.org/web/20210616152603/https://www.dni.gov/files/documents/ICA_2017_01.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5629233121871948,
+      "entailment": 0.003704071044921875,
+      "neutral": 0.69921875,
+      "contradiction": 0.297119140625
+    },
+    {
+      "chunk_id": "AVD-0245_ans2",
+      "text": "“We know that Russian intelligence services hacked into the DNC and we know that they arranged for a lot of those emails to be released and we know that Donald Trump has shown a very troubling willingness to back up Putin, to support Putin,” Clinton said in an interview with “Fox News Sunday.”",
+      "char_count": 294,
+      "word_count": 53,
+      "source_name": "https://web.archive.org/web/20210215155810/https://www.reuters.com/article/us-usa-cyber-democrats/clinton-says-russia-behind-dnc-hacking-draws-line-to-trump-idUSKCN10B0ST",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5592746138572693,
+      "entailment": 0.00017344951629638672,
+      "neutral": 0.0032749176025390625,
+      "contradiction": 0.99658203125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2638.36
+}

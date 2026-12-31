@@ -1,0 +1,44 @@
+{
+  "case_id": "AVD-0312",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 19652.71,
+  "ollama_ms": 20416.65,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E7",
+        "quote": "There is no record of Ginsburg making such a comment."
+      },
+      {
+        "id": "E11",
+        "quote": "Age of consent in the USA differs from state to state, the minimum age of consent in the United States is 16, and the maximum is 18 years old."
+      }
+    ],
+    "reason": "Evidence does not establish all material facts, specifically the claim that Ginsburg said 'Pedophilia is good for the children' and the age of consent should be lowered to 12 years."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E11",
+      "quote": "Age of consent in the USA differs from state to state, the minimum age of consent in the United States is 16, and the maximum is 18 years old."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 1245,
+    "eval_count": 119,
+    "total_duration": 18386735600,
+    "done_reason": "stop"
+  }
+}

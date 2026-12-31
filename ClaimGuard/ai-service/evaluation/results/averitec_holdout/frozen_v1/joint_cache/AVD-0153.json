@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0153",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 1371.05,
+  "ollama_ms": 6461.18,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Unemployment insurance claims do reach 30 million since February 2020"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes the quantity of unemployment claims and the relevant time period."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Unemployment insurance claims do reach 30 million since February 2020"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 380,
+    "eval_count": 55,
+    "total_duration": 4411064100,
+    "done_reason": "stop"
+  }
+}

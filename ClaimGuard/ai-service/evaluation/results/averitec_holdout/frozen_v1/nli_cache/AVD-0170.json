@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0170",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "A Congressman Just Introduced A Bill To Remove Nancy Pelosi From The House.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0170_ans3",
+      "text": "The resolution is what's called a \"simple resolution,\" meaning it has no legal bearing, so to refer to it as a \"bill\" like this article does is inaccurate. This simple resolution, H. Res. 620, is a one-page document titled \"In the Matter of Nancy Pelosi.",
+      "char_count": 254,
+      "word_count": 45,
+      "source_name": "https://web.archive.org/web/20210730163332/https://www.loc.gov/rr/program/bib/congress/congress-glossary.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.49396204948425293,
+      "entailment": 0.0014677047729492188,
+      "neutral": 0.81689453125,
+      "contradiction": 0.181396484375
+    },
+    {
+      "chunk_id": "AVD-0170_ans4",
+      "text": "The resolution never made it any further than being introduced. To be passed, it would need to obtain a two-thirds vote by the House, which had a Democratic majority at the time of the resolution's introduction. Because it is an internal House matter, it would not be voted on by the Senate or signed by the President. Simple resolutions can be introduced to solely express the sentiments of one or more House members or the entire House, and may not carry with them the expectation of being voted on or passed. In the case of Abraham's resolution, it was introduced in protest of how Pelosi, the first female speaker of the House, was carrying out the Trump impeachment hearings at the time.",
+      "char_count": 692,
+      "word_count": 122,
+      "source_name": "https://www.congress.gov/bill/116th-congress/house-resolution/620/all-info",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4679482877254486,
+      "entailment": 0.0031147003173828125,
+      "neutral": 0.96533203125,
+      "contradiction": 0.031494140625
+    },
+    {
+      "chunk_id": "AVD-0170_ans2",
+      "text": "Rep. Ralph Abraham, R-La., introduced what's called a resolution in October 2019.",
+      "char_count": 81,
+      "word_count": 12,
+      "source_name": "https://web.archive.org/web/20210722092935/https://www.govinfo.gov/content/pkg/BILLS-116hres620ih/pdf/BILLS-116hres620ih.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3478463888168335,
+      "entailment": 0.0077362060546875,
+      "neutral": 0.9296875,
+      "contradiction": 0.06268310546875
+    },
+    {
+      "chunk_id": "AVD-0170_ans1",
+      "text": "Rep. Ralph Abraham, R-La.,",
+      "char_count": 26,
+      "word_count": 4,
+      "source_name": "https://web.archive.org/web/20210722092935/https://www.govinfo.gov/content/pkg/BILLS-116hres620ih/pdf/BILLS-116hres620ih.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2223520129919052,
+      "entailment": 0.00275421142578125,
+      "neutral": 0.99365234375,
+      "contradiction": 0.0034275054931640625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 7771.16
+}

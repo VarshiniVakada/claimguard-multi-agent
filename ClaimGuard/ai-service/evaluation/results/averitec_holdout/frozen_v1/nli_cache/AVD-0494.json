@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0494",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Before the first case of the coronavirus spread within the United States, the president Donald Trump took unprecedented action and suspended all travel from China.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0494_ans2",
+      "text": "There were 1,300 direct flights to 17 cities before President Trump’s travel restrictions. Since then, nearly 40,000 Americans and other authorized travelers have made the trip",
+      "char_count": 176,
+      "word_count": 26,
+      "source_name": "https://web.archive.org/web/20210503140609/https://www.nytimes.com/2020/04/04/us/coronavirus-china-travel-restrictions.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5164446234703064,
+      "entailment": 0.0012388229370117188,
+      "neutral": 0.89306640625,
+      "contradiction": 0.10589599609375
+    },
+    {
+      "chunk_id": "AVD-0494_ans1",
+      "text": "21st January 2020",
+      "char_count": 17,
+      "word_count": 3,
+      "source_name": "https://web.archive.org/web/20210502100658/https://www.cdc.gov/media/releases/2020/p0121-novel-coronavirus-travel-case.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.12029321491718292,
+      "entailment": 0.0010528564453125,
+      "neutral": 0.9970703125,
+      "contradiction": 0.002063751220703125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2183.89
+}

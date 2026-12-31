@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0060",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "There is a scam involving Santander customers being sent fake bank cards.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0060_ans1",
+      "text": "We are currently in the process of changing all of our customers from a Visa Debit card to a Debit MasterCard.",
+      "char_count": 110,
+      "word_count": 21,
+      "source_name": "https://twitter.com/santanderukhelp/status/1359776098544988160",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.32517823576927185,
+      "entailment": 0.0007143020629882812,
+      "neutral": 0.99755859375,
+      "contradiction": 0.001613616943359375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 873.23
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0358",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Edo State in Nigeria has a 19% unemployment rate.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0358_ans2",
+      "text": "The unemployment rate in Edo State has dropped from 25.1 per cent in the 3rd quarter of 2018 to 19 per cent in the second quarter of 2020, new data released from Nigeria Bureau of Statistics (NBS) have shown.",
+      "char_count": 208,
+      "word_count": 39,
+      "source_name": "https://thenationonlineng.net/edo-unemployment-rate-reduces-to-19/amp/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8424221277236938,
+      "entailment": 0.9775390625,
+      "neutral": 0.01434326171875,
+      "contradiction": 0.00804901123046875
+    },
+    {
+      "chunk_id": "AVD-0358_ans3",
+      "text": "19%",
+      "char_count": 3,
+      "word_count": 1,
+      "source_name": "https://nigerianstat.gov.ng/pdfuploads/Q2_2020_Unemployment_Report.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.35190024971961975,
+      "entailment": 0.0036029815673828125,
+      "neutral": 0.99609375,
+      "contradiction": 0.0004665851593017578
+    },
+    {
+      "chunk_id": "AVD-0358_ans1",
+      "text": "13/09/2020",
+      "char_count": 10,
+      "word_count": 1,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.11675899475812912,
+      "entailment": 0.0005793571472167969,
+      "neutral": 0.9990234375,
+      "contradiction": 0.00021386146545410156
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 2361.63
+}

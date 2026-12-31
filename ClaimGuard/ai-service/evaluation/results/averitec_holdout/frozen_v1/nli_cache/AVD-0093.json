@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0093",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "US Sen Kamala Harris failed the bar exam (qualifying examination for lawyers)on her first attempt",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0093_ans2",
+      "text": "Harris failed the California bar exam on her first try, but passed on her second and in 1990 became a deputy district attorney in Alameda County,",
+      "char_count": 145,
+      "word_count": 26,
+      "source_name": "https://www.davidgarrow.com/wp-content/uploads/2020/08/DJGKamalaHarrisSpectator150820.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6930768489837646,
+      "entailment": 0.974609375,
+      "neutral": 0.0242767333984375,
+      "contradiction": 0.001186370849609375
+    },
+    {
+      "chunk_id": "AVD-0093_ans1",
+      "text": "California’s pass rate has generally hovered around 50%",
+      "char_count": 55,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20201125172649/https://www.latimes.com/archives/la-xpm-1985-01-20-mn-10438-story.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.15083125233650208,
+      "entailment": 0.0013742446899414062,
+      "neutral": 0.970703125,
+      "contradiction": 0.027740478515625
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 1450.87
+}

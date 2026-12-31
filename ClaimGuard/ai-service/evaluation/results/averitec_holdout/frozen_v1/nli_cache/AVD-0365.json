@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0365",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Netflix CEO Reed Hastings was arrested by the FBI after being caught with 13,000 files of child pornography.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0365_ans1",
+      "text": "There is neither evidence nor news reporting the claim to be true.",
+      "char_count": 66,
+      "word_count": 12,
+      "source_name": "https://www.google.com/search?q=Reed+Hastings+arrested+child+porn&rlz=1C5CHFA_enUS890US890&source=lnms&tbm=nws&sa=X&ved=2ahUKEwjloZuduuvrAhWBTt8KHcg3BBUQ_AUoAXoECAsQAw&biw=1440&bih=721",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.13509522378444672,
+      "entailment": 0.0009055137634277344,
+      "neutral": 0.9755859375,
+      "contradiction": 0.0234832763671875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 816.38
+}

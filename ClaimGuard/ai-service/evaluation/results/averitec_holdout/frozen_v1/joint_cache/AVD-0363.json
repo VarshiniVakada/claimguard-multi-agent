@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0363",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 888.88,
+  "ollama_ms": 6915.34,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Law enforcement officials said that there was no arrest and the rumour was published by a fringe news site, where it has since been removed."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the claim of an arrest."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Law enforcement officials said that there was no arrest and the rumour was published by a fringe news site, where it has since been removed."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 354,
+    "eval_count": 66,
+    "total_duration": 4887041700,
+    "done_reason": "stop"
+  }
+}

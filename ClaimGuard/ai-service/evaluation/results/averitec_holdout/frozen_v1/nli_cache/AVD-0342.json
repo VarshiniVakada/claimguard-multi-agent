@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0342",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Muslim regiment of the Indian Army had refused to fight in India’s 1965 war with Pakistan.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0342_ans3",
+      "text": "There was no Muslim Regiment ever and certainly not in 1965.",
+      "char_count": 60,
+      "word_count": 11,
+      "source_name": "https://timesofindia.indiatimes.com/blogs/toi-edit-page/the-missing-muslim-regiment-without-comprehensive-rebuttal-pakistani-propaganda-dupes-the-gullible-across-the-board/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.681546688079834,
+      "entailment": 0.004795074462890625,
+      "neutral": 0.79541015625,
+      "contradiction": 0.1995849609375
+    },
+    {
+      "chunk_id": "AVD-0342_ans2",
+      "text": "No, all the regiments in the Indian Army are not based on caste. For instance, Rajputana Rifles have an equal number of Rajputs and Jats. Similarly, Rajput regiment has Rajputs, Gurjars and Muslims. In addition to this, the support and technical arms are not caste-based.",
+      "char_count": 271,
+      "word_count": 45,
+      "source_name": "https://www.jagranjosh.com/general-knowledge/history-of-caste-based-regiment-in-the-indian-army-1592216143-1",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3517070412635803,
+      "entailment": 0.00039458274841308594,
+      "neutral": 0.99853515625,
+      "contradiction": 0.0010957717895507812
+    },
+    {
+      "chunk_id": "AVD-0342_ans1",
+      "text": "1. Punjab Regiment 2. Madras Regiment 3. Maratha Light Infantry 4. Rajputana Rifles 5. Rajput Regiment 6. Jat Regiment 7. Sikh Regiment 8. Sikh Light Infantry 9. Dogra Regiment 10. Garhwal Rifles 11. Kumaon Regiment 12. Assam Regiment 13. Bihar Regiment 14. Jammu & Kashmir Rifles 15. Jammu & Kashmir Light Infantry 16. Naga Regiment 17. 1 Gorkha Rifles 18. 3 Gorkha Rifles 19. 4 Gorkha Rifles 20. 5 Gorkha Rifles 21. 8 Gorkha Rifles 22. 9 Gorkha Rifles 23. 11 Gorkha Rifles 24. Ladakh Scouts 25. Arunachal Scouts",
+      "char_count": 513,
+      "word_count": 89,
+      "source_name": "https://www.jagranjosh.com/general-knowledge/history-of-caste-based-regiment-in-the-indian-army-1592216143-1",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3384612500667572,
+      "entailment": 0.0034351348876953125,
+      "neutral": 0.9619140625,
+      "contradiction": 0.03466796875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 5604.79
+}

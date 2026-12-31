@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0100",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "New Zealand's Abortion Legislation Act (2020) does not make it a legal requirement that babies born alive after an abortion are given medical support.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0100_ans2",
+      "text": "False , as per the New Zealand's Abortion Legislation Act (2020), proposed amendment was voted down by 80 to 37 votes, so will not be part of the Bill. If it was passed, then The amendment would have required that if a baby was born alive following a failed abortion, a qualified health practitioner or any other health practitioner present at the time the child is born, would have a duty to provide the child with appropriate medical care and treatment.",
+      "char_count": 455,
+      "word_count": 81,
+      "source_name": "https://bothlivesmatter.org.nz/the-law-in-detail/#About-section7-born-alive",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8026256561279297,
+      "entailment": 0.78369140625,
+      "neutral": 0.0182342529296875,
+      "contradiction": 0.1978759765625
+    },
+    {
+      "chunk_id": "AVD-0100_ans1",
+      "text": "Once alive and living outside the mother's womb, the neonate is a legal person and has the same rights as any other person, and there is a requirement to provide health care in the same way as for any other neonate.",
+      "char_count": 215,
+      "word_count": 41,
+      "source_name": "https://advocacy.org.nz/wp-content/uploads/2019/04/code-of-rights.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.49577441811561584,
+      "entailment": 0.004253387451171875,
+      "neutral": 0.1591796875,
+      "contradiction": 0.83642578125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3210.32
+}

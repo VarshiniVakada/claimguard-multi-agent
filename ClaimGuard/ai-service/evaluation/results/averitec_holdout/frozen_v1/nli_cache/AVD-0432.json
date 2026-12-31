@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0432",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "US President Trump issued an executive order for the White House to take over all electrical grids, which will include internet servers, broadcasting systems and electronic systems",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0432_ans3",
+      "text": "The president did issue an executive order intended to secure the country’s bulk-power system, but the order does not allow the White House to “take over” electrical grids. The order seeks to protect the U.S.’ electricity system from cyber and other attacks, Reuters reported.",
+      "char_count": 276,
+      "word_count": 44,
+      "source_name": "https://www.reuters.com/article/us-usa-electricity-trump/trump-signs-order-to-protect-the-u-s-electricity-system-energy-department-idUSKBN22D5OD",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8065295219421387,
+      "entailment": 9.250640869140625e-05,
+      "neutral": 0.0010995864868164062,
+      "contradiction": 0.9990234375
+    },
+    {
+      "chunk_id": "AVD-0432_ans2",
+      "text": "Every state in USA has a commission that ensures the Owners are delivering safe and reliable electric power to its constituents. This oversight is in addition to the federal oversight.",
+      "char_count": 184,
+      "word_count": 30,
+      "source_name": "https://peguru.com/2018/09/who-controls-the-power-grid-in-usa/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4115234911441803,
+      "entailment": 5.882978439331055e-05,
+      "neutral": 0.002593994140625,
+      "contradiction": 0.99755859375
+    },
+    {
+      "chunk_id": "AVD-0432_ans1",
+      "text": "Federal Energy Regulatory Commission (FERC) imposes mandatory reliability standards on all generation and transmission owners that tie into power grid. FERC has authorized North American Electric Reliability Corporation to implement its standards. North American Electric Reliability Corporation (NERC) delegates its authority to 8 regional reliability councils (as of June 2018). These councils audit all participants (transmission owners, generation owners, and power grid operators) in their region to assure the standards are being followed.",
+      "char_count": 545,
+      "word_count": 73,
+      "source_name": "https://peguru.com/2018/09/who-controls-the-power-grid-in-usa/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2911248207092285,
+      "entailment": 0.0012197494506835938,
+      "neutral": 0.1181640625,
+      "contradiction": 0.88037109375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4507.7
+}

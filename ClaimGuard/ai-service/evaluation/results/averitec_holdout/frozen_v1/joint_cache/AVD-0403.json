@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0403",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1390.42,
+  "ollama_ms": 10028.82,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Spraying of Naira notes at social occasions or any other place is an offense, according to the CBN Act 2007."
+      },
+      {
+        "id": "E1",
+        "quote": "Section 21 of the Act prescribes a fine of N50,000 or six months imprisonment or both for anyone found culpable."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish all material facts, specifically the existence of a prosecution."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Spraying of Naira notes at social occasions or any other place is an offense, according to the CBN Act 2007."
+    },
+    {
+      "id": "E1",
+      "quote": "Section 21 of the Act prescribes a fine of N50,000 or six months imprisonment or both for anyone found culpable."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 404,
+    "eval_count": 105,
+    "total_duration": 7978861900,
+    "done_reason": "stop"
+  }
+}

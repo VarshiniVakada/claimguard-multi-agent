@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0040",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "5G causes COVID-19.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0040_ans2",
+      "text": "Many countries affected by coronavirus do not yet have 5G coverage",
+      "char_count": 66,
+      "word_count": 11,
+      "source_name": "https://www.reuters.com/article/uk-factcheck-coronavirus-5g-idUSKBN22P22I",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6600278615951538,
+      "entailment": 0.0002601146697998047,
+      "neutral": 0.006038665771484375,
+      "contradiction": 0.99365234375
+    },
+    {
+      "chunk_id": "AVD-0040_ans3",
+      "text": "World Health Organization (WHO) and Centers for Disease Control (CDC), you need to come into contact physically with the coronavirus to become infected by it, and as the EMFs from 5G cannot carry viruses, they cannot bring you into contact with the virus.”",
+      "char_count": 256,
+      "word_count": 43,
+      "source_name": "https://www.ucc.org/daily_covid_19_brief_issue_62/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.506058394908905,
+      "entailment": 0.00038909912109375,
+      "neutral": 0.00933837890625,
+      "contradiction": 0.990234375
+    },
+    {
+      "chunk_id": "AVD-0040_ans1",
+      "text": "Most of the 5G out there—including the 5G used in the UK—is just a slightly different way of encoding data on airwaves that are no higher-frequency than those used by Wi-Fi, and no lower-frequency than those used by televisions.",
+      "char_count": 228,
+      "word_count": 39,
+      "source_name": "https://www.pcmag.com/news/no-5g-is-not-causing-coronavirus-or-anything-else",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.47716593742370605,
+      "entailment": 0.0003447532653808594,
+      "neutral": 0.062347412109375,
+      "contradiction": 0.9375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2508.29
+}

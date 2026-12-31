@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0287",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "U.S. Supreme Court Justice Ruth Bader Ginsburg is the first woman in American history to lie in state at the U.S. Capitol.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0287_ans1",
+      "text": "Ruth Bader Ginsburg",
+      "char_count": 19,
+      "word_count": 3,
+      "source_name": "https://history.house.gov/Institution/Lie-In-State/Lie-In-State-Honor/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6122627258300781,
+      "entailment": 0.01335906982421875,
+      "neutral": 0.98095703125,
+      "contradiction": 0.00583648681640625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 888.84
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0177",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Tax avoidance costs £90 billion per year.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0177_ans3",
+      "text": "Mr Murphy’s £90 billion estimate does not just refer to tax avoidance, but all things that contribute to the tax gap, including things like errors. By contrast HMRC estimates that the tax gap is around £31 billion, of which around £4.6 billion is evasion, which is illegally omitting concealing or misrepresenting information to reduce tax, and £1.7 billion is avoidance, which is reducing your tax liability by acting within the letter but not the spirit of the law.",
+      "char_count": 467,
+      "word_count": 78,
+      "source_name": "https://web.archive.org/web/20200702053749im_/https://fullfact.org/media/uploads/cash_tax_gap.png",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7704872488975525,
+      "entailment": 0.406982421875,
+      "neutral": 0.55859375,
+      "contradiction": 0.034515380859375
+    },
+    {
+      "chunk_id": "AVD-0177_ans1",
+      "text": "This appears to refer to an unofficial estimate of the total “tax gap” calculated by Richard Murphy who runs the website Tax Research UK.",
+      "char_count": 137,
+      "word_count": 24,
+      "source_name": "https://web.archive.org/web/20210118195200/https://www.taxresearch.org.uk/Blog/2019/06/19/the-uk-tax-gap-is-90-billion-a-year/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.48802173137664795,
+      "entailment": 0.0003161430358886719,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0007176399230957031
+    },
+    {
+      "chunk_id": "AVD-0177_ans2",
+      "text": "HMRC says: “The tax gap is the difference between the amount of tax that should, in theory, be paid to HMRC, and what is actually paid.”",
+      "char_count": 136,
+      "word_count": 26,
+      "source_name": "https://web.archive.org/web/20201126152413/https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/907122/Measuring_tax_gaps_2020_edition.pdf#page=3",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.43451792001724243,
+      "entailment": 0.00021898746490478516,
+      "neutral": 0.99951171875,
+      "contradiction": 0.0004782676696777344
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3799.26
+}

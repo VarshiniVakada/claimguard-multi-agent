@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0391",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The NFL, NBA and MLB have Tax-Exempt status.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0391_ans2",
+      "text": "Major League Baseball gave up its tax-exempt status in 2007.",
+      "char_count": 60,
+      "word_count": 10,
+      "source_name": "https://www.si.com/nfl/2015/04/28/ap-fbn-nfl-tax-exempt",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7337355017662048,
+      "entailment": 0.0023593902587890625,
+      "neutral": 0.607421875,
+      "contradiction": 0.39013671875
+    },
+    {
+      "chunk_id": "AVD-0391_ans3",
+      "text": "NBA league office has never been classified as tax-exempt.",
+      "char_count": 58,
+      "word_count": 9,
+      "source_name": "https://www.espn.com/nfl/story/_/id/12780874/nfl-league-office-gives-tax-exempt-status",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6682524681091309,
+      "entailment": 0.0019083023071289062,
+      "neutral": 0.443359375,
+      "contradiction": 0.5546875
+    },
+    {
+      "chunk_id": "AVD-0391_ans1",
+      "text": "The league voluntarily gave up their tax-exempt status in 2015.",
+      "char_count": 63,
+      "word_count": 10,
+      "source_name": "https://www.cnbc.com/2017/11/16/senate-tax-bill-strips-nfl-other-sports-leagues-from-tax-exempt-status.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6592137813568115,
+      "entailment": 0.0022373199462890625,
+      "neutral": 0.58837890625,
+      "contradiction": 0.4091796875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1392.24
+}

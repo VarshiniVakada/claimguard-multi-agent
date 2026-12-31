@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0032",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Amy Coney Barrett was confirmed as US Supreme Court Justice on October 26, 2020",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0032_ans1",
+      "text": "Amy Coney Barrett was sworn in by Justice Clarence Thomas as a Supreme Court justice at a White House ceremony tonight. Barrett, who is 48 years old, is likely to serve on the court for decades and will give conservatives a 6-3 majority on the Supreme Court,",
+      "char_count": 258,
+      "word_count": 47,
+      "source_name": "https://edition.cnn.com/politics/live-news/amy-coney-barrett-senate-confirmation-vote/index.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7233145236968994,
+      "entailment": 0.014739990234375,
+      "neutral": 0.7529296875,
+      "contradiction": 0.2322998046875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1191.05
+}

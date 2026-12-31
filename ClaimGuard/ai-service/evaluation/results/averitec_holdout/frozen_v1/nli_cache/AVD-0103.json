@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0103",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Kanye West was ahead of Biden and Trump in the Kentucky polls in October 2020",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0103_ans1",
+      "text": "West’s name appeared on ballots in Arkansas, Colorado, Oklahoma, Utah and Vermont.",
+      "char_count": 82,
+      "word_count": 12,
+      "source_name": "https://www.nme.com/news/music/kanye-west-removed-presidential-ballot-two-further-states-2734828",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.42051124572753906,
+      "entailment": 0.00200653076171875,
+      "neutral": 0.88916015625,
+      "contradiction": 0.10906982421875
+    },
+    {
+      "chunk_id": "AVD-0103_ans2",
+      "text": "Someone discovered a cached web link that was used during June's primary election to post Associated Press election results. The old link was still populating current AP data and showed test results, which is part of the preparation the AP does in advance of elections.",
+      "char_count": 269,
+      "word_count": 45,
+      "source_name": "https://web.archive.org/web/20201031022829/https://twitter.com/LEX18News/status/1316193552762834944",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2519596815109253,
+      "entailment": 0.0014715194702148438,
+      "neutral": 0.990234375,
+      "contradiction": 0.00830078125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1929.44
+}

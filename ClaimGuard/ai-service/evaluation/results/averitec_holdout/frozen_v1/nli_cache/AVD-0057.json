@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0057",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Previous flu vaccines may have made President Donald Trump susceptible to COVID-19",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0057_ans2",
+      "text": "Journal of Clinical and Translational Science, Cleveland Clinic pulmonologist Dr. Joe Zein and colleagues found that the influenza vaccine did not increase one's susceptibility to COVID-19 nor worsen associated morbidity or mortality.",
+      "char_count": 234,
+      "word_count": 32,
+      "source_name": "https://www.cambridge.org/core/journals/journal-of-clinical-and-translational-science/article/safety-of-influenza-vaccine-during-covid19/C26A417046677E65D421AD33B3E6281F",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7033241987228394,
+      "entailment": 0.0008602142333984375,
+      "neutral": 0.998046875,
+      "contradiction": 0.0010519027709960938
+    },
+    {
+      "chunk_id": "AVD-0057_ans1",
+      "text": "COVID-19 and influenza (flu) are both infectious respiratory illnesses. Though the symptoms of these two diseases seem similar, they are caused by different viruses. While many people often compare COVID-19 to the flu, there are many differences between them.",
+      "char_count": 259,
+      "word_count": 39,
+      "source_name": "https://www.news-medical.net/health/What-is-the-Difference-Between-COVID-19-and-the-Flu.aspx",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6283048987388611,
+      "entailment": 0.0010557174682617188,
+      "neutral": 0.998046875,
+      "contradiction": 0.0009245872497558594
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1998.38
+}

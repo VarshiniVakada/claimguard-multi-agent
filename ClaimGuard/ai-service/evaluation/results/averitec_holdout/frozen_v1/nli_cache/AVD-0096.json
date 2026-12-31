@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0096",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Controversial abortion methods are allowed under New Zealand's Abortion Legislation Act (2020).",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0096_ans1",
+      "text": "The Abortion Legislation Act (2020), which came into effect March 2020, decriminalised abortion in New Zealand.",
+      "char_count": 111,
+      "word_count": 16,
+      "source_name": "https://web.archive.org/web/20210104033732/https://www.legislation.govt.nz/act/public/2020/0006/latest/whole.html#LMS237584",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8485749959945679,
+      "entailment": 0.003902435302734375,
+      "neutral": 0.99560546875,
+      "contradiction": 0.0003082752227783203
+    },
+    {
+      "chunk_id": "AVD-0096_ans2",
+      "text": "Abortions were regulated by the New Zealand Crime act from 1961. Before the Abortion Legislation Act 2020 came into effect the Crimes Act 1961 only explicitly allowed for abortions on disability grounds before 20 weeks and after 20 weeks were only permitted if it was “necessary to save the life of the woman or girl or to prevent serious permanent injury to her physical or mental health”.",
+      "char_count": 390,
+      "word_count": 67,
+      "source_name": "https://web.archive.org/web/20210104033732/https://www.legislation.govt.nz/act/public/2020/0006/latest/whole.html#LMS237584",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7906724214553833,
+      "entailment": 0.03375244140625,
+      "neutral": 0.96484375,
+      "contradiction": 0.0012292861938476562
+    },
+    {
+      "chunk_id": "AVD-0096_ans5",
+      "text": "Abortions are now permitted for women who are less than 20 weeks pregnant to be carried out by a qualified health practitioner and over 20 weeks a health practitioner must reasonably believe that the abortion is clinically appropriate in the circumstances.",
+      "char_count": 256,
+      "word_count": 41,
+      "source_name": "https://web.archive.org/web/20210104033732/https://www.legislation.govt.nz/act/public/2020/0006/latest/whole.html#LMS237584",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5950348377227783,
+      "entailment": 0.0004925727844238281,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0004146099090576172
+    },
+    {
+      "chunk_id": "AVD-0096_ans3",
+      "text": "10 Provision of abortion services to women not more than 20 weeks pregnant A qualified health practitioner may provide abortion services to a woman who is not more than 20 weeks pregnant. 11 Provision of abortion services to women more than 20 weeks pregnant (1) A qualified health practitioner may only provide abortion services to a woman who is more than 20 weeks pregnant if the health practitioner reasonably believes that the abortion is clinically appropriate in the circumstances. (2) In considering whether the abortion is clinically appropriate in the circumstances, the qualified health practitioner must— (a) consult at least 1 other qualified health practitioner; and (b) have regard to— (i) all relevant legal, professional, and ethical standards to which the qualified health practitioner is subject; and (ii) the woman’s—",
+      "char_count": 837,
+      "word_count": 130,
+      "source_name": "https://web.archive.org/web/20210104033732/https://www.legislation.govt.nz/act/public/2020/0006/latest/whole.html#LMS237584",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5197455883026123,
+      "entailment": 0.0007290840148925781,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0003533363342285156
+    },
+    {
+      "chunk_id": "AVD-0096_ans4",
+      "text": "(i) all relevant legal, professional, and ethical standards to which the qualified health practitioner is subject; and (ii) the woman’s— (A) physical health; and (B) mental health; and (C) overall well-being; and (iii) the gestational age of the fetus.",
+      "char_count": 252,
+      "word_count": 39,
+      "source_name": "https://web.archive.org/web/20210104033732/https://www.legislation.govt.nz/act/public/2020/0006/latest/whole.html#LMS237584",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.33527740836143494,
+      "entailment": 0.0008821487426757812,
+      "neutral": 0.998046875,
+      "contradiction": 0.0010786056518554688
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 10025.42
+}

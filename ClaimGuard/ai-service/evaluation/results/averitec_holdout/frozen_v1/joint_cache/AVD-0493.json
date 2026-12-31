@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0493",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 4090.05,
+  "ollama_ms": 11439.81,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "It is a measured document which generally encourages a move towards investment in greener energy, net-zero emissions and increasing taxes to fund these moves, but not outright bans."
+      },
+      {
+        "id": "E2",
+        "quote": "\"no new fracking.\""
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish all material facts, particularly the claim that Biden would abolish fossil fuels and end fracking."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "It is a measured document which generally encourages a move towards investment in greener energy, net-zero emissions and increasing taxes to fund these moves, but not outright bans."
+    },
+    {
+      "id": "E2",
+      "quote": "\"no new fracking.\""
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 520,
+    "eval_count": 96,
+    "total_duration": 9397512200,
+    "done_reason": "stop"
+  }
+}

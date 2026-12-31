@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0485",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 11650.37,
+  "ollama_ms": 9664.47,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Claim does not specify the total monthly amount received by the Edo State government, only that it receives 600 million naira monthly, which contradicts evidence E2 stating 417 million naira monthly."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 751,
+    "eval_count": 61,
+    "total_duration": 7591319700,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0337",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "A US voter can vote 4 times because he got 4 vote by mail forms.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0337_ans1",
+      "text": "One of the basic tenets of democracy is that each person has one vote",
+      "char_count": 69,
+      "word_count": 14,
+      "source_name": "https://www.ncsl.org/research/elections-and-campaigns/double-voting.aspx",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.509233832359314,
+      "entailment": 0.0020046234130859375,
+      "neutral": 0.10955810546875,
+      "contradiction": 0.88818359375
+    },
+    {
+      "chunk_id": "AVD-0337_ans2",
+      "text": "Each envelope, sent by the Center for Voter Information, contains a “Vote At Home Ballot Request Form,” and not a ballot.",
+      "char_count": 121,
+      "word_count": 21,
+      "source_name": "https://web.archive.org/web/20201230204427im_/https://scontent-yyz1-1.xx.fbcdn.net/v/t1.0-0/p320x320/119472933_2995775443982836_4461338199175472996_n.png?_nc_cat=110&ccb=2&_nc_sid=8024bb&_nc_ohc=sCDfPSfIKMkAX_fgWyq&_nc_ht=scontent-yyz1-1.xx&_nc_tp=30&oh=33beeaaf2c9ad3a59a6223ac567f1421&oe=601102D6",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4891999363899231,
+      "entailment": 0.031585693359375,
+      "neutral": 0.93896484375,
+      "contradiction": 0.0294189453125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1526.62
+}

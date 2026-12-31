@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0412",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Mark Zuckerberg and Facebook declared Richard Jewell to be a Mass Murderer in 1996",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0412_ans1",
+      "text": "He founded Facebook on February 4, 2004, together with a few Harvard classmates.",
+      "char_count": 80,
+      "word_count": 13,
+      "source_name": "https://hotinsocialmedia.com/the-first-10-people-who-have-made-a-facebook-account/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.31955817341804504,
+      "entailment": 0.0003819465637207031,
+      "neutral": 0.0200958251953125,
+      "contradiction": 0.9794921875
+    },
+    {
+      "chunk_id": "AVD-0412_ans2",
+      "text": "12",
+      "char_count": 2,
+      "word_count": 1,
+      "source_name": "https://www.fastcompany.com/3030612/mark-zuckerberg-is-officially-an-old-loser-according-to-mark-zuckerberg",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.0736817717552185,
+      "entailment": 0.030181884765625,
+      "neutral": 0.677734375,
+      "contradiction": 0.292236328125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1298.74
+}

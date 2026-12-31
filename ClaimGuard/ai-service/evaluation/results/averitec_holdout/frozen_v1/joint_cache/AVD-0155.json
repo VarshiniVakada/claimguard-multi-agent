@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0155",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 802.71,
+  "ollama_ms": 9125.18,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "There has been 168 deaths in people below the age of 20"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence directly refutes a material component of the claim."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "There has been 168 deaths in people below the age of 20"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 339,
+    "eval_count": 55,
+    "total_duration": 7055772900,
+    "done_reason": "stop"
+  }
+}

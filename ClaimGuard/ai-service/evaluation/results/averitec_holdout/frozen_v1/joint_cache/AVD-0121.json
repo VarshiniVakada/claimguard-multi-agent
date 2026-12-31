@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0121",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 7928.21,
+  "ollama_ms": 15163.15,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E2",
+        "quote": "These depictions of Aboriginal people were dehumanising, positioning them as non-people and non-citizens."
+      },
+      {
+        "id": "E4",
+        "quote": "But not until the Constitution was amended in 1967."
+      },
+      {
+        "id": "E5",
+        "quote": "The word is not included in the act."
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim includes the dates and facts that a law called The Flora and Fauna Act existed, was passed in the 1960s, and classified aboriginal people as animals, which is contradicted by evidence E1 and E5."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "These depictions of Aboriginal people were dehumanising, positioning them as non-people and non-citizens."
+    },
+    {
+      "id": "E4",
+      "quote": "But not until the Constitution was amended in 1967."
+    },
+    {
+      "id": "E5",
+      "quote": "The word is not included in the act."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 619,
+    "eval_count": 137,
+    "total_duration": 13110870600,
+    "done_reason": "stop"
+  }
+}

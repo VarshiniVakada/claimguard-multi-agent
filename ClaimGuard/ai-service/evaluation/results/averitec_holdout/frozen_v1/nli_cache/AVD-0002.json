@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0002",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Trump Administration claimed songwriter Billie Eilish Is Destroying Our Country In Leaked Documents",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0002_ans1",
+      "text": "A Washington Post story wrongly claimed the Trump administration accused Billie Eilish of “destroying our country",
+      "char_count": 113,
+      "word_count": 16,
+      "source_name": "https://web.archive.org/web/20201101145631/https://nypost.com/2020/10/30/washington-post-wrongly-claims-trump-officials-criticized-billie-eilish/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7400229573249817,
+      "entailment": 0.0017690658569335938,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0006189346313476562
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 814.83
+}

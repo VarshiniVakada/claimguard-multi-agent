@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0385",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Brazil preserves its native forests better than any other country in the world",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0385_ans1",
+      "text": "Brazil single-handedly accounted for over a third of all loss of humid tropical primary forests worldwide, with more primary forest lost than any other tropical country in 2019. Outside of 2016 and 2017, when forest fires resulted in unprecedented forest loss, 2019 was Brazil’s worst year for primary forests in 13 years.",
+      "char_count": 322,
+      "word_count": 52,
+      "source_name": "https://web.archive.org/web/20201129051722/https://www.wri.org/blog/2020/06/global-tree-cover-loss-data-2019",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6628269553184509,
+      "entailment": 0.00030040740966796875,
+      "neutral": 0.0010480880737304688,
+      "contradiction": 0.99853515625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1324.49
+}

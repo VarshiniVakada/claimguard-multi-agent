@@ -1,0 +1,52 @@
+{
+  "case_id": "AVD-0321",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1645.85,
+  "ollama_ms": 28888.91,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The only thing about Moynihan’s claim that is incorrect is the typo “facemarks.” It is terrifyingly clear that the federal government had a plan to ship face masks to every household in the.U.S to battle a pandemic that would eventually kill more than 200,000 people."
+      },
+      {
+        "id": "E1",
+        "quote": "But cautious optimism caused the plan to be sidelined."
+      },
+      {
+        "id": "E1",
+        "quote": "For better or worse, this claim is legit."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports all material components of the claim."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "But cautious optimism caused the plan to be sidelined."
+    },
+    {
+      "id": "E1",
+      "quote": "For better or worse, this claim is legit."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 410,
+    "eval_count": 132,
+    "total_duration": 26810954200,
+    "done_reason": "stop"
+  }
+}

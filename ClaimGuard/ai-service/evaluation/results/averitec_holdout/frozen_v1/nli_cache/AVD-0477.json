@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0477",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Biden has promised to abolish the production of American oil, coal, shale, and natural gas.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0477_ans2",
+      "text": "The Biden Administration will take action against fossil fuel companies and other polluters who put profit over people and knowingly harm our environment and poison our communities’ air, land, and water, or conceal information regarding potential environmental and health risks.",
+      "char_count": 278,
+      "word_count": 40,
+      "source_name": "https://web.archive.org/web/20210227042804/https://joebiden.com/climate-plan/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5785641670227051,
+      "entailment": 0.0009474754333496094,
+      "neutral": 0.9951171875,
+      "contradiction": 0.0037288665771484375
+    },
+    {
+      "chunk_id": "AVD-0477_ans1",
+      "text": "As president, Biden will lead the world to address the climate emergency and lead through the power of example, by ensuring the U.S. achieves a 100% clean energy economy and net-zero emissions no later than 2050.",
+      "char_count": 212,
+      "word_count": 36,
+      "source_name": "https://web.archive.org/web/20210227042804/https://joebiden.com/climate-plan/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5474585294723511,
+      "entailment": 0.0012407302856445312,
+      "neutral": 0.9892578125,
+      "contradiction": 0.0093536376953125
+    },
+    {
+      "chunk_id": "AVD-0477_ans3",
+      "text": "Create jobs in climate-smart agriculture, resilience, and conservation, including 250,000 jobs plugging abandoned oil and natural gas wells and reclaiming abandoned coal, hardrock, and uranium mines",
+      "char_count": 198,
+      "word_count": 26,
+      "source_name": "https://web.archive.org/web/20210227133556/https://joebiden.com/clean-energy/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3402215242385864,
+      "entailment": 0.0001138448715209961,
+      "neutral": 0.00618743896484375,
+      "contradiction": 0.99365234375
+    },
+    {
+      "chunk_id": "AVD-0477_ans4",
+      "text": "The plan does not mention abolishing or closing anything.",
+      "char_count": 57,
+      "word_count": 9,
+      "source_name": "https://web.archive.org/web/20210227133556/https://joebiden.com/clean-energy/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.31188076734542847,
+      "entailment": 3.361701965332031e-05,
+      "neutral": 0.0034942626953125,
+      "contradiction": 0.99658203125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3270.42
+}

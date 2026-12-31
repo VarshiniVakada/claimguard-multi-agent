@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0431",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "SUFFICIENT",
+  "nli_ms": 1131.1,
+  "ollama_ms": 12039.94,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Donald Trump has long accused social media platforms like Facebook, Twitter, and YouTube of political bias."
+      },
+      {
+        "id": "E1",
+        "quote": "On Wednesday, his White House launched a new online form that allows members of the public to report political bias in their content moderation decisions."
+      }
+    ],
+    "opposing": [],
+    "reason": ""
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Donald Trump has long accused social media platforms like Facebook, Twitter, and YouTube of political bias."
+    },
+    {
+      "id": "E1",
+      "quote": "On Wednesday, his White House launched a new online form that allows members of the public to report political bias in their content moderation decisions."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 375,
+    "eval_count": 83,
+    "total_duration": 9977797200,
+    "done_reason": "stop"
+  }
+}

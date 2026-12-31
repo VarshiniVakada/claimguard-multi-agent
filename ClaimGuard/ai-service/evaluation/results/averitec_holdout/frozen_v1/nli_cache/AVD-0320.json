@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0320",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Nigeria is the leading producer of cassava in Africa and the world.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0320_ans2",
+      "text": "Nigeria is the largest cassava producer globally, accounting for about one-fifth (21%) of total production worldwide.",
+      "char_count": 117,
+      "word_count": 16,
+      "source_name": "https://www.pwc.com/ng/en/publications/economic-potential-of-cassava-production-in-nigeria.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8875688314437866,
+      "entailment": 0.314697265625,
+      "neutral": 0.68408203125,
+      "contradiction": 0.0014133453369140625
+    },
+    {
+      "chunk_id": "AVD-0320_ans1",
+      "text": "A crop of subsistence agriculture which ‘farmers grow to feed themselves and their families’",
+      "char_count": 92,
+      "word_count": 14,
+      "source_name": "https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/cassava",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3292936086654663,
+      "entailment": 0.01082611083984375,
+      "neutral": 0.98876953125,
+      "contradiction": 0.0003056526184082031
+    },
+    {
+      "chunk_id": "AVD-0320_ans3",
+      "text": "In the south east of West Africa,",
+      "char_count": 33,
+      "word_count": 7,
+      "source_name": "https://www.nationsonline.org/oneworld/nigeria.htm",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.32319289445877075,
+      "entailment": 0.0020618438720703125,
+      "neutral": 0.99755859375,
+      "contradiction": 0.00032830238342285156
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1856.88
+}

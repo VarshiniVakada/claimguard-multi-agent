@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0081",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "“Red-tagging” is a term invented by the Communist Party of the Philippines, the New People's Army, and the National Democratic Front (CPP-NPA-NDF).",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0081_ans2",
+      "text": "The term \"red-tag\" was used in an US document dating back to 1947: “But I believe that when this committee or any other agency undertakes to expose communism it must be scrupulous to avoid tying a red tag on innocent people by indiscriminate labeling.”",
+      "char_count": 252,
+      "word_count": 44,
+      "source_name": "https://web.archive.org/web/20210504130647/https://play.google.com/store/books/details?id=460vAAAAMAAJ&rdid=book-460vAAAAMAAJ&rdot=1",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7358269691467285,
+      "entailment": 0.00023543834686279297,
+      "neutral": 0.0178680419921875,
+      "contradiction": 0.98193359375
+    },
+    {
+      "chunk_id": "AVD-0081_ans3",
+      "text": "In American Newspaper 'Reading Eagle' from September 2nd 1938, the term \"red tag\" is used to describe the denial of a politician's affliction with communism.",
+      "char_count": 157,
+      "word_count": 25,
+      "source_name": "https://web.archive.org/web/20210628124053/https://books.google.com.ph/books?id=kxkxAAAAIBAJ&pg=PA8&dq=%22Fumes+at+Red+Tag%22&article_id=3969,353168&hl=en&sa=X&ved=2ahUKEwiQhoGhvITuAhXbc3AKHcRfDGkQ6AEwAHoECAAQAg#v=onepage&q=%22Fumes%20at%20Red%20Tag%22&f=false",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6797696948051453,
+      "entailment": 0.0005831718444824219,
+      "neutral": 0.08905029296875,
+      "contradiction": 0.91015625
+    },
+    {
+      "chunk_id": "AVD-0081_ans1",
+      "text": "December 26, 1968",
+      "char_count": 17,
+      "word_count": 3,
+      "source_name": "https://web.archive.org/web/20210627030423/http://web.stanford.edu/group/mappingmilitants/cgi-bin/groups/print_view/149",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.011540811508893967,
+      "entailment": 0.04254150390625,
+      "neutral": 0.94775390625,
+      "contradiction": 0.0095672607421875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3417.32
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0355",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "unemployment rate in the state of Edo, Nigeria reduced from 25% to 19% during Godwin Obaseki's tenure.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0355_ans1",
+      "text": "Under the statistics for states, the unemployment rate for Edo State was recorded at 19%",
+      "char_count": 88,
+      "word_count": 15,
+      "source_name": "https://nigerianstat.gov.ng/pdfuploads/Q2_2020_Unemployment_Report.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.704348087310791,
+      "entailment": 0.0019817352294921875,
+      "neutral": 0.998046875,
+      "contradiction": 0.00016796588897705078
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 930.37
+}

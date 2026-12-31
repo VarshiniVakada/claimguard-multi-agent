@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0018",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 6899.89,
+  "ollama_ms": 10371.99,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Evidence does not establish that all USA ballots arriving after Election Day will be thrown out, as E3 mentions an extension of the deadline for timely mailed ballots to be received."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 573,
+    "eval_count": 54,
+    "total_duration": 8332988600,
+    "done_reason": "stop"
+  }
+}

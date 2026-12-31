@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0172",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "All students in India who had to switch to an online mode of education due to the coronavirus pandemic are being provided free Android smartphones by the government.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0172_ans3",
+      "text": "The Indian Government didn't provide free android phones to students during the pandemic. The link was created under a blog and there is no official statement from the government as regards that and it is highly unusual for the federal government to make such provisions under a blog",
+      "char_count": 283,
+      "word_count": 48,
+      "source_name": "https://web.archive.org/web/20210722140932/https://bit.ly/Free-Android-Smartphone-Registration?fbclid=IwAR37pgQ9RbhrxKucUJx8WsoUA4Lwr62JEQLtULCoNRSkRArFVQJ-0tfZ97U",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7831474542617798,
+      "entailment": 0.00012093782424926758,
+      "neutral": 0.0005693435668945312,
+      "contradiction": 0.99951171875
+    },
+    {
+      "chunk_id": "AVD-0172_ans1",
+      "text": "https://registration–form-free–smartphone.blogspot.com/",
+      "char_count": 55,
+      "word_count": 1,
+      "source_name": "https://www.india.com/viral/fact-check-is-the-govt-giving-free-android-smartphones-to-students-heres-the-truth-behind-viral-post-4121383/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4340524971485138,
+      "entailment": 0.0003566741943359375,
+      "neutral": 0.99658203125,
+      "contradiction": 0.0029506683349609375
+    },
+    {
+      "chunk_id": "AVD-0172_ans2",
+      "text": "A blog.",
+      "char_count": 7,
+      "word_count": 2,
+      "source_name": "https://registration–form-free–smartphone.blogspot.com/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": -0.0002582939341664314,
+      "entailment": 0.064453125,
+      "neutral": 0.89990234375,
+      "contradiction": 0.035736083984375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3165.5
+}

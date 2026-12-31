@@ -1,0 +1,54 @@
+{
+  "case_id": "AVD-0172",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 3165.5,
+  "ollama_ms": 11098.85,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The Indian Government didn't provide free android phones to students during the pandemic."
+      },
+      {
+        "id": "E3",
+        "quote": "A blog."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "https://registration–form-free–smartphone.blogspot.com/"
+      }
+    ],
+    "reason": "Evidence directly refutes a material component of the claim, specifically the provision of free Android smartphones by the government."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The Indian Government didn't provide free android phones to students during the pandemic."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "https://registration–form-free–smartphone.blogspot.com/"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 430,
+    "eval_count": 98,
+    "total_duration": 9045900500,
+    "done_reason": "stop"
+  }
+}

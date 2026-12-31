@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0411",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1581.26,
+  "ollama_ms": 10592.72,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "@RajThackeray"
+      },
+      {
+        "id": "E2",
+        "quote": "From the twitter account @thackerayoffic on Sep 4 2020."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes the identity of the person and the source of the statement."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "@RajThackeray"
+    },
+    {
+      "id": "E2",
+      "quote": "From the twitter account @thackerayoffic on Sep 4 2020."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 387,
+    "eval_count": 75,
+    "total_duration": 8534047300,
+    "done_reason": "stop"
+  }
+}

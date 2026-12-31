@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0343",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Fact Check: AARP Did NOT Spend 'Millions In TV Ads Targeting Republican Candidates' -- Nonprofit AARP Is Prohibited From Involvement In Any Political Campaigns",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0343_ans2",
+      "text": "The AARP Board of Directors, the National Policy Council, other volunteer leaders and designated staff shall not take part in any public political or partisan activity that may be construed as AARP's endorsement of political parties, government officials, or candidates for any federal, state, or major municipal office.\"",
+      "char_count": 321,
+      "word_count": 48,
+      "source_name": "https://states.aarp.org/aarps-policy-political-partisan-activity",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6524221897125244,
+      "entailment": 0.71533203125,
+      "neutral": 0.27490234375,
+      "contradiction": 0.009552001953125
+    },
+    {
+      "chunk_id": "AVD-0343_ans1",
+      "text": "To be tax-exempt as a social welfare organization described in Internal Revenue Code (IRC) section 501(c)(4), an organization must not be organized for profit and must be operated exclusively to promote social welfare. ... The promotion of social welfare does not include direct or indirect participation or intervention in political campaigns on behalf of or in opposition to any candidate for public office.\"",
+      "char_count": 410,
+      "word_count": 63,
+      "source_name": "https://www.irs.gov/charities-non-profits/other-non-profits/political-activity-and-social-welfare",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.34094923734664917,
+      "entailment": 0.671875,
+      "neutral": 0.304931640625,
+      "contradiction": 0.023345947265625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3023.79
+}

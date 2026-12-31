@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0087",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 2385.33,
+  "ollama_ms": 13524.58,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "No, the link below shows all of his deleted tweets and this is not among them."
+      },
+      {
+        "id": "E2",
+        "quote": "Senator Perdue of Georgia, is in a highly watched senate race against his opponent, Jon Ossoff. He is here to discuss his race, the general election and the treatment of Judge Amy Coney Barrett by his democrat colleagues"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the claim about Donald Trump Jr."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "No, the link below shows all of his deleted tweets and this is not among them."
+    },
+    {
+      "id": "E2",
+      "quote": "Senator Perdue of Georgia, is in a highly watched senate race against his opponent, Jon Ossoff. He is here to discuss his race, the general election and the treatment of Judge Amy Coney Barrett by his democrat colleagues"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 422,
+    "eval_count": 111,
+    "total_duration": 11473620000,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0132",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "We do not know where Covid-19 places among causes of death because the data is not published.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0132_ans1",
+      "text": "Yes the data is published monthly by the Office for National Statistics.",
+      "char_count": 72,
+      "word_count": 12,
+      "source_name": "https://web.archive.org/web/20210217064400/https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/monthlymortalityanalysisenglandandwales/august2020",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3559802174568176,
+      "entailment": 0.0001175999641418457,
+      "neutral": 0.0009927749633789062,
+      "contradiction": 0.9990234375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 892.19
+}

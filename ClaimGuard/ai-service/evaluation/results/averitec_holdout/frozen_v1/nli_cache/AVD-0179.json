@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0179",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The PLAAF has shot down an Indian Sukhoi Su-30 fighter jet in Tibet.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0179_ans2",
+      "text": "According to reports in ET, while Indian Air Force (IAF) has deployed its Su-30 MKIs, Mirage 2000s and MiG-29s at the LAC, the People’s Liberation Army Air Force (PLAAF) has also mirrored the deployment with the Chinese version of the Sukhoi-30 called the Su-30MKK and indigenous J-series fighters.",
+      "char_count": 298,
+      "word_count": 48,
+      "source_name": "https://eurasiantimes.com/india-holds-back-its-rafales-deploys-su-30-mkis-to-counter-chinese-su-30-mkks-j-series-jets/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5943977236747742,
+      "entailment": 0.00038552284240722656,
+      "neutral": 0.998046875,
+      "contradiction": 0.0013666152954101562
+    },
+    {
+      "chunk_id": "AVD-0179_ans1",
+      "text": "People's Liberation Army Airforce",
+      "char_count": 33,
+      "word_count": 4,
+      "source_name": "https://www.orfonline.org/tags/plaaf/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3169289231300354,
+      "entailment": 0.0008416175842285156,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0001894235610961914
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2539.34
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0255",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Olive Garden prohibits its employees from wearing face masks depicting the American flag.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0255_ans1",
+      "text": "There are no credible reports anyway about Olive Garden banning its employees from wearing masks depicting the American flag.",
+      "char_count": 125,
+      "word_count": 19,
+      "source_name": "https://web.archive.org/web/20210118111021/https://www.google.com/search?client=safari&rls=en&sxsrf=ALeKk03AB_b8QCYYK6FrM_budeOa2VHBsQ%3A1599760265459&ei=iWdaX9C-G_KpggfunqPoAg&q=olive+garden+black+lives+matter+masks+american+flags&oq=olive+garden+black+lives+matter+masks+american+flags&gs_lcp=CgZwc3ktYWIQAzIFCCEQoAE6BAgAEEc6BQghEKsCUPMiWPcsYMstaABwA3gAgAGQA4gByhaSAQcyLTEuNy4xmAEAoAEBqgEHZ3dzLXdpesABAQ&sclient=psy-ab&ved=0ahUKEwiQp-Syk9_rAhXylOAKHW7PCC0Q4dUDCAw&uact=5",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8205487728118896,
+      "entailment": 0.094482421875,
+      "neutral": 0.11810302734375,
+      "contradiction": 0.78759765625
+    },
+    {
+      "chunk_id": "AVD-0255_ans2",
+      "text": "In response to a question about the claim on the chain’s official Facebook page, Olive Garden also said that claim is “not true.”",
+      "char_count": 129,
+      "word_count": 23,
+      "source_name": "https://web.archive.org/web/20210118111021/https://www.facebook.com/OliveGarden/posts/10157087108476805",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4313385486602783,
+      "entailment": 0.0004906654357910156,
+      "neutral": 0.998046875,
+      "contradiction": 0.0016698837280273438
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1455.71
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "AVD-0449",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2810.59,
+  "ollama_ms": 13004.52,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Rittenhouse plans to hire Los Angeles-based attorney John Pierce and that Rittenhouse’s presence at Friday’s hearing had been waived"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports all material components of the claim, including the date and fact that Rittenhouse was given an extra month to comply."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 491,
+    "eval_count": 86,
+    "total_duration": 10957114400,
+    "done_reason": "stop"
+  }
+}

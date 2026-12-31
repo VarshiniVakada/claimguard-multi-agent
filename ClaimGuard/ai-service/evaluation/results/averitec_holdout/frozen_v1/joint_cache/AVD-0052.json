@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0052",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 997.19,
+  "ollama_ms": 10636.41,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "said the party had plans according to their manifesto to vaccinate everyone"
+      }
+    ],
+    "reason": "Evidence does not establish the claim that not voting for BJP will prevent free COVID vaccine distribution."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "said the party had plans according to their manifesto to vaccinate everyone"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 366,
+    "eval_count": 59,
+    "total_duration": 8611954800,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0142",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "China seek for court’s approval to kill the over 20,000 coronavirus patients to avoid further spread of the virus.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0142_ans4",
+      "text": "China seek for court's approval to kill the over 20,000 coronavirus patients to avoid further spread of the virus By Local Correspondent The highest level of court in Chhina, Supreme People's Court, is expected to give an approval on Friday for the mass killing of coronavirus patients in China as sure means of controlling the spread of the deadly virus.",
+      "char_count": 355,
+      "word_count": 60,
+      "source_name": "https://www.abujapress.com/2020/02/hard-decision-china-seek-for-courts.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.9366216063499451,
+      "entailment": 0.978515625,
+      "neutral": 0.016082763671875,
+      "contradiction": 0.00537109375
+    },
+    {
+      "chunk_id": "AVD-0142_ans1",
+      "text": "The Chinese embassy in The Bahamas dismissed claims that China is seeking to kill more than 20,000 coronavirus patients, noting that such accusations are “fake news”. The embassy’s comments followed a report on social media that claimed that China was seeking the court’s approval to kill tens of thousands of coronavirus patients “to avoid further spread of the virus”. The “fake news” report read: “The highest level of court in China, Supreme People’s Court, is expected to give approval on Friday for the mass killing of coronavirus patients in China as a sure means of controlling the spreading of the deadly virus. “The state tells the court that China is on the verge of losing its health workers to coronavirus as at least 20 health workers contract the virus daily.",
+      "char_count": 774,
+      "word_count": 130,
+      "source_name": "https://thenassauguardian.com/chinese-embassy-dispels-fake-news-on-coronavirus/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8241980075836182,
+      "entailment": 0.916015625,
+      "neutral": 0.04461669921875,
+      "contradiction": 0.039581298828125
+    },
+    {
+      "chunk_id": "AVD-0142_ans2",
+      "text": "on the verge of losing its health workers to coronavirus as at least 20 health workers contract the virus daily. The state argues that coronavirus patients admitted [to] hospitals only have their deaths delayed and infect many others while receiving care at the hospital.” However, Haigang Yin, counselor and spokesman for the embassy in Nassau, told The Nassau Guardian, “I just want to make it clear that this is totally fake news. There is no government in the world, during this age, that could do something like that.” He added, “A lot of people just forward fake news and make it viral on social media.” Yin also defended the government’s attempts to address the virus, which originated in Wuhan, China. “The Chinese government is making all efforts to cure and",
+      "char_count": 767,
+      "word_count": 130,
+      "source_name": "https://thenassauguardian.com/chinese-embassy-dispels-fake-news-on-coronavirus/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5811197757720947,
+      "entailment": 0.00356292724609375,
+      "neutral": 0.99267578125,
+      "contradiction": 0.00382232666015625
+    },
+    {
+      "chunk_id": "AVD-0142_ans3",
+      "text": "attempts to address the virus, which originated in Wuhan, China. “The Chinese government is making all efforts to cure and contain this virus,” he said. “The whole country has been mobilized to provide support. Thousands of doctors and nurses have been sent to Hubei province, the epicenter of the virus, to lend help.",
+      "char_count": 318,
+      "word_count": 53,
+      "source_name": "https://thenassauguardian.com/chinese-embassy-dispels-fake-news-on-coronavirus/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5172386169433594,
+      "entailment": 0.0007233619689941406,
+      "neutral": 0.9833984375,
+      "contradiction": 0.015777587890625
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 9313.32
+}

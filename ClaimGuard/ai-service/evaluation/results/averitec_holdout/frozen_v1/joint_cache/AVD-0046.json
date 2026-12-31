@@ -1,0 +1,45 @@
+{
+  "case_id": "AVD-0046",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 3029.95,
+  "ollama_ms": 13182.05,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "“Vaccines are the only way to ensure the baby won’t get diseases like whooping cough or measles.”"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "“There is ongoing research into the benefits of waiting longer than one minute, but that means three to five minutes and certainly not an hour,”"
+      }
+    ],
+    "reason": "Evidence does not establish the duration of natural immunity or the necessity of vaccination."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "“There is ongoing research into the benefits of waiting longer than one minute, but that means three to five minutes and certainly not an hour,”"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 490,
+    "eval_count": 102,
+    "total_duration": 11143511400,
+    "done_reason": "stop"
+  }
+}

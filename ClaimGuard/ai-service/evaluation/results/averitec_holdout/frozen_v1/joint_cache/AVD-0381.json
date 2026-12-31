@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0381",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2339.73,
+  "ollama_ms": 9013.18,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "During this speech, he briefly mentioned his love for his 1967 Corvette"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "No, he was visiting the United Auto Workers (UAW) Region 1 headquarters in Warren, Michigan"
+      }
+    ],
+    "reason": "Evidence on the location of the visit directly contradicts the claim about the type of cars present."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "During this speech, he briefly mentioned his love for his 1967 Corvette"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "No, he was visiting the United Auto Workers (UAW) Region 1 headquarters in Warren, Michigan"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 434,
+    "eval_count": 93,
+    "total_duration": 6975956100,
+    "done_reason": "stop"
+  }
+}

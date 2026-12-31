@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0487",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "President Trump marshalled the full resources of our federal government to deal with the coronavirus from the outset. He directed the US to forge a seamless partnership with governors across America in both political parties.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0487_ans1",
+      "text": "At a press briefing on March 19, President Trump brushed aside demands that the federal government take the lead in buying medical equipment – including the coronavirus tests, ventilators and protective gear – critically needed to save lives in the current pandemic. “We are not a shipping clerk” Trump said, and left it to the states to take first responsibility for procuring life-saving equipment.",
+      "char_count": 400,
+      "word_count": 64,
+      "source_name": "https://publicprocurementinternational.com/2020/03/20/trumps-procurement-mistake-may-cost-american-lives/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5197498798370361,
+      "entailment": 0.00011789798736572266,
+      "neutral": 0.0008101463317871094,
+      "contradiction": 0.9990234375
+    },
+    {
+      "chunk_id": "AVD-0487_ans2",
+      "text": "The lack of any centralized coordination is creating a counterproductive competition between states and the federal government to secure limited supplies, driving up prices and exacerbating existing shortages.",
+      "char_count": 209,
+      "word_count": 28,
+      "source_name": "https://www.washingtonpost.com/opinions/2020/03/30/larry-hogan-gretchen-whitmer-what-governors-need-washington-during-this-health-emergency/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3367510437965393,
+      "entailment": 8.738040924072266e-05,
+      "neutral": 0.00140380859375,
+      "contradiction": 0.99853515625
+    },
+    {
+      "chunk_id": "AVD-0487_ans3",
+      "text": "\"I can tell you that that's not the case here in my state of Maryland, and it's not what I'm hearing from all of the other governors.\" Larry Hogan",
+      "char_count": 146,
+      "word_count": 29,
+      "source_name": "http://transcripts.cnn.com/TRANSCRIPTS/2007/26/sotu.01.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.27111580967903137,
+      "entailment": 0.00457763671875,
+      "neutral": 0.9921875,
+      "contradiction": 0.0030193328857421875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4426.26
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0410",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Taiwan Shot down a Chinese SU-35 Jet.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0410_ans2",
+      "text": "Taiwan's Ministry of National Defense on Friday dismissed the reports that claimed country's air defence system shot down a Chinese fighter jet.",
+      "char_count": 144,
+      "word_count": 22,
+      "source_name": "https://web.archive.org/web/20211021062253/https://www.timesnownews.com/international/article/malicious-act-chinese-defence-ministry-dismisses-reports-of-taiwan-shooting-down-its-su-35-jet/647717",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6471182107925415,
+      "entailment": 0.0011548995971679688,
+      "neutral": 0.97314453125,
+      "contradiction": 0.0257568359375
+    },
+    {
+      "chunk_id": "AVD-0410_ans1",
+      "text": "Times Now",
+      "char_count": 9,
+      "word_count": 2,
+      "source_name": "https://web.archive.org/web/20211021062253/https://www.timesnownews.com/international/article/malicious-act-chinese-defence-ministry-dismisses-reports-of-taiwan-shooting-down-its-su-35-jet/647717",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.06796827167272568,
+      "entailment": 0.0010700225830078125,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0012073516845703125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1264.5
+}

@@ -1,0 +1,62 @@
+{
+  "case_id": "AVD-0474",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2652.36,
+  "ollama_ms": 10346.29,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "And he is even talking about taking the wall down."
+      },
+      {
+        "id": "E3",
+        "quote": "He did not say that any"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "And he is even talking about taking the wall down."
+      },
+      {
+        "id": "E3",
+        "quote": "He did not say that any"
+      }
+    ],
+    "reason": "Evidence directly refutes a material component of the claim, specifically the exact quote and its context."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "And he is even talking about taking the wall down."
+    },
+    {
+      "id": "E3",
+      "quote": "He did not say that any"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E3",
+      "quote": "He did not say that any"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 500,
+    "eval_count": 107,
+    "total_duration": 8323030800,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0245",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2638.36,
+  "ollama_ms": 19059.54,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Russia’s goals were to undermine public faith in the US democratic process, denigrate Secretary Clinton, and harm her electability and potential presidency."
+      },
+      {
+        "id": "E2",
+        "quote": "“We know that Russian intelligence services hacked into the DNC and we know that they arranged for a lot of those emails to be released and we know that Donald Trump has shown a very troubling willingness to back up Putin, to support Putin,”"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports material components of the claim, including links between Trump's campaign and Russia."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Russia’s goals were to undermine public faith in the US democratic process, denigrate Secretary Clinton, and harm her electability and potential presidency."
+    },
+    {
+      "id": "E2",
+      "quote": "“We know that Russian intelligence services hacked into the DNC and we know that they arranged for a lot of those emails to be released and we know that Donald Trump has shown a very troubling willingness to back up Putin, to support Putin,”"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 479,
+    "eval_count": 128,
+    "total_duration": 17018213100,
+    "done_reason": "stop"
+  }
+}

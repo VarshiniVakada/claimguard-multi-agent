@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0296",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Trump campaign asked Joe Biden to release a list of potential Supreme Court picks only after Ginsburg’s passing",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0296_ans3",
+      "text": "September 9th 2020. President Donald Trump on Wednesday released the latest version of his US Supreme Court short list, hoping to once again make the courts an issue that even his critics on the right can rally behind in November.",
+      "char_count": 230,
+      "word_count": 40,
+      "source_name": "https://www.buzzfeednews.com/article/zoetillman/trump-supreme-court-picks-2020-election-biden",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.48438090085983276,
+      "entailment": 7.43865966796875e-05,
+      "neutral": 0.002536773681640625,
+      "contradiction": 0.99755859375
+    },
+    {
+      "chunk_id": "AVD-0296_ans2",
+      "text": "The list of 20 new names is composed of federal appeals and district court judges, U.S. senators and others who Trump might nominate to the high court if given the chance in a second term.",
+      "char_count": 188,
+      "word_count": 35,
+      "source_name": "https://eu.usatoday.com/story/news/politics/2020/09/09/supreme-court-donald-trump-releases-new-list-potential-nominees/5761495002/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.41598206758499146,
+      "entailment": 8.046627044677734e-05,
+      "neutral": 0.0017023086547851562,
+      "contradiction": 0.998046875
+    },
+    {
+      "chunk_id": "AVD-0296_ans1",
+      "text": "Ruth Bader Ginsburg ’54, whose legal career in the fight for women’s rights, equal rights and human dignity culminated with her ascent to the U.S. Supreme Court, and who – as an octogenarian – became a cultural hero and arguably the most beloved justice in American history, died Sept. 18 in Washington, D.C. She was 87.",
+      "char_count": 320,
+      "word_count": 56,
+      "source_name": "https://news.cornell.edu/stories/2020/09/supreme-court-justice-ruth-bader-ginsburg-54-dies",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.37556877732276917,
+      "entailment": 0.0156707763671875,
+      "neutral": 0.95751953125,
+      "contradiction": 0.02691650390625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3853.47
+}

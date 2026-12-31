@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0340",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Actor Mukesh Khanna has called for a boycott of Jaya and Amitabh Bachchan.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0340_ans1",
+      "text": "Mukesh Khanna has had the handle 'actmukeshkhanna' since 2018, therefore any posts on any other accounts pretending to be him, are not genuine.",
+      "char_count": 143,
+      "word_count": 23,
+      "source_name": "https://twitter.com/actmukeshkhanna",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5466559529304504,
+      "entailment": 0.0003077983856201172,
+      "neutral": 0.998046875,
+      "contradiction": 0.001865386962890625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 947.19
+}

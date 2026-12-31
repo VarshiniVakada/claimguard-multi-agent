@@ -1,0 +1,60 @@
+{
+  "case_id": "AVD-0223",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 8421.28,
+  "ollama_ms": 28974.22,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E3",
+        "quote": "The largest increases in urban population are expected in the following countries: India, China, Nigeria, the United States and Indonesia. Over the next four decades, India will add another 497 million to its urban population, China – 341 million, Nigeria – 200 million, the US – 103 million, and Indonesia – 92 million."
+      },
+      {
+        "id": "E2",
+        "quote": "Over two years ago, Boko Haram kidnapped 276 Nigerian schoolgirls from Chibok. The Chibok girls became a symbol of the Boko Haram terror."
+      },
+      {
+        "id": "E1",
+        "quote": "More than three million people in the region have been forced out of their homes."
+      },
+      {
+        "id": "E4",
+        "quote": "Nigeria – 200 million"
+      }
+    ],
+    "opposing": [],
+    "reason": "The evidence supports all material components of the claim, including the population exceeding 200 million."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E3",
+      "quote": "The largest increases in urban population are expected in the following countries: India, China, Nigeria, the United States and Indonesia. Over the next four decades, India will add another 497 million to its urban population, China – 341 million, Nigeria – 200 million, the US – 103 million, and Indonesia – 92 million."
+    },
+    {
+      "id": "E2",
+      "quote": "Over two years ago, Boko Haram kidnapped 276 Nigerian schoolgirls from Chibok. The Chibok girls became a symbol of the Boko Haram terror."
+    },
+    {
+      "id": "E1",
+      "quote": "More than three million people in the region have been forced out of their homes."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 911,
+    "eval_count": 195,
+    "total_duration": 26927307300,
+    "done_reason": "stop"
+  }
+}

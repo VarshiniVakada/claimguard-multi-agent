@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0352",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Donald Trump tweeted that he was donating $500,000 each toward the expenses of the two Los Angeles County sheriff's deputies who were shot and critically injured on September 12, 2020.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0352_ans1",
+      "text": "the tweet came from a fake twitter account",
+      "char_count": 42,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20201006135825/https://web.archive.org/web/20200917123421/https://www.facebook.com/photo.php?fbid=10220383578352003",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2997288107872009,
+      "entailment": 0.0013322830200195312,
+      "neutral": 0.98046875,
+      "contradiction": 0.0180816650390625
+    },
+    {
+      "chunk_id": "AVD-0352_ans4",
+      "text": "A searchable database of all his tweets make no mention of this claim",
+      "char_count": 69,
+      "word_count": 13,
+      "source_name": "https://factba.se/biden/topic/twitter?q=2020&f=",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.29622602462768555,
+      "entailment": 0.0004696846008300781,
+      "neutral": 0.054168701171875,
+      "contradiction": 0.9453125
+    },
+    {
+      "chunk_id": "AVD-0352_ans2",
+      "text": "@realDonaldTrump",
+      "char_count": 16,
+      "word_count": 1,
+      "source_name": "https://www.vox.com/policy-and-politics/2017/6/1/15726472/trump-tweets-global-warming-paris-climate-agreement",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.24736100435256958,
+      "entailment": 0.0023021697998046875,
+      "neutral": 0.994140625,
+      "contradiction": 0.0034847259521484375
+    },
+    {
+      "chunk_id": "AVD-0352_ans3",
+      "text": "It came from an account called @RealDonaldTrwp",
+      "char_count": 46,
+      "word_count": 7,
+      "source_name": "https://web.archive.org/web/20201006135825/https://leadstories.com/Screen%20Shot%202020-09-17%20at%209.11.14%20AM.png",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1760028898715973,
+      "entailment": 0.0019779205322265625,
+      "neutral": 0.97900390625,
+      "contradiction": 0.0188446044921875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2675.65
+}

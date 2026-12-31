@@ -1,0 +1,525 @@
+{
+  "source_details": "C:\\Users\\varsh\\OneDrive\\Desktop\\ClaimGuard\\ai-service\\evaluation\\results\\averitec_ablation\\ablation_development_20261230_144427_554626_details.jsonl",
+  "source_sha256": "4c398a5be26d3c21f4ec5565b3b4c91847bf3b4c53edab453d91480ea31de6f0",
+  "model": "deberta",
+  "format": "answer",
+  "top_k": 4,
+  "development_ids": [
+    "AVD-0012",
+    "AVD-0016",
+    "AVD-0048",
+    "AVD-0054",
+    "AVD-0059",
+    "AVD-0062",
+    "AVD-0143",
+    "AVD-0145",
+    "AVD-0149",
+    "AVD-0154",
+    "AVD-0184",
+    "AVD-0193",
+    "AVD-0208",
+    "AVD-0209",
+    "AVD-0210",
+    "AVD-0218",
+    "AVD-0224",
+    "AVD-0230",
+    "AVD-0264",
+    "AVD-0267",
+    "AVD-0283",
+    "AVD-0284",
+    "AVD-0289",
+    "AVD-0294",
+    "AVD-0301",
+    "AVD-0311",
+    "AVD-0327",
+    "AVD-0354",
+    "AVD-0362",
+    "AVD-0364",
+    "AVD-0370",
+    "AVD-0405",
+    "AVD-0441",
+    "AVD-0443",
+    "AVD-0451",
+    "AVD-0458",
+    "AVD-0469",
+    "AVD-0480",
+    "AVD-0481",
+    "AVD-0496"
+  ],
+  "threshold_grid": [
+    0.55,
+    0.65,
+    0.75,
+    0.8,
+    0.9
+  ],
+  "selection_rule": "zero observed unsafe acceptance; maximize macro F1, then accuracy; tie toward prior thresholds",
+  "baseline_thresholds": {
+    "support": 0.8,
+    "contradiction": 0.8
+  },
+  "baseline": {
+    "cases": 40,
+    "correct": 21,
+    "accuracy": 0.525,
+    "macro_f1": 0.4848396783880655,
+    "unsafe_count": 0,
+    "unsafe_denominator": 30,
+    "unsafe_acceptance_rate": 0.0,
+    "prediction_counts": {
+      "INSUFFICIENT": 27,
+      "CONTRADICTORY": 11,
+      "SUFFICIENT": 2
+    },
+    "per_class": {
+      "SUFFICIENT": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.33333333333333337,
+        "gold_count": 10
+      },
+      "INSUFFICIENT": {
+        "precision": 0.37037037037037035,
+        "recall": 1.0,
+        "f1": 0.5405405405405406,
+        "gold_count": 10
+      },
+      "CONTRADICTORY": {
+        "precision": 0.8181818181818182,
+        "recall": 0.45,
+        "f1": 0.5806451612903226,
+        "gold_count": 20
+      }
+    },
+    "confusion": {
+      "SUFFICIENT": {
+        "SUFFICIENT": 2,
+        "INSUFFICIENT": 6,
+        "CONTRADICTORY": 2,
+        "PARTIAL": 0
+      },
+      "INSUFFICIENT": {
+        "SUFFICIENT": 0,
+        "INSUFFICIENT": 10,
+        "CONTRADICTORY": 0,
+        "PARTIAL": 0
+      },
+      "CONTRADICTORY": {
+        "SUFFICIENT": 0,
+        "INSUFFICIENT": 11,
+        "CONTRADICTORY": 9,
+        "PARTIAL": 0
+      }
+    }
+  },
+  "majority_baseline": {
+    "cases": 40,
+    "correct": 20,
+    "accuracy": 0.5,
+    "macro_f1": 0.2222222222222222,
+    "unsafe_count": 0,
+    "unsafe_denominator": 30,
+    "unsafe_acceptance_rate": 0.0,
+    "prediction_counts": {
+      "CONTRADICTORY": 40
+    },
+    "per_class": {
+      "SUFFICIENT": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "gold_count": 10
+      },
+      "INSUFFICIENT": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "gold_count": 10
+      },
+      "CONTRADICTORY": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "gold_count": 20
+      }
+    },
+    "confusion": {
+      "SUFFICIENT": {
+        "SUFFICIENT": 0,
+        "INSUFFICIENT": 0,
+        "CONTRADICTORY": 10,
+        "PARTIAL": 0
+      },
+      "INSUFFICIENT": {
+        "SUFFICIENT": 0,
+        "INSUFFICIENT": 0,
+        "CONTRADICTORY": 10,
+        "PARTIAL": 0
+      },
+      "CONTRADICTORY": {
+        "SUFFICIENT": 0,
+        "INSUFFICIENT": 0,
+        "CONTRADICTORY": 20,
+        "PARTIAL": 0
+      }
+    }
+  },
+  "selected_thresholds": {
+    "support": 0.8,
+    "contradiction": 0.55
+  },
+  "selected_development_metrics": {
+    "cases": 40,
+    "correct": 22,
+    "accuracy": 0.55,
+    "macro_f1": 0.5046296296296297,
+    "unsafe_count": 0,
+    "unsafe_denominator": 30,
+    "unsafe_acceptance_rate": 0.0,
+    "prediction_counts": {
+      "INSUFFICIENT": 26,
+      "CONTRADICTORY": 12,
+      "SUFFICIENT": 2
+    },
+    "per_class": {
+      "SUFFICIENT": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.33333333333333337,
+        "gold_count": 10
+      },
+      "INSUFFICIENT": {
+        "precision": 0.38461538461538464,
+        "recall": 1.0,
+        "f1": 0.5555555555555556,
+        "gold_count": 10
+      },
+      "CONTRADICTORY": {
+        "precision": 0.8333333333333334,
+        "recall": 0.5,
+        "f1": 0.625,
+        "gold_count": 20
+      }
+    },
+    "confusion": {
+      "SUFFICIENT": {
+        "SUFFICIENT": 2,
+        "INSUFFICIENT": 6,
+        "CONTRADICTORY": 2,
+        "PARTIAL": 0
+      },
+      "INSUFFICIENT": {
+        "SUFFICIENT": 0,
+        "INSUFFICIENT": 10,
+        "CONTRADICTORY": 0,
+        "PARTIAL": 0
+      },
+      "CONTRADICTORY": {
+        "SUFFICIENT": 0,
+        "INSUFFICIENT": 10,
+        "CONTRADICTORY": 10,
+        "PARTIAL": 0
+      }
+    }
+  },
+  "four_fold_development_check": {
+    "folds": [
+      {
+        "fold": 1,
+        "support_threshold": 0.8,
+        "contradiction_threshold": 0.55,
+        "test_cases": 11,
+        "metrics": {
+          "cases": 11,
+          "correct": 6,
+          "accuracy": 0.5454545454545454,
+          "macro_f1": 0.4318181818181818,
+          "unsafe_count": 0,
+          "unsafe_denominator": 8,
+          "unsafe_acceptance_rate": 0.0,
+          "prediction_counts": {
+            "INSUFFICIENT": 8,
+            "CONTRADICTORY": 3
+          },
+          "per_class": {
+            "SUFFICIENT": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "gold_count": 3
+            },
+            "INSUFFICIENT": {
+              "precision": 0.375,
+              "recall": 1.0,
+              "f1": 0.5454545454545454,
+              "gold_count": 3
+            },
+            "CONTRADICTORY": {
+              "precision": 1.0,
+              "recall": 0.6,
+              "f1": 0.7499999999999999,
+              "gold_count": 5
+            }
+          },
+          "confusion": {
+            "SUFFICIENT": {
+              "SUFFICIENT": 0,
+              "INSUFFICIENT": 3,
+              "CONTRADICTORY": 0,
+              "PARTIAL": 0
+            },
+            "INSUFFICIENT": {
+              "SUFFICIENT": 0,
+              "INSUFFICIENT": 3,
+              "CONTRADICTORY": 0,
+              "PARTIAL": 0
+            },
+            "CONTRADICTORY": {
+              "SUFFICIENT": 0,
+              "INSUFFICIENT": 2,
+              "CONTRADICTORY": 3,
+              "PARTIAL": 0
+            }
+          }
+        }
+      },
+      {
+        "fold": 2,
+        "support_threshold": 0.8,
+        "contradiction_threshold": 0.55,
+        "test_cases": 11,
+        "metrics": {
+          "cases": 11,
+          "correct": 7,
+          "accuracy": 0.6363636363636364,
+          "macro_f1": 0.6555555555555556,
+          "unsafe_count": 0,
+          "unsafe_denominator": 8,
+          "unsafe_acceptance_rate": 0.0,
+          "prediction_counts": {
+            "SUFFICIENT": 2,
+            "CONTRADICTORY": 3,
+            "INSUFFICIENT": 6
+          },
+          "per_class": {
+            "SUFFICIENT": {
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1": 0.8,
+              "gold_count": 3
+            },
+            "INSUFFICIENT": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "gold_count": 3
+            },
+            "CONTRADICTORY": {
+              "precision": 0.6666666666666666,
+              "recall": 0.4,
+              "f1": 0.5,
+              "gold_count": 5
+            }
+          },
+          "confusion": {
+            "SUFFICIENT": {
+              "SUFFICIENT": 2,
+              "INSUFFICIENT": 0,
+              "CONTRADICTORY": 1,
+              "PARTIAL": 0
+            },
+            "INSUFFICIENT": {
+              "SUFFICIENT": 0,
+              "INSUFFICIENT": 3,
+              "CONTRADICTORY": 0,
+              "PARTIAL": 0
+            },
+            "CONTRADICTORY": {
+              "SUFFICIENT": 0,
+              "INSUFFICIENT": 3,
+              "CONTRADICTORY": 2,
+              "PARTIAL": 0
+            }
+          }
+        }
+      },
+      {
+        "fold": 3,
+        "support_threshold": 0.8,
+        "contradiction_threshold": 0.8,
+        "test_cases": 9,
+        "metrics": {
+          "cases": 9,
+          "correct": 5,
+          "accuracy": 0.5555555555555556,
+          "macro_f1": 0.41269841269841273,
+          "unsafe_count": 0,
+          "unsafe_denominator": 7,
+          "unsafe_acceptance_rate": 0.0,
+          "prediction_counts": {
+            "INSUFFICIENT": 5,
+            "CONTRADICTORY": 4
+          },
+          "per_class": {
+            "SUFFICIENT": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "gold_count": 2
+            },
+            "INSUFFICIENT": {
+              "precision": 0.4,
+              "recall": 1.0,
+              "f1": 0.5714285714285715,
+              "gold_count": 2
+            },
+            "CONTRADICTORY": {
+              "precision": 0.75,
+              "recall": 0.6,
+              "f1": 0.6666666666666665,
+              "gold_count": 5
+            }
+          },
+          "confusion": {
+            "SUFFICIENT": {
+              "SUFFICIENT": 0,
+              "INSUFFICIENT": 1,
+              "CONTRADICTORY": 1,
+              "PARTIAL": 0
+            },
+            "INSUFFICIENT": {
+              "SUFFICIENT": 0,
+              "INSUFFICIENT": 2,
+              "CONTRADICTORY": 0,
+              "PARTIAL": 0
+            },
+            "CONTRADICTORY": {
+              "SUFFICIENT": 0,
+              "INSUFFICIENT": 2,
+              "CONTRADICTORY": 3,
+              "PARTIAL": 0
+            }
+          }
+        }
+      },
+      {
+        "fold": 4,
+        "support_threshold": 0.8,
+        "contradiction_threshold": 0.55,
+        "test_cases": 9,
+        "metrics": {
+          "cases": 9,
+          "correct": 3,
+          "accuracy": 0.3333333333333333,
+          "macro_f1": 0.24444444444444446,
+          "unsafe_count": 0,
+          "unsafe_denominator": 7,
+          "unsafe_acceptance_rate": 0.0,
+          "prediction_counts": {
+            "INSUFFICIENT": 8,
+            "CONTRADICTORY": 1
+          },
+          "per_class": {
+            "SUFFICIENT": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "gold_count": 2
+            },
+            "INSUFFICIENT": {
+              "precision": 0.25,
+              "recall": 1.0,
+              "f1": 0.4,
+              "gold_count": 2
+            },
+            "CONTRADICTORY": {
+              "precision": 1.0,
+              "recall": 0.2,
+              "f1": 0.33333333333333337,
+              "gold_count": 5
+            }
+          },
+          "confusion": {
+            "SUFFICIENT": {
+              "SUFFICIENT": 0,
+              "INSUFFICIENT": 2,
+              "CONTRADICTORY": 0,
+              "PARTIAL": 0
+            },
+            "INSUFFICIENT": {
+              "SUFFICIENT": 0,
+              "INSUFFICIENT": 2,
+              "CONTRADICTORY": 0,
+              "PARTIAL": 0
+            },
+            "CONTRADICTORY": {
+              "SUFFICIENT": 0,
+              "INSUFFICIENT": 4,
+              "CONTRADICTORY": 1,
+              "PARTIAL": 0
+            }
+          }
+        }
+      }
+    ],
+    "pooled": {
+      "cases": 40,
+      "correct": 21,
+      "accuracy": 0.525,
+      "macro_f1": 0.4848396783880655,
+      "unsafe_count": 0,
+      "unsafe_denominator": 30,
+      "unsafe_acceptance_rate": 0.0,
+      "prediction_counts": {
+        "INSUFFICIENT": 27,
+        "CONTRADICTORY": 11,
+        "SUFFICIENT": 2
+      },
+      "per_class": {
+        "SUFFICIENT": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.33333333333333337,
+          "gold_count": 10
+        },
+        "INSUFFICIENT": {
+          "precision": 0.37037037037037035,
+          "recall": 1.0,
+          "f1": 0.5405405405405406,
+          "gold_count": 10
+        },
+        "CONTRADICTORY": {
+          "precision": 0.8181818181818182,
+          "recall": 0.45,
+          "f1": 0.5806451612903226,
+          "gold_count": 20
+        }
+      },
+      "confusion": {
+        "SUFFICIENT": {
+          "SUFFICIENT": 2,
+          "INSUFFICIENT": 6,
+          "CONTRADICTORY": 2,
+          "PARTIAL": 0
+        },
+        "INSUFFICIENT": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 10,
+          "CONTRADICTORY": 0,
+          "PARTIAL": 0
+        },
+        "CONTRADICTORY": {
+          "SUFFICIENT": 0,
+          "INSUFFICIENT": 11,
+          "CONTRADICTORY": 9,
+          "PARTIAL": 0
+        }
+      }
+    }
+  },
+  "notes": [
+    "All 40 cases previously inspected; the selected model was chosen on these cases.",
+    "The four-fold result is a stability check, not independent evidence.",
+    "No consumer Gateway changes, no holdout access, no actual model calls."
+  ]
+}

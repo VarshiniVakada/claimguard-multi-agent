@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0038",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2197.65,
+  "ollama_ms": 15208.14,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E2",
+        "quote": "\"Sources close to and with deep knowledge of the investigation, have informed me that Chris Coons' DAUGHTER in addition to seven other underage girls are also featured on [Hunter Biden's] laptop.\""
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "No evidence was found online that Breitbart News had reported on the daughter of Delaware Democratic Senator Chris Coons and seven other underaged girls being featured on Hunter Biden's laptop."
+      }
+    ],
+    "reason": "Evidence on the same material fact conflicts."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "\"Sources close to and with deep knowledge of the investigation, have informed me that Chris Coons' DAUGHTER in addition to seven other underage girls are also featured on [Hunter Biden's] laptop.\""
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "No evidence was found online that Breitbart News had reported on the daughter of Delaware Democratic Senator Chris Coons and seven other underaged girls being featured on Hunter Biden's laptop."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 443,
+    "eval_count": 121,
+    "total_duration": 13161066200,
+    "done_reason": "stop"
+  }
+}

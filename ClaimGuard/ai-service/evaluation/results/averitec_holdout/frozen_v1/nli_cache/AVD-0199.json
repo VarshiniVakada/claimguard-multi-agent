@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0199",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Today, Nigeria grapple has a population exceeding 200 million.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0199_ans1",
+      "text": "206 million people",
+      "char_count": 18,
+      "word_count": 3,
+      "source_name": "https://www.worlddata.info/africa/nigeria/populationgrowth.php",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5600578784942627,
+      "entailment": 0.1422119140625,
+      "neutral": 0.8564453125,
+      "contradiction": 0.001338958740234375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 627.21
+}

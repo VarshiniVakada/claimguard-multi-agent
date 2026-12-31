@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0423",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Viral message claims that all Haldiram’s food products were banned in USA",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0423_ans1",
+      "text": "Haldiram's Foods is an International packaged producer, based in Mumbai",
+      "char_count": 71,
+      "word_count": 10,
+      "source_name": "https://www.justdial.com/jdmart/Mumbai/Haldirams-Foods-International-Pvt-Ltd-Registered-Office-Near-Agarwal-Market-Vile-Parle-East/022P7702698_BZDET/catalogue",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6160895228385925,
+      "entailment": 0.001087188720703125,
+      "neutral": 0.99755859375,
+      "contradiction": 0.00124359130859375
+    },
+    {
+      "chunk_id": "AVD-0423_ans4",
+      "text": "Haldiram's entered the US e-commerce market via Amazon",
+      "char_count": 54,
+      "word_count": 8,
+      "source_name": "https://www.indianretailer.com/news/haldiram-s-enters-the-us-e-commerce-market-via-amazon.n9810",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5257858037948608,
+      "entailment": 0.0003306865692138672,
+      "neutral": 0.114501953125,
+      "contradiction": 0.88525390625
+    },
+    {
+      "chunk_id": "AVD-0423_ans2",
+      "text": "UNITED STATES FOOD AND DRUG ADMINISTRATION (FDA OR USFDA)",
+      "char_count": 57,
+      "word_count": 9,
+      "source_name": "https://web.archive.org/web/20200922020632/https://www.fda.gov/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.42130470275878906,
+      "entailment": 0.00229644775390625,
+      "neutral": 0.99609375,
+      "contradiction": 0.0018129348754882812
+    },
+    {
+      "chunk_id": "AVD-0423_ans3",
+      "text": "but the USFDA did seize a consignment and issued a warning letter in 2017",
+      "char_count": 73,
+      "word_count": 14,
+      "source_name": "https://web.archive.org/web/20200922030034/https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/haldiram-snacks-pvt-ltd-11172017",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.31496837735176086,
+      "entailment": 0.0011701583862304688,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0013551712036132812
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1808.78
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0427",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "\"Jihadists\" attacked a Temple in West Bengal and charred the Hindu deity Kali",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0427_ans1",
+      "text": "The Bengal police denied the communal angle of the fire and said that the temple was not attacked by muslims",
+      "char_count": 108,
+      "word_count": 20,
+      "source_name": "https://twitter.com/WBPolice/status/1301074197976768512?ref_src=twsrc%5Etfw",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.634954571723938,
+      "entailment": 0.00018322467803955078,
+      "neutral": 0.007045745849609375,
+      "contradiction": 0.99267578125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 831.79
+}

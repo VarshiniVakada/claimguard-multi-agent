@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0386",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1028.06,
+  "ollama_ms": 7316.65,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "2013: $407,009 2017: $11,031,309 2018: $4,580,437"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes the claimant’s annual earnings exceed $400,000."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "2013: $407,009 2017: $11,031,309 2018: $4,580,437"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 356,
+    "eval_count": 69,
+    "total_duration": 5263012300,
+    "done_reason": "stop"
+  }
+}

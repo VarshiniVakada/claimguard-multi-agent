@@ -1,0 +1,35 @@
+{
+  "case_id": "AVD-0309",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 609.46,
+  "ollama_ms": 7131.08,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Two Sigma"
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim is supported by a single piece of evidence that directly states the ownership relationship."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 325,
+    "eval_count": 47,
+    "total_duration": 5061150500,
+    "done_reason": "stop"
+  }
+}

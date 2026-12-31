@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0250",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2368.81,
+  "ollama_ms": 13057.01,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E2",
+        "quote": "“ The AARP Board of Directors, the National Policy Council, other volunteer leaders and designated staff shall not take part in any public political or partisan activity that may be construed as AARP’s endorsement of political parties, government officials, or candidates for any federal, state, or major municipal office.”"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "Planned Parenthood is not on AARP’s most recent Form 990 (filed in November 2019 for the 2018 year)"
+      }
+    ],
+    "reason": "Evidence establishes AARP's policy on political endorsements and contradicts the claim about financial support to Planned Parenthood."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "“ The AARP Board of Directors, the National Policy Council, other volunteer leaders and designated staff shall not take part in any public political or partisan activity that may be construed as AARP’s endorsement of political parties, government officials, or candidates for any federal, state, or major municipal office.”"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "Planned Parenthood is not on AARP’s most recent Form 990 (filed in November 2019 for the 2018 year)"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 489,
+    "eval_count": 145,
+    "total_duration": 11003631500,
+    "done_reason": "stop"
+  }
+}

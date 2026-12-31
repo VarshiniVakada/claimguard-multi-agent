@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0307",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "Brucellosis is caused by a new virus from China.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0307_ans3",
+      "text": "The Brucellosis outbreak was caused by a leak at a biopharmaceutical company last year. The leak took place when the company was producing Brucella vaccines for animal use. The factory, reportedly, used expired disinfectants and sanitisers - meaning not all bacteria were eradicated in the waste gas. The contaminated waste gas formed aerosols that contained the bacteria and got carried into the city by the wind. According to CNN, the Health Commission of Lanzhou, the capital city of Gansu province, confirmed that 3,245 people had contracted the disease. Another 1,401 people have tested as preliminarily positive, though there have been no fatalities reported.",
+      "char_count": 665,
+      "word_count": 103,
+      "source_name": "https://web.archive.org/web/20210518023545mp_/https://www.ias.ac.in/public/Volumes/jbsc/033/04/0539-0547.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7720715403556824,
+      "entailment": 0.0008492469787597656,
+      "neutral": 0.9951171875,
+      "contradiction": 0.004039764404296875
+    },
+    {
+      "chunk_id": "AVD-0307_ans1",
+      "text": "According to the World Health Organisation (WHO), Brucellosis is a zoonotic disease caused by bacteria of the Brucella group. It is a disease of animals, mostly domesticated livestock, which spreads to humans when they are in direct contact with the infected animals or consumes untreated meat or dairy.",
+      "char_count": 303,
+      "word_count": 48,
+      "source_name": "https://web.archive.org/web/20210506185014mp_/http://www.who.int/csr/resources/publications/Brucellosis.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7513303160667419,
+      "entailment": 6.54458999633789e-05,
+      "neutral": 0.001079559326171875,
+      "contradiction": 0.9990234375
+    },
+    {
+      "chunk_id": "AVD-0307_ans2",
+      "text": "A study conducted by the Department of Microbiology, Belgaum tells us that the disease in itself is over 100 years old and has been a significant and increasing veterinary and public health problem in India. The reason for this widespread problem in India is the living conditions in rural India and their proximity to the domestic/wild animals.",
+      "char_count": 345,
+      "word_count": 57,
+      "source_name": "https://web.archive.org/web/20210518023545mp_/https://www.ias.ac.in/public/Volumes/jbsc/033/04/0539-0547.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.39352548122406006,
+      "entailment": 0.0002372264862060547,
+      "neutral": 0.10247802734375,
+      "contradiction": 0.8974609375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 5447.27
+}

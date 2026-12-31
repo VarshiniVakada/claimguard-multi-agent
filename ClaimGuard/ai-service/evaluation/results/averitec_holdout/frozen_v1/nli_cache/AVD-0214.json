@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0214",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "For a cumulative 29 of Nigeria's 60 years of existence as a nation, they have been under military rule",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0214_ans1",
+      "text": "1st October 1960",
+      "char_count": 16,
+      "word_count": 3,
+      "source_name": "https://www.thoughtco.com/chronological-list-of-african-independence-4070467",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.20231449604034424,
+      "entailment": 0.005718231201171875,
+      "neutral": 0.990234375,
+      "contradiction": 0.0038166046142578125
+    },
+    {
+      "chunk_id": "AVD-0214_ans2",
+      "text": "1966-1979",
+      "char_count": 9,
+      "word_count": 1,
+      "source_name": "https://www.jstor.org/stable/40201913",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.18531794846057892,
+      "entailment": 0.0137939453125,
+      "neutral": 0.978515625,
+      "contradiction": 0.00774383544921875
+    },
+    {
+      "chunk_id": "AVD-0214_ans3",
+      "text": "1983-1999",
+      "char_count": 9,
+      "word_count": 1,
+      "source_name": "https://www.britannica.com/place/Nigeria/Military-regimes-1983-99",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.11703747510910034,
+      "entailment": 0.00909423828125,
+      "neutral": 0.97998046875,
+      "contradiction": 0.01071929931640625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1324.27
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0409",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Mark Zuckerberg Banned Richard Jewells Defence from raising money on Facebook.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0409_ans2",
+      "text": "Mark Zuckerberg founded Facebook on February 4, 2004",
+      "char_count": 52,
+      "word_count": 8,
+      "source_name": "https://hotinsocialmedia.medium.com/the-history-of-facebook-who-created-the-first-10-facebook-accounts-3d387df3dce6",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5174257755279541,
+      "entailment": 0.000514984130859375,
+      "neutral": 0.99853515625,
+      "contradiction": 0.0007624626159667969
+    },
+    {
+      "chunk_id": "AVD-0409_ans3",
+      "text": "Zuckerberg was 12",
+      "char_count": 17,
+      "word_count": 3,
+      "source_name": "https://www.jagranjosh.com/general-knowledge/mark-zuckerberg-biography-1589437180-1",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4629281461238861,
+      "entailment": 0.0013799667358398438,
+      "neutral": 0.994140625,
+      "contradiction": 0.00428009033203125
+    },
+    {
+      "chunk_id": "AVD-0409_ans1",
+      "text": "Jewell in 1996 after the Atlanta Journal-Constitution published a story titled \"FBI SUSPECTS 'HERO' GUARD MAY HAVE PLANTED BOMB\" on July 30, 1996. It was just three days after the bombing directly killed one person and wounded another 119. Until the AJC report, Jewell was being hailed as a hero for alerting police to the abandoned backpack in time to evacuate hundreds from the immediate area. Jewell, who had been targeted as a suspect by investigators, was later cleared, but only after his name had become infamously connected to the terror attack.",
+      "char_count": 553,
+      "word_count": 92,
+      "source_name": "https://abcnews.go.com/US/mother-richard-jewell-hero-turned-suspect-1996-olympics/story?id=67694901",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.22059273719787598,
+      "entailment": 0.002071380615234375,
+      "neutral": 0.9501953125,
+      "contradiction": 0.04754638671875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 4754.58
+}

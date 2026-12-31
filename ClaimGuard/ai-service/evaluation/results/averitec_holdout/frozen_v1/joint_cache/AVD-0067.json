@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0067",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1671.05,
+  "ollama_ms": 8928.03,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Hunter Biden, son of Democratic presidential nominee Joe Biden, was on the World Food Program USA board of directors from 2011 to 2017 and served as chairman from 2011 to 2015, according to the nonprofit’s annual reports."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the World Food Program won the Nobel Peace Prize."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Hunter Biden, son of Democratic presidential nominee Joe Biden, was on the World Food Program USA board of directors from 2011 to 2017 and served as chairman from 2011 to 2015, according to the nonprofit’s annual reports."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 392,
+    "eval_count": 92,
+    "total_duration": 6884766000,
+    "done_reason": "stop"
+  }
+}

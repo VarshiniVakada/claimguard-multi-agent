@@ -1,0 +1,45 @@
+{
+  "case_id": "AVD-0238",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 3067.25,
+  "ollama_ms": 11877.13,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "why the group sent $1.3 billion to Cuba"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "The new legislation seeks to strengthen accountability for the Cuban regime’s documented human trafficking and exploitation of Cuban doctors, nurses, and other medical professionals through overseas medical missions."
+      }
+    ],
+    "reason": "Evidence on the legitimacy of US concerns about Cuba's cooperation is contradictory."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "The new legislation seeks to strengthen accountability for the Cuban regime’s documented human trafficking and exploitation of Cuban doctors, nurses, and other medical professionals through overseas medical missions."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 466,
+    "eval_count": 95,
+    "total_duration": 9833837300,
+    "done_reason": "stop"
+  }
+}

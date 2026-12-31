@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0153",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Over thirty million people... in the last several months had to file for unemployment.\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0153_ans3",
+      "text": "Unemployment insurance claims do reach 30 million since February 2020",
+      "char_count": 69,
+      "word_count": 10,
+      "source_name": "https://web.archive.org/web/20210415193015/https://www.dol.gov/ui/data.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6084702610969543,
+      "entailment": 0.96044921875,
+      "neutral": 0.03570556640625,
+      "contradiction": 0.004047393798828125
+    },
+    {
+      "chunk_id": "AVD-0153_ans2",
+      "text": "The months leading up to October 2020",
+      "char_count": 37,
+      "word_count": 7,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.23271989822387695,
+      "entailment": 0.00220489501953125,
+      "neutral": 0.98828125,
+      "contradiction": 0.00936126708984375
+    },
+    {
+      "chunk_id": "AVD-0153_ans1",
+      "text": "U.S.A.",
+      "char_count": 6,
+      "word_count": 1,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.13292273879051208,
+      "entailment": 0.0013456344604492188,
+      "neutral": 0.99658203125,
+      "contradiction": 0.0018873214721679688
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 1371.05
+}

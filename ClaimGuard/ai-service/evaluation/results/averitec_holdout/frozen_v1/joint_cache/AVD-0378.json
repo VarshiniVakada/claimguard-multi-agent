@@ -1,0 +1,44 @@
+{
+  "case_id": "AVD-0378",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2267.54,
+  "ollama_ms": 8523.56,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Those posting the claim have offered no evidence linking Antifa to the fires."
+      },
+      {
+        "id": "E2",
+        "quote": "Antifa didn't set wildfires in Medford, Oregon."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes the claim of an Antifa forest fire campaign is false and lacks evidence linking Antifa to the fires."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "Antifa didn't set wildfires in Medford, Oregon."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 431,
+    "eval_count": 86,
+    "total_duration": 6492968600,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0004",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "UNESCO declared Nadar community as the most ancient race in the world.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0004_ans1",
+      "text": "Nadar (also referred as Nadan, Shanar) is a caste of Tamil Nadu & Kerala, South India. The Nadars are an entrepreneurial south Indian caste] and constitute 12% of Tamil Nadu's population. The Nadar community was not a singular caste, but an assortment of sub-castes and classes of different origins, which in course of time, came under the single banner Nadar. Nadars are predominant in the southern districts of Tuticorin, Kaniyakumari, Tirunelveli and Virudhunagar.",
+      "char_count": 467,
+      "word_count": 73,
+      "source_name": "https://www.familytreedna.com/groups/nadar/about/background",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5112595558166504,
+      "entailment": 0.0004405975341796875,
+      "neutral": 0.9951171875,
+      "contradiction": 0.004245758056640625
+    },
+    {
+      "chunk_id": "AVD-0004_ans2",
+      "text": "The San people of southern Africa, who have lived as hunter-gatherers for thousands of years, are likely to be the oldest population of humans on Earth, according to the biggest and most detailed analysis of African DNA.",
+      "char_count": 220,
+      "word_count": 37,
+      "source_name": "https://www.independent.co.uk/news/science/world-s-most-ancient-race-traced-in-dna-study-1677113.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4385150969028473,
+      "entailment": 0.002376556396484375,
+      "neutral": 0.9951171875,
+      "contradiction": 0.002536773681640625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3587.68
+}

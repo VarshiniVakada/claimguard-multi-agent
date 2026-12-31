@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0118",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "NASA always receives blessings from the Pope and that God’s permission must be sought before a space mission.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0118_ans3",
+      "text": "NASA officials were worried that any overtly religious display might open the agency up to a lawsuit. When Aldrin planned to do holy communion on the moon, he told the flight crew operations manager about his plans to broadcast his communion service and the manager told him to go ahead and have communion, but “keep your comments more general.” Though the press didreport the fact that Aldrin would bring communion bread on the spacecraft, he kept the ceremony low-key and, out of respect for the debate over religion on the moon, kept the ceremony confined to the spacecraft and not the surface of the moon.",
+      "char_count": 609,
+      "word_count": 105,
+      "source_name": "https://www.history.com/news/buzz-aldrin-communion-apollo-11-nasa",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5146826505661011,
+      "entailment": 0.0010213851928710938,
+      "neutral": 0.845703125,
+      "contradiction": 0.1533203125
+    },
+    {
+      "chunk_id": "AVD-0118_ans2",
+      "text": "There has been evidence to find that NASA has ever said this on any of their official social media profiles.",
+      "char_count": 108,
+      "word_count": 20,
+      "source_name": "https://www.facebook.com/NASA/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4666004776954651,
+      "entailment": 0.00035119056701660156,
+      "neutral": 0.055999755859375,
+      "contradiction": 0.94384765625
+    },
+    {
+      "chunk_id": "AVD-0118_ans1",
+      "text": "Paul VI blessed only the voyage of Apollo 11 on its departure on July 16,",
+      "char_count": 73,
+      "word_count": 15,
+      "source_name": "https://cruxnow.com/global-church/2017/10/pope-francis-becomes-part-churchs-ancient-bond-space",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3408835828304291,
+      "entailment": 0.0009059906005859375,
+      "neutral": 0.426513671875,
+      "contradiction": 0.57275390625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 5300.49
+}

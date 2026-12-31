@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0383",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "US Democratic Vice Presidential nominee Kamala Harris tweeted that she ‘filed a complaint’ to remove a specific Instagram account.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0383_ans3",
+      "text": "No record under @KamalaHarris and @SenKamalaHarris of her tweeting about filing a complaint to remove the @cops.page Instagram account.",
+      "char_count": 135,
+      "word_count": 19,
+      "source_name": "https://twitter.com/search?lang=en&q=I%20just%20filed%20an%20official%20complaint%20(from%3AKamalaHarris%20OR%20from%3ASenKamalaHarris)&src=typed_query",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6036542654037476,
+      "entailment": 0.386474609375,
+      "neutral": 0.591796875,
+      "contradiction": 0.0218963623046875
+    },
+    {
+      "chunk_id": "AVD-0383_ans2",
+      "text": "There is no record in @KamalaHarris and @SenKamalaHarris deleted tweet history of filing a complaint to remove the @cops.page Instagram account.",
+      "char_count": 144,
+      "word_count": 21,
+      "source_name": "https://web.archive.org/web/20201124150825/https://projects.propublica.org/politwoops/user/SenKamalaHarris",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5824427604675293,
+      "entailment": 0.1717529296875,
+      "neutral": 0.75634765625,
+      "contradiction": 0.07177734375
+    },
+    {
+      "chunk_id": "AVD-0383_ans1",
+      "text": "@cops.page",
+      "char_count": 10,
+      "word_count": 1,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.311462938785553,
+      "entailment": 0.003070831298828125,
+      "neutral": 0.9169921875,
+      "contradiction": 0.08001708984375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2126.99
+}

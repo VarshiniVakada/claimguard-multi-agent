@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0380",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "US Congress voted 49-46 to add the repeal of Section 230 — legislation which shields online platforms from liability for user-generated content — into the country’s annual defense bill in December 2020",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0380_ans3",
+      "text": "Section 230 is not mentioned in the full text of the 2021 in source below.",
+      "char_count": 74,
+      "word_count": 15,
+      "source_name": "https://www.congress.gov/bill/116th-congress/house-bill/6395/text",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.604873538017273,
+      "entailment": 0.01091766357421875,
+      "neutral": 0.96630859375,
+      "contradiction": 0.0228271484375
+    },
+    {
+      "chunk_id": "AVD-0380_ans1",
+      "text": "It was included in the 1996 Communications Decency Act to protect online service providers from lawsuits based on user-generated content.",
+      "char_count": 137,
+      "word_count": 20,
+      "source_name": "https://news.yahoo.com/section-230-internets-wobbly-cornerstone-202944582.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5046205520629883,
+      "entailment": 0.0031185150146484375,
+      "neutral": 0.9814453125,
+      "contradiction": 0.0154571533203125
+    },
+    {
+      "chunk_id": "AVD-0380_ans2",
+      "text": "(Republican lawyer) Nathan A. Simington, of Virginia, to be a Member of the Federal Communications Commission for a term of five years from July 1, 2019,",
+      "char_count": 153,
+      "word_count": 26,
+      "source_name": "https://www.congress.gov/nomination/116th-congress/2239",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2639176845550537,
+      "entailment": 0.013824462890625,
+      "neutral": 0.9736328125,
+      "contradiction": 0.01247406005859375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2827.22
+}

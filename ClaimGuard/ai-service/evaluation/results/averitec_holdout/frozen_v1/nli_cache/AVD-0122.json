@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0122",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Robert E. Lee, commander of the Confederate States Army during the American Civil War, was not a slave owner.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0122_ans2",
+      "text": "Robert E. Lee owned slaves. He managed even more. When defied, he did not hesitate to use violence typical of the institution of slavery",
+      "char_count": 136,
+      "word_count": 24,
+      "source_name": "https://acwm.org/blog/myths-misunderstandings-lee-slaveholder/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8208910822868347,
+      "entailment": 0.0008502006530761719,
+      "neutral": 0.0010995864868164062,
+      "contradiction": 0.998046875
+    },
+    {
+      "chunk_id": "AVD-0122_ans1",
+      "text": "Robert E. Lee personally owned slaves that he inherited upon the death of his mother, Ann Lee, in 1829. Following the death of his father-in-law, George Washington Parke Custis, in 1857, Lee assumed command of 189 enslaved people, working the estates of Arlington, White House, and Romancoke.",
+      "char_count": 292,
+      "word_count": 47,
+      "source_name": "https://acwm.org/blog/myths-misunderstandings-lee-slaveholder/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7397106289863586,
+      "entailment": 0.0005512237548828125,
+      "neutral": 0.0007715225219726562,
+      "contradiction": 0.99853515625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2459.28
+}

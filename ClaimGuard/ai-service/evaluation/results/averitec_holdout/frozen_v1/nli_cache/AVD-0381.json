@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0381",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Democratic presidential nominee Joe Biden talk about how the Chevrolet Corvette is \"one of the best cars in the world\" while he was visiting a Ford plant.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0381_ans1",
+      "text": "While at the United Auto Workers (UAW) Region 1 headquarters, Biden gave a speech in front of a backdrop of six cars -- two Fords, two Chevrolets, a Ram and a Jeep. During this speech, he briefly mentioned his love for his 1967 Corvette",
+      "char_count": 236,
+      "word_count": 44,
+      "source_name": "https://web.archive.org/web/20210119215333/https://www.youtube.com/watch?v=kL6fVdVVuBs",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6059298515319824,
+      "entailment": 0.0177764892578125,
+      "neutral": 0.93994140625,
+      "contradiction": 0.042144775390625
+    },
+    {
+      "chunk_id": "AVD-0381_ans2",
+      "text": "No, he was visiting the United Auto Workers (UAW) Region 1 headquarters in Warren, Michigan,",
+      "char_count": 92,
+      "word_count": 15,
+      "source_name": "https://web.archive.org/web/20210119215333/https://www.youtube.com/watch?v=kL6fVdVVuBs",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.17293420433998108,
+      "entailment": 0.0002237558364868164,
+      "neutral": 0.006378173828125,
+      "contradiction": 0.9931640625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2339.73
+}

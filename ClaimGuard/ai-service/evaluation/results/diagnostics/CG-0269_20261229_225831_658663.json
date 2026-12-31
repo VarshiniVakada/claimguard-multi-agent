@@ -1,0 +1,20 @@
+{
+  "case_id": "CG-0269",
+  "expected_label": "INSUFFICIENT",
+  "complaint_text": "I ordered a kitchen appliance from OrbitKart India for ₹45999 in Bengaluru. The order was delivered on 2026-02-23. I reported that the refund amount was lower than the amount paid. I am requesting a reconciliation of the amount paid and amount refunded.",
+  "evidence": [
+    {
+      "evidence_id": "0269-E1",
+      "file_name": "purchase_invoice.txt",
+      "evidence_type": "Purchase invoice",
+      "evidence_text": "Invoice CGORD430211. Seller: OrbitKart India. Item: kitchen appliance. Amount: INR 45999. Date: 2025-01-20."
+    },
+    {
+      "evidence_id": "0269-E2",
+      "file_name": "consumer_statement.txt",
+      "evidence_type": "Consumer statement",
+      "evidence_text": "Consumer reports: the refund amount was lower than the amount paid. No photograph, service report, return receipt or other issue-specific corroboration supplied."
+    }
+  ],
+  "error": "URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0029",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Pogba Has Quit The French National Team Over Macron's Remarks on Islam.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0029_ans2",
+      "text": "Paul Pogba has dispelled reports from the Middle East suggesting he was quitting the France national team after recent comments from president Emmanuel Macron",
+      "char_count": 158,
+      "word_count": 24,
+      "source_name": "https://www.mirror.co.uk/sport/football/news/breaking-man-utd-star-paul-22904740",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8319430947303772,
+      "entailment": 0.0008034706115722656,
+      "neutral": 0.01047515869140625,
+      "contradiction": 0.98876953125
+    },
+    {
+      "chunk_id": "AVD-0029_ans1",
+      "text": "Paul Pogba is NOT quitting international football as a retaliation to statements by French president Emmanuel Macron alleging that Islam was the source of international terrorism.",
+      "char_count": 179,
+      "word_count": 26,
+      "source_name": "https://www.dailymail.co.uk/sport/sportsnews/article-8879445/Paul-Pogba-QUIT-France-duty-Macron-said-Islam-source-international-terrorism.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8310436010360718,
+      "entailment": 0.0003120899200439453,
+      "neutral": 0.0017404556274414062,
+      "contradiction": 0.998046875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1377.07
+}

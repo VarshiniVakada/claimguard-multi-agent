@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0141",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Charlotta Bass was the first Black woman to run for vice president in 1952",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0141_ans2",
+      "text": "in 1952, she became the vice presidential candidate for the Progressive Party, on the ticket alongside lawyer Vincent Hallinan.",
+      "char_count": 127,
+      "word_count": 19,
+      "source_name": "https://www.aaihs.org/charlotta-bass-for-vice-president-americas-two-parties-and-the-black-vote/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5133825540542603,
+      "entailment": 0.0007944107055664062,
+      "neutral": 0.99853515625,
+      "contradiction": 0.00046062469482421875
+    },
+    {
+      "chunk_id": "AVD-0141_ans1",
+      "text": "Charlotta Amanda Spears Bass was an American educator, newspaper publisher-editor, and civil rights activist. She also focused on various other issues such as housing rights, voting rights, and labor rights, as well as police brutality and harassment.",
+      "char_count": 251,
+      "word_count": 37,
+      "source_name": "http://www.myblackhistory.net/Charlotta_Bass.htm",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.41371384263038635,
+      "entailment": 0.00027871131896972656,
+      "neutral": 0.0748291015625,
+      "contradiction": 0.9248046875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1820.31
+}

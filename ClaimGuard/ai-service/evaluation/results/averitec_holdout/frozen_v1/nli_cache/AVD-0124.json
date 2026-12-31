@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0124",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "From 8th October the UK government will combine weekly flu and covid reports.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0124_ans1",
+      "text": "Public Health England reports both Covid 19 and influenza statistics in a single report",
+      "char_count": 87,
+      "word_count": 14,
+      "source_name": "https://web.archive.org/web/20210224053252/https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/925324/Weekly_Flu_and_COVID-19_report_W41_FINAL.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7127222418785095,
+      "entailment": 0.00136566162109375,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0008397102355957031
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 809.62
+}

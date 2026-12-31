@@ -1,0 +1,52 @@
+{
+  "case_id": "AVD-0367",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 5324.78,
+  "ollama_ms": 11168.09,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "They become the enemy."
+      },
+      {
+        "id": "E2",
+        "quote": "They become the enemy."
+      },
+      {
+        "id": "E3",
+        "quote": "They become the enemy."
+      }
+    ],
+    "opposing": [],
+    "reason": "While the quotes suggest Biden uses the phrase 'become the enemy' in a context that could make communities uneasy, they do not directly state he called law enforcement the enemy."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "They become the enemy."
+    },
+    {
+      "id": "E2",
+      "quote": "They become the enemy."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 573,
+    "eval_count": 94,
+    "total_duration": 9129172100,
+    "done_reason": "stop"
+  }
+}

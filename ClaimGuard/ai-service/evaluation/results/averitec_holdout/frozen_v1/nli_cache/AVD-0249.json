@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0249",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Sadiq Khan faked getting the flu jab as the plastic cap was still on the needle.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0249_ans2",
+      "text": "1. Holding the syringe barrel in one hand (avoid holding the syringe plunger), unscrew the syringe cap by twisting it anticlockwise. 2. To attach the needle to the syringe, twist the needle clockwise into the syringe until you feel it lock (see picture). 3. Remove the needle protector, which on occasion can be a little stiff. 4. Administer the vaccine.",
+      "char_count": 354,
+      "word_count": 60,
+      "source_name": "https://www.medicines.org.uk/emc/product/3021/smpc#CLINICAL_PARTS",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3684818148612976,
+      "entailment": 0.00240325927734375,
+      "neutral": 0.90576171875,
+      "contradiction": 0.091796875
+    },
+    {
+      "chunk_id": "AVD-0249_ans1",
+      "text": "Flu kills an average of 8,000 people every year, and it can be particularly serious in older adults, very young children, and people with underlying health conditions. More people than ever are now eligible for the flu vaccine and 25 million people in England will be offered it for free by the NHS",
+      "char_count": 298,
+      "word_count": 53,
+      "source_name": "https://ukhsa.blog.gov.uk/2019/10/04/flu-vaccination-the-main-things-to-know-about-the-2019-programme/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2885217070579529,
+      "entailment": 0.00782012939453125,
+      "neutral": 0.9765625,
+      "contradiction": 0.015655517578125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2511.93
+}

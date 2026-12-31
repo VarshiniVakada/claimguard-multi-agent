@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0058",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "While serving as Town Supervisor on Grand Island, Nebraska, US Nate McMurray voted to raise taxes on homeowners.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0058_ans1",
+      "text": "Grand Island raised its tax levy on November 8th 2018",
+      "char_count": 53,
+      "word_count": 10,
+      "source_name": "https://web.archive.org/web/20220322021746/https://buffalonews.com/news/local/grand-island-raises-tax-levy-for-2020-by-3-5-stays-within-tax-cap/article_e8bd1aa5-7de9-5181-bb5a-494ab4ecfb52.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4911026954650879,
+      "entailment": 0.00220489501953125,
+      "neutral": 0.99755859375,
+      "contradiction": 0.00036454200744628906
+    },
+    {
+      "chunk_id": "AVD-0058_ans3",
+      "text": "A Public Hearing was held on Thursday, November 8, 2018 at 7:00p.m. for the purpose of hearing anyone who wants to comment on the proposed 2019 Town of Grand Island budget. Supervisor Nate McMurray closed the Public Hearing.",
+      "char_count": 224,
+      "word_count": 38,
+      "source_name": "https://ecode360.com/documents/GR0053/public/466406368.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.35713037848472595,
+      "entailment": 0.0003952980041503906,
+      "neutral": 0.998046875,
+      "contradiction": 0.0017747879028320312
+    },
+    {
+      "chunk_id": "AVD-0058_ans2",
+      "text": "The 8th of November, 2018.",
+      "char_count": 26,
+      "word_count": 5,
+      "source_name": "https://ecode360.com/documents/GR0053/public/466406368.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.06450435519218445,
+      "entailment": 0.0009965896606445312,
+      "neutral": 0.9970703125,
+      "contradiction": 0.001739501953125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2556.88
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0229",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "At independence in 1960 Nigeria had a population of 45 million.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0229_ans1",
+      "text": "President Muhammadu Buhari’s independence day speech included claims about Nigeria’s historical and current population, the legacy of military rule, reduced government revenue and oil prices in other countries.",
+      "char_count": 210,
+      "word_count": 28,
+      "source_name": "https://web.archive.org/web/20210526202243/https://www.channelstv.com/2020/10/01/nigeria-at-60-president-buharis-independence-anniversary-speech-full-text/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5084832906723022,
+      "entailment": 0.0003972053527832031,
+      "neutral": 0.9990234375,
+      "contradiction": 0.00040030479431152344
+    },
+    {
+      "chunk_id": "AVD-0229_ans2",
+      "text": "45.1 million",
+      "char_count": 12,
+      "word_count": 2,
+      "source_name": "https://africacheck.org//sites/default/files/Copy-of-WUP2018-F03-Urban_Population.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.41732722520828247,
+      "entailment": 0.01244354248046875,
+      "neutral": 0.98193359375,
+      "contradiction": 0.005748748779296875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1418.16
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0009",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 1906.3,
+  "ollama_ms": 11732.68,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The counting will take time and is not done by the end of election day."
+      },
+      {
+        "id": "E2",
+        "quote": "Vote-by-mail ballots that are mailed must be postmarked on or before Election Day and received by your county elections office no later than 7 days after Election Day."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish all material facts, specifically the claim about weeks after November 3."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The counting will take time and is not done by the end of election day."
+    },
+    {
+      "id": "E2",
+      "quote": "Vote-by-mail ballots that are mailed must be postmarked on or before Election Day and received by your county elections office no later than 7 days after Election Day."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 404,
+    "eval_count": 103,
+    "total_duration": 9691649200,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0212",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "At independence, Nigeria had a population of 45 million.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0212_ans2",
+      "text": "Data from the World Bank and the UN’s department of economic and social affairs shows Nigeria’s population was 45.1 million in 1960.",
+      "char_count": 132,
+      "word_count": 22,
+      "source_name": "https://web.archive.org/web/20210511224215/https://www.un.org/development/desa/pd/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7829840183258057,
+      "entailment": 0.043609619140625,
+      "neutral": 0.92626953125,
+      "contradiction": 0.0301513671875
+    },
+    {
+      "chunk_id": "AVD-0212_ans1",
+      "text": "1960",
+      "char_count": 4,
+      "word_count": 1,
+      "source_name": "https://www.thecable.ng/nigeria-is-60-here-are-those-whose-labour-led-to-independence",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.12322602421045303,
+      "entailment": 0.0009465217590332031,
+      "neutral": 0.998046875,
+      "contradiction": 0.0010013580322265625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1477.12
+}

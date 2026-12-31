@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0175",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Wearing face masks leads to permanent neurological damage, especially in children.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0175_ans1",
+      "text": "“The prolonged use of medical masks can be uncomfortable. However, it does not lead to CO2 intoxication nor oxygen deficiency,” WHO says on its website.",
+      "char_count": 152,
+      "word_count": 25,
+      "source_name": "https://web.archive.org/web/20210322224953/https://www.who.int/images/default-source/health-topics/coronavirus/myth-busters/mythbuster-masks",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6522442102432251,
+      "entailment": 4.6253204345703125e-05,
+      "neutral": 0.0012493133544921875,
+      "contradiction": 0.99853515625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 937.48
+}

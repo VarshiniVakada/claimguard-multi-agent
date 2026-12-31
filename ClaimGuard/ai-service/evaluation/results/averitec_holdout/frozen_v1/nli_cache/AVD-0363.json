@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0363",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Netflix CEO Reed Hastings was arrested by the FBI on child porn charges.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0363_ans1",
+      "text": "Law enforcement officials said that there was no arrest and the rumour was published by a fringe news site, where it has since been removed.",
+      "char_count": 140,
+      "word_count": 25,
+      "source_name": "https://www.boomlive.in/world/posts-claiming-netflix-ceo-was-arrested-for-child-pornography-are-false-9919",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3364708423614502,
+      "entailment": 3.6597251892089844e-05,
+      "neutral": 0.00115203857421875,
+      "contradiction": 0.9990234375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 888.88
+}

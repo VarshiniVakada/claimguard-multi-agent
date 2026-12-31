@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0069",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "Joe Biden said 'If Your 8-Year-Old Child Says They Want To Be Transgender, They Have A Right To Transition'.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0069_ans1",
+      "text": "Pastor Greg Locke is the Founding and Lead Pastor of Global Vision Bible Church in Mount Juliet, Tennessee, just outside Nashville. The social media firebrand is the author of the #1 Bestselling Spiritual Warfare Series and is the host of the top-rated podcast, On Point with Pastor Greg Locke. He has a Bachelor’s Degree in Biblical Studies, a Master’s Degree in Revival History, and is a popular revivalist and speaker in churches and political circles alike. The Lord has blessed him with one of the largest social media platforms in the nation, and Global Vision has the most broad-reaching livestream ministry in the world.",
+      "char_count": 628,
+      "word_count": 104,
+      "source_name": "https://www.amazon.com/REVIVAL-Pastor-Greg-Locke/dp/1735846279",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.04282563924789429,
+      "entailment": 0.00324249267578125,
+      "neutral": 0.98974609375,
+      "contradiction": 0.0071868896484375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2407.58
+}

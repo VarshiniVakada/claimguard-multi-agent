@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0368",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Muslim candidates are allowed more attempts at the UPCS (i.e. Union Public Service Commission for recruitment to higher Civil Services of the Government of India) exam than others",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0368_ans1",
+      "text": "Every candidate appearing for the examination, who is otherwise eligible, shall be permitted six attempts (two more than earlier four),\" said a notification issued by UPSC for the Civil Services Examination, 2014.",
+      "char_count": 213,
+      "word_count": 32,
+      "source_name": "https://economictimes.indiatimes.com/industry/services/education/upsc-introduces-2-more-attempts-for-civil-services-aspirants/articleshow/35880029.cms?from=mdr",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5892142653465271,
+      "entailment": 0.0016641616821289062,
+      "neutral": 0.99609375,
+      "contradiction": 0.002201080322265625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1284.14
+}

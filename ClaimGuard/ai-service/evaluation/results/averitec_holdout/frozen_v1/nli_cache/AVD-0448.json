@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0448",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "A virus can easily pass through a mask.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0448_ans1",
+      "text": "Surgical masks have a filtering capacity for 90 percent of microorganisms, including (the virus). For FFP2 masks used in intensive care, this capacity increases to 98 percent, 99 percent. For fabric masks, it is lower, estimated to be between 50 percent and 70 percent. This is confirmed by guidelines set out by the Canadian government for the production of masks and respirators.",
+      "char_count": 381,
+      "word_count": 62,
+      "source_name": "https://web.archive.org/web/20210512184610/https://buyandsell.gc.ca/specifications-for-COVID-19-products#200",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5095216035842896,
+      "entailment": 0.0684814453125,
+      "neutral": 0.1942138671875,
+      "contradiction": 0.7373046875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1384.6
+}

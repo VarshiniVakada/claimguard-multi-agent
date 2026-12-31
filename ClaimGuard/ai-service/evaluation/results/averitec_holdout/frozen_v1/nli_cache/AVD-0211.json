@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0211",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "There was a 40% drop in oil prices in Nigeria.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0211_ans2",
+      "text": "There are oil price fluctuation in Nigeria, which also impact Nigeria's economy.",
+      "char_count": 80,
+      "word_count": 12,
+      "source_name": "https://www.intechopen.com/chapters/73798",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7254656553268433,
+      "entailment": 0.00030231475830078125,
+      "neutral": 0.99951171875,
+      "contradiction": 0.0004220008850097656
+    },
+    {
+      "chunk_id": "AVD-0211_ans1",
+      "text": "According to data from July 2020 from the Nigerian National Petroleum Corporation, monthly average prices decreased 73% from January to April 2020.",
+      "char_count": 147,
+      "word_count": 22,
+      "source_name": "https://web.archive.org/web/20210405033525/https://nnpcgroup.com/NNPCDocuments/Performance%20Data/FullReports/NNPC%20Monthly%20Financial%20and%20Operations%20Report%20for%20the%20Month%20of%20July%202020.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.699684739112854,
+      "entailment": 0.018768310546875,
+      "neutral": 0.06982421875,
+      "contradiction": 0.91162109375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 313643.45
+}

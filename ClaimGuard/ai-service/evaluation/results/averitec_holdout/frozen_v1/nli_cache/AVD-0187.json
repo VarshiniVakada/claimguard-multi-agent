@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0187",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "A picture of a man with UP Chief Minister Yogi Adityanath shared with a claim that he is the father of rape accused Sandeep Thakur in the Hathras case.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0187_ans1",
+      "text": "Many sources identify the man, but these are other fact-checking resources and so are not acceptable in this project.",
+      "char_count": 117,
+      "word_count": 19,
+      "source_name": "https://www.altnews.in/bjp-leader-accused-in-a-different-rape-case-claimed-to-be-father-of-hathras-accused/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3629201054573059,
+      "entailment": 0.002964019775390625,
+      "neutral": 0.9833984375,
+      "contradiction": 0.01363372802734375
+    },
+    {
+      "chunk_id": "AVD-0187_ans2",
+      "text": "But I have only been able to find other fact-checking organisations-these sources are not accepted in this project.",
+      "char_count": 115,
+      "word_count": 18,
+      "source_name": "https://www.altnews.in/bjp-leader-accused-in-a-different-rape-case-claimed-to-be-father-of-hathras-accused/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.14401261508464813,
+      "entailment": 0.018157958984375,
+      "neutral": 0.89013671875,
+      "contradiction": 0.09173583984375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1636.62
+}

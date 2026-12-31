@@ -1,0 +1,35 @@
+{
+  "case_id": "AVD-0091",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 3015.64,
+  "ollama_ms": 9569.47,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "\"Rape Is A Part Of Indian Culture And It Can't Be Stopped\""
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the exact quote as stated in the claim."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 445,
+    "eval_count": 58,
+    "total_duration": 7497681700,
+    "done_reason": "stop"
+  }
+}

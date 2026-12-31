@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0486",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2273.28,
+  "ollama_ms": 15105.32,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E3",
+        "quote": "He said exactly what is claimed at the 2020 RNC (republican national convention) in his speech."
+      },
+      {
+        "id": "E1",
+        "quote": "Trump signed four executive orders on July 24, 2020, to lower prescription drug prices."
+      },
+      {
+        "id": "E2",
+        "quote": "Trump signed four executive orders on July 24, 2020, that are aimed at lowering prescription drug prices."
+      }
+    ],
+    "opposing": [],
+    "reason": ""
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E3",
+      "quote": "He said exactly what is claimed at the 2020 RNC (republican national convention) in his speech."
+    },
+    {
+      "id": "E1",
+      "quote": "Trump signed four executive orders on July 24, 2020, to lower prescription drug prices."
+    },
+    {
+      "id": "E2",
+      "quote": "Trump signed four executive orders on July 24, 2020, that are aimed at lowering prescription drug prices."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 437,
+    "eval_count": 112,
+    "total_duration": 13069292000,
+    "done_reason": "stop"
+  }
+}

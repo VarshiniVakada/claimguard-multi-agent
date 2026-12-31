@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0446",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Masks lower immune systems.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0446_ans2",
+      "text": "Face masks help to limit contact with infectious droplets which carry pathogens. However, the material used for face masks are still porous enough to allow gas molecules, such as carbon dioxide and oxygen, to pass through, and do not significantly impair gas exchange to the point of causing hypercapnia. No scientific evidence supports the claim that the use of face masks weakens the immune system.",
+      "char_count": 400,
+      "word_count": 65,
+      "source_name": "https://healthfeedback.org/claimreview/wearing-face-masks-does-not-cause-hypercapnia-or-affect-the-immune-system/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6583725214004517,
+      "entailment": 0.0022945404052734375,
+      "neutral": 0.008453369140625,
+      "contradiction": 0.9892578125
+    },
+    {
+      "chunk_id": "AVD-0446_ans1",
+      "text": "When your immune system doesn't work the way it should, it's called an immune system disorder. You may: Be born with a weak immune system. This is called primary immune deficiency. Get a disease that weakens your immune system. This is called acquired immune deficiency. Have an immune system that is too active. This may happen with an allergic reaction. Have an immune system that turns against you. This is called autoimmune disease.",
+      "char_count": 436,
+      "word_count": 73,
+      "source_name": "https://www.urmc.rochester.edu/encyclopedia/content.aspx?ContentID=123&ContentTypeID=134",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.34427136182785034,
+      "entailment": 0.01074981689453125,
+      "neutral": 0.916015625,
+      "contradiction": 0.0731201171875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2640.14
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0238",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "The alleged concerns of the United States over Cuba's cooperation, in this case about the ‘More Doctors’ program, are neither legitimate nor pertinent to be discussed at PAHO [Pan American Health Organization].",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0238_ans2",
+      "text": "USA asked how “the programme came to be the middleman in a scheme to exploit Cuban medical workers in Brazil,” why the group sent $1.3 billion to Cuba, why it didn’t seek the approval from its executive council for involvement in the Brazilian program, and what PAHO did with $75 million it collected from Mais Medicos.",
+      "char_count": 319,
+      "word_count": 56,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.6411172151565552,
+      "entailment": 0.0390625,
+      "neutral": 0.78076171875,
+      "contradiction": 0.1802978515625
+    },
+    {
+      "chunk_id": "AVD-0238_ans1",
+      "text": "The new legislation seeks to strengthen accountability for the Cuban regime’s documented human trafficking and exploitation of Cuban doctors, nurses, and other medical professionals through overseas medical missions.",
+      "char_count": 216,
+      "word_count": 28,
+      "source_name": "https://web.archive.org/web/20210319020517/https://www.foreign.senate.gov/press/ranking/release/menendez-rubio-unveil-new-effort-to-combat-trafficking-of-cuban-doctors",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5737429857254028,
+      "entailment": 0.0006785392761230469,
+      "neutral": 0.0136871337890625,
+      "contradiction": 0.98583984375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3067.25
+}

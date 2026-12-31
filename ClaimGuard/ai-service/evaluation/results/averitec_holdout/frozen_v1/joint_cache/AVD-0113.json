@@ -1,0 +1,54 @@
+{
+  "case_id": "AVD-0113",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2323.97,
+  "ollama_ms": 14890.85,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "White average wealth ($929,800), which is more influenced by very rich families and does not characterize the typical experience, is 6.7 times greater than Black average wealth ($138,100)."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "At $171,000, the net worth of a typical white family is nearly ten times greater than that of a Black family ($17,150) in 2016."
+      },
+      {
+        "id": "E3",
+        "quote": ""
+      }
+    ],
+    "reason": "Evidence does not establish all material facts, as the claim specifies "
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "White average wealth ($929,800), which is more influenced by very rich families and does not characterize the typical experience, is 6.7 times greater than Black average wealth ($138,100)."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "At $171,000, the net worth of a typical white family is nearly ten times greater than that of a Black family ($17,150) in 2016."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 439,
+    "eval_count": 132,
+    "total_duration": 12846179200,
+    "done_reason": "stop"
+  }
+}

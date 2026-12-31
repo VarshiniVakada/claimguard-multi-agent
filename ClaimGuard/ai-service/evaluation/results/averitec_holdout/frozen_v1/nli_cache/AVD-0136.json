@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0136",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "No one lost their health care because of the Wellmark and Iowa Farm Bureau Health Plan Bill.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0136_ans1",
+      "text": "There is at least 1 anonymous complaint (not verified) of the Farm Bureau threatening to revoke the person's health insurance due to undisclosed preexisting conditions.",
+      "char_count": 168,
+      "word_count": 25,
+      "source_name": "https://web.archive.org/web/20201103105722/https://www.bbb.org/us/ia/west-des-moines/profile/insurance-services-office/farm-bureau-financial-services-0664-101127/complaints",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4386320412158966,
+      "entailment": 9.769201278686523e-05,
+      "neutral": 0.0013170242309570312,
+      "contradiction": 0.99853515625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1141.12
+}

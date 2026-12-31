@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0104",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 6685.87,
+  "ollama_ms": 8935.94,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "The claim about nominating a full third of The United Supreme Court is not supported by the evidence, which only mentions federal appeals judges and does not provide information about the Supreme Court."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 727,
+    "eval_count": 56,
+    "total_duration": 6904661000,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0056",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Generally the deaths from Covid-19 are still pretty flat because we've flattened the curve.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0056_ans1",
+      "text": "The graph shows there is an increase in death rate",
+      "char_count": 50,
+      "word_count": 10,
+      "source_name": "https://web.archive.org/web/20210301024135/https://www.dhs.wisconsin.gov/covid-19/deaths.htm",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.44197550415992737,
+      "entailment": 0.0004220008850097656,
+      "neutral": 0.0254058837890625,
+      "contradiction": 0.97412109375
+    },
+    {
+      "chunk_id": "AVD-0056_ans2",
+      "text": "There was an increase of 917 from the 1st of September and the 1st of November",
+      "char_count": 78,
+      "word_count": 16,
+      "source_name": "https://web.archive.org/web/20210301024135/https://www.dhs.wisconsin.gov/covid-19/deaths.htm",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.14412187039852142,
+      "entailment": 0.005359649658203125,
+      "neutral": 0.96142578125,
+      "contradiction": 0.03338623046875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1629.51
+}

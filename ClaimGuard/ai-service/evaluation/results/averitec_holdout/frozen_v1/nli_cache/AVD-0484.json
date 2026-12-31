@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0484",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "Donald Trump said \"We have spent nearly $2.5 trillion on completely rebuilding our military, which was very badly depleted when I took office.\"",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0484_ans1",
+      "text": "Figure 1. Department of Defense Budget $ in billions FY 2017 Actuals FY 2018 Actuals FY 2019 Enacted FY 2020 Request Base 523.5 599.6 616.1 544.5 Overseas Contingency Operations 82.5 65.2 68.8 66.7 OCO for Base -- -- -- 97.9 Emergency -- 5.8 -- 9.2 Total 606.0 670.6 685.0 718.3",
+      "char_count": 278,
+      "word_count": 50,
+      "source_name": "https://comptroller.defense.gov/Portals/45/Documents/defbudget/fy2020/fy2020_Budget_Request_Overview_Book.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4753243923187256,
+      "entailment": 0.02447509765625,
+      "neutral": 0.9287109375,
+      "contradiction": 0.047027587890625
+    },
+    {
+      "chunk_id": "AVD-0484_ans2",
+      "text": "606 + 670.6 + 685 + 718.3 = 2679.9 billion.",
+      "char_count": 43,
+      "word_count": 10,
+      "source_name": "https://comptroller.defense.gov/Portals/45/Documents/defbudget/fy2020/fy2020_Budget_Request_Overview_Book.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2580915689468384,
+      "entailment": 0.0036563873291015625,
+      "neutral": 0.984375,
+      "contradiction": 0.011749267578125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3358.19
+}

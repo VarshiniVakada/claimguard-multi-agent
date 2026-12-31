@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0223",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Today, Nigeria grapples with multiple challenges with a population exceeding 200 million.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0223_ans3",
+      "text": "situation of hunger in the world. More than three million people in the region have been forced out of their homes. Aid agencies can only reach many of the refugee camps by helicopter - the streets are very insecure. Oxfam workers accuse the army of doing nothing in the region instead of securing access roads for aid agencies. 2. Economic slump The fight against Boko Haram is costing Buhari a lot of money and it is running out. The price of oil has gone down by half since mid 2014, likewise oil production has sunk drastically due to sabotage by rebels in the Niger Delta - Buhari's next problem. Although Nigeria is the eighth largest oil produ",
+      "char_count": 650,
+      "word_count": 117,
+      "source_name": "https://www.dw.com/en/nigeria-buharis-biggest-challenges/a-36048646",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4911978244781494,
+      "entailment": 0.09423828125,
+      "neutral": 0.90185546875,
+      "contradiction": 0.003955841064453125
+    },
+    {
+      "chunk_id": "AVD-0223_ans2",
+      "text": "circumstances the 21 Chibok schoolgirls were released on Thursday. According to local sources, the girls were swapped for Boko Haram prisoners. The Nigerian government has denied this. Over two years ago, Boko Haram kidnapped 276 Nigerian schoolgirls from Chibok. The Chibok girls became a symbol of the Boko Haram terror. Although the Nigerian military was able to claw back territory from from Boko Haram, Buhari has been under criticism, because he wasn't - until this week - able to free any of the girls. And in the northeastern part of the country, the population still faces a humanitarian crisis because of Boko Haram. UNICEF workers are referring to the worst situation of hunger in the world. More than three million people in the region have been forced out of their",
+      "char_count": 777,
+      "word_count": 130,
+      "source_name": "https://www.dw.com/en/nigeria-buharis-biggest-challenges/a-36048646",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.43010449409484863,
+      "entailment": 0.363525390625,
+      "neutral": 0.62744140625,
+      "contradiction": 0.00888824462890625
+    },
+    {
+      "chunk_id": "AVD-0223_ans4",
+      "text": "The largest increases in urban population are expected in the following countries: India, China, Nigeria, the United States and Indonesia. Over the next four decades, India will add another 497 million to its urban population, China – 341 million, Nigeria – 200 million, the US – 103 million, and Indonesia – 92 million.",
+      "char_count": 320,
+      "word_count": 53,
+      "source_name": "https://news.un.org/en/story/2012/04/408132",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.41401028633117676,
+      "entailment": 0.017364501953125,
+      "neutral": 0.98046875,
+      "contradiction": 0.002216339111328125
+    },
+    {
+      "chunk_id": "AVD-0223_ans1",
+      "text": "Terrorism, economic crisis, corruption - Nigeria’s President Muhammadu Buhari will be taking some issues with him on his trip to Berlin. What are the five major challenges Buhari is facing? An overview. 1. Islamist terrorist group Boko Haram He promised to defeat the islamist terror group Boko Haram. Since his election in March 2015, Buhari has been able to curb the influence of the Islamist extremists. But although the president in December 2015 said that Boko Haram was \"technically defeated,\" the islamists continue to attack. The terrorist group is said to be responsible for an attack in Maiduguri on Wednesday that left eight people dead. Still unclear is under what circumstances the 21 Chibok schoolgirls were released on Thursday. According to local sources, the girls were swapped for Boko Haram",
+      "char_count": 809,
+      "word_count": 130,
+      "source_name": "https://www.dw.com/en/nigeria-buharis-biggest-challenges/a-36048646",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3993294835090637,
+      "entailment": 0.00405120849609375,
+      "neutral": 0.99560546875,
+      "contradiction": 0.0004718303680419922
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 8421.28
+}

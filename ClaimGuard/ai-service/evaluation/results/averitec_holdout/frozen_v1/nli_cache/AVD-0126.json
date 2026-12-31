@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0126",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "The gross domestic product (GDP) figure in Nigeria for 2020 has decreased from the figure for 2019.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0126_ans2",
+      "text": "Nigeria’s economy contracted by 6.1% year on year in the second quarter of 2020 (-6.1% from 2019)",
+      "char_count": 97,
+      "word_count": 17,
+      "source_name": "https://qz.com/africa/1895582/nigeria-economy-gdp-drops-6-1-percent-in-q2-2020/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5961614847183228,
+      "entailment": 0.98974609375,
+      "neutral": 0.00894927978515625,
+      "contradiction": 0.0013628005981445312
+    },
+    {
+      "chunk_id": "AVD-0126_ans1",
+      "text": "The overall GDP in 2019 indicated a real growth of 2.27%",
+      "char_count": 56,
+      "word_count": 11,
+      "source_name": "https://www.vanguardngr.com/2020/02/nigerias-gdp-grows-by-2-27-in-q4-2019/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.43939197063446045,
+      "entailment": 0.0010614395141601562,
+      "neutral": 0.9970703125,
+      "contradiction": 0.001659393310546875
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 1440.54
+}

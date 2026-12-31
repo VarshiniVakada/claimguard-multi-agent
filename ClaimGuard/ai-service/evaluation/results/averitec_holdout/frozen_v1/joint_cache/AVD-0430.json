@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0430",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 6164.25,
+  "ollama_ms": 7899.31,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Claim about a specific Pakistani website being hacked by an Indian cyber group to wish Pawan Kalyan a Happy Birthday is not supported by the evidence, which only mentions hacking of Pakistani websites in general and congratulating Pakistan on Independence Day."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 630,
+    "eval_count": 67,
+    "total_duration": 5836521000,
+    "done_reason": "stop"
+  }
+}

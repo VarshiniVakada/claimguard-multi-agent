@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0342",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 5604.79,
+  "ollama_ms": 29599.3,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E2",
+        "quote": "Similarly, Rajput regiment has Rajputs, Gurjars and Muslims."
+      },
+      {
+        "id": "E3",
+        "quote": "1. Punjab Regiment 2. Madras Regiment 3. Maratha Light Infantry 4. Rajputana Rifles 5. Rajput Regiment 6. Jat Regiment 7. Sikh Regiment 8. Sikh Light Infantry 9. Dogra Regiment 10. Garhwal Rifles 11. Kumaon Regiment 12. Assam Regiment 13. Bihar Regiment 14. Jammu & Kashmir Rifles 15. Jammu & Kashmir Light Infantry 16. Naga Regiment 17. 1 Gorkha Rifles 18. 3 Gorkha Rifles 19. 4 Gorkha Rifles 20. 5 Gorkha Rifles 21. 8 Gorkha Rifles 22. 9 Gorkha Rifles 23. 11 Gorkha Rifles 24. Ladakh Scouts 25. Arunachal Scouts"
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim's material component about a specific regiment refusing to fight is directly contradicted by the existence of multiple regiments with Muslim members."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "Similarly, Rajput regiment has Rajputs, Gurjars and Muslims."
+    },
+    {
+      "id": "E3",
+      "quote": "1. Punjab Regiment 2. Madras Regiment 3. Maratha Light Infantry 4. Rajputana Rifles 5. Rajput Regiment 6. Jat Regiment 7. Sikh Regiment 8. Sikh Light Infantry 9. Dogra Regiment 10. Garhwal Rifles 11. Kumaon Regiment 12. Assam Regiment 13. Bihar Regiment 14. Jammu & Kashmir Rifles 15. Jammu & Kashmir Light Infantry 16. Naga Regiment 17. 1 Gorkha Rifles 18. 3 Gorkha Rifles 19. 4 Gorkha Rifles 20. 5 Gorkha Rifles 21. 8 Gorkha Rifles 22. 9 Gorkha Rifles 23. 11 Gorkha Rifles 24. Ladakh Scouts 25. Arunachal Scouts"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 623,
+    "eval_count": 266,
+    "total_duration": 27561171900,
+    "done_reason": "stop"
+  }
+}

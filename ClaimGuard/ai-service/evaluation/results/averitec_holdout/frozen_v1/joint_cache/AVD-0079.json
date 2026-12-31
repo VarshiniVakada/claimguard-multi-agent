@@ -1,0 +1,58 @@
+{
+  "case_id": "AVD-0079",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 3276.32,
+  "ollama_ms": 12264.85,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Pizzagate was a widely discredited news story which linked Hilary Clinton’s presidential campaign with a fictional human trafficking ring."
+      },
+      {
+        "id": "E2",
+        "quote": "Let me state unequivocally: these stories are completely and entirely false, and there is no basis in fact to any of them."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "What happened today demonstrates that promoting false and reckless conspiracy theories comes with consequences."
+      }
+    ],
+    "reason": "Evidence directly refutes a material component of the claim, specifically the existence of a child sex-trafficking ring."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Pizzagate was a widely discredited news story which linked Hilary Clinton’s presidential campaign with a fictional human trafficking ring."
+    },
+    {
+      "id": "E2",
+      "quote": "Let me state unequivocally: these stories are completely and entirely false, and there is no basis in fact to any of them."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "What happened today demonstrates that promoting false and reckless conspiracy theories comes with consequences."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 475,
+    "eval_count": 136,
+    "total_duration": 10207267200,
+    "done_reason": "stop"
+  }
+}

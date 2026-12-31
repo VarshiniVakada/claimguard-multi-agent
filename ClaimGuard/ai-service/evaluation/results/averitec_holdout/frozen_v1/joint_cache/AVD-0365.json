@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0365",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 816.38,
+  "ollama_ms": 7580.57,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "There is neither evidence nor news reporting the claim to be true."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence directly refutes the claim, stating there is neither evidence nor news reporting the claim to be true."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "There is neither evidence nor news reporting the claim to be true."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 347,
+    "eval_count": 62,
+    "total_duration": 5564147300,
+    "done_reason": "stop"
+  }
+}

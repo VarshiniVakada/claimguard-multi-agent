@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0325",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "US Miami-Dade County Mayor Carlos Giminez kept his taxpayer-funded Mercedes-Benz after slashing $400 million in government jobs and spending.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0325_ans1",
+      "text": "J.C. Planas, an attorney for the Gimenez campaign and a former state legislator, told PolitiFact in a previous fact-check on June 20, 2011 that Gimenez was entitled to the same car allowances as all the commissioners. For the last year and a half, Gimenez drove a Mercedes-Benz ML and prior to that a Mercedes-Benz E320...Their salary is their benefits -- one of which is their car allowance. The fact-checking agency also stated that: Car allowances -- or the use of city-owned cars -- is one piece of an official's compensation package",
+      "char_count": 537,
+      "word_count": 91,
+      "source_name": "https://www.politifact.com/factchecks/2011/jun/20/accountability-project/miami-mayors-race-third-party-group-tries-tie-carl/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5680623650550842,
+      "entailment": 0.0169219970703125,
+      "neutral": 0.9755859375,
+      "contradiction": 0.007404327392578125
+    },
+    {
+      "chunk_id": "AVD-0325_ans2",
+      "text": "WHen he was a county commissioner, he has car allowance. He approved the cut of 400$ as county comssision official, not as mayor",
+      "char_count": 128,
+      "word_count": 23,
+      "source_name": "https://web.archive.org/web/20210310031315/https://www.politifact.com/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4509444236755371,
+      "entailment": 0.00662994384765625,
+      "neutral": 0.966796875,
+      "contradiction": 0.02679443359375
+    },
+    {
+      "chunk_id": "AVD-0325_ans3",
+      "text": "As mayor for the last nine years, Gimenez has not had a car allowance.",
+      "char_count": 70,
+      "word_count": 14,
+      "source_name": "https://web.archive.org/web/20210310031315/https://www.politifact.com/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.43149590492248535,
+      "entailment": 6.753206253051758e-05,
+      "neutral": 0.0012884140014648438,
+      "contradiction": 0.99853515625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 6037.75
+}

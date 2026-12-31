@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0331",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 2069.53,
+  "ollama_ms": 9370.86,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "some examples are Sacramento County opened 84 vote centers for the March primary, but has only secured 39 sites for the November election."
+      },
+      {
+        "id": "E2",
+        "quote": "state officials are encouraging vote-by-mail and sending every California voter a ballot"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish all material facts, specifically the intent behind the reduction in voting locations."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "some examples are Sacramento County opened 84 vote centers for the March primary, but has only secured 39 sites for the November election."
+    },
+    {
+      "id": "E2",
+      "quote": "state officials are encouraging vote-by-mail and sending every California voter a ballot"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 427,
+    "eval_count": 95,
+    "total_duration": 7345830000,
+    "done_reason": "stop"
+  }
+}

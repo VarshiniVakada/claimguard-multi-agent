@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0424",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "Sen. Martha McSally “supported a plan to turn Medicare into a voucher program and ‘shift costs’ onto seniors” and “even supported raising the retirement age.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0424_ans1",
+      "text": "Although McSally endorsed a move to a premium-support or voucher system in 2017, she voted against her party in 2015, when she supported a motion that instructed House conferees to prevent Medicare from becoming a voucher program.",
+      "char_count": 230,
+      "word_count": 37,
+      "source_name": "https://clerk.house.gov/Votes/2017557",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6847589015960693,
+      "entailment": 0.0008273124694824219,
+      "neutral": 0.97705078125,
+      "contradiction": 0.0220489501953125
+    },
+    {
+      "chunk_id": "AVD-0424_ans3",
+      "text": "Yes. In 2012 McSally said Social Security was unsustainable and needed measures to strengthen it for future generations.",
+      "char_count": 120,
+      "word_count": 18,
+      "source_name": "https://www.gvnews.com/elections/question/article_02354b6a-7e89-11e1-801f-001a4bcf887a.html?_ga=2.154024123.2058216465.1599409801-1261549759.1594155977",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.47976404428482056,
+      "entailment": 0.0010194778442382812,
+      "neutral": 0.99609375,
+      "contradiction": 0.002750396728515625
+    },
+    {
+      "chunk_id": "AVD-0424_ans2",
+      "text": "In 2012 McSally said Social Security was unsustainable and needed measures to strengthen it for future generations.",
+      "char_count": 115,
+      "word_count": 17,
+      "source_name": "https://www.gvnews.com/elections/question/article_02354b6a-7e89-11e1-801f-001a4bcf887a.html?_ga=2.154024123.2058216465.1599409801-1261549759.1594155977",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4224308133125305,
+      "entailment": 0.000980377197265625,
+      "neutral": 0.99609375,
+      "contradiction": 0.002864837646484375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2860.67
+}

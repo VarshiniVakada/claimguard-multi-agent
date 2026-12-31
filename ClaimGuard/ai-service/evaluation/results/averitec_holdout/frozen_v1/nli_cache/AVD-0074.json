@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0074",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "Chinese Diplomats Assault Taiwan Counterparts in Fiji",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0074_ans5",
+      "text": "- Taiwan accused the Chinese officials, - Chinese foreign ministry spokesman Zhao Lijian said Taiwan was attempting to cover up its misdeeds by blaming others",
+      "char_count": 158,
+      "word_count": 25,
+      "source_name": "https://web.archive.org/web/20210302115404/https://www.theguardian.com/world/2020/oct/19/taiwan-official-in-hospital-after-alleged-violent-attack-by-chinese-diplomats-in-fiji",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.546920895576477,
+      "entailment": 0.00371551513671875,
+      "neutral": 0.396728515625,
+      "contradiction": 0.599609375
+    },
+    {
+      "chunk_id": "AVD-0074_ans3",
+      "text": "They both attacked themselves according to the reports",
+      "char_count": 54,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20201129014717/https://apnews.com/article/international-news-china-taiwan-fiji-taipei-51b64b361844fee75db0d1922c2480e5",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3374869227409363,
+      "entailment": 0.0004954338073730469,
+      "neutral": 0.0103912353515625,
+      "contradiction": 0.9892578125
+    },
+    {
+      "chunk_id": "AVD-0074_ans4",
+      "text": "They both attacked each other according to the reports",
+      "char_count": 54,
+      "word_count": 9,
+      "source_name": "https://web.archive.org/web/20201129014717/https://apnews.com/article/international-news-china-taiwan-fiji-taipei-51b64b361844fee75db0d1922c2480e5",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3322533965110779,
+      "entailment": 0.016571044921875,
+      "neutral": 0.34130859375,
+      "contradiction": 0.64208984375
+    },
+    {
+      "chunk_id": "AVD-0074_ans2",
+      "text": "Both sides traded accusations about an incident on October 8, 2020",
+      "char_count": 66,
+      "word_count": 11,
+      "source_name": "https://web.archive.org/web/20201129014717/https://apnews.com/article/international-news-china-taiwan-fiji-taipei-51b64b361844fee75db0d1922c2480e5",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.24518105387687683,
+      "entailment": 0.004756927490234375,
+      "neutral": 0.6552734375,
+      "contradiction": 0.33984375
+    },
+    {
+      "chunk_id": "AVD-0074_ans1",
+      "text": "They both traded accusations about the incident on October 8, 2020",
+      "char_count": 66,
+      "word_count": 11,
+      "source_name": "https://web.archive.org/web/20201129014717/https://apnews.com/article/international-news-china-taiwan-fiji-taipei-51b64b361844fee75db0d1922c2480e5",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.230148583650589,
+      "entailment": 0.005157470703125,
+      "neutral": 0.65869140625,
+      "contradiction": 0.336181640625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2784.43
+}

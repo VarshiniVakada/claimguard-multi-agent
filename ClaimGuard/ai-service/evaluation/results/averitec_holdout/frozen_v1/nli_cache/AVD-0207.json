@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0207",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "There has been a 60% drop in government revenue in Nigeria.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0207_ans1",
+      "text": "No, There is not enough information. No answer could be found.",
+      "char_count": 62,
+      "word_count": 11,
+      "source_name": "https://tradingeconomics.com/nigeria/government-debt-to-gdp",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.16280746459960938,
+      "entailment": 0.00360870361328125,
+      "neutral": 0.98681640625,
+      "contradiction": 0.009429931640625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 863.78
+}

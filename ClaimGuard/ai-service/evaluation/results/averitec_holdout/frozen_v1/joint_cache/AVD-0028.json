@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0028",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2096.04,
+  "ollama_ms": 11875.44,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Sleeping under a bed net reduces the risk of man-vector contact as mosquitoes bite at night and is thus an effective preventive measure."
+      },
+      {
+        "id": "E2",
+        "quote": "Insecticides used for mosquito nets are not harmful to people, if used correctly."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes effectiveness of bed nets and safety of insecticide use."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Sleeping under a bed net reduces the risk of man-vector contact as mosquitoes bite at night and is thus an effective preventive measure."
+    },
+    {
+      "id": "E2",
+      "quote": "Insecticides used for mosquito nets are not harmful to people, if used correctly."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 423,
+    "eval_count": 92,
+    "total_duration": 9826335800,
+    "done_reason": "stop"
+  }
+}

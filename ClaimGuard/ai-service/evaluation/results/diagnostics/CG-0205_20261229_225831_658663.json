@@ -1,0 +1,20 @@
+{
+  "case_id": "CG-0205",
+  "expected_label": "INSUFFICIENT",
+  "complaint_text": "I ordered a desk lamp from Aarav Retail for ₹4999 in Visakhapatnam. The order was delivered on 2026-10-21. I reported that an accessory was missing. I am requesting a return or replacement review.",
+  "evidence": [
+    {
+      "evidence_id": "0205-E1",
+      "file_name": "purchase_invoice.txt",
+      "evidence_type": "Purchase invoice",
+      "evidence_text": "Invoice CGORD823395. Seller: Aarav Retail. Item: desk lamp. Amount: INR 4999. Date: 2025-09-18."
+    },
+    {
+      "evidence_id": "0205-E2",
+      "file_name": "consumer_statement.txt",
+      "evidence_type": "Consumer statement",
+      "evidence_text": "Consumer reports: an accessory was missing. No photograph, service report, return receipt or other issue-specific corroboration supplied."
+    }
+  ],
+  "error": "URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+}

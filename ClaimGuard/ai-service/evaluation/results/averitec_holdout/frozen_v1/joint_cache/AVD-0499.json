@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0499",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 3411.79,
+  "ollama_ms": 11192.74,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "FDA Issues Emergency Use Authorization for Convalescent Plasma as Potential Promising COVID–19 Treatment"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "They thought the study’s data to date was not strong enough to warrant an emergency approval."
+      }
+    ],
+    "reason": "Evidence on the effectiveness of convalescent plasma in treating COVID-19 is conflicting."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "FDA Issues Emergency Use Authorization for Convalescent Plasma as Potential Promising COVID–19 Treatment"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "They thought the study’s data to date was not strong enough to warrant an emergency approval."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 477,
+    "eval_count": 94,
+    "total_duration": 9165344900,
+    "done_reason": "stop"
+  }
+}

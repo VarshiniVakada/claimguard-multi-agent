@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0377",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Clinical trials of a vaccine against COVID-19 were paused",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0377_ans1",
+      "text": "AstraZeneca Oxford SARS-CoV-2 vaccine, AZD1222, COVID-19 vaccine trials temporarily paused",
+      "char_count": 90,
+      "word_count": 10,
+      "source_name": "https://web.archive.org/web/20210122215936/https://www.astrazeneca.com/media-centre/press-releases/2020/statement-on-astrazeneca-oxford-sars-cov-2-vaccine-azd1222-covid-19-vaccine-trials-temporary-pause.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7598127126693726,
+      "entailment": 0.99560546875,
+      "neutral": 0.00411224365234375,
+      "contradiction": 0.00045371055603027344
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 968.24
+}

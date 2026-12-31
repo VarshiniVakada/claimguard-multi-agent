@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0157",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 7329.65,
+  "ollama_ms": 8811.63,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "The claim requires evidence that the FBI spied on President Trump and Mike Pence's campaign, but the evidence only mentions the FBI's investigation into the Trump campaign and Carter Page, without mentioning Mike Pence's campaign."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 693,
+    "eval_count": 62,
+    "total_duration": 6779401500,
+    "done_reason": "stop"
+  }
+}

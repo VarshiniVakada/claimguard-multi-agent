@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0397",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Photo of three officers at the Indian Police Service who belong to the same family.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0397_ans1",
+      "text": "The left extreme person is shrut somwanshi. He is the the admin of @MemeUpsc page. The other two are his batchmates.",
+      "char_count": 116,
+      "word_count": 21,
+      "source_name": "https://web.archive.org/web/20200906181204/https://twitter.com/ByAshishKumar/status/1302670799250178048",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.27698540687561035,
+      "entailment": 0.0892333984375,
+      "neutral": 0.406494140625,
+      "contradiction": 0.50439453125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 969.71
+}

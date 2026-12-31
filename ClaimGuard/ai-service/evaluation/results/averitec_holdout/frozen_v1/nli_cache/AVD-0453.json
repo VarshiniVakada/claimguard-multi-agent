@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0453",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Republican Maine Sen. Susan Collins said of President Donald Trump, “Yes, I said that I wouldn’t endorse him but that doesn’t mean I don’t fully support him.”",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0453_ans1",
+      "text": "No record of this statement can be found,. but she refused to endorse Trump and came out in opposition to him over the summer. And over the weekend, after Trump’s sexually aggressive comments in a 2005 recording were published, she said he is “unsuitable for the presidency.”",
+      "char_count": 275,
+      "word_count": 47,
+      "source_name": "https://www.politico.com/story/2016/10/paul-lepage-susan-collins-229596",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.394411563873291,
+      "entailment": 0.00027751922607421875,
+      "neutral": 0.0040435791015625,
+      "contradiction": 0.99560546875
+    },
+    {
+      "chunk_id": "AVD-0453_ans4",
+      "text": "Flagging of false news may indeed have an effect on reducing false news sharing intentions by diminishing the credibility of misleading information.",
+      "char_count": 148,
+      "word_count": 22,
+      "source_name": "https://onlinelibrary.wiley.com/doi/abs/10.1002/poi3.214",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.15069416165351868,
+      "entailment": 0.00390625,
+      "neutral": 0.95751953125,
+      "contradiction": 0.038330078125
+    },
+    {
+      "chunk_id": "AVD-0453_ans3",
+      "text": "False Information. Checked by independent fact-checkers.",
+      "char_count": 56,
+      "word_count": 6,
+      "source_name": "https://web.archive.org/web/20200909204210/https://www.facebook.com/Stamm44/posts/10221503724635910",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.14462044835090637,
+      "entailment": 0.00475311279296875,
+      "neutral": 0.830078125,
+      "contradiction": 0.165283203125
+    },
+    {
+      "chunk_id": "AVD-0453_ans2",
+      "text": "A Facebook post",
+      "char_count": 15,
+      "word_count": 3,
+      "source_name": "https://web.archive.org/web/20200909204210/https://www.facebook.com/Stamm44/posts/10221503724635910",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1112416461110115,
+      "entailment": 0.0032672882080078125,
+      "neutral": 0.96435546875,
+      "contradiction": 0.032135009765625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4670.95
+}

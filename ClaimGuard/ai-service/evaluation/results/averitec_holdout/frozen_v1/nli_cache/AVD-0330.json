@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0330",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Minneapolis City Council has defunded the police.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0330_ans1",
+      "text": "No, Minneapolis Has Not ‘Defunded the Police’.",
+      "char_count": 46,
+      "word_count": 7,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.8383035659790039,
+      "entailment": 0.0003819465637207031,
+      "neutral": 0.0087890625,
+      "contradiction": 0.99072265625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 801.09
+}

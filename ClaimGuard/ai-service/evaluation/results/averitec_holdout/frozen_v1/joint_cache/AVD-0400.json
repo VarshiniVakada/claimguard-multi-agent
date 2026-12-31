@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0400",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1694.66,
+  "ollama_ms": 13411.22,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The “fake news alert” on the report published by Daily Trust that Sir Cranston ruled that Professor Osinbajo detected P&ID’s alleged fraud against Nigeria is misleading."
+      },
+      {
+        "id": "E1",
+        "quote": "The report is a genuine account of the judgment read by Sir Cranston."
+      },
+      {
+        "id": "E1",
+        "quote": "Sir Cranston mentioned unambiguously that Vice President Osinbajo described the P&ID transaction as ‘a fraud on the nation.’"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the claim that the Daily Trust report is fake news."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The “fake news alert” on the report published by Daily Trust that Sir Cranston ruled that Professor Osinbajo detected P&ID’s alleged fraud against Nigeria is misleading."
+    },
+    {
+      "id": "E1",
+      "quote": "The report is a genuine account of the judgment read by Sir Cranston."
+    },
+    {
+      "id": "E1",
+      "quote": "Sir Cranston mentioned unambiguously that Vice President Osinbajo described the P&ID transaction as ‘a fraud on the nation.’"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 433,
+    "eval_count": 139,
+    "total_duration": 11348137000,
+    "done_reason": "stop"
+  }
+}

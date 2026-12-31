@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0034",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "America went from 75,000 flu deaths last year in 2019 to almost 0 in 2020",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0034_ans1",
+      "text": "The U.S. Centers for Disease Control and Prevention (CDC) estimated 21,909 flu deaths during the 2019-2020 flu season,",
+      "char_count": 118,
+      "word_count": 18,
+      "source_name": "https://archive.ph/iA8lL",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7678554058074951,
+      "entailment": 0.1304931640625,
+      "neutral": 0.85205078125,
+      "contradiction": 0.0172882080078125
+    },
+    {
+      "chunk_id": "AVD-0034_ans4",
+      "text": "The cdc graph for flu death shows the line at 0 and going down, for 2020 through to 2021!",
+      "char_count": 89,
+      "word_count": 19,
+      "source_name": "https://web.archive.org/web/20210310020652im_/https://healthfeedback.org/wp-content/uploads/2020/10/recorded-number-flu-deaths.png",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7369509935379028,
+      "entailment": 0.004451751708984375,
+      "neutral": 0.99462890625,
+      "contradiction": 0.0008440017700195312
+    },
+    {
+      "chunk_id": "AVD-0034_ans3",
+      "text": "Flu season’ — as determined by elevated flu activity – also varies from season to season. During most seasons, activity begins to increase in October, most often peaks between December and February and can remain elevated into May.",
+      "char_count": 231,
+      "word_count": 38,
+      "source_name": "https://web.archive.org/web/20210308170503/https://www.cdc.gov/flu/weekly/overview.htm//",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4014846682548523,
+      "entailment": 0.0017061233520507812,
+      "neutral": 0.99365234375,
+      "contradiction": 0.004863739013671875
+    },
+    {
+      "chunk_id": "AVD-0034_ans2",
+      "text": "tweet was published during week 44 of the year (26 October to 1 November).",
+      "char_count": 74,
+      "word_count": 14,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.1359766125679016,
+      "entailment": 0.005374908447265625,
+      "neutral": 0.98974609375,
+      "contradiction": 0.004669189453125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3497.05
+}

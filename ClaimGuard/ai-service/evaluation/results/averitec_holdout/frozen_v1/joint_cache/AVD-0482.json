@@ -1,0 +1,45 @@
+{
+  "case_id": "AVD-0482",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1134.8,
+  "ollama_ms": 9547.52,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "\"I don't support defunding the police,\""
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "\"Yes, absolutely.\""
+      }
+    ],
+    "reason": "Evidence on same material fact (supporting defunding) conflicts with claim."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "\"I don't support defunding the police,\""
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 350,
+    "eval_count": 68,
+    "total_duration": 7517246200,
+    "done_reason": "stop"
+  }
+}

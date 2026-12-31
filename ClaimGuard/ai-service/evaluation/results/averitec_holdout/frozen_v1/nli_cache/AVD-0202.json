@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0202",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "U.S. President Donald Trump and his wife, First Lady Melania Trump, have tested positive for COVID-19",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0202_ans2",
+      "text": "Donald trump tweeted that he and first lady Melania had tested positive for Covid 19 on 1st October 2020",
+      "char_count": 104,
+      "word_count": 19,
+      "source_name": "https://web.archive.org/web/20210306163840im_/https://images-prod.misbar.com/articlebody/origin_l6isuymct.jpg",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8699115514755249,
+      "entailment": 0.98583984375,
+      "neutral": 0.01303863525390625,
+      "contradiction": 0.0011301040649414062
+    },
+    {
+      "chunk_id": "AVD-0202_ans1",
+      "text": "Donald trump tweeted that he had tested positive for Covid 19 on 1st October 2020",
+      "char_count": 81,
+      "word_count": 15,
+      "source_name": "https://web.archive.org/web/20210306163840im_/https://images-prod.misbar.com/articlebody/origin_l6isuymct.jpg",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7167184948921204,
+      "entailment": 0.0341796875,
+      "neutral": 0.94091796875,
+      "contradiction": 0.0251007080078125
+    },
+    {
+      "chunk_id": "AVD-0202_ans3",
+      "text": "The President's physician, Navy Cmdr. Dr. Sean Conley, wrote that he received confirmation of the positive tests on Thursday evening.",
+      "char_count": 133,
+      "word_count": 20,
+      "source_name": "https://web.archive.org/web/20210307032452mp_/https://www.cnn.com/2020/10/01/politics/hope-hicks-positive-coronavirus/index.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.39230912923812866,
+      "entailment": 0.0186309814453125,
+      "neutral": 0.974609375,
+      "contradiction": 0.006908416748046875
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 2068.91
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0463",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2160.35,
+  "ollama_ms": 12003.62,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Fox news has a list of countries where Fox News is available, and Canada is there."
+      },
+      {
+        "id": "E2",
+        "quote": "The Canadian Radio-television and Telecommunications Commission (CRTC) approved the distribution in Canada of the US-based Fox News Channel in 2004 and according to the Fox News website, the channel is currently available through 16 cable or satellite providers, with two also providing the Fox Business channel."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes that Fox News is available in Canada and has been since 2004."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Fox news has a list of countries where Fox News is available, and Canada is there."
+    },
+    {
+      "id": "E2",
+      "quote": "The Canadian Radio-television and Telecommunications Commission (CRTC) approved the distribution in Canada of the US-based Fox News Channel in 2004 and according to the Fox News website, the channel is currently available through 16 cable or satellite providers, with two also providing the Fox Business channel."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 420,
+    "eval_count": 131,
+    "total_duration": 9956170700,
+    "done_reason": "stop"
+  }
+}

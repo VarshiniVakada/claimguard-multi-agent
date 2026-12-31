@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0464",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "558 people were killed by the police in 2018, while 201 people died in police custody",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0464_ans1",
+      "text": "Yes as per the numbers shown, police violence has increased in South Africa.",
+      "char_count": 76,
+      "word_count": 13,
+      "source_name": "https://drive.google.com/file/d/1krNcg_saPFABqjuFkQvtVKUpIjivd8Es/view",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3853645622730255,
+      "entailment": 0.00231170654296875,
+      "neutral": 0.9970703125,
+      "contradiction": 0.000640869140625
+    },
+    {
+      "chunk_id": "AVD-0464_ans2",
+      "text": "558",
+      "char_count": 3,
+      "word_count": 1,
+      "source_name": "https://web.archive.org/web/20210425200940/http://www.ipid.gov.za/sites/default/files/documents/IPID_AR_2017_WEB_0.pdf#page=43",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3527400493621826,
+      "entailment": 0.0026378631591796875,
+      "neutral": 0.98974609375,
+      "contradiction": 0.007411956787109375
+    },
+    {
+      "chunk_id": "AVD-0464_ans3",
+      "text": "201",
+      "char_count": 3,
+      "word_count": 1,
+      "source_name": "https://web.archive.org/web/20210425200940/http://www.ipid.gov.za/sites/default/files/documents/IPID_AR_2017_WEB_0.pdf#page=43",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.32482385635375977,
+      "entailment": 0.0174713134765625,
+      "neutral": 0.9248046875,
+      "contradiction": 0.057891845703125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1545.69
+}

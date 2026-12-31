@@ -1,0 +1,550 @@
+import { useEffect, useState } from "react";
+import { Link, useNavigate, useParams } from "react-router-dom";
+import {
+  AlertCircle,
+  AlertTriangle,
+  ArrowLeft,
+  Check,
+  CheckCircle2,
+  Clock,
+  FileText,
+  Loader2,
+  Scale,
+  ShieldCheck,
+  Sparkles,
+  Trash2,
+  Upload,
+  X,
+} from "lucide-react";
+import { api } from "../api/client";
+import StatusBadge from "../components/StatusBadge";
+import ScoreMeter from "../components/ScoreMeter";
+
+const DOCUMENT_TYPES = [
+  { value: "invoice", label: "Invoice / Receipt" },
+  { value: "warranty", label: "Warranty Card" },
+  { value: "bank_statement", label: "Bank / UPI Proof" },
+  { value: "service_report", label: "Service Report" },
+  { value: "delivery_log", label: "Delivery Log" },
+  { value: "official_email", label: "Official Email" },
+  { value: "chat_log", label: "Chat Log" },
+  { value: "other", label: "Other Note" },
+];
+
+const formatDate = (value) => {
+  if (!value) return "—";
+  try {
+    return new Date(value).toLocaleDateString("en-IN", {
+      year: "numeric",
+      month: "short",
+      day: "numeric",
+    });
+  } catch {
+    return "—";
+  }
+};
+
+export default function ClaimDetailPage() {
+  const { id } = useParams();
+  const navigate = useNavigate();
+
+  const [claim, setClaim] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+  const [notice, setNotice] = useState("");
+
+  // Upload state
+  const [files, setFiles] = useState([]);
+  const [docType, setDocType] = useState("invoice");
+  const [sourceLabel, setSourceLabel] = useState("");
+  const [uploading, setUploading] = useState(false);
+
+  // Verification state
+  const [runLlm, setRunLlm] = useState(true);
+  const [verifying, setVerifying] = useState(false);
+
+  const loadClaim = async () => {
+    setError("");
+    try {
+      const res = await api.getClaim(id);
+      setClaim(res.claim);
+    } catch (err) {
+      setError(err.message || "Could not load claim.");
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    loadClaim();
+  }, [id]);
+
+  const handleUpload = async (e) => {
+    e.preventDefault();
+    if (files.length === 0) return;
+    setError("");
+    setNotice("");
+    setUploading(true);
+    try {
+      await api.uploadDocuments(id, { files, documentType: docType, sourceLabel });
+      setFiles([]);
+      setSourceLabel("");
+      e.target.reset();
+      await loadClaim();
+      setNotice("Document(s) uploaded. Re-run verification to include them in the Evidence Sufficiency Gateway.");
+    } catch (err) {
+      setError(err.message || "Upload failed.");
+    } finally {
+      setUploading(false);
+    }
+  };
+
+  const handleDeleteDoc = async (docId, name) => {
+    if (!window.confirm(`Remove "${name}" from this claim?`)) return;
+    setError("");
+    try {
+      await api.deleteDocument(id, docId);
+      await loadClaim();
+    } catch (err) {
+      setError(err.message || "Could not remove document.");
+    }
+  };
+
+  const handleVerify = async () => {
+    setError("");
+    setNotice("");
+    setVerifying(true);
+    try {
+      const res = await api.verifyClaim(id, { topK: 4, runLlm });
+      setClaim(res.claim);
+      setNotice(res.message);
+    } catch (err) {
+      setError(err.message || "Verification failed.");
+    } finally {
+      setVerifying(false);
+    }
+  };
+
+  const handleDeleteClaim = async () => {
+    if (!window.confirm("Permanently delete this claim and all attached files?")) return;
+    try {
+      await api.deleteClaim(id);
+      navigate("/");
+    } catch (err) {
+      setError(err.message || "Could not delete claim.");
+    }
+  };
+
+  if (loading) {
+    return (
+      <main className="container">
+        <div className="card">Loading claim details...</div>
+      </main>
+    );
+  }
+
+  if (!claim) {
+    return (
+      <main className="container">
+        <div className="alert alert-error">
+          <AlertCircle size={16} />
+          <span>{error || "Claim not found."}</span>
+        </div>
+        <Link to="/" className="btn btn-secondary">
+          <ArrowLeft size={15} /> Back to Dashboard
+        </Link>
+      </main>
+    );
+  }
+
+  const verification = claim.latestVerification;
+  const gateway = verification?.gateway;
+  const guidance = verification?.resolutionGuidance;
+  const approaches = verification?.approaches;
+  const assessments = verification?.claimAssessments || [];
+
+  const approachOrder = ["ordinary_llm", "basic_rag", "claimguard"];
+
+  return (
+    <main className="container">
+      <div className="page-header">
+        <div>
+          <Link to="/" style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: "0.86rem", marginBottom: 8 }}>
+            <ArrowLeft size={15} /> Back to Dashboard
+          </Link>
+          <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
+            <h1>{claim.title}</h1>
+            <StatusBadge value={gateway?.decision || claim.status} />
+          </div>
+          <p className="subtitle">
+            {claim.category} · Submitted {formatDate(claim.createdAt)}
+          </p>
+        </div>
+
+        <button type="button" className="btn btn-danger btn-sm" onClick={handleDeleteClaim}>
+          <Trash2 size={14} /> Delete Claim
+        </button>
+      </div>
+
+      {error && (
+        <div className="alert alert-error">
+          <AlertCircle size={16} />
+          <span>{error}</span>
+        </div>
+      )}
+      {notice && (
+        <div className="alert alert-success">
+          <CheckCircle2 size={16} />
+          <span>{notice}</span>
+        </div>
+      )}
+
+      {/* Top Grid: Complaint Details + Evidence & Run Controls */}
+      <div className="detail-grid">
+        <section className="card">
+          <h2 className="card-title">
+            <Scale size={18} /> Complaint Narrative
+          </h2>
+          <p style={{ margin: 0, whiteSpace: "pre-wrap", color: "var(--text)", fontSize: "0.94rem", lineHeight: 1.6 }}>
+            {claim.complaintText}
+          </p>
+
+          <div className="meta-table">
+            <div>
+              <div className="meta-label">Merchant</div>
+              <div className="meta-value">{claim.merchant || "—"}</div>
+            </div>
+            <div>
+              <div className="meta-label">Order ID</div>
+              <div className="meta-value">{claim.orderId || "—"}</div>
+            </div>
+            <div>
+              <div className="meta-label">Claim Amount</div>
+              <div className="meta-value">
+                {claim.claimAmount != null
+                  ? `${claim.currency || "INR"} ${Number(claim.claimAmount).toLocaleString()}`
+                  : "—"}
+              </div>
+            </div>
+            <div>
+              <div className="meta-label">Purchase Date</div>
+              <div className="meta-value">{formatDate(claim.purchaseDate)}</div>
+            </div>
+          </div>
+
+          <div
+            style={{
+              marginTop: 20,
+              padding: 14,
+              borderRadius: "var(--radius-sm)",
+              background: "var(--primary-soft)",
+              border: "1px solid #bfdbfe",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "space-between",
+              gap: 14,
+              flexWrap: "wrap",
+            }}
+          >
+            <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: "0.86rem", fontWeight: 600, cursor: "pointer" }}>
+              <input
+                type="checkbox"
+                checked={runLlm}
+                onChange={(e) => setRunLlm(e.target.checked)}
+                disabled={verifying}
+              />
+              Run full Ollama (`llama3.2:3b`) 3-approach comparison
+            </label>
+
+            <button
+              type="button"
+              className="btn btn-primary"
+              onClick={handleVerify}
+              disabled={verifying}
+            >
+              {verifying ? (
+                <>
+                  <Loader2 size={16} className="spin" />
+                  Verifying (30–60s with Ollama)...
+                </>
+              ) : (
+                <>
+                  <Sparkles size={16} />
+                  {verification ? "Re-run Verification" : "Run ClaimGuard Verification"}
+                </>
+              )}
+            </button>
+          </div>
+        </section>
+
+        <section className="card">
+          <h2 className="card-title">
+            <FileText size={18} /> Attached Evidence ({claim.documents?.length || 0})
+          </h2>
+
+          {claim.documents?.length > 0 ? (
+            claim.documents.map((doc) => (
+              <div key={doc._id} className="doc-item">
+                <div style={{ minWidth: 0 }}>
+                  <div className="doc-name">{doc.originalName}</div>
+                  <div className="doc-sub">
+                    <StatusBadge value="other" label={doc.documentType} />
+                    <StatusBadge value={doc.extractionStatus} />
+                    {doc.extractionStatus === "extracted" && (
+                      <span>{doc.extractedChunksCount} chunk(s)</span>
+                    )}
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  className="btn btn-danger btn-sm"
+                  onClick={() => handleDeleteDoc(doc._id, doc.originalName)}
+                  title="Delete document"
+                >
+                  <Trash2 size={13} />
+                </button>
+              </div>
+            ))
+          ) : (
+            <div className="alert alert-warning" style={{ fontSize: "0.83rem" }}>
+              <AlertTriangle size={15} />
+              <span>
+                No supporting documents uploaded yet. Running verification now will trigger the Gateway's <strong>INSUFFICIENT</strong> abstention safeguard.
+              </span>
+            </div>
+          )}
+
+          <form onSubmit={handleUpload} style={{ marginTop: 16, paddingTop: 14, borderTop: "1px solid var(--border)" }}>
+            <div style={{ fontSize: "0.83rem", fontWeight: 700, marginBottom: 8, display: "flex", alignItems: "center", gap: 6 }}>
+              <Upload size={14} /> Upload Supporting Document(s)
+            </div>
+            <div className="form-group" style={{ marginBottom: 10 }}>
+              <select className="form-control" value={docType} onChange={(e) => setDocType(e.target.value)}>
+                {DOCUMENT_TYPES.map((dt) => (
+                  <option key={dt.value} value={dt.value}>{dt.label}</option>
+                ))}
+              </select>
+            </div>
+            <div className="form-group" style={{ marginBottom: 10 }}>
+              <input
+                type="file"
+                multiple
+                accept=".pdf,.docx,.txt"
+                className="form-control"
+                onChange={(e) => setFiles(Array.from(e.target.files || []))}
+              />
+            </div>
+            <div className="form-group" style={{ marginBottom: 10 }}>
+              <input
+                type="text"
+                className="form-control"
+                placeholder="Optional note (e.g., Service center report)"
+                value={sourceLabel}
+                onChange={(e) => setSourceLabel(e.target.value)}
+              />
+            </div>
+            <button type="submit" className="btn btn-secondary btn-sm" disabled={uploading || files.length === 0}>
+              {uploading ? "Uploading..." : "Attach File(s)"}
+            </button>
+          </form>
+        </section>
+      </div>
+
+      {/* Verification Results */}
+      {verification && gateway && (
+        <>
+          <section className={`gateway-banner ${gateway.decision}`}>
+            <div className="gateway-top">
+              <div>
+                <div style={{ fontSize: "0.78rem", fontWeight: 700, textTransform: "uppercase", color: "var(--text-muted)", letterSpacing: "0.05em" }}>
+                  Core Research Contribution · Evidence Sufficiency Gateway
+                </div>
+                <div style={{ display: "flex", alignItems: "center", gap: 10, marginTop: 6, flexWrap: "wrap" }}>
+                  <h2 style={{ margin: 0, fontSize: "1.45rem" }}>Decision: {gateway.decision}</h2>
+                  <StatusBadge value={gateway.decision} label={gateway.recommended_action} />
+                </div>
+                <p className="subtitle" style={{ marginTop: 6, maxWidth: 720 }}>
+                  {gateway.rationale}
+                </p>
+              </div>
+
+              <div className="gateway-score-box">
+                <div className="meta-label">Sufficiency Score (G)</div>
+                <div className="gateway-score-num">
+                  {Math.round(gateway.sufficiency_score * 100)}%
+                </div>
+                <div style={{ fontSize: "0.75rem", color: "var(--text-muted)", marginTop: 4 }}>
+                  {gateway.supported_claims} supported · {gateway.partially_supported_claims} partial ·{" "}
+                  {gateway.contradicted_claims} contradicted · {gateway.unsupported_claims} unsupported
+                </div>
+              </div>
+            </div>
+
+            <div className="meters-grid">
+              <ScoreMeter label="Sufficiency (G)" value={gateway.sufficiency_score} />
+              <ScoreMeter label="Avg Support" value={gateway.avg_support_score} />
+              <ScoreMeter label="Avg Reliability" value={gateway.avg_reliability_score} />
+              <ScoreMeter label="Coverage" value={gateway.coverage_score} />
+              <ScoreMeter label="Contradiction Risk" value={gateway.max_contradiction_risk} inverse />
+            </div>
+
+            {gateway.detected_conflicts?.length > 0 && (
+              <div className="alert alert-error">
+                <AlertTriangle size={17} style={{ flexShrink: 0, marginTop: 2 }} />
+                <div>
+                  <strong>Detected Contradictions & Mismatches</strong>
+                  <ul className="clean-list">
+                    {gateway.detected_conflicts.map((conflict, idx) => (
+                      <li key={idx}>{conflict}</li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            )}
+
+            <div className="two-col">
+              <div className="card" style={{ boxShadow: "none", padding: 14 }}>
+                <div style={{ fontSize: "0.86rem", fontWeight: 700, display: "flex", alignItems: "center", gap: 6 }}>
+                  <ShieldCheck size={16} style={{ color: "var(--primary)" }} />
+                  {guidance?.title || "Recommended Resolution"}
+                </div>
+                <ul className="clean-list">
+                  {(guidance?.steps || []).map((step, i) => (
+                    <li key={i}>{step}</li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="card" style={{ boxShadow: "none", padding: 14 }}>
+                <div style={{ fontSize: "0.86rem", fontWeight: 700, display: "flex", alignItems: "center", gap: 6 }}>
+                  <FileText size={16} style={{ color: "var(--warning)" }} />
+                  Missing Evidence Checklist
+                </div>
+                {gateway.missing_evidence?.length > 0 ? (
+                  <ul className="clean-list">
+                    {gateway.missing_evidence.map((item, i) => (
+                      <li key={i}>{item}</li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p style={{ fontSize: "0.86rem", color: "var(--success)", margin: "8px 0 0" }}>
+                    All key evidence categories are present.
+                  </p>
+                )}
+              </div>
+            </div>
+          </section>
+
+          {/* Side-by-Side 3-Approach Comparison */}
+          <h2 className="section-heading">
+            <Scale size={20} /> Side-by-Side Comparison of the Three Approaches
+          </h2>
+          <div className="comparison-grid">
+            {approachOrder.map((key) => {
+              const ap = approaches?.[key];
+              if (!ap) return null;
+              const isClaimGuard = key === "claimguard";
+              const caps = [
+                ["FAISS Retrieval", ap.used_retrieval],
+                ["Reliability Weighting", ap.used_reliability_scoring],
+                ["NLI Contradiction", ap.used_nli],
+                ["Sufficiency Gate", ap.used_sufficiency_gateway],
+              ];
+              return (
+                <div key={key} className={`approach-card ${isClaimGuard ? "highlight" : ""}`}>
+                  <div className="approach-header">
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
+                      <StatusBadge value={ap.verdict} />
+                      <span style={{ fontSize: "0.75rem", color: "var(--text-muted)", display: "inline-flex", alignItems: "center", gap: 4 }}>
+                        <Clock size={12} /> {(ap.latency_ms / 1000).toFixed(1)}s
+                      </span>
+                    </div>
+                    <h3>{ap.label}</h3>
+                  </div>
+
+                  <div className="cap-list">
+                    {caps.map(([label, enabled]) => (
+                      <div key={label} className={`cap-item ${enabled ? "cap-on" : "cap-off"}`}>
+                        {enabled ? <Check size={13} /> : <X size={13} />}
+                        <span>{label}</span>
+                      </div>
+                    ))}
+                  </div>
+
+                  <div className="approach-body">{ap.assessment}</div>
+
+                  {ap.citations?.length > 0 && (
+                    <div style={{ fontSize: "0.76rem", color: "var(--text-secondary)" }}>
+                      <strong>Citations:</strong> {ap.citations.join(", ")}
+                    </div>
+                  )}
+
+                  {ap.warnings?.length > 0 && (
+                    <div style={{ fontSize: "0.75rem", color: "var(--warning)" }}>
+                      <strong>Note:</strong> {ap.warnings[0]}
+                    </div>
+                  )}
+
+                  <div className="approach-footer">
+                    Model: {ap.model} · {ap.used_ollama ? "Live Ollama" : "Deterministic Fallback"}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          {/* Claim-by-Claim Breakdown */}
+          <h2 className="section-heading">
+            <ShieldCheck size={20} /> Claim-by-Claim Evidence Breakdown ({assessments.length})
+          </h2>
+          {assessments.map((item) => (
+            <div key={item.claim.claim_id} className="claim-assess-card">
+              <div style={{ display: "flex", justifyContent: "space-between", gap: 12, flexWrap: "wrap", alignItems: "center" }}>
+                <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
+                  <StatusBadge value={item.verdict} />
+                  <StatusBadge value="submitted" label={item.claim.claim_type} />
+                  <strong style={{ fontSize: "0.92rem" }}>{item.claim.text}</strong>
+                </div>
+                <div style={{ fontSize: "0.78rem", color: "var(--text-muted)" }}>
+                  Support: <strong>{Math.round(item.support_score * 100)}%</strong> · Conflict Risk:{" "}
+                  <strong>{Math.round(item.contradiction_risk * 100)}%</strong>
+                </div>
+              </div>
+
+              {item.conflict_notes?.length > 0 && (
+                <div className="alert alert-error" style={{ marginTop: 10, marginBottom: 0, padding: "8px 12px", fontSize: "0.8rem" }}>
+                  <AlertTriangle size={14} />
+                  <span>{item.conflict_notes.join(" · ")}</span>
+                </div>
+              )}
+
+              {item.evidence?.length > 0 ? (
+                item.evidence.slice(0, 2).map((ev) => (
+                  <div
+                    key={`${item.claim.claim_id}-${ev.chunk_id}`}
+                    className={`evidence-box ${ev.contradiction_score >= 0.55 ? "contra" : ""}`}
+                  >
+                    <div className="evidence-metrics">
+                      <StatusBadge value={ev.nli_label} />
+                      <span><strong>{ev.source_name}</strong>{ev.page_number ? ` p.${ev.page_number}` : ""} ({ev.document_type})</span>
+                      <span>Sim: {ev.similarity_score.toFixed(2)}</span>
+                      <span>Rel: {ev.reliability_score.toFixed(2)} ({ev.reliability_tier})</span>
+                      <span>Ent: {ev.entailment_score.toFixed(2)}</span>
+                      <span>Con: {ev.contradiction_score.toFixed(2)}</span>
+                      <span>Match: {ev.entity_match_score.toFixed(2)}</span>
+                    </div>
+                    <div>{ev.text}</div>
+                  </div>
+                ))
+              ) : (
+                <div style={{ marginTop: 8, fontSize: "0.82rem", color: "var(--text-muted)" }}>
+                  No supporting evidence chunk matched this claim.
+                </div>
+              )}
+            </div>
+          ))}
+        </>
+      )}
+    </main>
+  );
+}

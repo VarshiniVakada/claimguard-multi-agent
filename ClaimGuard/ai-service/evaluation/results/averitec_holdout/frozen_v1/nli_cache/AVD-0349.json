@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0349",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Wildfires do not Affect Mexico And Canada",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0349_ans2",
+      "text": "Report shows maps of wildfires in Mexico across the Northern region on June 12, 2020",
+      "char_count": 84,
+      "word_count": 15,
+      "source_name": "https://wildfiretoday.com/2020/06/11/map-of-wildfires-in-northwest-mexico/?sfw=pass1604198460",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5764058828353882,
+      "entailment": 0.00013196468353271484,
+      "neutral": 0.0008215904235839844,
+      "contradiction": 0.9990234375
+    },
+    {
+      "chunk_id": "AVD-0349_ans1",
+      "text": "Report shows there are 21 wildfires currently burning in British Columbia, with the majority now in the province’s Kamloops Fire Centre.",
+      "char_count": 136,
+      "word_count": 21,
+      "source_name": "https://web.archive.org/web/20201121052126/https://globalnews.ca/news/7286199/b-c-wildfire-map-2020/amp/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.43682998418807983,
+      "entailment": 0.0005850791931152344,
+      "neutral": 0.04583740234375,
+      "contradiction": 0.95361328125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1240.09
+}

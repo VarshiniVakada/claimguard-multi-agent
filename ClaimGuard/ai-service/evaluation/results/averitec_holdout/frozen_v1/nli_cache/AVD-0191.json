@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0191",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "US President Donald Trump used a fabricated COVID-19 positive diagnosis to benefit his re election campaign.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0191_ans1",
+      "text": "Details released by the White House confirmed the positive test.",
+      "char_count": 64,
+      "word_count": 10,
+      "source_name": "https://www.factcheck.org/2020/10/misinformation-speculation-follow-trump-covid-19-diagnosis/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5099092721939087,
+      "entailment": 0.0002205371856689453,
+      "neutral": 0.031982421875,
+      "contradiction": 0.9677734375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 904.37
+}

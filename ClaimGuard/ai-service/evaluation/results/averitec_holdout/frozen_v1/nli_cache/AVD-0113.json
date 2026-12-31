@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0113",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The Median White Household Wealth In The US Is 81 Times that of The Black Median Household Wealth",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0113_ans2",
+      "text": "White average wealth ($929,800), which is more influenced by very rich families and does not characterize the typical experience, is 6.7 times greater than Black average wealth ($138,100).",
+      "char_count": 188,
+      "word_count": 28,
+      "source_name": "https://www.brookings.edu/blog/up-front/2020/02/27/examining-the-black-white-wealth-gap/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8228276968002319,
+      "entailment": 0.01427459716796875,
+      "neutral": 0.0193634033203125,
+      "contradiction": 0.96630859375
+    },
+    {
+      "chunk_id": "AVD-0113_ans1",
+      "text": "At $171,000, the net worth of a typical white family is nearly ten times greater than that of a Black family ($17,150) in 2016.",
+      "char_count": 127,
+      "word_count": 24,
+      "source_name": "https://www.brookings.edu/blog/up-front/2020/02/27/examining-the-black-white-wealth-gap/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6061689853668213,
+      "entailment": 0.140625,
+      "neutral": 0.70751953125,
+      "contradiction": 0.152099609375
+    },
+    {
+      "chunk_id": "AVD-0113_ans3",
+      "text": "An article from the DCFPI.",
+      "char_count": 26,
+      "word_count": 5,
+      "source_name": "https://www.dcfpi.org/all/economic-inequality-in-dc-reflects-disparities-in-income-wages-wealth-and-economic-mobility-policy-solutions-should-too/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.041195400059223175,
+      "entailment": 0.0032253265380859375,
+      "neutral": 0.96875,
+      "contradiction": 0.0278778076171875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2323.97
+}

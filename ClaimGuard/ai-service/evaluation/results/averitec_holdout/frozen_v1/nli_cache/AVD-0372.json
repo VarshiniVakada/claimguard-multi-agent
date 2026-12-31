@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0372",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The upper age-limit for Muslim candidates for the UPCS (i.e. Union Public Service Commission for recruitment to higher Civil Services of the Government of India) exam is relaxed to be higher than that of other applicants",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0372_ans1",
+      "text": "As of now the upper age limit for UPSC Civil Services Exam is 32 years for General Category. It is 35 for OBC, and 37 years for SC/ST. However, NITI Aayog has recommended that the UPSC upper age limit for the civil services should be brought down to 27 years for the general category in a phased manner by 2022-23.",
+      "char_count": 314,
+      "word_count": 60,
+      "source_name": "https://www.clearias.com/upsc-upper-age-limit/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6191034913063049,
+      "entailment": 0.00734710693359375,
+      "neutral": 0.98681640625,
+      "contradiction": 0.005786895751953125
+    },
+    {
+      "chunk_id": "AVD-0372_ans2",
+      "text": "Age Limits: (a)A candidate for this examination must have attained the age of 21 years and must not have attained the age of 30 years on the 1 st January, 2020 i.e., he/she must have been born not earlier than 2 nd January, 1990 and not later than 1 st January, 1999. (b) The upper age‐limit of 30 years will be relaxable upto 35 years in the case of Government servants of the following categories, if they are employed in a Department/ Office under the control of any of the authorities mentioned in column 1 below and apply for admission to the examination for all or any of the Service(s)/Post(s) mentioned in column 2, for which they are otherwise eligible.",
+      "char_count": 662,
+      "word_count": 120,
+      "source_name": "https://web.archivehttps://upsc.gov.in/sites/default/files/Notice-ESEP-2020-Engl_0.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.6180170774459839,
+      "entailment": 0.0015077590942382812,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0014133453369140625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 5546.3
+}

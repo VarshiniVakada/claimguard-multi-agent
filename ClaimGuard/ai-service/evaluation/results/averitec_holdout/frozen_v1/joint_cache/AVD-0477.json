@@ -1,0 +1,62 @@
+{
+  "case_id": "AVD-0477",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 3270.42,
+  "ollama_ms": 18054.08,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "put profit over people and knowingly harm our environment and poison our communities’ air, land, and water, or conceal information regarding potential environmental and health risks."
+      },
+      {
+        "id": "E2",
+        "quote": "ensure the U.S. achieves a 100% clean energy economy and net-zero emissions no later than 2050."
+      },
+      {
+        "id": "E3",
+        "quote": "plugging abandoned oil and natural gas wells and reclaiming abandoned coal, hardrock, and uranium mines"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E4",
+        "quote": "The plan does not mention abolishing or closing anything."
+      }
+    ],
+    "reason": "Evidence does not establish all material facts."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "put profit over people and knowingly harm our environment and poison our communities’ air, land, and water, or conceal information regarding potential environmental and health risks."
+    },
+    {
+      "id": "E3",
+      "quote": "plugging abandoned oil and natural gas wells and reclaiming abandoned coal, hardrock, and uranium mines"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E4",
+      "quote": "The plan does not mention abolishing or closing anything."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 510,
+    "eval_count": 146,
+    "total_duration": 16003423900,
+    "done_reason": "stop"
+  }
+}

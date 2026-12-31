@@ -1,0 +1,30 @@
+{
+  "case_id": "AVD-0296",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 3853.47,
+  "ollama_ms": 9613.73,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [],
+    "reason": "Claim requires evidence that Trump campaign asked Biden to release list before Ginsburg's passing, but only one date (September 9th 2020) is provided, and no direct quote from Trump or Biden is present."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 521,
+    "eval_count": 64,
+    "total_duration": 7587900500,
+    "done_reason": "stop"
+  }
+}

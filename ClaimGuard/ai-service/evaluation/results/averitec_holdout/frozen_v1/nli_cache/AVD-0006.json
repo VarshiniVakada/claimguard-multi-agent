@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0006",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The United States of America and its Western allies have been using their media outlets to publish articles based on fabricated information under allegations of non-compliance with the Chemical Weapons Convention.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0006_ans1",
+      "text": "“Our research shows what Syrians on the ground have known for years: that chemical weapons have become a completely normalised component of the Syrian regime arsenal used for years in full view of the international community with near impunity,”",
+      "char_count": 245,
+      "word_count": 39,
+      "source_name": "https://web.archive.org/web/20210302193538/https://www.theguardian.com/world/2020/apr/06/report-set-to-blame-syria-chemical-attacks-on-bashar-al-assad",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.40312081575393677,
+      "entailment": 0.013275146484375,
+      "neutral": 0.66650390625,
+      "contradiction": 0.320068359375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1729.27
+}

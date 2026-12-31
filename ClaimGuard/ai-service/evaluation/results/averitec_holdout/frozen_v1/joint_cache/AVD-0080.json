@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0080",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1280.47,
+  "ollama_ms": 7653.88,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "The probe is considered over with regard to Clinton."
+      },
+      {
+        "id": "E1",
+        "quote": "in regards to a sexting incident."
+      }
+    ],
+    "reason": "Evidence does not establish all material facts, specifically the involvement in child trafficking & paedophilia."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "The probe is considered over with regard to Clinton."
+    },
+    {
+      "id": "E1",
+      "quote": "in regards to a sexting incident."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 368,
+    "eval_count": 72,
+    "total_duration": 5593396800,
+    "done_reason": "stop"
+  }
+}

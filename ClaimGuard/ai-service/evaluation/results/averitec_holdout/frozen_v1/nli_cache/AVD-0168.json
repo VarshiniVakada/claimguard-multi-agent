@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0168",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "During the Obama/Biden administration, 18,000 people got clemency.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0168_ans1",
+      "text": "A total of 1,927 acts of clemency.",
+      "char_count": 34,
+      "word_count": 7,
+      "source_name": "https://web.archive.org/web/20210331194313/https://www.justice.gov/pardon/clemency-statistics#obama",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7132848501205444,
+      "entailment": 0.00014078617095947266,
+      "neutral": 0.0010652542114257812,
+      "contradiction": 0.9990234375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 780.67
+}

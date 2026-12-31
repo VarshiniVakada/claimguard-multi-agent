@@ -1,0 +1,66 @@
+{
+  "case_id": "AVD-0053",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2490.19,
+  "ollama_ms": 23756.05,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E2",
+        "quote": "it states both entities were conceived and established in 1944, following the Bretton Woods agreement on a global economic framework post-World War II."
+      },
+      {
+        "id": "E2",
+        "quote": "On the World Bank’s website and the IMF’s website, it states both entities were conceived and established in 1944, following the Bretton Woods agreement on a global economic framework post-World War II."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "Ferdinand Marcos was president of the Philippines from 1965 to 1986."
+      },
+      {
+        "id": "E3",
+        "quote": "Filipino nationalist Jose Rizal was executed in 1896."
+      }
+    ],
+    "reason": "Claimed founding date (1944) contradicts evidence on founding date (1944) for World Bank and IMF, and Marcos and Rizal's timeframes (1965-1986 and 1896, respectively) do not align with their claimed roles."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E2",
+      "quote": "it states both entities were conceived and established in 1944, following the Bretton Woods agreement on a global economic framework post-World War II."
+    },
+    {
+      "id": "E2",
+      "quote": "On the World Bank’s website and the IMF’s website, it states both entities were conceived and established in 1944, following the Bretton Woods agreement on a global economic framework post-World War II."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "Ferdinand Marcos was president of the Philippines from 1965 to 1986."
+    },
+    {
+      "id": "E3",
+      "quote": "Filipino nationalist Jose Rizal was executed in 1896."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 442,
+    "eval_count": 213,
+    "total_duration": 21694552600,
+    "done_reason": "stop"
+  }
+}

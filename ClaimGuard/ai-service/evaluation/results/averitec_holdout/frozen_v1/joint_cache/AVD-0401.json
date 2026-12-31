@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0401",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1839.96,
+  "ollama_ms": 26881.54,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "...predicted the virus was 'akin to a severe flu' and would therefore kill around 0.1 percent of people."
+      },
+      {
+        "id": "E2",
+        "quote": "...if transmission was not slowed."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports the claim that the US leaders' fatality rate predictions were mixed up and made to look worse, and that the stay home order was due to rapid spread of COVID-19 and healthcare system overload."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 435,
+    "eval_count": 110,
+    "total_duration": 24821118000,
+    "done_reason": "stop"
+  }
+}

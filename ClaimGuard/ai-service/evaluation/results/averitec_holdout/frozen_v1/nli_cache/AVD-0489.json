@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0489",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Mobs torched our cities while popular members of Congress promote the same socialism my father fought against in World War II.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0489_ans2",
+      "text": "No. Even though the details of Burgess Owens father are not widely known, The United States didn’t fight socialists in World War II. The U.S. fought fascists (Germany and Italy) and an empire (Japan). The U.S. fought on the same side as communists (the Soviet Union).",
+      "char_count": 267,
+      "word_count": 46,
+      "source_name": "https://www.loc.gov/exhibits/archives/sovi.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.49382641911506653,
+      "entailment": 0.0013589859008789062,
+      "neutral": 0.056610107421875,
+      "contradiction": 0.94189453125
+    },
+    {
+      "chunk_id": "AVD-0489_ans1",
+      "text": "No. The United States didn’t fight socialists in World War II. The U.S. fought fascists (Germany and Italy) and an empire (Japan). The U.S. fought on the same side as communists (the Soviet Union).",
+      "char_count": 197,
+      "word_count": 34,
+      "source_name": "https://www.loc.gov/exhibits/archives/sovi.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4754173755645752,
+      "entailment": 0.00457763671875,
+      "neutral": 0.86572265625,
+      "contradiction": 0.1297607421875
+    },
+    {
+      "chunk_id": "AVD-0489_ans3",
+      "text": "Clarence \"Burgess\" Owens is the representative for Utah’s 4th congressional district and is a Republican. He has served since Jan 3, 2021.",
+      "char_count": 138,
+      "word_count": 22,
+      "source_name": "https://www.govtrack.us/congress/members/clarence_owens/456852",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.04232973977923393,
+      "entailment": 0.0068359375,
+      "neutral": 0.93798828125,
+      "contradiction": 0.054931640625
+    },
+    {
+      "chunk_id": "AVD-0489_ans4",
+      "text": "Owens has managed to keep his personal life away from the limelight, hence he has not disclosed any information about his parents.",
+      "char_count": 130,
+      "word_count": 22,
+      "source_name": "https://thefamousinfo.com/burgess-owens/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.018383314833045006,
+      "entailment": 0.008544921875,
+      "neutral": 0.974609375,
+      "contradiction": 0.0170745849609375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4445.67
+}

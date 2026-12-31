@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0137",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Forty percent of Iowa’s energy resources are from renewables.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0137_ans1",
+      "text": "Last Updated: May 21, 2020 Wind energy from about 5,100 turbines powered 42% of Iowa's net generation... The state's remaining 2% of generation came from hydropower, biomass, petroleum, and solar.",
+      "char_count": 196,
+      "word_count": 30,
+      "source_name": "https://web.archive.org/web/20210219113526/https://www.eia.gov/state/analysis.php?sid=IA#:~:text=In%202019%2C%20about%202%25%20of,generation%20came%20from%20hydroelectric%20power.",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7338711023330688,
+      "entailment": 0.91015625,
+      "neutral": 0.05743408203125,
+      "contradiction": 0.0325927734375
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 1119.24
+}

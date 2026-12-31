@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0261",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Jo Biden the U.S Democratic Presidential nominee calls Donald Trump supporters the \"dregs of society\".",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0261_ans1",
+      "text": "He referred to people who use religion or culture to discriminate as the dregs of the society",
+      "char_count": 93,
+      "word_count": 17,
+      "source_name": "https://web.archive.org/web/20210127194010/https://youtu.be/7_JQSbuMt0k",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3899398446083069,
+      "entailment": 0.0012969970703125,
+      "neutral": 0.28369140625,
+      "contradiction": 0.71533203125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 861.55
+}

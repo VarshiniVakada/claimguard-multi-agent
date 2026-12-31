@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0206",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 2717.57,
+  "ollama_ms": 46542.11,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The 2018 Revision. This was prepared by the UN’s department of economic and social affairs."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the claim's exact quantity (7 million vs 6.96 million)."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The 2018 Revision. This was prepared by the UN’s department of economic and social affairs."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 433,
+    "eval_count": 67,
+    "total_duration": 44497459900,
+    "done_reason": "stop"
+  }
+}

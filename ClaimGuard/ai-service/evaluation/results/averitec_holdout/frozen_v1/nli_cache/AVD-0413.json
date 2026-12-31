@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0413",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Taiwan claimed to have brought down a Chinese Air Force Su-35 that allegedly violated its airspace over Taiwan Strait.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0413_ans1",
+      "text": "In response to rumors online that claim a Chinese Su-35 fighter jet had been shot down by Taiwan air defense systems, #ROCAirForce would like to categorically state this is fake news. We urge netizens to not spread it and strongly condemn this malicious act.\"",
+      "char_count": 259,
+      "word_count": 44,
+      "source_name": "https://web.archive.org/web/20200907100440/https://twitter.com/MoNDefense/status/1301837001658830849",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5821441411972046,
+      "entailment": 0.006999969482421875,
+      "neutral": 0.00628662109375,
+      "contradiction": 0.98681640625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1526.6
+}

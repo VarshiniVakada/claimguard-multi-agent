@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0136",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1141.12,
+  "ollama_ms": 10391.35,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "There is at least 1 anonymous complaint (not verified) of the Farm Bureau threatening to revoke the person's health insurance due to undisclosed preexisting conditions."
+      }
+    ],
+    "reason": "Evidence on undisclosed preexisting conditions directly contradicts the claim that no one lost their health care."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "There is at least 1 anonymous complaint (not verified) of the Farm Bureau threatening to revoke the person's health insurance due to undisclosed preexisting conditions."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 362,
+    "eval_count": 80,
+    "total_duration": 8346111400,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0173",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Oxygen deprivation is caused by wearing face masks.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0173_ans1",
+      "text": "Even if a person is wearing an airtight medical grade mask, like an N95 or FFP2 mask, the risks of lethargy, headache, and dizziness are low, even after wearing one for several hours. For an average healthy person wearing a cloth or surgical mask, there is even less risk of these symptoms occurring, because they still allow oxygen to flow out of the mouth and nose freely. While it might feel like breathing is more difficult in a mask and you are not getting enough air, that is likely a response to stress or anxiety from wearing the mask and can usually be helped by focusing on normal breathing patterns. Shallow breathing, hyperventilation, and breath holding can cause increases in carbon dioxide which leads to headaches and nausea. These symptoms",
+      "char_count": 756,
+      "word_count": 130,
+      "source_name": "https://health-desk.org/articles/does-wearing-a-mask-for-long-periods-of-time-affect-the-brain-causing-lethargy-headache-and-dizziness-because-of-lack-of-oxygen",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.681747555732727,
+      "entailment": 0.044036865234375,
+      "neutral": 0.11279296875,
+      "contradiction": 0.84326171875
+    },
+    {
+      "chunk_id": "AVD-0173_ans2",
+      "text": "Shallow breathing, hyperventilation, and breath holding can cause increases in carbon dioxide which leads to headaches and nausea. These symptoms are generally not caused by the use of masks.",
+      "char_count": 191,
+      "word_count": 29,
+      "source_name": "https://health-desk.org/articles/does-wearing-a-mask-for-long-periods-of-time-affect-the-brain-causing-lethargy-headache-and-dizziness-because-of-lack-of-oxygen",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6492459177970886,
+      "entailment": 0.0027484893798828125,
+      "neutral": 0.0167999267578125,
+      "contradiction": 0.98046875
+    },
+    {
+      "chunk_id": "AVD-0173_ans3",
+      "text": "Doctors typically refer to two distinct forms of oxygen deprivation: anoxic brain injuries occur when the brain is totally deprived of oxygen due to sudden cardiac arrest, choking, strangulation, and other sudden injuries. Hypoxic brain injuries occur when the brain receives less oxygen than it needs, but is not completely deprived of oxygen. Because the effects of the two injuries are similar, many brain experts use the terms interchangeably. A few seconds of oxygen deprivation won't cause lasting harm, so a child who holds his breath in frustration, a combatant choked unconscious during a Jiu-Jitsu match, and a diver who needs a few extra seconds to come up for air are unlikely to experience brain damage. The precise timeline of anoxic brain injuries depends on a number of personal idiosyncrasies,",
+      "char_count": 810,
+      "word_count": 130,
+      "source_name": "https://www.spinalcord.com/blog/what-happens-after-a-lack-of-oxygen-to-the-brain",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.53299880027771,
+      "entailment": 0.0006489753723144531,
+      "neutral": 0.2178955078125,
+      "contradiction": 0.78125
+    },
+    {
+      "chunk_id": "AVD-0173_ans5",
+      "text": "and lasting brain damage are almost inevitable. At 15 minutes, survival becomes nearly impossible. There are, of course, exceptions to every rule. Some training routines help the body make more efficient use of oxygen, enabling the brain to go longer periods without this vital element. Free divers routinely train to go long periods without oxygen, and the current record holder, Aleix Segura held his breath for 24 minutes and 3 seconds without sustaining brain damage!",
+      "char_count": 471,
+      "word_count": 75,
+      "source_name": "https://www.spinalcord.com/blog/what-happens-after-a-lack-of-oxygen-to-the-brain",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4764823913574219,
+      "entailment": 0.000732421875,
+      "neutral": 0.556640625,
+      "contradiction": 0.44287109375
+    },
+    {
+      "chunk_id": "AVD-0173_ans4",
+      "text": "are unlikely to experience brain damage. The precise timeline of anoxic brain injuries depends on a number of personal idiosyncrasies, including overall brain and cardiovascular health, as well as the level of blood oxygenation at the time of injury. Generally speaking, injuries begin at the one-minute mark, steadily worsening thereafter. How Long Can the Brain Go Without Oxygen? A Timeline Between 30-180 seconds of oxygen deprivation, you may lose consciousness. At the one-minute mark, brain cells begin dying. At three minutes, neurons suffer more extensive damage, and lasting brain damage becomes more likely. At five minutes, death becomes imminent. At 10 minutes, even if the brain remains alive, a coma and lasting brain damage are almost inevitable. At 15 minutes, survival becomes nearly impossible. There are, of course, exceptions to",
+      "char_count": 849,
+      "word_count": 130,
+      "source_name": "https://www.spinalcord.com/blog/what-happens-after-a-lack-of-oxygen-to-the-brain",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3266909718513489,
+      "entailment": 0.00054931640625,
+      "neutral": 0.9873046875,
+      "contradiction": 0.01236724853515625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 10626.69
+}

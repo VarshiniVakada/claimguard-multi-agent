@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0075",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The Iowa Farm Bureau, US says that it would no longer be endorsing US Republican Iowa Sen. Joni Ernst for her re-election",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0075_ans3",
+      "text": "Although behind a pay wall, a headline on an article in the Quad City Times dated 09/09/2020 can been seen as verifying that The Iowa Farm Bureau endorses Joni Ernst for re-election.",
+      "char_count": 182,
+      "word_count": 32,
+      "source_name": "https://qctimes.com/news/state-and-regional/govt-and-politics/campaign-almanac-for-wednesday-september-9-2020/article_78f6dbc5-6272-547c-9de9-e2a78cefb8cf.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.743647575378418,
+      "entailment": 0.0001779794692993164,
+      "neutral": 0.0009784698486328125,
+      "contradiction": 0.9990234375
+    },
+    {
+      "chunk_id": "AVD-0075_ans4",
+      "text": "Recently, a fake email has been circulating through social media that Senator Ernst no longer has the support of Iowa Farm Bureau or our members. This email is fake, and any news reports that speak to its validity are false. Iowa farmers know Senator Joni Ernst understands agriculture and works tirelessly to increase the economic opportunities for Iowa farmers and rural America, and that is why the Iowa Farm Bureau was proud to designate her as a Friend of Agriculture. She continues to have our full support.",
+      "char_count": 513,
+      "word_count": 87,
+      "source_name": "https://www.iowafarmbureau.com/Article/Statement-by-Iowa-Farm-Bureau-Federation",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6938595175743103,
+      "entailment": 0.0038928985595703125,
+      "neutral": 0.013458251953125,
+      "contradiction": 0.982421875
+    },
+    {
+      "chunk_id": "AVD-0075_ans2",
+      "text": "In November 2014, Ernst was elected as the first woman to serve in federal elected office from the State of Iowa and also became the first female combat veteran elected to serve in the United States Senate. In Washington, she serves on four Senate committees: Armed Services; Agriculture, Nutrition and Forestry; Environment and Public Works; and Small Business and Entrepreneurship.",
+      "char_count": 383,
+      "word_count": 60,
+      "source_name": "http://caucus.militarytimes.com/speaker/joni-ernst/#.YzQU13bMK5c",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.45929425954818726,
+      "entailment": 0.0008082389831542969,
+      "neutral": 0.998046875,
+      "contradiction": 0.000919342041015625
+    },
+    {
+      "chunk_id": "AVD-0075_ans1",
+      "text": "In 1918, a group of farmers wanted to better themselves, their families, their industry and their state. So they joined forces with a diverse group of community leaders, including teachers, bankers and merchants, and formed a general farm organization called the Iowa Farm Bureau Federation (IFBF).",
+      "char_count": 298,
+      "word_count": 46,
+      "source_name": "https://www.iowafarmbureau.com/About",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3664550185203552,
+      "entailment": 0.006366729736328125,
+      "neutral": 0.990234375,
+      "contradiction": 0.003368377685546875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 5977.76
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0375",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Police: Political Activists Didn’t Cause Oregon’s Wildfires",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0375_ans1",
+      "text": "Police departments across that state have pleaded with residents to disregard the unfounded claims, and the FBI’s office in Portland issued a statement explaining that agents had investigated several such reports “and found them to be untrue.”",
+      "char_count": 243,
+      "word_count": 37,
+      "source_name": "https://web.archive.org/web/20210711055618/https://www.fbi.gov/contact-us/field-offices/portland/news/press-releases/fbi-releases-statement-on-misinformation-related-to-wildfires",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.39177894592285156,
+      "entailment": 0.002620697021484375,
+      "neutral": 0.99609375,
+      "contradiction": 0.001232147216796875
+    },
+    {
+      "chunk_id": "AVD-0375_ans2",
+      "text": "While the causes of the fires may vary, NASA explained in a recent post that the scale of the fires is due to “an unprecedented and historically rare windstorm that swept through the Cascade foothills in the afternoon of Monday Sep. 7 through the morning of Tuesday Sep. 8.” Windstorms of that magnitude don’t usually happen until winter, the NASA post said, explaining, “In addition to the heat, it is another example of the changing weather patterns that are being seen.”",
+      "char_count": 473,
+      "word_count": 81,
+      "source_name": "https://web.archive.org/web/20210708130138/https://www.nasa.gov/image-feature/goddard/2020/nasas-aqua-satellite-captures-devastating-wildfires-in-oregon",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.37407445907592773,
+      "entailment": 0.0164642333984375,
+      "neutral": 0.97802734375,
+      "contradiction": 0.005680084228515625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2850.07
+}

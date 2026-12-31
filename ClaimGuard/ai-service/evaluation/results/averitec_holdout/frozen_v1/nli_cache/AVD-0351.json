@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0351",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "The rate of abortions under Democratic presidential administrations has actually fallen more precipitously.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0351_ans2",
+      "text": "In 2017, the organization reported that the U.S. abortion rate had decreased to record low levels, dropping to 13.5 abortions per 1,000 women aged 15–44, the lowest rate recorded since abortion was legalized in 1973.",
+      "char_count": 216,
+      "word_count": 35,
+      "source_name": "https://web.archive.org/web/20210706111714/https://www.guttmacher.org/sites/default/files/report_pdf/abortion-incidence-service-availability-us-2017.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6905666589736938,
+      "entailment": 0.00023496150970458984,
+      "neutral": 0.99951171875,
+      "contradiction": 0.00024819374084472656
+    },
+    {
+      "chunk_id": "AVD-0351_ans4",
+      "text": "\"Between 2011 and 2017, the abortion decline appears to be driven by fewer people becoming pregnant in the first place, as both abortions and births declined. If abortion restrictions were the main driver across the board, we’d expect the birth rate to increase,\" Nash said. \"There are a lot of potential factors at play, including increased access to affordable contraception (due to the Affordable Care Act among other policies that make it easier to afford contraception), new methods of contraception, and changing pregnancy desires and attitudes.\" \"I think it is an oversimplification to say there is an association between the abortion rate and the political party occupying the White House,\" said Dr. Daniel Grossman, a professor of obstetrics, gynecology and reproductive sciences at the University of California, San Francisco.",
+      "char_count": 836,
+      "word_count": 129,
+      "source_name": "https://web.archive.org/web/20210703153319/https://www.guttmacher.org/sites/default/files/report_pdf/abortion-incidence-service-availability-us-2017.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6884072422981262,
+      "entailment": 0.001995086669921875,
+      "neutral": 0.99755859375,
+      "contradiction": 0.000576019287109375
+    },
+    {
+      "chunk_id": "AVD-0351_ans3",
+      "text": "The last large decrease, the chart shows, came in the Obama years with a 26% decline. The most recent CDC abortion surveillance report is from 2016.",
+      "char_count": 148,
+      "word_count": 26,
+      "source_name": "https://web.archive.org/web/20210706111714/https://www.guttmacher.org/sites/default/files/report_pdf/abortion-incidence-service-availability-us-2017.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6649960279464722,
+      "entailment": 0.7490234375,
+      "neutral": 0.204833984375,
+      "contradiction": 0.046142578125
+    },
+    {
+      "chunk_id": "AVD-0351_ans1",
+      "text": "Since 1969, the CDC has attempted to collected nationwide data to document the number of legal abortions, the abortion ratio (abortions versus live births), and the abortion rate (number of abortions per 1,000 women ages 15-44). But the CDC data isn’t complete because not all abortions are counted. The latest CDC abortion report, from 2016, used data from health agencies of 48 reporting areas (New York City and 47 states). But it did not include California, the District of Columbia, Maryland and New Hampshire — about 14% of the country’s population.",
+      "char_count": 555,
+      "word_count": 91,
+      "source_name": "https://web.archive.org/web/20210706031007/https://www.cdc.gov/mmwr/volumes/65/ss/ss6512a1.htm",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5411297678947449,
+      "entailment": 0.00027108192443847656,
+      "neutral": 0.99951171875,
+      "contradiction": 0.00023174285888671875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 8436.04
+}

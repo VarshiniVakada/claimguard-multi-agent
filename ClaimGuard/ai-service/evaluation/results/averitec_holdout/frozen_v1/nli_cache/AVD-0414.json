@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0414",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "Over the past 40 years, the Uyghur population in Xinjiang, in China, grew from 5.55 million to 12 million.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0414_ans1",
+      "text": "Birth rates in the mostly Uighur regions of Hotan and Kashgar plunged by more than 60% from 2015 to 2018, the latest year available in government statistics. Across the Xinjiang region, birth rates continue to plummet, falling nearly 24% last year alone — compared to just 4.2% nationwide, statistics show.",
+      "char_count": 306,
+      "word_count": 50,
+      "source_name": "https://web.archive.org/web/20210116174221/https://apnews.com/article/269b3de1af34e17c1941a514f78d764c",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5602360963821411,
+      "entailment": 0.0032291412353515625,
+      "neutral": 0.97412109375,
+      "contradiction": 0.0227813720703125
+    },
+    {
+      "chunk_id": "AVD-0414_ans4",
+      "text": "No. There are no reliable population figures.",
+      "char_count": 45,
+      "word_count": 7,
+      "source_name": "https://china.usc.edu/whats-stake-xinjiang",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4146193563938141,
+      "entailment": 0.0009655952453613281,
+      "neutral": 0.99853515625,
+      "contradiction": 0.0005545616149902344
+    },
+    {
+      "chunk_id": "AVD-0414_ans2",
+      "text": "The Chinese government is taking draconian measures to slash birth rates among Uighurs and other minorities as part of a sweeping campaign to curb its Muslim population, even as it encourages some of the country’s Han majority to have more children. While individual women have spoken out before about forced birth control, the practice is far more widespread and systematic than previously known, according to an AP investigation based on government statistics, state documents and interviews with 30 ex-detainees, family members and a former detention camp instructor. The campaign over the past four years in the far west region of Xinjiang is leading to what some experts are calling a form of “demographic genocide.” The state regularly subjects minority women to pregnancy checks, and forces intrauterine devices, sterilization and even",
+      "char_count": 842,
+      "word_count": 130,
+      "source_name": "https://web.archive.org/web/20210116174221/https://apnews.com/article/269b3de1af34e17c1941a514f78d764c",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3974005877971649,
+      "entailment": 0.08270263671875,
+      "neutral": 0.88037109375,
+      "contradiction": 0.036773681640625
+    },
+    {
+      "chunk_id": "AVD-0414_ans3",
+      "text": "form of “demographic genocide.” The state regularly subjects minority women to pregnancy checks, and forces intrauterine devices, sterilization and even abortion on hundreds of thousands, the interviews and data show. Even while the use of IUDs and sterilization has fallen nationwide, it is rising sharply in Xinjiang. The population control measures are backed by mass detention both as a threat and as a punishment for failure to comply. Having too many children is a major reason people are sent to detention camps, the AP found, with the parents of three or more ripped away from their families unless they can pay huge fines. Police raid homes, terrifying parents as they search for hidden children.",
+      "char_count": 705,
+      "word_count": 114,
+      "source_name": "https://web.archive.org/web/20210116174221/https://apnews.com/article/269b3de1af34e17c1941a514f78d764c",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.34134986996650696,
+      "entailment": 0.004405975341796875,
+      "neutral": 0.98974609375,
+      "contradiction": 0.005634307861328125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 8756.34
+}

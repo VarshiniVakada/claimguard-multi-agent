@@ -1,0 +1,66 @@
+{
+  "case_id": "AVD-0123",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2491.17,
+  "ollama_ms": 12755.95,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The victim was identified Monday by the Denver Office of the Medical Examiner as 49-year-old Lee Keltner."
+      },
+      {
+        "id": "E4",
+        "quote": "Matthew Dolloff."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Further investigation has determined the suspect is a private security guard with no affiliation with Antifa."
+      },
+      {
+        "id": "E3",
+        "quote": "On the day of the shooting, Dolloff was working as a security guard for 9News, although he was not licensed to do so."
+      }
+    ],
+    "reason": "Evidence does not establish the claim that a BLM or antifa activist was involved in the shooting."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The victim was identified Monday by the Denver Office of the Medical Examiner as 49-year-old Lee Keltner."
+    },
+    {
+      "id": "E4",
+      "quote": "Matthew Dolloff."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "Further investigation has determined the suspect is a private security guard with no affiliation with Antifa."
+    },
+    {
+      "id": "E3",
+      "quote": "On the day of the shooting, Dolloff was working as a security guard for 9News, although he was not licensed to do so."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 450,
+    "eval_count": 146,
+    "total_duration": 10705678700,
+    "done_reason": "stop"
+  }
+}

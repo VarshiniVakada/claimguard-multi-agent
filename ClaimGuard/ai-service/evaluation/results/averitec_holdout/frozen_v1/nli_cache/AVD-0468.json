@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0468",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Suresh Raina, the Chennai Super Kings (CSK) cricketer, has withdrawn from the upcoming 2020 edition of the IPL after testing positive for COVID-19.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0468_ans1",
+      "text": "Suresh Raina has returned to India for personal reasons and will be unavailable for the remainder of the IPL season. Chennai Super Kings offers complete support to Suresh and his family during this time. KS Viswanathan CEO — Chennai Super Kings (@ChennaiIPL)",
+      "char_count": 258,
+      "word_count": 42,
+      "source_name": "https://web.archive.org/web/20201206174354/https://twitter.com/ChennaiIPL/status/1299582504886775808?ref_src=twsrc%5Etfw",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7415799498558044,
+      "entailment": 0.014984130859375,
+      "neutral": 0.970703125,
+      "contradiction": 0.014434814453125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1543.71
+}

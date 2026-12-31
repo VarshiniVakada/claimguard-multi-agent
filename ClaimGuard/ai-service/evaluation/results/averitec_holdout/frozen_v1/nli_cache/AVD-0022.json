@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0022",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Taylor Zundel claimed on Instagram that she and other early voters in Utah, were unable to cast ballots in the 2020 presidential elections, as they were told they had already voted.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0022_ans1",
+      "text": "Election officials cleared her vote after a technical problem with her voter card.",
+      "char_count": 82,
+      "word_count": 13,
+      "source_name": "https://web.archive.org/web/20201119224000/https://hermancain.com/instagram-testimony-people-showing-vote-told-already-voted/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4260953664779663,
+      "entailment": 8.082389831542969e-05,
+      "neutral": 0.0015916824340820312,
+      "contradiction": 0.99853515625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1008.3
+}

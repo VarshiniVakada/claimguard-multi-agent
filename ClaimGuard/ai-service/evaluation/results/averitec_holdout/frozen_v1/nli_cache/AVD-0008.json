@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0008",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Why should you pay more taxes than Donald Trump pays? And that’s a fact. $750. Remember what he said when that was raised a while ago, how he only pays … He said, ‘Because I’m smart. I know how to game the system.’",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0008_ans1",
+      "text": "Trump Paid $750 in Federal Income Taxes in 2017",
+      "char_count": 47,
+      "word_count": 9,
+      "source_name": "https://web.archive.org/web/20210212182804/https://www.nytimes.com/2020/09/29/us/trump-750-taxes.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6904630064964294,
+      "entailment": 0.00882720947265625,
+      "neutral": 0.98681640625,
+      "contradiction": 0.004436492919921875
+    },
+    {
+      "chunk_id": "AVD-0008_ans2",
+      "text": "He made the boast during the 2016 electoral debate with Hilary Clinton",
+      "char_count": 70,
+      "word_count": 12,
+      "source_name": "https://web.archive.org/web/20210212190344/https://www.cnbc.com/2016/09/26/trump-brags-about-not-paying-taxes-that-makes-me-smart.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1677154004573822,
+      "entailment": 0.004283905029296875,
+      "neutral": 0.9921875,
+      "contradiction": 0.0034961700439453125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1950.21
+}

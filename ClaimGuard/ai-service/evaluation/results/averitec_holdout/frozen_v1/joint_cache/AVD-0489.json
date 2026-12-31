@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0489",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 4445.67,
+  "ollama_ms": 8634.57,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E3",
+        "quote": "Clarence \\"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "The United States didn’t fight socialists in World War II."
+      },
+      {
+        "id": "E2",
+        "quote": "The United States didn’t fight socialists in World War II."
+      }
+    ],
+    "reason": "Evidence does not establish all material facts."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "The United States didn’t fight socialists in World War II."
+    },
+    {
+      "id": "E2",
+      "quote": "The United States didn’t fight socialists in World War II."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 548,
+    "eval_count": 82,
+    "total_duration": 6576747800,
+    "done_reason": "stop"
+  }
+}

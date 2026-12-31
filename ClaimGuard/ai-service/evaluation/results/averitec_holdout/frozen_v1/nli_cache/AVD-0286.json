@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0286",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "California Governor Gavin Newsom made it so that convicted sexual predators have lighter sentences.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0286_ans3",
+      "text": "California Gov. Gavin Newsom (D) signed legislation changing the state’s sex offender law to allow judges to have a say on whether to list someone as a sex offender for having oral or anal sex with a minor. The bill expands discretion already granted to judges to decide if a man should be on California’s sex offender registry, but the existing discretion had applied only to a man who had vaginal intercourse, The Associated Press reported. The legislation Newsom signed Friday permits judges to use the same discretion when the case involves voluntary oral or anal sex.",
+      "char_count": 572,
+      "word_count": 97,
+      "source_name": "https://thehill.com/homenews/state-watch/516197-newsom-signs-legislation-changing-sex-offender-law-in-california/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6572500467300415,
+      "entailment": 0.0005345344543457031,
+      "neutral": 0.9912109375,
+      "contradiction": 0.0083770751953125
+    },
+    {
+      "chunk_id": "AVD-0286_ans2",
+      "text": "No.Bill SB145 made it so that LBBT+ people experienced the same legal treatment as heterosexual people. It did not reduce sentences.",
+      "char_count": 132,
+      "word_count": 21,
+      "source_name": "https://www.abc10.com/article/news/local/california/state-senator-defends-controversial-bill/103-f911e344-503d-4e45-8d70-c745cad03c80",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.41304364800453186,
+      "entailment": 6.628036499023438e-05,
+      "neutral": 0.0158843994140625,
+      "contradiction": 0.98388671875
+    },
+    {
+      "chunk_id": "AVD-0286_ans1",
+      "text": "Bill SB145 made it so that LBBT+ people experienced the same legal treatment as heterosexual people.",
+      "char_count": 100,
+      "word_count": 16,
+      "source_name": "https://www.abc10.com/article/news/local/california/state-senator-defends-controversial-bill/103-f911e344-503d-4e45-8d70-c745cad03c80",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.38274574279785156,
+      "entailment": 7.909536361694336e-05,
+      "neutral": 0.0186920166015625,
+      "contradiction": 0.9814453125
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4774.25
+}

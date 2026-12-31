@@ -1,0 +1,419 @@
+{
+  "case_id": "CG-0041",
+  "expected_label": "SUFFICIENT",
+  "complaint_text": "I ordered a pressure cooker from Aarav Retail for ₹45999 in Visakhapatnam. The order was delivered on 2026-02-26. I reported that the product description did not match the item. I am requesting a return or replacement review.",
+  "evidence": [
+    {
+      "evidence_id": "0041-E1",
+      "file_name": "purchase_invoice.txt",
+      "evidence_type": "Purchase invoice",
+      "evidence_text": "Invoice CGORD424679. Seller: Aarav Retail. Item: pressure cooker. Amount paid: INR 45999. Invoice date: 2025-01-23. Order reference: CGORD424679."
+    },
+    {
+      "evidence_id": "0041-E2",
+      "file_name": "delivery_or_transaction_proof.txt",
+      "evidence_type": "Transaction or delivery record",
+      "evidence_text": "Order CGORD424679 for pressure cooker. Payment status: captured. Delivery record date: 2026-02-26. Delivery city: Visakhapatnam. The record is linked to the same order reference."
+    },
+    {
+      "evidence_id": "0041-E3",
+      "file_name": "issue_or_service_record.txt",
+      "evidence_type": "Issue or service record",
+      "evidence_text": "Customer support case for order CGORD424679. Consumer reported: the product description did not match the item. Report date: 2026-04-05. The record identifies the same product and order. Requested action: a return or replacement review."
+    }
+  ],
+  "latency_ms": 4277.81,
+  "response": {
+    "success": true,
+    "total_indexed_chunks": 3,
+    "claim_count": 4,
+    "gateway": {
+      "decision": "CONTRADICTORY",
+      "sufficiency_score": 0.1949,
+      "avg_support_score": 0.4653,
+      "avg_reliability_score": 0.99,
+      "coverage_score": 1.0,
+      "max_contradiction_risk": 0.9358,
+      "total_claims": 4,
+      "supported_claims": 2,
+      "partially_supported_claims": 1,
+      "contradicted_claims": 1,
+      "unsupported_claims": 0,
+      "recommended_action": "ESCALATE_MANUAL_REVIEW",
+      "rationale": "Reliable evidence contradicts one or more key claims. Auto-resolution is blocked and manual reviewer verification is required.",
+      "detected_conflicts": [
+        "[claim_3] NLI contradiction (p=0.95) in 0041-E1_purchase_invoice.txt p.1"
+      ],
+      "missing_evidence": [
+        "Authorized service center inspection report or timestamped defect photos",
+        "Clarification or original unedited receipt to resolve conflicting figures/terms"
+      ],
+      "thresholds": {
+        "high_sufficiency": 0.6,
+        "low_sufficiency": 0.4,
+        "contradiction_risk": 0.55
+      }
+    },
+    "claim_assessments": [
+      {
+        "claim": {
+          "claim_id": "claim_1",
+          "text": "I ordered a pressure cooker from Aarav Retail for ₹45999 in Visakhapatnam.",
+          "claim_type": "purchase",
+          "entities": {
+            "order_ids": [],
+            "amounts": [
+              "₹45999"
+            ],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "SUPPORTED",
+        "support_score": 0.5399,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.99,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0041-E1_1",
+            "text": "Invoice CGORD424679. Seller: Aarav Retail. Item: pressure cooker. Amount paid: INR 45999. Invoice date: 2025-01-23. Order reference: CGORD424679.",
+            "source_name": "0041-E1_purchase_invoice.txt",
+            "document_type": "invoice",
+            "page_number": 1,
+            "similarity_score": 0.737,
+            "reliability_score": 0.99,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0017,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9929,
+            "combined_score": 0.605,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0041-E2_1",
+            "text": "Order CGORD424679 for pressure cooker. Payment status: captured. Delivery record date: 2026-02-26. Delivery city: Visakhapatnam. The record is linked to the same order reference.",
+            "source_name": "0041-E2_delivery_or_transaction_proof.txt",
+            "document_type": "delivery_log",
+            "page_number": 1,
+            "similarity_score": 0.7395,
+            "reliability_score": 0.85,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0018,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9896,
+            "combined_score": 0.5569,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0041-E3_1",
+            "text": "Customer support case for order CGORD424679. Consumer reported: the product description did not match the item. Report date: 2026-04-05. The record identifies the same product and order. Requested action: a return or replacement review.",
+            "source_name": "0041-E3_issue_or_service_record.txt",
+            "document_type": "chat_log",
+            "page_number": 1,
+            "similarity_score": 0.3749,
+            "reliability_score": 0.61,
+            "reliability_tier": "medium",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9861,
+            "combined_score": 0.3447,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_2",
+          "text": "The order was delivered on 2026-02-26.",
+          "claim_type": "delivery",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [
+              "2026-02-26"
+            ],
+            "defect_terms": []
+          }
+        },
+        "verdict": "SUPPORTED",
+        "support_score": 0.6593,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.99,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0041-E2_1",
+            "text": "Order CGORD424679 for pressure cooker. Payment status: captured. Delivery record date: 2026-02-26. Delivery city: Visakhapatnam. The record is linked to the same order reference.",
+            "source_name": "0041-E2_delivery_or_transaction_proof.txt",
+            "document_type": "delivery_log",
+            "page_number": 1,
+            "similarity_score": 0.527,
+            "reliability_score": 0.85,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "entailment",
+            "entailment_score": 0.8994,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.1006,
+            "combined_score": 0.7518,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0041-E1_1",
+            "text": "Invoice CGORD424679. Seller: Aarav Retail. Item: pressure cooker. Amount paid: INR 45999. Invoice date: 2025-01-23. Order reference: CGORD424679.",
+            "source_name": "0041-E1_purchase_invoice.txt",
+            "document_type": "invoice",
+            "page_number": 1,
+            "similarity_score": 0.4305,
+            "reliability_score": 0.99,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0054,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9815,
+            "combined_score": 0.4988,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0041-E3_1",
+            "text": "Customer support case for order CGORD424679. Consumer reported: the product description did not match the item. Report date: 2026-04-05. The record identifies the same product and order. Requested action: a return or replacement review.",
+            "source_name": "0041-E3_issue_or_service_record.txt",
+            "document_type": "chat_log",
+            "page_number": 1,
+            "similarity_score": 0.4425,
+            "reliability_score": 0.61,
+            "reliability_tier": "medium",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0976,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9874,
+            "combined_score": 0.3977,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_3",
+          "text": "I reported that the product description did not match the item.",
+          "claim_type": "defect",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": [
+              "did not match"
+            ]
+          }
+        },
+        "verdict": "CONTRADICTED",
+        "support_score": 0.335,
+        "contradiction_risk": 0.9358,
+        "best_reliability": 0.99,
+        "conflict_notes": [
+          "NLI contradiction (p=0.95) in 0041-E1_purchase_invoice.txt p.1"
+        ],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0041-E3_1",
+            "text": "Customer support case for order CGORD424679. Consumer reported: the product description did not match the item. Report date: 2026-04-05. The record identifies the same product and order. Requested action: a return or replacement review.",
+            "source_name": "0041-E3_issue_or_service_record.txt",
+            "document_type": "chat_log",
+            "page_number": 1,
+            "similarity_score": 0.577,
+            "reliability_score": 0.61,
+            "reliability_tier": "medium",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "entailment",
+            "entailment_score": 0.9095,
+            "contradiction_score": 0.0188,
+            "neutral_score": 0.0905,
+            "combined_score": 0.6817,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0041-E2_1",
+            "text": "Order CGORD424679 for pressure cooker. Payment status: captured. Delivery record date: 2026-02-26. Delivery city: Visakhapatnam. The record is linked to the same order reference.",
+            "source_name": "0041-E2_delivery_or_transaction_proof.txt",
+            "document_type": "delivery_log",
+            "page_number": 1,
+            "similarity_score": 0.2294,
+            "reliability_score": 0.85,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.2651,
+            "combined_score": 0.3778,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0041-E1_1",
+            "text": "Invoice CGORD424679. Seller: Aarav Retail. Item: pressure cooker. Amount paid: INR 45999. Invoice date: 2025-01-23. Order reference: CGORD424679.",
+            "source_name": "0041-E1_purchase_invoice.txt",
+            "document_type": "invoice",
+            "page_number": 1,
+            "similarity_score": 0.2592,
+            "reliability_score": 0.99,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "contradiction",
+            "entailment_score": 0.0008,
+            "contradiction_score": 0.9453,
+            "neutral_score": 0.0547,
+            "combined_score": 0.1066,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_4",
+          "text": "I am requesting a return or replacement review.",
+          "claim_type": "general",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "PARTIALLY_SUPPORTED",
+        "support_score": 0.3269,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.99,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0041-E3_1",
+            "text": "Customer support case for order CGORD424679. Consumer reported: the product description did not match the item. Report date: 2026-04-05. The record identifies the same product and order. Requested action: a return or replacement review.",
+            "source_name": "0041-E3_issue_or_service_record.txt",
+            "document_type": "chat_log",
+            "page_number": 1,
+            "similarity_score": 0.4837,
+            "reliability_score": 0.61,
+            "reliability_tier": "medium",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "entailment",
+            "entailment_score": 0.9782,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.0218,
+            "combined_score": 0.6763,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0041-E1_1",
+            "text": "Invoice CGORD424679. Seller: Aarav Retail. Item: pressure cooker. Amount paid: INR 45999. Invoice date: 2025-01-23. Order reference: CGORD424679.",
+            "source_name": "0041-E1_purchase_invoice.txt",
+            "document_type": "invoice",
+            "page_number": 1,
+            "similarity_score": 0.2029,
+            "reliability_score": 0.99,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9664,
+            "combined_score": 0.4175,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0041-E2_1",
+            "text": "Order CGORD424679 for pressure cooker. Payment status: captured. Delivery record date: 2026-02-26. Delivery city: Visakhapatnam. The record is linked to the same order reference.",
+            "source_name": "0041-E2_delivery_or_transaction_proof.txt",
+            "document_type": "delivery_log",
+            "page_number": 1,
+            "similarity_score": 0.2052,
+            "reliability_score": 0.85,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9629,
+            "combined_score": 0.3693,
+            "conflict_notes": []
+          }
+        ]
+      }
+    ],
+    "approaches": {
+      "ordinary_llm": {
+        "approach": "ordinary_llm",
+        "label": "Approach 1: Ordinary LLM (No Retrieval)",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": false,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "basic_rag": {
+        "approach": "basic_rag",
+        "label": "Approach 2: Basic RAG Pipeline",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": true,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [
+          "0041-E2_delivery_or_transaction_proof.txt",
+          "0041-E1_purchase_invoice.txt",
+          "0041-E3_issue_or_service_record.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "claimguard": {
+        "approach": "claimguard",
+        "label": "Approach 3: Complete ClaimGuard (with Evidence Sufficiency Gateway)",
+        "assessment": "Gateway Decision: CONTRADICTORY (score=0.19). Conflicts detected: [claim_3] NLI contradiction (p=0.95) in 0041-E1_purchase_invoice.txt p.1. Recommend manual review before any resolution.",
+        "verdict": "CONTRADICTORY",
+        "used_retrieval": true,
+        "used_reliability_scoring": true,
+        "used_nli": true,
+        "used_sufficiency_gateway": true,
+        "citations": [
+          "0041-E1_purchase_invoice.txt",
+          "0041-E2_delivery_or_transaction_proof.txt",
+          "0041-E3_issue_or_service_record.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      }
+    }
+  }
+}

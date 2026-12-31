@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0341",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "A 6 year old boy begged God to save his mother's life after she was ambushed. Today the NFL honored the organization that yelled \"hope they die\" outside the mothers hospital.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0341_ans2",
+      "text": "There is no evidence to show the NFL have supported the Africa Town Coalition. They have supported the Black Lives Matter movement however the Africa Town Coalition are a separate movement and people have linked them as being the same.",
+      "char_count": 235,
+      "word_count": 40,
+      "source_name": "https://web.archive.org/web/20210115074528/https://t.co/ENWQP8A0sv",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2814313769340515,
+      "entailment": 5.620718002319336e-05,
+      "neutral": 0.0007905960083007812,
+      "contradiction": 0.9990234375
+    },
+    {
+      "chunk_id": "AVD-0341_ans1",
+      "text": "The Africa Town Coalition",
+      "char_count": 25,
+      "word_count": 4,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.06126479059457779,
+      "entailment": 5.2034854888916016e-05,
+      "neutral": 0.000591278076171875,
+      "contradiction": 0.99951171875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2227.9
+}

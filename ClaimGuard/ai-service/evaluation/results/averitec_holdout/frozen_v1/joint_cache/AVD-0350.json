@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0350",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 3327.99,
+  "ollama_ms": 8092.09,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "There is no mention of such charges being levied against either of the two on the Department of Justice’s website."
+      },
+      {
+        "id": "E3",
+        "quote": "Department of Justice’s website"
+      }
+    ],
+    "reason": "Evidence does not establish all material facts."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "There is no mention of such charges being levied against either of the two on the Department of Justice’s website."
+    },
+    {
+      "id": "E3",
+      "quote": "Department of Justice’s website"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 464,
+    "eval_count": 72,
+    "total_duration": 6051703100,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0014",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Wearing face masks will stop the spread of covid 19",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0014_ans1",
+      "text": "Cloth face coverings, even homemade masks made of the correct material, are effective in reducing the spread of COVID-19 - for the wearer and those around them - according to a new study from Oxford’s Leverhulme Centre for Demographic Science.",
+      "char_count": 243,
+      "word_count": 40,
+      "source_name": "https://www.ox.ac.uk/news/2020-07-08-oxford-covid-19-study-face-masks-and-coverings-work-act-now",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8187834620475769,
+      "entailment": 0.46484375,
+      "neutral": 0.529296875,
+      "contradiction": 0.005584716796875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1254.54
+}

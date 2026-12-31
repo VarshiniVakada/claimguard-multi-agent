@@ -1,0 +1,337 @@
+{
+  "case_id": "CG-0322",
+  "expected_label": "CONTRADICTORY",
+  "complaint_text": "My wireless earbuds purchase from Aarav Retail cost ₹8999. After delivery in Visakhapatnam, the speaker stopped working. I contacted the seller and want repair or replacement under the applicable terms.",
+  "evidence": [
+    {
+      "evidence_id": "0322-E1",
+      "file_name": "purchase_or_order_record.txt",
+      "evidence_type": "Purchase or order record",
+      "evidence_text": "Record CGORD849918. Seller: Aarav Retail. Product: wireless earbuds. Amount: INR 8999. Recorded purchase/delivery date: 2026-12-09."
+    },
+    {
+      "evidence_id": "0322-E2",
+      "file_name": "second_record.txt",
+      "evidence_type": "Product identity discrepancy",
+      "evidence_text": "Separate record for CGORD849918. Seller: Aarav Retail. Product: wireless earbuds. Amount: INR 8999. Recorded purchase/delivery date: 2025-01-12. Order record identifies wireless earbuds; separate service note identifies a different product model. Product identity needs confirmation."
+    },
+    {
+      "evidence_id": "0322-E3",
+      "file_name": "consumer_statement.txt",
+      "evidence_type": "Consumer statement",
+      "evidence_text": "Consumer reports that the speaker stopped working. The consumer identifies order CGORD849918 and requests repair or replacement under the applicable terms."
+    }
+  ],
+  "latency_ms": 32604.3,
+  "response": {
+    "success": true,
+    "total_indexed_chunks": 3,
+    "claim_count": 3,
+    "gateway": {
+      "decision": "INSUFFICIENT",
+      "sufficiency_score": 0.3837,
+      "avg_support_score": 0.1282,
+      "avg_reliability_score": 0.42,
+      "coverage_score": 0.8,
+      "max_contradiction_risk": 0.0,
+      "total_claims": 3,
+      "supported_claims": 0,
+      "partially_supported_claims": 0,
+      "contradicted_claims": 0,
+      "unsupported_claims": 3,
+      "recommended_action": "ABSTAIN_REQUEST_EVIDENCE",
+      "rationale": "Available evidence is too weak or missing to verify the complaint safely. The gateway abstains from a verdict and requests missing proof.",
+      "detected_conflicts": [],
+      "missing_evidence": [
+        "Official tax invoice, purchase receipt, or UPI/bank payment proof",
+        "Authorized service center inspection report or timestamped defect photos"
+      ],
+      "thresholds": {
+        "high_sufficiency": 0.6,
+        "low_sufficiency": 0.4,
+        "contradiction_risk": 0.55
+      }
+    },
+    "claim_assessments": [
+      {
+        "claim": {
+          "claim_id": "claim_1",
+          "text": "My wireless earbuds purchase from Aarav Retail cost ₹8999.",
+          "claim_type": "general",
+          "entities": {
+            "order_ids": [],
+            "amounts": [
+              "₹8999"
+            ],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.2223,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.42,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0322-E1_1",
+            "text": "Record CGORD849918. Seller: Aarav Retail. Product: wireless earbuds. Amount: INR 8999. Recorded purchase/delivery date: 2026-12-09.",
+            "source_name": "0322-E1_purchase_or_order_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.7772,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.002,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9945,
+            "combined_score": 0.3951,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0322-E2_1",
+            "text": "Separate record for CGORD849918. Seller: Aarav Retail. Product: wireless earbuds. Amount: INR 8999. Recorded purchase/delivery date: 2025-01-12. Order record identifies wireless earbuds; separate service note identifies a different product model. Product identity needs confirmation.",
+            "source_name": "0322-E2_second_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.6966,
+            "reliability_score": 0.42,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.002,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9945,
+            "combined_score": 0.3914,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0322-E3_1",
+            "text": "Consumer reports that the speaker stopped working. The consumer identifies order CGORD849918 and requests repair or replacement under the applicable terms.",
+            "source_name": "0322-E3_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.272,
+            "reliability_score": 0.3,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9668,
+            "combined_score": 0.2002,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_2",
+          "text": "After delivery in Visakhapatnam, the speaker stopped working.",
+          "claim_type": "defect",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.0815,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.42,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0322-E3_1",
+            "text": "Consumer reports that the speaker stopped working. The consumer identifies order CGORD849918 and requests repair or replacement under the applicable terms.",
+            "source_name": "0322-E3_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.6781,
+            "reliability_score": 0.3,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0015,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9933,
+            "combined_score": 0.3428,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0322-E2_1",
+            "text": "Separate record for CGORD849918. Seller: Aarav Retail. Product: wireless earbuds. Amount: INR 8999. Recorded purchase/delivery date: 2025-01-12. Order record identifies wireless earbuds; separate service note identifies a different product model. Product identity needs confirmation.",
+            "source_name": "0322-E2_second_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.1454,
+            "reliability_score": 0.42,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.5004,
+            "combined_score": 0.1979,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0322-E1_1",
+            "text": "Record CGORD849918. Seller: Aarav Retail. Product: wireless earbuds. Amount: INR 8999. Recorded purchase/delivery date: 2026-12-09.",
+            "source_name": "0322-E1_purchase_or_order_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.1888,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.5004,
+            "combined_score": 0.1886,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_3",
+          "text": "I contacted the seller and want repair or replacement under the applicable terms.",
+          "claim_type": "general",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.0807,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.42,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0322-E3_1",
+            "text": "Consumer reports that the speaker stopped working. The consumer identifies order CGORD849918 and requests repair or replacement under the applicable terms.",
+            "source_name": "0322-E3_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.5165,
+            "reliability_score": 0.3,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.1785,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.963,
+            "combined_score": 0.3393,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0322-E2_1",
+            "text": "Separate record for CGORD849918. Seller: Aarav Retail. Product: wireless earbuds. Amount: INR 8999. Recorded purchase/delivery date: 2025-01-12. Order record identifies wireless earbuds; separate service note identifies a different product model. Product identity needs confirmation.",
+            "source_name": "0322-E2_second_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.1948,
+            "reliability_score": 0.42,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0046,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.991,
+            "combined_score": 0.2166,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0322-E1_1",
+            "text": "Record CGORD849918. Seller: Aarav Retail. Product: wireless earbuds. Amount: INR 8999. Recorded purchase/delivery date: 2026-12-09.",
+            "source_name": "0322-E1_purchase_or_order_record.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.2018,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0046,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.991,
+            "combined_score": 0.1945,
+            "conflict_notes": []
+          }
+        ]
+      }
+    ],
+    "approaches": {
+      "ordinary_llm": {
+        "approach": "ordinary_llm",
+        "label": "Approach 1: Ordinary LLM (No Retrieval)",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": false,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "basic_rag": {
+        "approach": "basic_rag",
+        "label": "Approach 2: Basic RAG Pipeline",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": true,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [
+          "0322-E1_purchase_or_order_record.txt",
+          "0322-E2_second_record.txt",
+          "0322-E3_consumer_statement.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "claimguard": {
+        "approach": "claimguard",
+        "label": "Approach 3: Complete ClaimGuard (with Evidence Sufficiency Gateway)",
+        "assessment": "Gateway Decision: INSUFFICIENT (score=0.38). ClaimGuard abstains from approving or rejecting this claim. Please upload: Official tax invoice, purchase receipt, or UPI/bank payment proof; Authorized service center inspection report or timestamped defect photos.",
+        "verdict": "INSUFFICIENT",
+        "used_retrieval": true,
+        "used_reliability_scoring": true,
+        "used_nli": true,
+        "used_sufficiency_gateway": true,
+        "citations": [
+          "0322-E1_purchase_or_order_record.txt",
+          "0322-E2_second_record.txt",
+          "0322-E3_consumer_statement.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "case_id": "AVD-0281",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 5470.32,
+  "ollama_ms": 13042.46,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Tests only gave false positive results in 2% of those without COVID-19."
+      },
+      {
+        "id": "E2",
+        "quote": "7 people (2%) would not have COVID-19 (false positive result)."
+      },
+      {
+        "id": "E4",
+        "quote": "The idea of a second wave was based on the 1918 flu pandemic, when many cases were seen in the spring,"
+      },
+      {
+        "id": "E5",
+        "quote": "22nd September 2020"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence supports the claim that false positives and rapid tests affect the rate of infection and the likelihood of a second wave."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Tests only gave false positive results in 2% of those without COVID-19."
+    },
+    {
+      "id": "E2",
+      "quote": "7 people (2%) would not have COVID-19 (false positive result)."
+    },
+    {
+      "id": "E4",
+      "quote": "The idea of a second wave was based on the 1918 flu pandemic, when many cases were seen in the spring,"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 544,
+    "eval_count": 139,
+    "total_duration": 10963331000,
+    "done_reason": "stop"
+  }
+}

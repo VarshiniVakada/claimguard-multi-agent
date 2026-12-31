@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0247",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 3941.7,
+  "ollama_ms": 9471.15,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Severe fever with thrombocytopenia syndrome (SFTS) is a tickborne infection caused by the SFTS virus (SFTSV, also known as Huaiyangshan banyangvirus),"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence establishes the existence of SFTS, its cause, and its spread in China."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Severe fever with thrombocytopenia syndrome (SFTS) is a tickborne infection caused by the SFTS virus (SFTSV, also known as Huaiyangshan banyangvirus),"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 502,
+    "eval_count": 92,
+    "total_duration": 7413932800,
+    "done_reason": "stop"
+  }
+}

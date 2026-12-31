@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0445",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 4367.47,
+  "ollama_ms": 11713.16,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The use of ‘fabric’ face masks as an additional preventative measure against COVID-19 has been recommended for public use by the National Department of Health (NDoH)."
+      }
+    ],
+    "opposing": [],
+    "reason": "The evidence supports the claim that WHO recommends using face masks as a preventative measure against Covid-19."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The use of ‘fabric’ face masks as an additional preventative measure against COVID-19 has been recommended for public use by the National Department of Health (NDoH)."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 603,
+    "eval_count": 82,
+    "total_duration": 9647042300,
+    "done_reason": "stop"
+  }
+}

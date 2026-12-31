@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0262",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Distance between Gandhi and Green thread can determine if Rs 500 note is genuine or fake",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0262_ans1",
+      "text": "There are several features, The RBI explained that the new ₹500 notes in the Mahatma Gandhi (New) Series are different from the present series in color, size, theme, location of security features, and design elements. The size of the new note is 66mm x 150mm. The color of the notes is stone grey and the predominant new theme is Red Fort.",
+      "char_count": 339,
+      "word_count": 61,
+      "source_name": "https://web.archive.org/web/20220529094930/https://www.rbi.org.in/financialeducation/images/Rs%20500%20Note_English.jpg",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6085319519042969,
+      "entailment": 0.0160980224609375,
+      "neutral": 0.958984375,
+      "contradiction": 0.0249176025390625
+    },
+    {
+      "chunk_id": "AVD-0262_ans2",
+      "text": "in all these features, the RBI didn’t mention about the distance between the security strip or green thread to Mahatma Gandhi or signature of the governor. Even the thread shown in the specimen note above is not in the same place mentioned by the people sharing the message on social media.",
+      "char_count": 290,
+      "word_count": 51,
+      "source_name": "https://web.archive.org/web/20220529094930/https://www.rbi.org.in/financialeducation/images/Rs%20500%20Note_English.jpg",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5290945768356323,
+      "entailment": 0.0025081634521484375,
+      "neutral": 0.99560546875,
+      "contradiction": 0.0020771026611328125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2585.36
+}

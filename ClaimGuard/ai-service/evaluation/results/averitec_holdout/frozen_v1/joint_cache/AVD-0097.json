@@ -1,0 +1,40 @@
+{
+  "case_id": "AVD-0097",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "PARTIAL",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1854.54,
+  "ollama_ms": 409202.52,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Commission on Human Rights (CHR) Chairman Chito Gascon called a “surprise military attack” by the Philippine Army, conducted on members of the New People’s Army (NPA) a “violation of human rights.”"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "It is a website known for publishing false claims"
+      }
+    ],
+    "reason": "Evidence on the credibility of the source conflicts with the claim."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 390,
+    "eval_count": 105,
+    "total_duration": 407147482400,
+    "done_reason": "stop"
+  }
+}

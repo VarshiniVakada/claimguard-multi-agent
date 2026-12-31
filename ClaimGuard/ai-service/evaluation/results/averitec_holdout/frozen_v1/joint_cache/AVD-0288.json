@@ -1,0 +1,54 @@
+{
+  "case_id": "AVD-0288",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2529.74,
+  "ollama_ms": 13191.02,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "It’s never appropriate for a judge to impose that judge’s personal convictions, whether they derive from faith or anywhere else on the law.”},{"
+      },
+      {
+        "id": "E3",
+        "quote": "on marriage and family founded on the indissoluble commitment of a man and a woman—provide a sure guide to the Christian life"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "No mention of this quote on any media or official websites."
+      }
+    ],
+    "reason": "Evidence does not establish all material facts."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E3",
+      "quote": "on marriage and family founded on the indissoluble commitment of a man and a woman—provide a sure guide to the Christian life"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "No mention of this quote on any media or official websites."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 438,
+    "eval_count": 120,
+    "total_duration": 11157324500,
+    "done_reason": "stop"
+  }
+}

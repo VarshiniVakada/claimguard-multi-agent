@@ -1,0 +1,5 @@
+﻿case_id,original_label,expected,predicted,evidence_chunks,retrieved_chunks,best_entailment,best_contradiction,reason,latency_ms,error
+AVD-0224,not enough evidence,INSUFFICIENT,INSUFFICIENT,1,1,0.0026,0.0064,"no sufficiently strong, traceable supporting or opposing passage",12275.88,
+AVD-0354,conflicting evidence/cherry-picking,CONTRADICTORY,INSUFFICIENT,2,2,0.0029,0.0207,"no sufficiently strong, traceable supporting or opposing passage",125.05,
+AVD-0496,refuted,CONTRADICTORY,INSUFFICIENT,14,4,0.0034,0.6962,"no sufficiently strong, traceable supporting or opposing passage",649.29,
+AVD-0054,supported,SUFFICIENT,INSUFFICIENT,1,1,0.0103,0.0636,"no sufficiently strong, traceable supporting or opposing passage",48.97,

@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0466",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Jacob Blake raped a 14 year old teenage girl.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0466_ans3",
+      "text": "Blake is accused in the criminal complaint, which was obtained by The Post, of breaking into the home of a woman he knew and sexually assaulting her.",
+      "char_count": 149,
+      "word_count": 27,
+      "source_name": "https://nypost.com/2020/08/28/this-is-why-jacob-blake-had-a-warrant-out-for-his-arrest/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5322255492210388,
+      "entailment": 0.0004246234893798828,
+      "neutral": 0.99951171875,
+      "contradiction": 0.00026416778564453125
+    },
+    {
+      "chunk_id": "AVD-0466_ans2",
+      "text": "Source found on website below does not mention sexual assault.",
+      "char_count": 62,
+      "word_count": 10,
+      "source_name": "https://www.doj.state.wi.us/news-releases/update-kenosha-officer-involved-shooting-1",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.39980360865592957,
+      "entailment": 7.855892181396484e-05,
+      "neutral": 0.01015472412109375,
+      "contradiction": 0.98974609375
+    },
+    {
+      "chunk_id": "AVD-0466_ans4",
+      "text": "It is not mentioned directly but from the context it is clear she was an adult, not a minor",
+      "char_count": 91,
+      "word_count": 19,
+      "source_name": "https://nypost.com/2020/08/28/this-is-why-jacob-blake-had-a-warrant-out-for-his-arrest/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.35144057869911194,
+      "entailment": 0.00087738037109375,
+      "neutral": 0.3994140625,
+      "contradiction": 0.599609375
+    },
+    {
+      "chunk_id": "AVD-0466_ans1",
+      "text": "He is not mentioned on the sex offenders list.",
+      "char_count": 46,
+      "word_count": 9,
+      "source_name": "https://appsdoc.wi.gov/public",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.28274470567703247,
+      "entailment": 0.0003170967102050781,
+      "neutral": 0.188232421875,
+      "contradiction": 0.8115234375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2168.0
+}

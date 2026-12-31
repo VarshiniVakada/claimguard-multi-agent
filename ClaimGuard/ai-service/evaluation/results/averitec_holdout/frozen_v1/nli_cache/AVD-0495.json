@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0495",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The Obama-Biden administration secretly launched a surveillance operation on the Trump campaign.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0495_ans1",
+      "text": "FBI to tell the nation’s top national security court how it will fix the process that led to doctored surveillance requests and improper spying on a presidential campaign staffer in 2016. The abuses occurred when the FBI launched an investigation, as part of a larger probe into Moscow’s political interference, to determine whether Trump campaign adviser Carter Page coordinated with Russia to influence the presidential election.",
+      "char_count": 431,
+      "word_count": 66,
+      "source_name": "https://www.nbcnews.com/think/opinion/fbi-abuses-domestic-surveillance-trump-campaign-eerily-echo-red-scare-ncna1113696",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5963760614395142,
+      "entailment": 0.0004925727844238281,
+      "neutral": 0.00827789306640625,
+      "contradiction": 0.9912109375
+    },
+    {
+      "chunk_id": "AVD-0495_ans3",
+      "text": "That FBI investigation itself has been the subject of investigations by the Justice Department and Congress. Not one found that Obama initiated or meddled in the FBI’s work.",
+      "char_count": 173,
+      "word_count": 28,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.5397746562957764,
+      "entailment": 0.0005397796630859375,
+      "neutral": 0.8681640625,
+      "contradiction": 0.1314697265625
+    },
+    {
+      "chunk_id": "AVD-0495_ans2",
+      "text": "the FBI launched an investigation, as part of a larger probe into Moscow’s political interference, to determine whether Trump campaign adviser Carter Page coordinated with Russia to influence the presidential election.",
+      "char_count": 218,
+      "word_count": 31,
+      "source_name": "https://www.nbcnews.com/think/opinion/fbi-abuses-domestic-surveillance-trump-campaign-eerily-echo-red-scare-ncna1113696",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5280489921569824,
+      "entailment": 0.00023412704467773438,
+      "neutral": 0.0306854248046875,
+      "contradiction": 0.96923828125
+    },
+    {
+      "chunk_id": "AVD-0495_ans4",
+      "text": "\"We did not find documentary or testimonial evidence that political bias or improper motivation influenced the decision to open the operation'' Inspector General’s 2019 report said.",
+      "char_count": 181,
+      "word_count": 26,
+      "source_name": "https://web.archive.org/web/20210513031201/https://www.justice.gov/storage/120919-examination.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3250504732131958,
+      "entailment": 0.00421905517578125,
+      "neutral": 0.96240234375,
+      "contradiction": 0.033599853515625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4620.16
+}

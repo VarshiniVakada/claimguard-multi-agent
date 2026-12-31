@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0046",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Cutting the umbilical cord straight away deliberately denies the baby natural immunity so that medical professionals have a reason to vaccinate and medicate them.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0046_ans2",
+      "text": "Dr Polyakov said all babies needed to be vaccinated, regardless of how long they remained attached to the umbilical cord. “Vaccines are the only way to ensure the baby won’t get diseases like whooping cough or measles.”",
+      "char_count": 219,
+      "word_count": 37,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.6542843580245972,
+      "entailment": 0.0023555755615234375,
+      "neutral": 0.93212890625,
+      "contradiction": 0.06561279296875
+    },
+    {
+      "chunk_id": "AVD-0046_ans1",
+      "text": "University of Auckland associate professor of maternal and perinatal health Katie Groom said there was good evidence for waiting one minute before cutting the umbilical cord, particularly in preterm babies, but there was no evidence that waiting an hour was beneficial. “There is ongoing research into the benefits of waiting longer than one minute, but that means three to five minutes and certainly not an hour,” Dr Groom told AAP FactCheck via phone.",
+      "char_count": 453,
+      "word_count": 73,
+      "source_name": "https://web.archive.org/web/20201026050315/https://pubmed.ncbi.nlm.nih.gov/29097178/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5417723059654236,
+      "entailment": 0.0007419586181640625,
+      "neutral": 0.9853515625,
+      "contradiction": 0.0140533447265625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3029.95
+}

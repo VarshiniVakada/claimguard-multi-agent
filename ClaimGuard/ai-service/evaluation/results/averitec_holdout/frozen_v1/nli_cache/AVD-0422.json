@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0422",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "The CDC recommended wearing only certain beard styles to help prevent the spread of coronoavirus.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0422_ans2",
+      "text": "They just offer advice on using a mask on their blog - Don’t despair! We will not completely ruin your plans to compete for facial hair bragging rights. But we’re going to have to get creative about it…",
+      "char_count": 202,
+      "word_count": 38,
+      "source_name": "https://web.archive.org/web/20200831010059/https://blogs.cdc.gov/niosh-science-blog/2017/11/02/noshave/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4644727408885956,
+      "entailment": 0.0010442733764648438,
+      "neutral": 0.98486328125,
+      "contradiction": 0.01390838623046875
+    },
+    {
+      "chunk_id": "AVD-0422_ans1",
+      "text": "The infographic is shown below",
+      "char_count": 30,
+      "word_count": 5,
+      "source_name": "https://www.cdc.gov/niosh/npptl/images/infographics/FacialHairWmaskLG.jpg",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.06718228757381439,
+      "entailment": 0.0024204254150390625,
+      "neutral": 0.99560546875,
+      "contradiction": 0.00208282470703125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1826.21
+}

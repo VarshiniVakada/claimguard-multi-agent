@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0067",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Hunter Biden was chairman of the Nobel Peace Prize winning World Food Program.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0067_ans2",
+      "text": "Hunter Biden, son of Democratic presidential nominee Joe Biden, was on the World Food Program USA board of directors from 2011 to 2017 and served as chairman from 2011 to 2015, according to the nonprofit’s annual reports.",
+      "char_count": 221,
+      "word_count": 37,
+      "source_name": "https://web.archive.org/web/20210506220717/https://www.wfpusa.org/about-us/financial-information/annual-reports/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7791575193405151,
+      "entailment": 0.0012655258178710938,
+      "neutral": 0.99560546875,
+      "contradiction": 0.00304412841796875
+    },
+    {
+      "chunk_id": "AVD-0067_ans1",
+      "text": "Randy Russel",
+      "char_count": 12,
+      "word_count": 2,
+      "source_name": "https://web.archive.org/web/20210506211312/https://www.wfpusa.org/about-us/board-of-directors/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1408485770225525,
+      "entailment": 0.005794525146484375,
+      "neutral": 0.258056640625,
+      "contradiction": 0.73583984375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1671.05
+}

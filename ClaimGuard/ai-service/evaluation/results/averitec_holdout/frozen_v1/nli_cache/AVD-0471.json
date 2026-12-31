@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0471",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Islamic study is a subject in UPSC exam",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0471_ans1",
+      "text": "Current events of national and international importance. History of India and Indian National Movement. Indian and World Geography-Physical, Social, Economic Geography of India and the World. Indian Polity and Governance-Constitution, Political System, Panchayati Raj, Public Policy, Rights Issues, etc. Economic and Social Development-Sustainable Development, Poverty, Inclusion, Demographics, Social Sector Initiatives, etc. General issues on Environmental ecology, Bio-diversity and Climate Change - that do not require subject specialization. General Science",
+      "char_count": 562,
+      "word_count": 69,
+      "source_name": "https://www.careerindia.com/upsc/syllabus-c2.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.17643004655838013,
+      "entailment": 0.00890350341796875,
+      "neutral": 0.9443359375,
+      "contradiction": 0.046722412109375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1623.94
+}

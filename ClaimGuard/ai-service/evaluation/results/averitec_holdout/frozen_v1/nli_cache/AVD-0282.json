@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0282",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Americans advised to reconsider travel to Ghana due to COVID-19.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0282_ans1",
+      "text": "Ghana – Level 3 Reconsider Travel C U H Reconsider travel to Ghana due to COVID-19.",
+      "char_count": 83,
+      "word_count": 16,
+      "source_name": "https://web.archive.org/web/20210122073123/https://gh.usembassy.gov/travel-alert-092220/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8159112334251404,
+      "entailment": 0.030487060546875,
+      "neutral": 0.96728515625,
+      "contradiction": 0.00220489501953125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 840.61
+}

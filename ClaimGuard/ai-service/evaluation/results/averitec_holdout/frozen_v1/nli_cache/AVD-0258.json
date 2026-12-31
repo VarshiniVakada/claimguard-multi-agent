@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0258",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "A Maryland man was sentenced to a year in jail for throwing parties.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0258_ans3",
+      "text": "of Governor Hogan’s Orders and the officers’ lawful orders to disband the party. Officers tried to reason with Myers and obtain his cooperation to no avail.Myers was then apprehended. Count 1 –Failure to Comply with an Emergency Order Guilty 6 months suspended/$1,000 fine suspended Count 2 –Failure to Comply with an Emergency Order Guilty 1 year in jail and $5,000 fine 3 years unsupervised probation",
+      "char_count": 402,
+      "word_count": 65,
+      "source_name": "https://web.archive.org/web/20210617021926/https://southernmarylandchronicle.com/2020/09/25/shawn-myers-man-who-violated-covid-19-executive-order-sentenced-to-one-year-in-jail/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.28069305419921875,
+      "entailment": 0.299072265625,
+      "neutral": 0.60107421875,
+      "contradiction": 0.10009765625
+    },
+    {
+      "chunk_id": "AVD-0258_ans2",
+      "text": "violating Governor Larry Hogan’s State of Emergency and Large Gathering Orders. Large gatherings were strictly prohibited under the orders. Myers had approximately fifty people in attendance at his residence. Upon arrival, officers told Myers that his party violated the current mandate. Myers was argumentative with officers but eventually agreed to disband his party. Less than a week later, on March 27, 2020, officers responded back to Myers’ residence for another report of a party exceeding fifty people. Officers told Myers to disband the party, but again he was argumentative claiming he and his guests had the right to congregate. Beyond being argumentative, Myers directed his guests to stay in defiance of Governor Hogan’s Orders and the officers’ lawful orders to disband the party. Officers tried to reason with Myers and",
+      "char_count": 834,
+      "word_count": 130,
+      "source_name": "https://web.archive.org/web/20210617021926/https://southernmarylandchronicle.com/2020/09/25/shawn-myers-man-who-violated-covid-19-executive-order-sentenced-to-one-year-in-jail/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2629190683364868,
+      "entailment": 0.0003249645233154297,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0021514892578125
+    },
+    {
+      "chunk_id": "AVD-0258_ans1",
+      "text": "LA PLATA, MD—Tony Covington, State’s Attorney for Charles County, announced that on Friday, September 25, 2020, Shawn Marshall Myers, after a bench trial before District Court Judge W. Louis Hennessy, was convicted of two counts of Failure to Comply with an Emergency Order. Immediately after the trial, Judge Hennessy sentenced Myers, 42 of Hughesville, to 1 year of active incarceration to be served at the Charles County Detention Center. Upon release, Myers will be on unsupervised probation for a period of three years. On March 22, 2020, multiple officers responded to Myers’ residence located in the 15200 block of Lukes Lane in Hughesville for the report of a large party violating Governor Larry Hogan’s State of Emergency and Large Gathering Orders. Large gatherings were strictly prohibited under the orders. Myers",
+      "char_count": 825,
+      "word_count": 130,
+      "source_name": "https://web.archive.org/web/20210617021926/https://southernmarylandchronicle.com/2020/09/25/shawn-myers-man-who-violated-covid-19-executive-order-sentenced-to-one-year-in-jail/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2577575743198395,
+      "entailment": 0.98974609375,
+      "neutral": 0.0034656524658203125,
+      "contradiction": 0.00681304931640625
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 6885.07
+}

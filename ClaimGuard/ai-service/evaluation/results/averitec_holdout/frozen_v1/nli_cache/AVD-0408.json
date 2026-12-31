@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0408",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Donald Trump tweeted “THE NEXT 30 TO 60 DAYS WILL BE THE BIGGEST DRAINING OF THE SWAMP EVER”",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0408_ans2",
+      "text": "No, It was done from the fake handle of the account not actual Trump's real account.",
+      "char_count": 84,
+      "word_count": 16,
+      "source_name": "https://www.boomlive.in/world/fake-donald-trump-account-promises-to-drain-the-swamp-in-60-days-9680",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.266050785779953,
+      "entailment": 0.00724029541015625,
+      "neutral": 0.64013671875,
+      "contradiction": 0.3525390625
+    },
+    {
+      "chunk_id": "AVD-0408_ans1",
+      "text": "New Zealand",
+      "char_count": 11,
+      "word_count": 2,
+      "source_name": "https://web.archive.org/web/20210606155221/https://factcheck.afp.com/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.026758667081594467,
+      "entailment": 0.0222930908203125,
+      "neutral": 0.9384765625,
+      "contradiction": 0.0390625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1620.57
+}

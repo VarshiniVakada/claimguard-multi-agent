@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0433",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "US President Trump canceled the Democrats’ HR6666 bill, known as the COVID-19 TRACE Act.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0433_ans1",
+      "text": "The Bill was introduced on the 1st May 2020 and is active.",
+      "char_count": 58,
+      "word_count": 12,
+      "source_name": "https://www.congress.gov/bill/116th-congress/house-bill/6666?s=1&r=2",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3413029909133911,
+      "entailment": 7.039308547973633e-05,
+      "neutral": 0.0005402565002441406,
+      "contradiction": 0.99951171875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 977.66
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0148",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Because of a so-called trade war with China, America lost 300,000 manufacturing jobs.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0148_ans1",
+      "text": "A report from Moody’s Analytics says that the trade war with China, which started in early 2018, cost 300,000 jobs through September, based on an economic simulation.",
+      "char_count": 166,
+      "word_count": 27,
+      "source_name": "https://edition.cnn.com/2020/01/14/politics/cost-of-china-tariff-trade-war/index.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6549870371818542,
+      "entailment": 0.00927734375,
+      "neutral": 0.990234375,
+      "contradiction": 0.0005674362182617188
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1302.21
+}

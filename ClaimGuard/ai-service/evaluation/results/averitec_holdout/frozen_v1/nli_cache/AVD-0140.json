@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0140",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "A campaign ad video for John Cornyn says that his plan would guarantee insurers must sell plans to any patient with preexisting conditions and will be covered in his plan.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0140_ans1",
+      "text": "He supports a plan that protects those with preexisting conditions",
+      "char_count": 66,
+      "word_count": 10,
+      "source_name": "https://www.johncornyn.com/priorities/healthcare/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5386435985565186,
+      "entailment": 0.01181793212890625,
+      "neutral": 0.98779296875,
+      "contradiction": 0.0006165504455566406
+    },
+    {
+      "chunk_id": "AVD-0140_ans2",
+      "text": "His bill is about affordable prescriptions.",
+      "char_count": 43,
+      "word_count": 6,
+      "source_name": "https://www.johncornyn.com/priorities/healthcare/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3549334704875946,
+      "entailment": 0.0028209686279296875,
+      "neutral": 0.99560546875,
+      "contradiction": 0.001712799072265625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1418.74
+}

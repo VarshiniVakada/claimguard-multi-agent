@@ -1,0 +1,64 @@
+{
+  "case_id": "AVD-0452",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "SUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 8009.17,
+  "ollama_ms": 34217.16,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E3",
+        "quote": "SB 145 DOES NOT legalize or weaken the penalties for any conduct."
+      },
+      {
+        "id": "E2",
+        "quote": "This REMAINS ILLEGAL under SB 145 and is punishable by law."
+      },
+      {
+        "id": "E1",
+        "quote": "if the sexual act is oral sex, anal sex or digital penetration, the court must place the defendant on the sex offender registry regardless of the facts of the crime and even in cases where the prosecutor does not want to place the defendant on the registry."
+      },
+      {
+        "id": "E4",
+        "quote": "Senate Bill No. 145"
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim that PEDOPHILIA is now LEGAL in CALIFORNIA is supported by the evidence, which states that SB 145 ends California’s anti-LGTBQ discriminatory treatment of specific sex acts regarding sex offender registry law, and that the age of consent remains unchanged, with the only change being that a judge can decide whether or not the older party should be on the sex offender registry in cases of oral, anal, or digital penetration."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E3",
+      "quote": "SB 145 DOES NOT legalize or weaken the penalties for any conduct."
+    },
+    {
+      "id": "E2",
+      "quote": "This REMAINS ILLEGAL under SB 145 and is punishable by law."
+    },
+    {
+      "id": "E1",
+      "quote": "if the sexual act is oral sex, anal sex or digital penetration, the court must place the defendant on the sex offender registry regardless of the facts of the crime and even in cases where the prosecutor does not want to place the defendant on the registry."
+    },
+    {
+      "id": "E4",
+      "quote": "Senate Bill No. 145"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 808,
+    "eval_count": 229,
+    "total_duration": 32167711000,
+    "done_reason": "stop"
+  }
+}

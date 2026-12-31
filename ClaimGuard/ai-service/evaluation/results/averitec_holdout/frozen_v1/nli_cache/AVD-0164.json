@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0164",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "The content of the conspiracy network, Radio Quebec, hosted by Alexis Cossette-Trudel is banned by Facebook.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0164_ans3",
+      "text": "He uses it to rail against Quebec’s mask law, plugging videos from the conspiracy group QAnon and compelling his followers to “stand up” against what he calls the governmental “coup d’état” taking place under the guise of COVID-19 prevention.",
+      "char_count": 242,
+      "word_count": 39,
+      "source_name": "https://thelogic.co/news/quebec-ink/quebec-ink-a-distinct-misinformation-problem-for-facebook-and-youtube/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.34881383180618286,
+      "entailment": 0.00021195411682128906,
+      "neutral": 0.99609375,
+      "contradiction": 0.003841400146484375
+    },
+    {
+      "chunk_id": "AVD-0164_ans2",
+      "text": "In August, we expanded our Dangerous Individuals and Organizations policy to address militarized social movements and violence-inducing conspiracy networks, such as QAnon. Since then, we’ve identified over 600 militarized social movements, removing about 2,400 Pages, 14,200 Groups and about 1,300 Instagram accounts they maintained, and in addition, we’ve removed about 1,700 Pages, 5,600 Groups and about 18,700 Instagram accounts representing QAnon.",
+      "char_count": 452,
+      "word_count": 61,
+      "source_name": "https://web.archive.org/web/20201201153611/https://about.fb.com/news/2020/08/addressing-movements-and-organizations-tied-to-violence/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.26689085364341736,
+      "entailment": 0.0011510848999023438,
+      "neutral": 0.99462890625,
+      "contradiction": 0.004108428955078125
+    },
+    {
+      "chunk_id": "AVD-0164_ans1",
+      "text": "Confirmed via news site when translated.",
+      "char_count": 40,
+      "word_count": 6,
+      "source_name": "https://web.archive.org/web/20201203012201/https://ici.radio-canada.ca/nouvelle/1739379/facebook-radio-quebec-qanon-conspiration",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.23457764089107513,
+      "entailment": 0.0009241104125976562,
+      "neutral": 0.96875,
+      "contradiction": 0.030426025390625
+    },
+    {
+      "chunk_id": "AVD-0164_ans4",
+      "text": "QAnon is a nonsensical and evidence-free mega-conspiracy theory that claimed Donald Trump was appointed president by the military to save the nation from a pedophilia ring. The hysteria around it has recently placed people in real danger.",
+      "char_count": 238,
+      "word_count": 37,
+      "source_name": "https://www.buzzfeednews.com/article/ellievhall/qanon-trump-rally-conspiracy-theory",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.13766533136367798,
+      "entailment": 0.0002532005310058594,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0019664764404296875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 5666.39
+}

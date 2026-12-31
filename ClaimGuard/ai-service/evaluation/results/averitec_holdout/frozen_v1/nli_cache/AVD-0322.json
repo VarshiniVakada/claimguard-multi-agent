@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0322",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "In 2019, 10 million fell ill from tuberculosis and 1.5 million died but nobody needs to wears a mask for tuberculosis",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0322_ans2",
+      "text": "Individuals with suspected or known infectious TB should wear a surgical mask when not in an AIIR or a local exhaust ventilation (LEV) enclosure. The purpose of the mask is to block aerosols produced by coughing, talking, and breathing. Patients will be monitored to ensure compliance, and masks will be changed when damp.",
+      "char_count": 322,
+      "word_count": 53,
+      "source_name": "https://www.currytbcenter.ucsf.edu/sites/default/files/ic_book_2011.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5556306838989258,
+      "entailment": 0.0001875162124633789,
+      "neutral": 0.00518035888671875,
+      "contradiction": 0.99462890625
+    },
+    {
+      "chunk_id": "AVD-0322_ans4",
+      "text": "The Curry International Tuberculosis Center (CITC) creates, enhances and disseminates state-of-the-art resources and models of excellence and performs research to control and eliminate tuberculosis in the United States and internationally",
+      "char_count": 238,
+      "word_count": 30,
+      "source_name": "https://cghdde.berkeley.edu/partners/curry-international-tuberculosis-center",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4784557819366455,
+      "entailment": 0.003326416015625,
+      "neutral": 0.96875,
+      "contradiction": 0.0280303955078125
+    },
+    {
+      "chunk_id": "AVD-0322_ans3",
+      "text": "...a suspected infectious TB patient who needs a chest x-ray will be masked and escorted to the radiology department. The escort is provided to ensure that the patient does not remove the mask or get lost.",
+      "char_count": 205,
+      "word_count": 36,
+      "source_name": "https://www.currytbcenter.ucsf.edu/sites/default/files/ic_book_2011.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.44626110792160034,
+      "entailment": 0.00012671947479248047,
+      "neutral": 0.0048370361328125,
+      "contradiction": 0.9951171875
+    },
+    {
+      "chunk_id": "AVD-0322_ans1",
+      "text": "Rapid identification of these patients will enable staff to mask or isolate them as necessary.",
+      "char_count": 94,
+      "word_count": 15,
+      "source_name": "https://www.currytbcenter.ucsf.edu/sites/default/files/ic_book_2011.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.34692132472991943,
+      "entailment": 0.00013577938079833984,
+      "neutral": 0.005626678466796875,
+      "contradiction": 0.994140625
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 4089.06
+}

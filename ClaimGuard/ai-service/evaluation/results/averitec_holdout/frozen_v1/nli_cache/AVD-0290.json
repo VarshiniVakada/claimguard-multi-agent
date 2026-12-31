@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0290",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "Fact Check: WHO has not approved home remedy for COVID-19, don’t fall for misinformation",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0290_ans1",
+      "text": "As much as we would like to believe that something like this is true, till date, no cure or treatment, especially home remedy has been found to be effective in rooting out the virus. Neither have they been approved by WHO or any such health body.",
+      "char_count": 246,
+      "word_count": 46,
+      "source_name": "https://web.archive.org/web/20200805200828/https://timesofindia.indiatimes.com/life-style/health-fitness/health-news/coronavirus-myth-vs-fact-whatsapp-forward-claiming-turmeric-and-black-pepper-home-remedy-to-cure-covid-19-is-fake/photostory/76995286.cms",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5635042786598206,
+      "entailment": 0.9384765625,
+      "neutral": 0.060791015625,
+      "contradiction": 0.0006928443908691406
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 1451.96
+}

@@ -1,0 +1,81 @@
+{
+  "case_id": "AVD-0393",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "The sky has turned orange to blood red in several parts of the United States.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0393_ans5",
+      "text": "The reason for the sky turning red is the way smoke particles scatter sunlight. Smoke particles are fairly large and are better at scattering the longer (red) wavelengths of light, known as Mie scattering. If there a sufficient amount of smoke, Mie scattering will dominate over Rayleigh scattering, which is how light is primarily scattered in the atmosphere. This causes the red and orange colored sky.",
+      "char_count": 404,
+      "word_count": 66,
+      "source_name": "https://www.ssec.wisc.edu/jpss-sdoc/posts/2019-australian-wildfires/fires-near-mallacoota-over-31-december-to-1-january/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6991378664970398,
+      "entailment": 0.0005130767822265625,
+      "neutral": 0.9990234375,
+      "contradiction": 0.00023674964904785156
+    },
+    {
+      "chunk_id": "AVD-0393_ans4",
+      "text": "Particles from smoke, meanwhile — like volatile organic compounds, dust, and soot — are much larger than gas molecules, and they scatter light with longer wavelengths. That's a phenomenon called Mie scattering, and it's why skies turn orange and red due to wildfire smoke (it doesn't have to do with the color of the flames themselves).",
+      "char_count": 336,
+      "word_count": 56,
+      "source_name": "https://www.insider.com/oregon-california-smoke-turns-skies-apocalyptic-orange-photos-2020-9",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.562843918800354,
+      "entailment": 0.0004322528839111328,
+      "neutral": 0.99951171875,
+      "contradiction": 0.0002143383026123047
+    },
+    {
+      "chunk_id": "AVD-0393_ans2",
+      "text": "As hundreds of wildfires tore through Washington, California, and Oregon on Tuesday and Wednesday, their has smoke accumulated in the sky, casting many regions in creepy, apocalyptic shades of orange and red.",
+      "char_count": 208,
+      "word_count": 32,
+      "source_name": "https://www.insider.com/oregon-california-smoke-turns-skies-apocalyptic-orange-photos-2020-9",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5436118245124817,
+      "entailment": 0.93603515625,
+      "neutral": 0.060211181640625,
+      "contradiction": 0.00397491455078125
+    },
+    {
+      "chunk_id": "AVD-0393_ans1",
+      "text": "If the path is long enough, all of the blue and violet light scatters out of your line of sight. The other colors continue on their way to your eyes. This is why sunsets are often yellow, orange, and red.”",
+      "char_count": 205,
+      "word_count": 40,
+      "source_name": "https://news.wisc.edu/curiosities-what-determines-the-colors-of-the-sky-at-sunrise-and-sunset/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5250385403633118,
+      "entailment": 0.0007119178771972656,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0004911422729492188
+    },
+    {
+      "chunk_id": "AVD-0393_ans3",
+      "text": "Video footage confirms this",
+      "char_count": 27,
+      "word_count": 4,
+      "source_name": "https://web.archive.org/web/20200920201739/https://youtu.be/jgkMuE54qaY",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.07492779195308685,
+      "entailment": 0.00165557861328125,
+      "neutral": 0.99658203125,
+      "contradiction": 0.0016717910766601562
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 5153.49
+}

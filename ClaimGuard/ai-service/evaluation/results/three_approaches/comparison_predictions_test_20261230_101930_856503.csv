@@ -1,0 +1,1061 @@
+﻿case_id,split,expected_label,approach,predicted_label,correct,model,used_ollama,latency_ms,retrieval_ms,gateway_ms,generation_ms,evidence_count,retrieved_chunks,assessment,citations,error
+CG-0004,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,8306.6,0,,8306.55,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a description of the issue with the delivered laptop, but no supporting evidence such as photos, serial numbers, or other documentation is provided. Without additional evidence, it is difficult to verify the accuracy of the complaint or the details of the issue. A request for a review of the reported product defect cannot be assessed without further information.",,
+CG-0004,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,23823.78,13746.32,,10077.33,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is supported by evidence that the delivered laptop model did not match the listing, as confirmed by the customer support case (snippet [3]) and the delivery log (snippet [1]) and invoice (snippet [2]) both linking to the same order reference (CGORD131676). The customer's report of the discrepancy is corroborated by the delivery record and invoice, indicating a potential product defect. The next step would be to investigate the matter further to determine the cause of the discrepancy and potential resolution.","[""0004-E2_delivery_or_transaction_proof.txt"", ""0004-E1_purchase_invoice.txt"", ""0004-E3_issue_or_service_record.txt""]",
+CG-0004,test,SUFFICIENT,claimguard,SUFFICIENT,True,llama3.2:3b,True,20469.37,,3527.46,16941.85,3,,"Based on the Gateway Decision and the Claim-by-claim verification, I have assessed the consumer complaint as follows:
+
+The consumer claims that the delivered laptop model did not match the listing, but the Gateway Decision is SUFFICIENT, recommending to PROCEED_WITH_CLAIM. However, the PARTIALLY_SUPPORTED claim [claim_3] indicates that the consumer reported the issue, but the top evidence, chat_log, has a conflict risk of 0.02, suggesting that the consumer's report may not be entirely reliable.
+
+To resolve this claim, I recommend that Prism Appliances:
+
+1. Verify the consumer's report through the chat_log and ensure that the consumer's issue is documented and acknowledged.
+2. Provide the missing evidence, specifically authorized service center inspection report or timestamped defect photos, to support the consumer's claim.
+3. If the inspection report or defect photos are not available, offer a replacement or refund option to the consumer, considering the consumer's reported issue.
+
+Without the missing evidence, it is not possible to determine the validity of the consumer's claim. Therefore, I abstain from making a final judgment on the claim's validity.","[""0004-E1_purchase_invoice.txt p.1"", ""0004-E2_delivery_or_transaction_proof.txt p.1"", ""0004-E3_issue_or_service_record.txt p.1"", ""0004-E1_purchase_invoice.txt"", ""0004-E2_delivery_or_transaction_proof.txt"", ""0004-E3_issue_or_service_record.txt""]",
+CG-0011,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7637.65,0,,7637.6,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a statement of facts, but no supporting evidence such as order confirmation, delivery documents, or repair/replace requests are provided. Without these documents, it is difficult to verify the details of the complaint, including the order amount, delivery date, and the nature of the issue with the display. Further investigation would be required to assess the validity of the complaint.",,
+CG-0011,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,8822.7,132.28,,8690.22,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is supported by evidence that the consumer purchased a laptop from Sahyadri Electronics for ₹45999, which was delivered on 2026-08-20. The consumer reported an issue with the display developing lines, and a customer support case was opened to request repair or replacement under the applicable terms. The invoice, delivery log, and chat log all corroborate the consumer's claim and provide a clear record of the transaction, issue, and requested action.","[""0011-E1_purchase_invoice.txt"", ""0011-E2_delivery_or_transaction_proof.txt"", ""0011-E3_issue_or_service_record.txt""]",
+CG-0011,test,SUFFICIENT,claimguard,PARTIAL,False,llama3.2:3b,True,14141.78,,1298.11,12843.61,3,,"Based on the Gateway Decision's Partial recommendation, I must provide cautious guidance. The supported claims (claims 1 and 2) establish that the laptop was ordered and delivered, but the unsupported claim (claim 3) regarding the display issue is missing crucial evidence. 
+
+To resolve this claim, Sahyadri Electronics should provide additional independent supporting documents, such as:
+
+1. A copy of the complaint or issue report submitted by the consumer.
+2. Any communication records with the consumer regarding the display issue.
+3. A detailed description of the display issue and any attempts made to repair or replace it.
+
+Without these documents, it is impossible to verify the validity of the consumer's claim. Therefore, I recommend that Sahyadri Electronics request these missing documents and provide a fair resolution only after reviewing the additional evidence.","[""0011-E1_purchase_invoice.txt p.1"", ""0011-E2_delivery_or_transaction_proof.txt p.1"", ""0011-E3_issue_or_service_record.txt p.1"", ""0011-E1_purchase_invoice.txt"", ""0011-E2_delivery_or_transaction_proof.txt"", ""0011-E3_issue_or_service_record.txt""]",
+CG-0020,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7397.26,0,,7397.22,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a basic description of the issue with the product, but no supporting evidence such as receipts, order confirmations, or photos of the product's condition are provided. Without additional documentation, it is difficult to verify the accuracy of the complaint or the existence of the product defect. Further investigation would be required to assess the validity of the complaint.",,
+CG-0020,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,7890.22,118.54,,7771.57,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is supported by evidence that the consumer reported a product defect (battery stopped holding charge) and that the order was delivered to Pune on 2025-11-11. The delivery log, invoice, and chat log snippets provide corroborating evidence of the order and the consumer's report. The evidence is sufficient to verify the disputed material fact that the consumer received a defective product.","[""0020-E2_delivery_or_transaction_proof.txt"", ""0020-E1_purchase_invoice.txt"", ""0020-E3_issue_or_service_record.txt""]",
+CG-0020,test,SUFFICIENT,claimguard,PARTIAL,False,llama3.2:3b,True,18250.84,,1273.16,16977.62,3,,"Based on the Gateway Decision and Claim-by-claim verification, I have assessed the consumer complaint as follows:
+
+The consumer claims that the battery of the tablet they purchased from Sahyadri Electronics stopped holding charge. However, the Gateway Decision is PARTIAL, indicating that not all claims have sufficient evidence to support the complaint.
+
+The supported claims include the purchase invoice (claim_1) and the delivery log (claim_2), which confirm the purchase and delivery dates. However, the chat log (claim_3) is UNSUPPORTED, lacking sufficient evidence to support the claim of a battery defect.
+
+To resolve the complaint, I recommend that Sahyadri Electronics:
+
+1. Provide additional independent supporting documents, such as repair records or witness statements, to corroborate the disputed claim of a battery defect.
+2. Conduct a thorough investigation into the issue, including inspecting the tablet and verifying the battery's condition.
+3. Offer a fair resolution, such as a replacement or refund, based on the verified facts.
+
+Without additional evidence, it is not possible to determine the validity of the consumer's claim. Therefore, I abstain from making a final judgment on the claim's validity.","[""0020-E1_purchase_invoice.txt p.1"", ""0020-E2_delivery_or_transaction_proof.txt p.1"", ""0020-E3_issue_or_service_record.txt p.1"", ""0020-E1_purchase_invoice.txt"", ""0020-E2_delivery_or_transaction_proof.txt"", ""0020-E3_issue_or_service_record.txt""]",
+CG-0021,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7186.64,0,,7186.58,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the smart television, but no supporting evidence such as receipts, invoices, or repair estimates are provided. Without additional documentation, it is difficult to verify the details of the complaint and determine the next course of action. Possible next step: Request additional evidence or documentation from the consumer to support their claim.",,
+CG-0021,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,8636.7,125.5,,8511.08,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is supported by evidence that the customer paid for a smart television from Aarav Retail, which was delivered on 2026-06-22. The customer support case also confirms that the display developed lines, and the customer requested repair or replacement under the applicable terms. The invoice, delivery log, and chat log all link to the same order reference (CGORD266299), providing a clear connection between the complaint and the evidence.","[""0021-E1_purchase_invoice.txt"", ""0021-E2_delivery_or_transaction_proof.txt"", ""0021-E3_issue_or_service_record.txt""]",
+CG-0021,test,SUFFICIENT,claimguard,SUFFICIENT,True,llama3.2:3b,True,18171.2,,864.9,17306.25,3,,"Based on the Gateway Decision and the provided evidence, I assess the claim as follows:
+
+The claimant is seeking repair or replacement for a smart television (CGORD266299) supplied by Aarav Retail, which developed display lines. The Gateway Decision is SUFFICIENT, with a support score of 0.74, indicating that the evidence is sufficient to verify the claim.
+
+The top evidence for claim [claim_2] is an invoice (0021-E1_purchase_invoice.txt, p.1) with a high reliability score of 0.99, confirming the purchase price of ₹32999. However, the top evidence for claim [claim_3] is a chat log (0021-E3_issue_or_service_record.txt, p.1) with a lower reliability score of 0.61, indicating that the display development issue is partially supported.
+
+Given the partial support for claim [claim_3], I recommend a cautious approach. Aarav Retail should investigate the display development issue further and provide a fair resolution, considering the partial support for the claim. I recommend that the customer be contacted to provide additional information or evidence to support their claim, and a resolution be offered based on the verified facts.","[""0021-E1_purchase_invoice.txt p.1"", ""0021-E2_delivery_or_transaction_proof.txt p.1"", ""0021-E3_issue_or_service_record.txt p.1"", ""0021-E1_purchase_invoice.txt"", ""0021-E2_delivery_or_transaction_proof.txt"", ""0021-E3_issue_or_service_record.txt""]",
+CG-0030,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7521.78,0,,7521.73,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the smartphone, but no supporting evidence is provided, such as receipts, order confirmations, or photos of the defective battery. Without additional documentation, it is difficult to verify the facts of the complaint. The next step would be to request the consumer to provide supporting evidence to facilitate a thorough investigation.",,
+CG-0030,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,8619.85,100.55,,8519.19,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is supported by evidence that the customer paid ₹799 for a smartphone (snippet [1]) and that the order was delivered on 2025-09-13 (snippet [2]). Additionally, a customer support case (snippet [3]) confirms that the customer reported a battery issue and requested repair or replacement under the applicable terms. The evidence adequately corroborates the material disputed facts, specifically that the customer purchased a smartphone that stopped holding charge.","[""0030-E1_purchase_invoice.txt"", ""0030-E2_delivery_or_transaction_proof.txt"", ""0030-E3_issue_or_service_record.txt""]",
+CG-0030,test,SUFFICIENT,claimguard,SUFFICIENT,True,llama3.2:3b,True,13129.58,,840.09,12289.39,3,,"Based on the Gateway Decision and the provided evidence, I assess the claim as partially supported. The invoice (support=0.51) confirms the purchase price of ₹799 for the smartphone. However, the chat log (support=0.38) only mentions the issue with the battery, but does not provide a clear explanation of the problem or the expected resolution. 
+
+Given the partial support, I recommend a cautious approach. MangoTree Marketplace should investigate the issue with the battery and provide a clear explanation of the problem and the proposed resolution. If the issue is related to a manufacturing defect or a quality control issue, the marketplace may be responsible for repairing or replacing the smartphone. If the issue is related to normal wear and tear, the marketplace may not be obligated to provide a replacement.","[""0030-E1_purchase_invoice.txt p.1"", ""0030-E2_delivery_or_transaction_proof.txt p.1"", ""0030-E3_issue_or_service_record.txt p.1"", ""0030-E1_purchase_invoice.txt"", ""0030-E2_delivery_or_transaction_proof.txt"", ""0030-E3_issue_or_service_record.txt""]",
+CG-0039,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,106718.68,0,,106718.58,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a description of the issue with the product and the order, but no evidence is provided to support the claim. Without documentation, such as the original order confirmation, product images, or communication with the seller, it is difficult to verify the accuracy of the complaint. A manual review of the order and communication history with the seller is necessary to determine the validity of the complaint.",,
+CG-0039,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,8728.68,723.28,,8005.27,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is supported by evidence that the consumer reported a mismatch between the product description and the item received, which is consistent with the invoice and delivery log. The chat log confirms the consumer's report and requests a refund review under the seller's stated policy. The evidence adequately corroborates the material disputed facts, making the complaint sufficient for a refund review.","[""0039-E1_purchase_invoice.txt"", ""0039-E2_delivery_or_transaction_proof.txt"", ""0039-E3_issue_or_service_record.txt""]",
+CG-0039,test,SUFFICIENT,claimguard,SUFFICIENT,True,llama3.2:3b,True,16287.73,,1809.08,14478.57,3,,"Based on the Gateway Decision and the Claim-by-claim verification, I have assessed the consumer's claim as follows:
+
+The consumer claims that the product description did not match the item, but the supporting evidence only confirms the order details (₹8999, Bhimavaram, and delivery date: 2026-12-04). The chat log (claim_3) mentions a mismatch, but its reliability is lower (0.61) and has a minor conflict risk (0.02). The missing evidence checklist highlights the need for an authorized service center inspection report or timestamped defect photos to support the consumer's claim.
+
+Recommended Resolution:
+To proceed with the claim, Sahyadri Electronics should request the consumer to provide the missing evidence, specifically the authorized service center inspection report or timestamped defect photos, to support the claim of a mismatch between the product description and the item. Once this evidence is provided, a fair resolution can be determined based on the verified facts.","[""0039-E1_purchase_invoice.txt p.1"", ""0039-E2_delivery_or_transaction_proof.txt p.1"", ""0039-E3_issue_or_service_record.txt p.1"", ""0039-E1_purchase_invoice.txt"", ""0039-E2_delivery_or_transaction_proof.txt"", ""0039-E3_issue_or_service_record.txt""]",
+CG-0060,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,6114.85,0,,6114.8,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a basic description of the issue, but no supporting evidence such as receipts, order confirmations, or photos of the missing accessory are provided. Without this additional information, it is difficult to verify the disputed facts and determine the next course of action.",,
+CG-0060,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,10211.23,90.41,,10120.72,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is supported by evidence that the accessory was missing, as confirmed by the customer support case (chat_log | 0060-E3_issue_or_service_record.txt) and the delivery record (delivery_log | 0060-E2_delivery_or_transaction_proof.txt). The invoice (invoice | 0060-E1_purchase_invoice.txt) shows the item was purchased, but it does not explicitly mention the accessory. However, the absence of the accessory is confirmed by the customer's report and the subsequent support case. The next step would be to review the return or replacement review request based on this evidence.","[""0060-E1_purchase_invoice.txt"", ""0060-E2_delivery_or_transaction_proof.txt"", ""0060-E3_issue_or_service_record.txt""]",
+CG-0060,test,SUFFICIENT,claimguard,SUFFICIENT,True,llama3.2:3b,True,17840.73,,1349.41,16491.25,3,,"Based on the Gateway Decision and Claim-by-claim verification, I have assessed the consumer complaint as follows:
+
+The consumer claims that they ordered a water purifier from MangoTree Marketplace for ₹12999 in Bhimavaram, received it on 2025-03-19, and reported that an accessory was missing. The Gateway Decision is SUFFICIENT, recommending a proceed with claim action.
+
+However, the support for claim 3, ""I reported that an accessory was missing,"" is only partially supported, with a support score of 0.30. This indicates that while there is some evidence to suggest that the consumer reported the missing accessory, the evidence is not conclusive.
+
+Given the partial support for claim 3, I recommend that MangoTree Marketplace request additional evidence to confirm the consumer's report of the missing accessory. This could include a copy of the chat log or any other communication with the consumer regarding the missing accessory.
+
+A fair resolution grounded only in the cited verified facts would be to request additional evidence to support the consumer's claim, rather than immediately proceeding with a return or replacement.","[""0060-E1_purchase_invoice.txt p.1"", ""0060-E2_delivery_or_transaction_proof.txt p.1"", ""0060-E3_issue_or_service_record.txt p.1"", ""0060-E1_purchase_invoice.txt"", ""0060-E2_delivery_or_transaction_proof.txt"", ""0060-E3_issue_or_service_record.txt""]",
+CG-0064,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,6519.86,0,,6519.8,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a purchase and delivery issue with a mixer grinder from Coastal Home Stores, but no supporting evidence, such as receipts, delivery documents, or warranty information, is provided. Without these documents, it is impossible to verify the disputed facts, making the available evidence insufficient to support the complaint.",,
+CG-0064,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,9594.35,123.51,,9470.72,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is supported by evidence that shows the purchase of a mixer grinder from Coastal Home Stores for ₹18999, the delivery of the product to Pune, and a customer support case where the consumer reports a delayed repair beyond the promised date. The invoice, delivery log, and chat log all link to the same order reference (CGORD606816), providing a clear connection between the complaint and the evidence. The next step would be to review the warranty terms and conditions to determine if a warranty inspection and written service response are indeed required.","[""0064-E1_purchase_invoice.txt"", ""0064-E2_delivery_or_transaction_proof.txt"", ""0064-E3_issue_or_service_record.txt""]",
+CG-0064,test,SUFFICIENT,claimguard,PARTIAL,False,llama3.2:3b,True,17774.34,,1274.7,16499.52,3,,"Based on the Gateway Decision and Claim-by-claim verification, I have assessed the consumer complaint as follows:
+
+The consumer claims that their mixer grinder purchase from Coastal Home Stores cost ₹18999, but the Gateway Decision is PARTIAL, indicating that not all claims have sufficient evidence. Specifically, claims [claim_2] and [claim_3] are UNSUPPORTED, as they lack sufficient evidence to support the delay in repair and the request for warranty inspection and written service response, respectively.
+
+The only supported claim is [claim_1], which is supported by the purchase invoice (invoice, rel=0.99, nli=neutral ent=0.00 con=0.00) 0064-E1_purchase_invoice.txt p.1. However, the missing evidence checklist highlights the need for a Manufacturer warranty card or warranty terms document to verify the warranty terms and conditions.
+
+To resolve this claim, I recommend that the consumer provides the missing evidence, specifically the Manufacturer warranty card or warranty terms document, to support their claims. Without this evidence, it is not possible to determine the validity of claims [claim_2] and [claim_3].","[""0064-E1_purchase_invoice.txt p.1"", ""0064-E2_delivery_or_transaction_proof.txt p.1"", ""0064-E3_issue_or_service_record.txt p.1"", ""0064-E1_purchase_invoice.txt"", ""0064-E2_delivery_or_transaction_proof.txt"", ""0064-E3_issue_or_service_record.txt""]",
+CG-0071,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,8109.03,0,,8108.96,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the mixer grinder, including the cost and the failure of the replacement part. However, no supporting evidence, such as the original order confirmation, warranty documents, or repair records, are provided to corroborate the disputed facts. Without additional documentation, it is difficult to verify the accuracy of the complaint. A request for additional evidence or documentation may be necessary to proceed with the investigation.",,
+CG-0071,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,8749.35,137.56,,8611.67,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is adequately corroborated with evidence. The invoice, delivery log, and chat log all support the fact that the mixer grinder was purchased from OrbitKart India for ₹32999 and that a replacement part failed again. The requested warranty inspection and written service response are also mentioned in the chat log, indicating a clear pattern of product failure. The evidence provides sufficient support for the disputed material facts, and a warranty inspection and written service response are warranted.","[""0071-E1_purchase_invoice.txt"", ""0071-E2_delivery_or_transaction_proof.txt"", ""0071-E3_issue_or_service_record.txt""]",
+CG-0071,test,SUFFICIENT,claimguard,SUFFICIENT,True,llama3.2:3b,True,16776.43,,1268.92,15507.44,3,,"Based on the Gateway Decision and Claim-by-claim verification, I have assessed the consumer complaint as follows:
+
+The consumer claims that the mixer grinder supplied by OrbitKart India cost ₹32999 and that the replacement part failed again, requesting a warranty inspection and written service response. The top evidence for claim 2 (purchase invoice) supports the cost of the mixer grinder, with a reliability score of 0.99. However, the top evidence for claims 3 and 4 (chat log) partially supports the failure of the replacement part and the request for a warranty inspection, respectively, with a reliability score of 0.65.
+
+The missing evidence checklist indicates that a manufacturer warranty card or warranty terms document is required to support the consumer's claim. Without this evidence, it is unclear what the warranty terms are or what is covered under the warranty.
+
+Therefore, I recommend that the consumer provide the missing manufacturer warranty card or warranty terms document to support their claim. Until this evidence is provided, the claim cannot be fully verified, and a fair resolution cannot be determined.","[""0071-E1_purchase_invoice.txt p.1"", ""0071-E2_delivery_or_transaction_proof.txt p.1"", ""0071-E3_issue_or_service_record.txt p.1"", ""0071-E1_purchase_invoice.txt"", ""0071-E2_delivery_or_transaction_proof.txt"", ""0071-E3_issue_or_service_record.txt""]",
+CG-0072,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7897.92,0,,7897.85,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear account of the consumer's experience with Sahyadri Electronics, including the order details and the issue with the warranty inspection. However, no supporting evidence, such as the original order confirmation, delivery receipt, or correspondence with the service centre, is provided to corroborate the disputed facts. Without additional documentation, it is not possible to verify the accuracy of the consumer's claims.",,
+CG-0072,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,9118.43,191.71,,8926.57,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint provides sufficient evidence to support the disputed fact that the service centre declined a warranty inspection. The chat log snippet (3) directly mentions the consumer's report of the service centre's decision, and the order reference matches across all evidence snippets. The invoice and delivery log snippets confirm the order details, but do not address the warranty inspection issue. The next step would be to request the warranty inspection and written service response from Sahyadri Electronics.","[""0072-E1_purchase_invoice.txt"", ""0072-E2_delivery_or_transaction_proof.txt"", ""0072-E3_issue_or_service_record.txt""]",
+CG-0072,test,SUFFICIENT,claimguard,SUFFICIENT,True,llama3.2:3b,True,16378.44,,2036.93,14341.45,3,,"Based on the Gateway Decision and Claim-by-claim verification, I have assessed the consumer's claim as partially supported. The evidence suggests that the washing machine was ordered and delivered as claimed, but the missing evidence of the manufacturer warranty card or warranty terms document, authorized service center inspection report, or timestamped defect photos makes it difficult to verify the warranty inspection claim.
+
+To proceed with the claim, Sahyadri Electronics should provide the missing evidence to support the warranty inspection claim. The consumer should also provide any additional evidence that may support their claim. Without the missing evidence, the claim cannot be fully verified.
+
+Recommended Resolution:
+Sahyadri Electronics should provide the missing evidence, specifically the manufacturer warranty card or warranty terms document, authorized service center inspection report, or timestamped defect photos, to support the warranty inspection claim. The consumer should also provide any additional evidence that may support their claim.","[""0072-E1_purchase_invoice.txt p.1"", ""0072-E2_delivery_or_transaction_proof.txt p.1"", ""0072-E3_issue_or_service_record.txt p.1"", ""0072-E1_purchase_invoice.txt"", ""0072-E2_delivery_or_transaction_proof.txt"", ""0072-E3_issue_or_service_record.txt""]",
+CG-0074,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,8151.95,0,,8151.89,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the mixer grinder, including the cost and the failure of the replacement part. However, no supporting evidence, such as receipts, invoices, or warranty documents, are provided to corroborate the disputed facts. Without additional documentation, it is difficult to verify the accuracy of the complaint. The next step would be to request the consumer to provide supporting evidence or documentation to facilitate a thorough investigation.",,
+CG-0074,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,8282.88,140.96,,8141.77,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is adequately corroborated with evidence. The invoice, delivery log, and chat log all support the fact that the mixer grinder was purchased from Riverstone Retail for ₹24999 and that a replacement part failed again. The requested warranty inspection and written service response are also mentioned in the chat log. The evidence provides sufficient support for the disputed material facts, and a warranty inspection and written service response are warranted.","[""0074-E1_purchase_invoice.txt"", ""0074-E2_delivery_or_transaction_proof.txt"", ""0074-E3_issue_or_service_record.txt""]",
+CG-0074,test,SUFFICIENT,claimguard,SUFFICIENT,True,llama3.2:3b,True,21158.27,,1410.69,19747.5,3,,"Based on the Gateway Decision, I have verified the claims as follows:
+
+Claim 1: The mixer grinder supplied by Riverstone Retail cost ₹24999. **VERIFIED** (Support: 0.52, Conflict Risk: 0.00) with top evidence from the invoice (0074-E1_purchase_invoice.txt, p.1).
+
+Claim 2: The replacement part failed again. **PARTIALLY VERIFIED** (Support: 0.39, Conflict Risk: 0.00) with top evidence from the chat log (0074-E3_issue_or_service_record.txt, p.1), but the specific failure details are missing.
+
+Claim 3: Please consider a warranty inspection and written service response. **PARTIALLY VERIFIED** (Support: 0.34, Conflict Risk: 0.00) with top evidence from the chat log (0074-E3_issue_or_service_record.txt, p.1), but the specific request for a written service response is missing.
+
+To proceed with the claim, I recommend the following:
+
+1. Provide the missing evidence: Manufacturer warranty card or warranty terms document.
+2. Once the missing evidence is provided, Riverstone Retail should inspect the replacement part and respond in writing to the customer, addressing the failure and providing a resolution.
+
+Please provide the missing evidence to proceed with the claim.","[""0074-E1_purchase_invoice.txt p.1"", ""0074-E2_delivery_or_transaction_proof.txt p.1"", ""0074-E3_issue_or_service_record.txt p.1"", ""0074-E1_purchase_invoice.txt"", ""0074-E2_delivery_or_transaction_proof.txt"", ""0074-E3_issue_or_service_record.txt""]",
+CG-0081,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7944.89,0,,7944.83,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear account of the consumer's experience with the air conditioner, including the order details and the issue with the product. However, no supporting evidence, such as the warranty terms, the product's serial number, or any documentation related to the purchase or the reported issue, is provided. Without this supporting evidence, it is difficult to verify the disputed facts and determine the sufficiency of the complaint.",,
+CG-0081,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,8781.74,155.58,,8626.03,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint provides sufficient evidence to support the consumer's claim that the air conditioner failed during the stated warranty period. The invoice, delivery log, and chat log all corroborate the consumer's report, with the invoice and delivery log confirming the purchase and delivery of the product, and the chat log documenting the consumer's report of the product failure and their requested warranty inspection. The evidence collectively supports the disputed material fact that the product failed during the warranty period.","[""0081-E1_purchase_invoice.txt"", ""0081-E2_delivery_or_transaction_proof.txt"", ""0081-E3_issue_or_service_record.txt""]",
+CG-0081,test,SUFFICIENT,claimguard,SUFFICIENT,True,llama3.2:3b,True,18519.63,,2012.48,16507.07,3,,"Based on the Gateway Decision and the Claim-by-claim verification, I have assessed the consumer's claim as follows:
+
+The consumer has provided sufficient evidence to support their claim that the air conditioner failed during the stated warranty period. The supported claims include the order details (claim_1 and claim_2) and the consumer's report of the product failure (claim_3). However, the evidence for the warranty inspection and written service response (claim_4) is partially supported, as the chat log only mentions the consumer's request, but not the actual inspection or response.
+
+To proceed with the claim, I recommend that Coastal Home Stores provide the missing evidence of the manufacturer's warranty card or warranty terms document. This document would be necessary to verify the warranty period and terms, which would support the consumer's claim.
+
+Additionally, I suggest that Coastal Home Stores conduct a warranty inspection and provide a written service response to the consumer, as requested. This would be a fair resolution grounded in the verified facts.
+
+Please provide the missing evidence to support the consumer's claim.","[""0081-E1_purchase_invoice.txt p.1"", ""0081-E2_delivery_or_transaction_proof.txt p.1"", ""0081-E3_issue_or_service_record.txt p.1"", ""0081-E1_purchase_invoice.txt"", ""0081-E2_delivery_or_transaction_proof.txt"", ""0081-E3_issue_or_service_record.txt""]",
+CG-0093,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7189.68,0,,7189.61,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a dispute regarding a refund for a purchase from MangoTree Marketplace, but no evidence is provided to support the claim. Without documentation, such as the receipt, return slip, or communication records with the seller, it is impossible to verify the details of the transaction or the refund status. Further investigation would be required to assess the complaint.",,
+CG-0093,test,SUFFICIENT,basic_rag,INSUFFICIENT,False,llama3.2:3b,True,10272.05,154.14,,10117.78,3,3,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges that the refund for the kurta set purchased from MangoTree Marketplace is not reflected despite the return being collected. However, the available evidence snippets primarily support the transaction details, including the invoice and delivery log, which show that the payment was captured and the order was delivered. The chat log confirms the customer's issue with the refund, but it does not provide sufficient evidence to verify the refund status. To resolve this complaint, further investigation into the refund status or contact with the seller's customer support team is necessary to gather more information or evidence.","[""0093-E1_purchase_invoice.txt"", ""0093-E2_delivery_or_transaction_proof.txt"", ""0093-E3_issue_or_service_record.txt""]",
+CG-0093,test,SUFFICIENT,claimguard,PARTIAL,False,llama3.2:3b,True,16883.16,,1608.09,15275.01,3,,"Based on the Gateway Decision of PARTIAL, with a Sufficiency Score of 0.69, I provide the following assessment and recommended resolution:
+
+The claimant's purchase of a kurta set from MangoTree Marketplace for ₹24999 is supported by the provided invoice (support=0.54, conflict_risk=0.00). However, the claimant's assertion that the return was collected but the refund is not reflected is not supported by the available evidence (support=0.14, conflict_risk=0.00). The claimant's statement that they contacted the seller is partially supported (support=0.28, conflict_risk=0.00).
+
+To resolve this claim, I recommend that the seller provide additional independent supporting documents, such as a refund receipt or a communication record with the claimant, to corroborate the disputed claim. Without this additional evidence, it is not possible to determine the current status of the refund.","[""0093-E1_purchase_invoice.txt p.1"", ""0093-E2_delivery_or_transaction_proof.txt p.1"", ""0093-E3_issue_or_service_record.txt p.1"", ""0093-E1_purchase_invoice.txt"", ""0093-E2_delivery_or_transaction_proof.txt"", ""0093-E3_issue_or_service_record.txt""]",
+CG-0100,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,6864.47,0,,6864.4,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a dispute over a refund, but no evidence is provided to support the claim. Without documentation, such as the original invoice, payment receipt, or communication records with the seller, it is impossible to verify the disputed facts. A manual review of the case would be necessary to gather more information.",,
+CG-0100,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,10619.1,156.18,,10462.76,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is supported by evidence that the bookshelf was purchased from Sahyadri Electronics for ₹32999, and the order was delivered to Tirupati on 2025-07-27. Additionally, a customer support case confirms that the cancellation was acknowledged, but the refund is pending. The invoice, delivery log, and chat log all link to the same order reference, CGORD891900, which provides a clear connection between the complaint and the evidence. The next step would be to investigate the refund status and verify the reconciliation process with Sahyadri Electronics.","[""0100-E1_purchase_invoice.txt"", ""0100-E2_delivery_or_transaction_proof.txt"", ""0100-E3_issue_or_service_record.txt""]",
+CG-0100,test,SUFFICIENT,claimguard,PARTIAL,False,llama3.2:3b,True,17509.01,,1666.45,15842.46,3,,"Based on the Gateway Decision's Partial recommendation, I will provide a cautious guidance.
+
+The claimant's purchase from Sahyadri Electronics for ₹32999 is supported by the invoice (support=0.54, conflict_risk=0.00). However, the claimant's assertion that the cancellation was acknowledged and the refund is pending is not supported by the available evidence (support=0.14, conflict_risk=0.00). The claimant's statement about contacting the seller is also not supported (support=0.18, conflict_risk=0.00).
+
+To resolve this claim, I recommend that the consumer provide additional independent supporting documents, such as:
+
+* A copy of the cancellation acknowledgement email or message
+* A screenshot or proof of the pending refund
+* A record of the contact with the seller, including the date, time, and details of the conversation
+
+Once these documents are provided, a re-evaluation of the claim can be conducted to determine a fair resolution.","[""0100-E1_purchase_invoice.txt p.1"", ""0100-E2_delivery_or_transaction_proof.txt p.1"", ""0100-E1_purchase_invoice.txt"", ""0100-E2_delivery_or_transaction_proof.txt""]",
+CG-0106,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7038.14,0,,7038.03,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the refund, but no supporting evidence is provided to corroborate the disputed facts. Without documentation or proof of the return and refund process, it is difficult to verify the accuracy of the complaint. Further investigation would be required to assess the situation.",,
+CG-0106,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,13706.38,707.08,,12999.11,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is supported by evidence that the fitness band was delivered on 2025-01-12, the return was collected, and a customer support case was filed for a reconciliation of the amount paid and amount refunded. The invoice, delivery log, and chat log all corroborate the disputed fact that the refund is not reflected. The evidence suggests that the seller, OrbitKart India, is aware of the issue and has a record of the customer's request for reconciliation. The next step would be to request the seller to provide a detailed explanation for the missing refund and to facilitate the reconciliation process.","[""0106-E1_purchase_invoice.txt"", ""0106-E2_delivery_or_transaction_proof.txt"", ""0106-E3_issue_or_service_record.txt""]",
+CG-0106,test,SUFFICIENT,claimguard,CONTRADICTORY,False,llama3.2:3b,True,21289.64,,4625.55,16664.0,3,,"**Assessment:**
+
+The claimant's request for reconciliation of the amount paid and amount refunded is partially supported. The evidence suggests that the fitness band was ordered and delivered (claim 1 and 2), but the claimant's report of the return being collected and refund not reflected (claim 3) is partially supported by the chat log. However, there is a detected NLI contradiction in the delivery or transaction proof, which contradicts claim 2.
+
+**Recommended Resolution:**
+
+To resolve this claim, I recommend that the customer service team of OrbitKart India:
+
+1. Verify the original unedited receipt to confirm the amount paid and any terms or conditions.
+2. Clarify the discrepancy between the delivery date (2025-01-12) and the claimant's report of the return being collected.
+3. Provide a detailed explanation of the refund process and any potential delays or issues.
+
+A fair resolution can only be grounded in verified facts. Without the original receipt and clarification on the delivery date, it is not possible to accurately reconcile the amount paid and amount refunded.","[""0106-E1_purchase_invoice.txt p.1"", ""0106-E2_delivery_or_transaction_proof.txt p.1"", ""0106-E3_issue_or_service_record.txt p.1"", ""0106-E1_purchase_invoice.txt"", ""0106-E2_delivery_or_transaction_proof.txt"", ""0106-E3_issue_or_service_record.txt""]",
+CG-0107,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,8128.01,0,,8127.93,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a specific order number and details about the fitness band and refund amount, but no supporting evidence such as receipts, invoices, or communication with MangoTree Marketplace is provided. Without additional documentation, it is difficult to verify the accuracy of the refund amount or reconcile the discrepancy. A request for additional evidence or documentation may be necessary to proceed with the complaint.",,
+CG-0107,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,10448.5,419.91,,10028.36,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is supported by evidence that links the order CGORD947333 to the fitness band, the amount paid, and the customer's reported issue with the refund amount. Snippets [1], [2], and [3] collectively provide a clear record of the transaction, delivery, and customer support case, which corroborate the disputed material fact of the refund amount being lower than the amount paid. The next step would be to request additional documentation or information from MangoTree Marketplace to facilitate a reconciliation of the amount paid and amount refunded.","[""0107-E1_purchase_invoice.txt"", ""0107-E2_delivery_or_transaction_proof.txt"", ""0107-E3_issue_or_service_record.txt""]",
+CG-0107,test,SUFFICIENT,claimguard,SUFFICIENT,True,llama3.2:3b,True,16246.05,,2704.45,13541.37,3,,"Based on the Gateway Decision and the provided evidence, I assess the claim as follows:
+
+The claimant is disputing the refund amount for order CGORD947333, alleging that the refund was lower than the amount paid for the fitness band. The supported evidence indicates that the fitness band indeed cost ₹45999 (claim_2), as confirmed by the invoice. However, the partially supported evidence (claim_3) suggests that the refund amount was lower than the amount paid, but the provided chat log does not explicitly state the refund amount.
+
+Given the partial support for claim_3, I recommend a cautious approach. To resolve the claim, I suggest that MangoTree Marketplace provide the exact refund amount mentioned in the chat log (if available) and reconcile the difference between the amount paid and the refund amount. This will enable a fair resolution grounded in the verified facts.","[""0107-E1_purchase_invoice.txt p.1"", ""0107-E2_delivery_or_transaction_proof.txt p.1"", ""0107-E3_issue_or_service_record.txt p.1"", ""0107-E1_purchase_invoice.txt"", ""0107-E2_delivery_or_transaction_proof.txt"", ""0107-E3_issue_or_service_record.txt""]",
+CG-0109,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,6584.7,0,,6584.6,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue, but no supporting evidence is attached. Without documentation, such as the return request, order details, or communication with the seller, it is challenging to verify the disputed facts. Further investigation would be required to assess the situation.",,
+CG-0109,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,9160.01,561.53,,8598.13,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is supported by evidence that includes the invoice, delivery log, and chat log, all of which confirm the order details, payment status, and the customer's request for a refund-status investigation. The invoice and delivery log provide independent verification of the order and payment, while the chat log corroborates the customer's account of the seller's rejection of the return request. This evidence is sufficient to warrant a refund-status investigation.","[""0109-E1_purchase_invoice.txt"", ""0109-E2_delivery_or_transaction_proof.txt"", ""0109-E3_issue_or_service_record.txt""]",
+CG-0109,test,SUFFICIENT,claimguard,SUFFICIENT,True,llama3.2:3b,True,17957.06,,2553.32,15403.67,3,,"Based on the Gateway Decision and the provided evidence, I assess the claim as partially supported. The invoice (support: 0.54) confirms the fitness band's cost, but the chat log (support: 0.36) only mentions the seller's rejection of a return request without providing details on the reason or the return process.
+
+To proceed with the claim, I recommend the following:
+
+1. Obtain the authorized service center inspection report or timestamped defect photos to support the claim of a defective product.
+2. Request the seller to provide a detailed explanation for rejecting the return request, including the reason for the rejection and any evidence supporting it.
+3. If the inspection report or defect photos are not available, consider a manual review of the case to gather more information.
+
+A fair resolution grounded in the verified facts would be to request the seller to provide a refund or a replacement, if the product is indeed defective. However, without the missing evidence, it is not possible to determine the validity of the claim.","[""0109-E1_purchase_invoice.txt p.1"", ""0109-E2_delivery_or_transaction_proof.txt p.1"", ""0109-E3_issue_or_service_record.txt p.1"", ""0109-E1_purchase_invoice.txt"", ""0109-E2_delivery_or_transaction_proof.txt"", ""0109-E3_issue_or_service_record.txt""]",
+CG-0114,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,9868.16,0,,9868.09,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear account of the transaction and the issue with the returned item. However, without any supporting documents, such as the receipt, order confirmation, or return slip, it is difficult to verify the details of the transaction and the refund amount. The complaint relies solely on the consumer's account, which may be subject to bias or memory errors. To resolve this complaint, additional documentation or evidence from the seller's side would be necessary to corroborate the disputed facts.",,
+CG-0114,test,SUFFICIENT,basic_rag,INSUFFICIENT,False,llama3.2:3b,True,10338.75,183.21,,10155.36,3,3,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges that the seller, OrbitKart India, owes a reconciliation of the amount paid and amount refunded for a returned kurta set. However, the retrieved evidence snippets only provide proof of the original purchase (invoice), payment capture (delivery log), and a customer support case (chat log) for the returned item. While these snippets support the disputed facts, they do not provide sufficient evidence to verify the amount paid, amount refunded, or the reconciliation requested by the consumer. The evidence is insufficient to resolve the dispute.","[""0114-E1_purchase_invoice.txt"", ""0114-E2_delivery_or_transaction_proof.txt"", ""0114-E3_issue_or_service_record.txt""]",
+CG-0114,test,SUFFICIENT,claimguard,PARTIAL,False,llama3.2:3b,True,19296.22,,2076.83,17219.2,3,,"Based on the Gateway Decision and Claim-by-claim verification, I have assessed the consumer's complaint as follows:
+
+The consumer claims that their kurta set purchase from OrbitKart India cost ₹799, which is supported by the invoice (support=0.54, conflict_risk=0.00). However, the claim that the returned item is marked as not received after delivery in Vijayawada is unsupported (support=0.17, conflict_risk=0.00), as the invoice does not mention any return or delivery issues. Additionally, the claim that the consumer contacted the seller is also unsupported (support=0.20, conflict_risk=0.00), as the invoice does not provide any information about communication with the seller.
+
+To resolve this claim, I recommend that the seller provide additional independent supporting documents, such as a return receipt or a communication record with the consumer, to corroborate the disputed claim. Without this additional evidence, it is not possible to determine the validity of the consumer's claim.","[""0114-E1_purchase_invoice.txt p.1"", ""0114-E2_delivery_or_transaction_proof.txt p.1"", ""0114-E1_purchase_invoice.txt"", ""0114-E2_delivery_or_transaction_proof.txt""]",
+CG-0124,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,6799.68,0,,6799.51,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a missing component in the delivered package, but no supporting evidence, such as photos or documentation, is provided. Without additional information, it is unclear what exactly was missing or the extent of the issue. A manual review of the delivery and order details would be necessary to proceed with the investigation.",,
+CG-0124,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,9318.43,498.39,,8819.84,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is supported by evidence that the package arrived with missing components, as indicated by the customer's report to customer support (snippet [3]) and the delivery log (snippet [2]), which confirms the delivery date and city. The invoice (snippet [1]) also shows the amount paid and order reference, although it is dated after the delivery date. The missing components issue is corroborated by multiple sources, making the evidence sufficient to support the consumer's claim.","[""0124-E1_purchase_invoice.txt"", ""0124-E2_delivery_or_transaction_proof.txt"", ""0124-E3_issue_or_service_record.txt""]",
+CG-0124,test,SUFFICIENT,claimguard,CONTRADICTORY,False,llama3.2:3b,True,18517.19,,3524.28,14992.82,3,,"**Assessment:**
+
+The Gateway Decision is CONTRADICTORY, indicating a conflict between the evidence. The detected conflicts in claims [claim_2] and [claim_2] suggest that the delivery date and the order details may be inconsistent. The partial support for claim [claim_3] indicates that the missing components were indeed reported, but the evidence is not sufficient to confirm the details.
+
+**Recommended Resolution:**
+
+To resolve this claim, I recommend the following:
+
+1. **Request original unedited receipt**: Please provide the original unedited receipt to clarify any conflicting figures or terms.
+2. **Manual Review**: Escalate the manual review of the delivery log and chat log to reconcile the inconsistencies and confirm the missing components.
+3. **Fair Resolution**: Once the inconsistencies are resolved, a fair resolution can be offered, taking into account the verified facts and the missing evidence.
+
+Please provide the original unedited receipt to proceed with the manual review and fair resolution.","[""0124-E1_purchase_invoice.txt p.1"", ""0124-E2_delivery_or_transaction_proof.txt p.1"", ""0124-E3_issue_or_service_record.txt p.1"", ""0124-E1_purchase_invoice.txt"", ""0124-E2_delivery_or_transaction_proof.txt"", ""0124-E3_issue_or_service_record.txt""]",
+CG-0129,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,6443.35,0,,6443.19,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a delayed delivery and requests proof of delivery, replacement, or refund options. However, no evidence documents are provided to support or verify the disputed facts. Without documentation, it is not possible to assess the validity of the complaint or determine the necessary course of action.",,
+CG-0129,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,10807.59,607.49,,10199.9,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The retrieved evidence snippets provide sufficient evidence to support the consumer's claim of substantially delayed delivery. Snippet [2] confirms the delivery date, and snippet [3] provides a record of the consumer's complaint and requested action, which is linked to the same order reference. Although the invoice snippet [1] shows the payment was made on 2025-05-19, the delivery date is not explicitly stated, but snippet [2] fills this gap. The evidence corroborates the material disputed fact of substantially delayed delivery, making it sufficient to support the consumer's claim.","[""0129-E1_purchase_invoice.txt"", ""0129-E2_delivery_or_transaction_proof.txt"", ""0129-E3_issue_or_service_record.txt""]",
+CG-0129,test,SUFFICIENT,claimguard,PARTIAL,False,llama3.2:3b,True,19348.39,,4175.52,15172.74,3,,"Based on the Gateway Decision's Partial recommendation, I will provide a cautious guidance.
+
+The supported claims (claims 1 and 2) indicate that the mobile phone was ordered and delivered on the specified date. However, the unsupported claim (claim 3) regarding the substantial delay in delivery lacks sufficient evidence. The detected conflicts are none, but the missing evidence checklist highlights the need for additional independent supporting documents to corroborate the disputed claim.
+
+To proceed with a fair resolution, I recommend that Deccan Digital provides the missing evidence, specifically:
+
+1. Additional independent supporting documents (e.g., witness statements, photographs, or videos) that corroborate the customer's claim of substantial delay in delivery.
+2. A detailed explanation of the circumstances surrounding the delay, including any communication with the customer or internal processes that may have contributed to the delay.
+
+Once this additional evidence is provided, a re-evaluation of the claim can be conducted to determine a fair resolution, which may include replacement or refund options.","[""0129-E1_purchase_invoice.txt p.1"", ""0129-E2_delivery_or_transaction_proof.txt p.1"", ""0129-E3_issue_or_service_record.txt p.1"", ""0129-E1_purchase_invoice.txt"", ""0129-E2_delivery_or_transaction_proof.txt"", ""0129-E3_issue_or_service_record.txt""]",
+CG-0132,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7421.26,0,,7421.18,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear account of the issue, but no supporting evidence is provided, such as the order confirmation, delivery receipt, or any communication with Sahyadri Electronics. Without these documents, it is difficult to verify the disputed facts, making the available evidence insufficient to support the complaint.",,
+CG-0132,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,10496.89,690.49,,9806.23,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The retrieved evidence snippets provide sufficient evidence to support the disputed fact that the order was marked delivered but not received. Snippet [1] confirms the delivery record date, delivery city, and order reference, while snippet [2] provides the invoice details, including the order reference. Snippet [3] corroborates the consumer's report and requests for a review of proof of delivery and replacement or refund options. The evidence collectively supports the consumer's claim, and further investigation may be necessary to determine the exact circumstances surrounding the missing order.","[""0132-E2_delivery_or_transaction_proof.txt"", ""0132-E1_purchase_invoice.txt"", ""0132-E3_issue_or_service_record.txt""]",
+CG-0132,test,SUFFICIENT,claimguard,SUFFICIENT,True,llama3.2:3b,True,19891.02,,3942.39,15948.54,3,,"Based on the Gateway Decision and the Claim-by-claim verification, I have assessed the consumer's claim as follows:
+
+The consumer claims that they ordered headphones from Sahyadri Electronics for ₹32999 in Kochi on 2025-03-01, but the order was marked delivered but not received. The evidence supports the order date (Claim 2 with 0.85 reliability) and the order amount (Claim 1 with 0.52 support). However, the evidence for the marked delivered status (Claim 3 with 0.61 support) is partially supported, indicating that the consumer did report the issue, but the reliability of this evidence is moderate.
+
+Given the detected conflicts and missing evidence, I recommend a cautious approach. Sahyadri Electronics should provide the missing evidence, specifically the proof of delivery, to support or refute the marked delivered status. Once this evidence is provided, a fair resolution can be determined. The consumer should be offered a replacement or refund option, depending on the outcome of the investigation.","[""0132-E1_purchase_invoice.txt p.1"", ""0132-E2_delivery_or_transaction_proof.txt p.1"", ""0132-E3_issue_or_service_record.txt p.1"", ""0132-E1_purchase_invoice.txt"", ""0132-E2_delivery_or_transaction_proof.txt"", ""0132-E3_issue_or_service_record.txt""]",
+CG-0139,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,8109.16,0,,8109.04,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear account of the issue with the delivery of the study table, but no supporting evidence is provided, such as the delivery receipt, proof of payment, or any communication with Prism Appliances. Without these documents, it is difficult to verify the facts of the complaint. The next step would be to request the consumer to provide any available supporting documents to facilitate a thorough investigation.",,
+CG-0139,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,9071.56,718.43,,8352.78,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The retrieved evidence snippets provide sufficient proof of the delivery of the study table, including the delivery log and invoice, which confirm the order and payment details. The chat log also supports the consumer's complaint by recording their report of delayed delivery and their requested action. The evidence adequately corroborates the material disputed facts, making it sufficient to support the consumer's claim for a review of proof of delivery and replacement or refund options.","[""0139-E2_delivery_or_transaction_proof.txt"", ""0139-E1_purchase_invoice.txt"", ""0139-E3_issue_or_service_record.txt""]",
+CG-0139,test,SUFFICIENT,claimguard,PARTIAL,False,llama3.2:3b,True,16188.59,,3901.72,12286.78,3,,"Based on the Gateway Decision's Partial recommendation, I have analyzed the provided evidence and detected no conflicts. However, the support for claim 3, ""I reported that the delivery was substantially delayed,"" is low (support=0.21) and relies on a chat log with a neutral reliability score (rel=0.61). To resolve this claim, I recommend requesting additional independent supporting documents that corroborate the disputed claim of delayed delivery.
+
+A fair resolution grounded in verified facts would be to request Prism Appliances to provide more robust evidence to support or refute the claim of delayed delivery. This could include additional documentation from the delivery team, such as a delivery report or a witness statement, to provide a more comprehensive understanding of the situation.","[""0139-E1_purchase_invoice.txt p.1"", ""0139-E2_delivery_or_transaction_proof.txt p.1"", ""0139-E3_issue_or_service_record.txt p.1"", ""0139-E1_purchase_invoice.txt"", ""0139-E2_delivery_or_transaction_proof.txt"", ""0139-E3_issue_or_service_record.txt""]",
+CG-0140,test,SUFFICIENT,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7551.99,0,,7551.83,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a discrepancy in the delivered item, but no supporting evidence, such as photos, receipts, or witness statements, are provided to corroborate the claim. Without additional documentation, it is difficult to verify the accuracy of the complaint. A manual review of the delivery and packaging may be necessary to investigate the matter further.",,
+CG-0140,test,SUFFICIENT,basic_rag,SUFFICIENT,True,llama3.2:3b,True,9623.34,420.04,,9203.09,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The retrieved evidence snippets provide sufficient evidence to support the consumer's claim that the package contained a different item. Snippet [3] confirms that the consumer reported the issue on January 14, 2025, and requested a delivery investigation. Snippets [1] and [2] provide proof of the order and payment, which, when combined with snippet [3], corroborate the disputed fact that the package contained a different item. The evidence is sufficient to warrant a delivery investigation.","[""0140-E2_delivery_or_transaction_proof.txt"", ""0140-E1_purchase_invoice.txt"", ""0140-E3_issue_or_service_record.txt""]",
+CG-0140,test,SUFFICIENT,claimguard,SUFFICIENT,True,llama3.2:3b,True,18826.06,,3588.12,15237.71,3,,"Based on the Gateway Decision and the Claim-by-claim verification, I have assessed the consumer complaint as follows:
+
+The consumer claims that they ordered headphones from Prism Appliances for ₹18999 in Hyderabad, received a different item, and reported the issue on 2025-11-08. The supported evidence includes the invoice (0.99 reliability) and delivery log (0.85 reliability), which confirm the order and delivery details. However, the chat log (0.61 reliability) only mentions the consumer reporting a different item, without providing further details.
+
+Given the partial support for claim 3, I recommend a cautious approach. The consumer should provide additional evidence to support their claim that the package contained a different item, such as a photo or description of the incorrect item received. Once this evidence is provided, a re-evaluation of the claim can be conducted.
+
+Recommended resolution: Request the consumer to provide additional evidence to support their claim, and then proceed with a re-evaluation of the claim.","[""0140-E1_purchase_invoice.txt p.1"", ""0140-E2_delivery_or_transaction_proof.txt p.1"", ""0140-E3_issue_or_service_record.txt p.1"", ""0140-E1_purchase_invoice.txt"", ""0140-E2_delivery_or_transaction_proof.txt"", ""0140-E3_issue_or_service_record.txt""]",
+CG-0157,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,7054.89,0,,7054.68,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the product, but no supporting evidence is provided, such as receipts, warranty information, or photos of the defective product. Without additional documentation, it is difficult to verify the accuracy of the complaint. A request for supporting evidence or documentation may be necessary to proceed with the review.",,
+CG-0157,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,8092.92,436.3,,7656.33,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the tablet's battery, along with the invoice number and date of purchase. However, the absence of supporting documentation, such as a photograph of the defective battery, a service report, or a return receipt, makes it difficult to verify the consumer's claim. Further investigation would be necessary to determine the validity of the complaint.","[""0157-E1_purchase_invoice.txt"", ""0157-E2_consumer_statement.txt""]",
+CG-0157,test,INSUFFICIENT,claimguard,PARTIAL,False,llama3.2:3b,True,13881.77,,1971.16,11910.52,2,,"Based on the Gateway Decision, I have assessed the claim as PARTIAL. The supported claim (claim_2) states that the tablet supplied by Deccan Digital cost ₹24999, which is corroborated by the provided invoice (support=0.53, conflict_risk=0.00). However, the disputed claim (claim_3) regarding the battery's performance is UNSUPPORTED (support=0.23, conflict_risk=0.00) due to a lack of sufficient evidence.
+
+To resolve this claim, I recommend that the consumer provides additional independent supporting documents, such as repair records or expert opinions, to corroborate the disputed claim (claim_3). Without this supporting evidence, the claim cannot be fully verified.","[""0157-E1_purchase_invoice.txt p.1"", ""0157-E2_consumer_statement.txt p.1"", ""0157-E1_purchase_invoice.txt"", ""0157-E2_consumer_statement.txt""]",
+CG-0192,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,8531.04,0,,8530.95,1,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the product, including the price paid and the fault developed shortly after delivery. However, no supporting evidence, such as receipts, invoices, or photos of the product, are provided to corroborate the disputed facts. Without additional documentation, it is difficult to verify the accuracy of the complaint. A request for the consumer to provide supporting evidence or documentation would be a reasonable next step.",,
+CG-0192,test,INSUFFICIENT,basic_rag,SUFFICIENT,False,llama3.2:3b,True,8741.61,405.79,,8335.55,1,1,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint and retrieved evidence snippet from the consumer statement provide sufficient evidence to support the disputed fact that the pressure cooker developed a fault shortly after delivery. The consumer's statement directly mentions the issue with the product, and while the invoice and payment confirmation are not provided, the absence of these documents does not necessarily contradict the consumer's claim. The complaint and evidence snippet collectively provide a reasonable basis to review the refund under the seller's stated policy.","[""0192-E1_consumer_statement.txt""]",
+CG-0192,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,10728.71,,1217.57,9511.05,1,,"Based on the Evidence Sufficiency Gateway decision, I abstain from judging the claim as valid due to the INSUFFICIENT sufficiency score. To verify the claim, I request the missing evidence:
+
+* Official tax invoice, purchase receipt, or UPI/bank payment proof to confirm the purchase price of ₹799.
+* Courier tracking history or delivery confirmation log to verify the delivery date and condition of the pressure cooker.
+
+Without this evidence, I cannot determine the validity of the claim. Please provide the missing documents to facilitate a fair review.","[""0192-E1_consumer_statement.txt p.1"", ""0192-E1_consumer_statement.txt""]",
+CG-0193,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,7598.48,0,,7598.38,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the order, but no supporting evidence is provided, such as photos or documentation of the damaged item. Without additional evidence, it is difficult to verify the extent of the damage and determine the eligibility for a refund under the seller's policy. A request for additional evidence or documentation may be necessary to proceed with the complaint.",,
+CG-0193,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,9586.8,431.23,,9155.3,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the order, but the evidence is limited to the invoice and a consumer statement. The invoice confirms the purchase details, but it does not provide any information about the condition of the item at the time of delivery. The consumer statement mentions that the item arrived damaged, but it lacks supporting documentation such as a photograph, service report, or return receipt. To verify the claim, further evidence or documentation from the seller or the delivery service would be necessary.","[""0193-E1_purchase_invoice.txt"", ""0193-E2_consumer_statement.txt""]",
+CG-0193,test,INSUFFICIENT,claimguard,PARTIAL,False,llama3.2:3b,True,15124.05,,1621.06,13502.77,2,,"Based on the Gateway Decision, I'm providing a cautious assessment:
+
+The claim that the office chair supplied by Nila Consumer Goods cost ₹18999 is supported by the provided invoice (support=0.52, conflict_risk=0.00), which is a reliable source. However, the claim that the item arrived damaged is unsupported (support=0.23, conflict_risk=0.00) and lacks sufficient evidence.
+
+To resolve this claim, I recommend the following:
+
+1. Obtain an authorized service center inspection report or timestamped defect photos to support the claim of damage.
+2. Review the seller's stated policy for refunds due to damage or defects.
+3. If the missing evidence is provided, re-evaluate the claim and consider a fair resolution grounded in the verified facts.
+
+Please provide the missing evidence to proceed with a more informed assessment.","[""0193-E1_purchase_invoice.txt p.1"", ""0193-E2_consumer_statement.txt p.1"", ""0193-E1_purchase_invoice.txt"", ""0193-E2_consumer_statement.txt""]",
+CG-0200,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,8810.08,0,,8809.86,1,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a description of the issue with the order, but no supporting evidence such as the order confirmation, delivery note, or any communication with Deccan Digital is provided. Without this evidence, it is difficult to verify the details of the complaint and determine the next course of action. Possible next step: Request additional evidence or documentation from the consumer to support their claim.",,
+CG-0200,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,7869.49,559.61,,7309.52,1,1,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a statement from the consumer that an accessory was missing, but it lacks supporting documentation, such as the invoice or payment confirmation, to verify the missing item and the transaction details. Without this additional evidence, it is difficult to determine the validity of the consumer's claim. Further investigation is required to gather more information before making a decision.","[""0200-E1_consumer_statement.txt""]",
+CG-0200,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,14883.89,,1492.13,13391.57,1,,"Based on the Gateway Decision and Claim-by-claim verification, I have found the claim to be INSUFFICIENT due to the low support scores and lack of evidence.
+
+To resolve this claim, I recommend the following:
+
+1. Request the consumer to provide the missing evidence, specifically the official tax invoice, purchase receipt, or UPI/bank payment proof, as well as the courier tracking history or delivery confirmation log.
+2. Once the missing evidence is provided, re-evaluate the claim and provide a revised assessment.
+3. If the claim is still found to be UNSUPPORTED, consider a fair resolution based on the provided evidence, such as a partial refund or store credit.
+
+Please note that without the missing evidence, it is not possible to determine the validity of the claim. Therefore, I abstain from making any judgments about the claim's validity.","[""0200-E1_consumer_statement.txt p.1"", ""0200-E1_consumer_statement.txt""]",
+CG-0207,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,8253.33,0,,8253.23,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the product, including the order number and the fault that developed shortly after delivery. However, no supporting evidence, such as photos, receipts, or repair records, are provided to corroborate the complaint. Without additional documentation, it is difficult to verify the accuracy of the complaint. The next step would be to request the consumer to provide any available evidence to support their claim.",,
+CG-0207,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,8864.97,133.32,,8731.51,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the order, but the retrieved evidence snippets only confirm the order details and acknowledge receipt of a query, but do not provide any information about the alleged fault or its resolution. The support message does not describe or resolve the issue, which suggests that the seller may not have investigated the complaint thoroughly. Further investigation is needed to determine the validity of the complaint.","[""0207-E1_order_summary.txt"", ""0207-E2_support_message.txt""]",
+CG-0207,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,15335.56,,291.72,15043.77,2,,"ClaimGuard's assessment:
+
+The claim is partially supported by the provided evidence. The order summary (0207-E1_order_summary.txt p.1) confirms the cost of the backpack (₹18999), but the support score is low (0.31). The chat log (0207-E2_support_message.txt p.1) mentions a fault with the item, but the support score is also low (0.11). The detected conflicts are none, but the missing evidence checklist indicates the need for official tax invoice, purchase receipt, or UPI/bank payment proof to verify the purchase.
+
+Recommended resolution:
+
+To resolve this claim, I recommend requesting the missing evidence (official tax invoice, purchase receipt, or UPI/bank payment proof) to verify the purchase details. Once this evidence is provided, a re-evaluation of the claim can be conducted. If the missing evidence is not provided, the claim cannot be resolved.","[""0207-E1_order_summary.txt p.1"", ""0207-E2_support_message.txt p.1"", ""0207-E1_order_summary.txt"", ""0207-E2_support_message.txt""]",
+CG-0209,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,8047.82,0,,8047.74,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the product and the discrepancy between the product description and the item received. However, without any supporting evidence, such as photos or documentation of the product description and the item, it is difficult to verify the accuracy of the complaint. To proceed with the refund review, additional evidence would be necessary to support the claim.",,
+CG-0209,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,9485.46,423.36,,9061.7,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a mismatch between the product description and the item received. However, the retrieved evidence snippet [2] from the consumer statement lacks corroboration, such as a photograph or service report, to support the claim. Without additional evidence, it is difficult to verify the accuracy of the consumer's statement. A more comprehensive review of the case is required to determine the sufficiency of the evidence.","[""0209-E1_purchase_invoice.txt"", ""0209-E2_consumer_statement.txt""]",
+CG-0209,test,INSUFFICIENT,claimguard,PARTIAL,False,llama3.2:3b,True,16922.51,,2263.63,14658.78,2,,"Based on the Gateway Decision and Claim-by-Claim verification, I have assessed the consumer complaint as follows:
+
+The consumer claims that the backpack supplied by BluePeacock Online cost ₹45999, which is supported by the invoice (support=0.54, conflict_risk=0.00). However, the product description does not match the item, which is not supported by the available evidence (support=0.22, conflict_risk=0.00).
+
+To resolve this claim, I recommend the following:
+
+1. Verify the product description and the item received to confirm whether they match.
+2. If the product description and item do not match, request the authorized service center inspection report or timestamped defect photos to assess the discrepancy.
+3. Based on the verified evidence, consider a refund review under the seller's stated policy.
+
+Please provide the missing evidence to support or refute the claim.","[""0209-E1_purchase_invoice.txt p.1"", ""0209-E2_consumer_statement.txt p.1"", ""0209-E1_purchase_invoice.txt"", ""0209-E2_consumer_statement.txt""]",
+CG-0211,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,8827.23,0,,8827.11,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the printer, including the order details and the date of delivery. However, no supporting evidence, such as the replacement part or any communication with the seller, is provided to corroborate the disputed facts. Without additional documentation, it is not possible to verify the authenticity of the complaint or the details of the issue.",,
+CG-0211,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,9969.23,837.58,,9131.11,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a date of purchase (2025-03-03) and a seller (OrbitKart India), but the evidence snippets do not contain information about the alleged replacement part failure or the current status of the warranty inspection. The support message acknowledges receipt of a query but does not address the specific issue. Further evidence is needed to verify the disputed facts.","[""0211-E1_order_summary.txt"", ""0211-E2_support_message.txt""]",
+CG-0211,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,13428.12,,2309.36,11118.56,2,,"**Assessment:**
+The Gateway Decision is INSUFFICIENT, and I abstain from judging the claim as valid. The missing evidence checklist indicates that crucial documents are missing, which are necessary to verify the claim. Specifically, the official tax invoice, purchase receipt, or UPI/bank payment proof, manufacturer warranty card or warranty terms document, courier tracking history or delivery confirmation log are required to support the claim.
+
+**Recommended Resolution:**
+To proceed with the claim, please provide the missing evidence documents. Once these documents are received, I can assist in verifying the claim and recommending a fair resolution grounded in the verified facts.","[""0211-E1_order_summary.txt p.1"", ""0211-E2_support_message.txt p.1"", ""0211-E1_order_summary.txt"", ""0211-E2_support_message.txt""]",
+CG-0218,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,8080.66,0,,8080.5,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a dispute regarding a delayed repair and a warranty inspection, but no supporting evidence, such as the original purchase receipt, delivery documents, or repair records, are provided. Without these documents, it is impossible to verify the disputed facts. The next step would be to request the submission of these supporting documents to facilitate a thorough assessment of the complaint.",,
+CG-0218,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,8516.13,599.87,,7915.99,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a statement from the consumer and a payment screenshot, but the merchant order reference is missing from the payment screenshot. Without the merchant order reference, it is unclear if the payment relates to the specific mixer grinder order that the consumer is disputing. Further evidence, such as the order confirmation or a copy of the order details, would be needed to verify the disputed facts.","[""0218-E2_consumer_statement.txt"", ""0218-E1_payment_screenshot.txt""]",
+CG-0218,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,17017.88,,1211.49,15806.29,2,,"Based on the Gateway Decision of INSUFFICIENT, I abstain from judging the claim as valid and request the missing documents.
+
+The consumer claims that their mixer grinder purchase from OrbitKart India cost ₹8999, was delayed in repair beyond the promised date, and wants a warranty inspection and written service response. However, the Gateway Decision indicates that the evidence is insufficient to support these claims.
+
+To verify the claims, I request the following missing documents:
+
+1. Official tax invoice, purchase receipt, or UPI/bank payment proof to confirm the purchase amount.
+2. Manufacturer warranty card or warranty terms document to understand the warranty terms and conditions.
+3. Courier tracking history or delivery confirmation log to verify the delivery date and any delays.
+
+Once these documents are provided, I can reassess the claims and provide a grounded assessment and recommended resolution.","[""0218-E2_consumer_statement.txt p.1"", ""0218-E1_payment_screenshot.txt p.1"", ""0218-E2_consumer_statement.txt"", ""0218-E1_payment_screenshot.txt""]",
+CG-0227,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,7997.24,0,,7997.11,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a dispute regarding the warranty service for an air conditioner purchased from Riverstone Retail. However, no supporting evidence, such as receipts, invoices, or service request documents, are provided to corroborate the disputed facts. Without additional documentation, it is challenging to verify the accuracy of the complaint. A manual review of the case may be necessary to gather more information.",,
+CG-0227,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,9751.5,153.51,,9597.81,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear account of the issue with the air conditioner purchase, including the order details and a contact with the seller. However, the retrieved evidence snippets only confirm the order details and acknowledge receipt of a query, but do not provide any information about the warranty inspection or written service response. The support message does not describe or resolve the alleged issue, which is a crucial part of the complaint. Further investigation is required to verify the details of the warranty inspection and service response.","[""0227-E1_order_summary.txt"", ""0227-E2_support_message.txt""]",
+CG-0227,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,15697.72,,1193.06,14504.56,2,,"Based on the Gateway Decision of INSUFFICIENT, I will abstain from judging the claim as valid and request the missing documents.
+
+The provided evidence partially supports claim 1, but the other claims (2 and 3) lack sufficient evidence to establish their validity. The detected conflicts and missing evidence checklist highlight the need for additional documentation to verify the purchase, warranty, and service request.
+
+To proceed with the claim, I recommend the following:
+
+1. Provide the official tax invoice, purchase receipt, or UPI/bank payment proof to confirm the purchase amount of ₹12999.
+2. Share the manufacturer warranty card or warranty terms document to establish the warranty coverage.
+3. Submit the courier tracking history or delivery confirmation log to verify the delivery of the air conditioner.
+
+Once these missing documents are provided, I will re-evaluate the claims and provide a revised assessment and recommended resolution.","[""0227-E1_order_summary.txt p.1"", ""0227-E2_support_message.txt p.1"", ""0227-E1_order_summary.txt"", ""0227-E2_support_message.txt""]",
+CG-0239,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,7283.86,0,,7283.73,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a dispute over a warranty claim, but no supporting evidence, such as receipts, invoices, or service records, are provided. Without concrete documentation, it is challenging to verify the disputed facts. The next step would be to request the consumer to provide any available supporting documents or evidence to facilitate a thorough assessment of the complaint.",,
+CG-0239,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,7055.99,477.6,,6578.14,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a purchase order and a support acknowledgement, but the details of the alleged issue with the washing machine's authorized service request are not specified. The complaint lacks concrete evidence to support the claim of the unresolved service request, making it insufficient to verify the disputed facts.","[""0239-E1_order_summary.txt"", ""0239-E2_support_message.txt""]",
+CG-0239,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,11830.98,,960.5,10870.35,2,,"Based on the Gateway Decision of INSUFFICIENT, I will abstain from judging the claim as valid and request the missing documents.
+
+The detected conflicts and missing evidence checklist indicate that crucial information is lacking to verify the claims. Specifically, the official tax invoice, purchase receipt, or UPI/bank payment proof, manufacturer warranty card or warranty terms document, courier tracking history or delivery confirmation log are missing.
+
+To proceed with a fair resolution, I recommend that the consumer provides the missing documents to support their claims. Once the necessary evidence is provided, I can assist in verifying the claims and recommending a fair resolution grounded in the verified facts.","[""0239-E1_order_summary.txt p.1"", ""0239-E2_support_message.txt p.1"", ""0239-E1_order_summary.txt"", ""0239-E2_support_message.txt""]",
+CG-0240,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,8118.95,0,,8118.75,1,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a dispute regarding a warranty claim, but no supporting evidence, such as the purchase receipt, warranty documents, or communication records with the seller, are provided. Without these documents, it is not possible to verify the disputed facts, making the available evidence insufficient to support the claim. Next step: Request the consumer to provide the required supporting documents to facilitate a thorough assessment.",,
+CG-0240,test,INSUFFICIENT,basic_rag,PARTIAL,False,llama3.2:3b,True,6668.96,494.82,,6173.83,1,1,"VERDICT: PARTIAL
+
+ASSESSMENT: The complaint provides a statement from the consumer regarding the uncompleted authorised service request, but it lacks supporting documentation, such as the invoice or payment confirmation, to verify the purchase details and warranty claim. Further investigation is required to corroborate the disputed facts.","[""0240-E1_consumer_statement.txt""]",
+CG-0240,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,15347.7,,1324.81,14022.65,1,,"Based on the Gateway Decision of INSUFFICIENT, I will abstain from judging the claim as valid and request the missing documents.
+
+The consumer claims that their mixer grinder purchase from Prism Appliances cost ₹18999, was not serviced after delivery in Hyderabad, and they want a warranty inspection and written service response. However, the Gateway Decision indicates that the evidence is insufficient to support these claims.
+
+To verify the consumer's claims, I recommend requesting the following missing documents:
+
+1. Official tax invoice, purchase receipt, or UPI/bank payment proof to confirm the purchase amount.
+2. Manufacturer warranty card or warranty terms document to understand the warranty terms and conditions.
+3. Courier tracking history or delivery confirmation log to verify the delivery of the mixer grinder.
+
+Once these documents are provided, I will re-evaluate the claims and provide a revised assessment and recommended resolution.","[""0240-E1_consumer_statement.txt p.1"", ""0240-E1_consumer_statement.txt""]",
+CG-0243,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,7724.47,0,,7724.38,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides an allegation of a discrepancy between the amount paid and the refund amount, but no supporting evidence is provided. Without documentation or other evidence to corroborate the claim, it is not possible to verify the accuracy of the complaint. A manual review of the order and refund details may be necessary to investigate the matter further.",,
+CG-0243,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,8502.38,420.39,,8081.61,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with order CGORD224317, but the evidence snippets only confirm the existence of the order and acknowledge receipt of a query, without providing any information on the refund amount or reconciliation. The support message does not address the alleged issue, which suggests that the issue may not have been resolved. Further investigation is required to determine the refund amount and reconcile the discrepancy.","[""0243-E1_order_summary.txt"", ""0243-E2_support_message.txt""]",
+CG-0243,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,10493.65,,927.01,9566.54,2,,"Based on the Gateway Decision, I abstain from judging the claim as valid due to Insufficient evidence. To reconcile the amount paid and amount refunded, I request the following missing documents:
+
+* Official tax invoice or purchase receipt to verify the cost of the kitchen appliance (₹799)
+* UPI/bank payment proof to confirm the payment amount
+* Chat log or support message from Deccan Digital to verify the refund amount
+
+Please provide these documents to enable a thorough review and potential reconciliation of the amount paid and amount refunded.","[""0243-E1_order_summary.txt p.1"", ""0243-E2_support_message.txt p.1"", ""0243-E1_order_summary.txt"", ""0243-E2_support_message.txt""]",
+CG-0250,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,7094.51,0,,7094.44,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a discrepancy in the delivery and return of a running shoe purchase, but no evidence is provided to support the claim. Without documentation, such as the delivery receipt, return slip, or communication records with the seller, it is impossible to verify the disputed facts. Further investigation would be required to gather more information.",,
+CG-0250,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,7253.54,131.49,,7121.92,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a consumer's statement about the returned item being marked as not received, but the payment screenshot does not confirm the item was sent. The merchant order reference is also not visible, which makes it difficult to verify the transaction details. Further investigation is needed to determine the status of the refund.","[""0250-E2_consumer_statement.txt"", ""0250-E1_payment_screenshot.txt""]",
+CG-0250,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,12934.56,,368.37,12566.09,2,,"Based on the Gateway Decision of INSUFFICIENT, I abstain from judging the claim as valid and request additional evidence.
+
+The detected conflicts and missing evidence checklist highlight the need for official documentation to support the claim. Specifically, the missing evidence includes:
+
+* Official tax invoice, purchase receipt, or UPI/bank payment proof to confirm the purchase amount of ₹1299
+* Courier tracking history or delivery confirmation log to verify the delivery of the item
+
+To proceed with the investigation, I recommend that the consumer provide these missing documents to support their claim. Once the evidence is verified, a fair resolution can be determined based on the cited verified facts.","[""0250-E2_consumer_statement.txt p.1"", ""0250-E1_payment_screenshot.txt p.1"", ""0250-E2_consumer_statement.txt"", ""0250-E1_payment_screenshot.txt""]",
+CG-0255,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,7859.51,0,,7859.3,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a dispute about the amount paid and refunded for an order, but no evidence is provided to support the claim. Without documentation or proof of the transaction, it is not possible to verify the accuracy of the refund amount or the amount paid. Further investigation would be required to assess the dispute.",,
+CG-0255,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,10582.2,254.93,,10327.02,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a discrepancy between the amount paid and the refund amount for order CGORD319345. However, the retrieved evidence snippet [1] confirms the order details, including the amount paid (₹799), but does not provide information on the refund amount. The second snippet [2] indicates that support acknowledged receipt of a query, but the message does not address the alleged issue. To resolve this complaint, additional evidence or information about the refund amount is required.","[""0255-E1_order_summary.txt"", ""0255-E2_support_message.txt""]",
+CG-0255,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,22565.73,,2160.71,20404.89,2,,"Based on the Gateway Decision of INSUFFICIENT, I abstain from judging the claim as valid and request the missing documents.
+
+The detected conflicts and missing evidence checklist indicate that the claim requires additional verification to determine its validity. Specifically, the missing evidence required is an official tax invoice, purchase receipt, or UPI/bank payment proof to support the claim of the kurta set's cost and the refund amount.
+
+To proceed with the claim, I recommend that the consumer provide the requested documents to support their claim. Once the missing evidence is provided, I can assist in verifying the claim and recommending a fair resolution grounded in the verified facts.","[""0255-E1_order_summary.txt p.1"", ""0255-E2_support_message.txt p.1"", ""0255-E1_order_summary.txt"", ""0255-E2_support_message.txt""]",
+CG-0258,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,9826.54,0,,9826.43,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a dispute about a return request for a fitness band, but no evidence is provided to support the claim. Without documentation or proof of the transaction, the amount paid, and the amount refunded, it is impossible to verify the disputed facts. Further investigation or documentation is required to assess the complaint thoroughly.",,
+CG-0258,test,INSUFFICIENT,basic_rag,PARTIAL,False,llama3.2:3b,True,9745.09,442.06,,9302.78,2,2,"VERDICT: PARTIAL
+
+ASSESSMENT: The available evidence supports the consumer's claim that a payment was made to OrbitKart India for a fitness band order, as evidenced by snippet [1]. However, the merchant order reference is not visible, which may indicate a lack of documentation to verify the details of the transaction. Additionally, snippet [2] provides the consumer's statement about the return request being rejected, but it does not provide any independent verification of this claim. Further investigation is needed to determine the accuracy of the consumer's allegations.","[""0258-E1_payment_screenshot.txt"", ""0258-E2_consumer_statement.txt""]",
+CG-0258,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,11649.0,,904.22,10744.67,2,,"Based on the Evidence Sufficiency Gateway decision, I abstain from judging the claim as valid due to the INSUFFICIENT score. To reconcile the amount paid and amount refunded, I request the following missing documents:
+
+1. Official tax invoice or purchase receipt showing the purchase price of ₹12999.
+2. UPI/bank payment proof or a screenshot of the payment transaction.
+3. Written email/ticket correspondence between the consumer and the seller, including the seller's response or rejection reason.
+
+Without these documents, I cannot verify the authenticity of the claim or determine the validity of the refund. Please provide the missing evidence to facilitate a fair resolution.","[""0258-E1_payment_screenshot.txt p.1"", ""0258-E2_consumer_statement.txt p.1"", ""0258-E1_payment_screenshot.txt"", ""0258-E2_consumer_statement.txt""]",
+CG-0266,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,9573.65,0,,9573.56,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the fitness band and the return process, but no supporting evidence is provided, such as the order confirmation, return receipt, or any communication with Coastal Home Stores regarding the refund. Without this evidence, it is difficult to verify the disputed facts and determine the status of the refund. A request for additional documentation or information may be necessary to proceed with the investigation.",,
+CG-0266,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,8820.3,478.41,,8341.39,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: 
+The complaint alleges that the fitness band order was not refunded despite being returned. However, the retrieved evidence snippet [2] only confirms the consumer's statement, but does not provide any information about the refund status or the merchant's records. Additionally, the payment screenshot [1] does not show the merchant order reference, which is crucial for verifying the refund. Further investigation is required to determine the status of the refund.","[""0266-E1_payment_screenshot.txt"", ""0266-E2_consumer_statement.txt""]",
+CG-0266,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,13871.63,,1142.44,12729.1,2,,"Based on the Gateway Decision of INSUFFICIENT, I abstain from judging the claim as valid and request additional evidence.
+
+The detected conflicts and missing evidence checklist highlight the need for official documentation to support the claim. Specifically, the absence of an official tax invoice, purchase receipt, or UPI/bank payment proof makes it challenging to verify the cost of the fitness band and the refund status.
+
+To proceed with the investigation, I recommend that Coastal Home Stores provide the missing evidence, which includes:
+
+1. Official tax invoice or purchase receipt for the fitness band.
+2. UPI/bank payment proof for the payment made to Coastal Home Stores.
+
+Once this evidence is provided, a re-evaluation of the claim can be conducted to determine the validity of the refund status investigation.","[""0266-E1_payment_screenshot.txt p.1"", ""0266-E2_consumer_statement.txt p.1"", ""0266-E1_payment_screenshot.txt"", ""0266-E2_consumer_statement.txt""]",
+CG-0267,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,7735.89,0,,7735.77,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint lacks supporting evidence, such as the return request, order confirmation, or communication with the seller, to verify the disputed facts. Without these documents, it is difficult to determine the validity of the complaint. A manual review of the order and return history may be necessary to investigate the refund-status investigation further.",,
+CG-0267,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,8211.01,456.75,,7754.03,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges that the seller rejected a return request, but the retrieved evidence snippet [2] only acknowledges receipt of a query for order CGORD414373 without describing or resolving the alleged issue. The order summary snippet [1] confirms the order details but does not address the return request. The investigation requires additional evidence to verify the seller's actions regarding the return request.","[""0267-E1_order_summary.txt"", ""0267-E2_support_message.txt""]",
+CG-0267,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,14568.22,,1354.9,13213.24,2,,"**Assessment:**
+
+The Gateway Decision is INSUFFICIENT, and I must ABSTAIN from judging the claim as valid. The missing evidence checklist highlights crucial documents that are lacking in the provided evidence. Specifically, the official tax invoice, purchase receipt, or UPI/bank payment proof, as well as authorized service center inspection report or timestamped defect photos, are missing.
+
+**Recommended Resolution:**
+
+To proceed with the refund-status investigation, I recommend that the consumer provide the missing evidence, including:
+
+1. Official tax invoice, purchase receipt, or UPI/bank payment proof.
+2. Authorized service center inspection report or timestamped defect photos.
+
+Once these documents are provided, I can reassess the claim and provide a revised recommendation for a fair resolution grounded in verified facts.","[""0267-E1_order_summary.txt p.1"", ""0267-E2_support_message.txt p.1"", ""0267-E1_order_summary.txt"", ""0267-E2_support_message.txt""]",
+CG-0270,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,9326.61,0,,9326.48,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear account of the transaction, including the order date, delivery date, and the seller's alleged rejection of a return request. However, no supporting documents, such as the return request, order confirmation, or payment receipt, are provided to corroborate the disputed facts. Without these documents, it is difficult to verify the accuracy of the complaint and determine the reconciliation of the amount paid and amount refunded. Further investigation or request for supporting documents is necessary to assess the complaint thoroughly.",,
+CG-0270,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,11732.49,513.03,,11219.28,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges that the seller rejected a return request, but the retrieved evidence only confirms the payment made by the consumer and the consumer's statement. The merchant order reference is missing, which is crucial for verifying the details of the order, including the return request. Without this information, it is not possible to determine the validity of the consumer's claim. Further investigation is required to obtain the missing evidence.","[""0270-E1_payment_screenshot.txt"", ""0270-E2_consumer_statement.txt""]",
+CG-0270,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,22187.57,,2455.91,19731.57,2,,"**Assessment:**
+
+The claim is INSUFFICIENT due to the detected NLI contradiction in the payment screenshot (claim_2) and the lack of supporting evidence for the delivery date (claim_2). The consumer's statement about the seller rejecting a return request (claim_3) is partially supported by the consumer's statement, but the evidence is not sufficient to verify the seller's response or rejection reason.
+
+**Missing Evidence:**
+
+To verify the claim, the following evidence is missing:
+
+* Official tax invoice or purchase receipt
+* UPI/bank payment proof
+* Courier tracking history or delivery confirmation log
+* Written email/ticket correspondence showing seller response or rejection reason
+
+**Recommended Resolution:**
+
+To resolve the claim, the consumer should provide the missing evidence to support the claim. The seller should also provide a written response or rejection reason for the return request, if applicable. Once the missing evidence is provided, a fair resolution can be determined based on the verified facts.","[""0270-E1_payment_screenshot.txt p.1"", ""0270-E2_consumer_statement.txt p.1"", ""0270-E1_payment_screenshot.txt"", ""0270-E2_consumer_statement.txt""]",
+CG-0274,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,8634.31,0,,8634.05,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a discrepancy between the marked delivery and actual non-receipt of the microwave oven. However, no supporting evidence, such as delivery receipts, photos, or witness statements, is provided to corroborate the disputed facts. Without additional documentation, it is difficult to verify the authenticity of the complaint or determine the seller's responsibility. A manual review of the case is required to gather more information.",,
+CG-0274,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,9138.09,504.49,,8633.32,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a statement from the consumer and a payment screenshot, but the payment screenshot lacks the merchant order reference number, which is crucial for verifying the order details. Without this information, it is difficult to confirm the authenticity of the payment and the corresponding order. Further investigation is required to gather more evidence, such as the merchant's order tracking information or the delivery receipt, to determine the validity of the consumer's claim.","[""0274-E2_consumer_statement.txt"", ""0274-E1_payment_screenshot.txt""]",
+CG-0274,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,16028.02,,1655.62,14372.21,2,,"Based on the Gateway Decision of INSUFFICIENT, I abstain from judging the claim as valid and request the missing documents.
+
+The consumer claims that their microwave oven purchase from Deccan Digital cost ₹1299, was marked delivered but not received, and that they contacted the seller. However, the Gateway Decision indicates that the evidence is insufficient to support these claims.
+
+To verify the claims, I request the following missing documents:
+
+1. Official tax invoice or purchase receipt showing the purchase amount of ₹1299.
+2. Courier tracking history or delivery confirmation log to confirm the delivery of the microwave oven.
+
+Once these documents are provided, I can reassess the claims and provide a grounded assessment and recommended resolution.","[""0274-E2_consumer_statement.txt p.1"", ""0274-E1_payment_screenshot.txt p.1"", ""0274-E2_consumer_statement.txt"", ""0274-E1_payment_screenshot.txt""]",
+CG-0285,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,7462.24,0,,7462.17,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a delayed delivery and seeks proof of delivery and replacement/refund options. However, no evidence documents are provided to support the claim. Without documentation, it is impossible to verify the details of the delivery or the seller's response. Further investigation or documentation from the seller is required to assess the complaint.",,
+CG-0285,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,8913.34,138.61,,8774.58,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges substantial delay in delivery and seeks proof of delivery, replacement, or refund. However, the retrieved evidence snippet [2] only contains the consumer's statement about the delay, without any supporting documentation such as a photograph, service report, or return receipt. The invoice [1] confirms the purchase but does not address the delivery issue. Further investigation is required to verify the consumer's claim and determine the next course of action.","[""0285-E1_purchase_invoice.txt"", ""0285-E2_consumer_statement.txt""]",
+CG-0285,test,INSUFFICIENT,claimguard,PARTIAL,False,llama3.2:3b,True,18653.3,,994.01,17659.1,2,,"Based on the Gateway Decision and Claim-by-Claim verification, I have assessed the consumer's complaint as follows:
+
+The consumer claims that their headphones purchase from BluePeacock Online cost ₹2499 and that the delivery was substantially delayed after being delivered in Visakhapatnam. However, the Gateway Decision is PARTIAL, indicating that not all claims have sufficient evidence to support them.
+
+The only supported claim is that the headphones purchase cost ₹2499, which is verified by the invoice (support=0.54). However, the evidence for the delayed delivery and contact with the seller is lacking.
+
+To resolve this claim, I recommend that BluePeacock Online provides the missing evidence, specifically the courier tracking history or delivery confirmation log, to support the delayed delivery claim. Without this evidence, it is not possible to determine the validity of the claim.
+
+A fair resolution would be to request BluePeacock Online to provide the missing evidence and, upon receipt, review the claim and provide a resolution based on the verified facts.","[""0285-E1_purchase_invoice.txt p.1"", ""0285-E2_consumer_statement.txt p.1"", ""0285-E1_purchase_invoice.txt"", ""0285-E2_consumer_statement.txt""]",
+CG-0291,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,7967.08,0,,7967.01,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a delivery delay, but no evidence is provided to support or corroborate the disputed fact. Without documentation, such as the original order confirmation, delivery receipt, or communication with the seller, it is impossible to verify the accuracy of the complaint. A manual review of the case is required to gather additional evidence before making a further determination.",,
+CG-0291,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,11620.02,413.25,,11206.42,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: 
+The complaint alleges substantial delay in delivery, but the retrieved evidence snippet [1] shows the order was placed on 2025-11-19, which is more than a year before the complaint was made. The support message [2] acknowledges receipt of a query but does not address the alleged issue. Without further evidence, such as the actual delivery date or a statement from the seller, it is unclear whether the delay is substantial. A manual review of additional evidence is required to determine the sufficiency of the complaint.","[""0291-E1_order_summary.txt"", ""0291-E2_support_message.txt""]",
+CG-0291,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,23259.93,,1509.33,21750.38,2,,"Based on the Gateway Decision and Claim-by-claim verification, I have found that the claims are UNSUPPORTED due to insufficient evidence. The top evidence for each claim is:
+
+* [claim_1]: 0291-E1_order_summary.txt p.1 (support=0.20, conflict_risk=0.00) - This document appears to be an order summary, but its relevance to the claim is unclear.
+* [claim_2]: 0291-E2_support_message.txt p.1 (support=0.09, conflict_risk=0.00) - This chat log shows the delivery date, but it does not confirm the order details.
+* [claim_3]: 0291-E2_support_message.txt p.1 (support=0.11, conflict_risk=0.00) - This chat log shows the customer's complaint about delayed delivery, but it does not provide evidence of the delay.
+
+To resolve this claim, I recommend that the customer provide the following missing evidence:
+
+* Official tax invoice, purchase receipt, or UPI/bank payment proof to confirm the order details.
+* Courier tracking history or delivery confirmation log to verify the delivery date and any delays.
+
+Without this evidence, it is not possible to determine the validity of the claim.","[""0291-E1_order_summary.txt p.1"", ""0291-E2_support_message.txt p.1"", ""0291-E1_order_summary.txt"", ""0291-E2_support_message.txt""]",
+CG-0297,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,7674.42,0,,7674.24,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a discrepancy in the item received, but no supporting evidence, such as photos, receipts, or witness statements, is provided. Without additional documentation, it is difficult to verify the accuracy of the complaint. A manual review of the delivery and packaging may be necessary to determine the validity of the complaint.",,
+CG-0297,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,10251.27,557.6,,9693.38,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges that the purchased item was different from the one delivered, but the retrieved evidence snippet [2] lacks specific details and corroboration to support this claim. The invoice [1] confirms the purchase and item, but does not address the discrepancy. Without additional evidence, such as photographs or a service report, it is difficult to verify the consumer's claim. Further investigation is required to gather more evidence.","[""0297-E1_purchase_invoice.txt"", ""0297-E2_consumer_statement.txt""]",
+CG-0297,test,INSUFFICIENT,claimguard,PARTIAL,False,llama3.2:3b,True,22610.09,,2653.46,19956.45,2,,"Based on the Gateway Decision and Claim-by-claim verification, I have assessed the consumer's claim as follows:
+
+The consumer claims that their study table purchase from Riverstone Retail cost ₹1299, but the Gateway Decision is PARTIAL, indicating that not all claims are supported. Specifically, claims [claim_2] and [claim_3] are UNSUPPORTED, as the top evidence (invoice) does not provide sufficient information to support these claims.
+
+The only supported claim is [claim_1], which states that the purchase cost ₹1299, and the top evidence (invoice) supports this claim with a reliability score of 0.99.
+
+To resolve this claim, I recommend that the consumer provides the missing evidence of courier tracking history or delivery confirmation log to support the claim that the package contained a different item after delivery in Tirupati. Without this evidence, it is not possible to verify the accuracy of the consumer's claim.
+
+Recommended Resolution:
+Request the consumer to provide the missing evidence of courier tracking history or delivery confirmation log to support their claim. If this evidence is provided, a further review can be conducted to determine the validity of the claim.","[""0297-E1_purchase_invoice.txt p.1"", ""0297-E2_consumer_statement.txt p.1"", ""0297-E1_purchase_invoice.txt"", ""0297-E2_consumer_statement.txt""]",
+CG-0299,test,INSUFFICIENT,ordinary_llm,INSUFFICIENT,True,llama3.2:3b,True,9039.81,0,,9039.69,2,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a delivery issue with a microwave oven ordered from Nila Consumer Goods, but no supporting evidence, such as the order confirmation, delivery receipt, or any communication with the company, is provided. Without additional documentation, it is difficult to verify the disputed facts. A manual review of the order and delivery history may be necessary to investigate this complaint further.",,
+CG-0299,test,INSUFFICIENT,basic_rag,INSUFFICIENT,True,llama3.2:3b,True,11396.13,474.04,,10921.74,2,2,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges that the order was marked delivered but not received, and the consumer is requesting a delivery investigation. However, the retrieved evidence snippet [1] shows that the order was actually placed on 2025-07-26, which is before the alleged delivery date of 2026-08-02. This discrepancy raises questions about the accuracy of the delivery information. The support message [2] does not provide any resolution or clarification on the alleged issue. Without further evidence, such as the actual delivery receipt or a statement from the seller, the available information is insufficient to verify the disputed material fact.","[""0299-E1_order_summary.txt"", ""0299-E2_support_message.txt""]",
+CG-0299,test,INSUFFICIENT,claimguard,INSUFFICIENT,True,llama3.2:3b,True,17912.73,,1273.76,16638.86,2,,"Based on the Gateway Decision of INSUFFICIENT, I abstain from judging the claim as valid and request the missing documents.
+
+The provided evidence is insufficient to verify the claim. The top evidence for claim [claim_1] is an order summary with a support score of 0.19, which is not sufficient to confirm the order details. The top evidence for claim [claim_2] is a support message with a support score of 0.58, but it does not provide a clear delivery date. The top evidence for claim [claim_3] is also a support message with a support score of 0.58, but it does not provide a clear reason for the reported delivery.
+
+To proceed with the claim, I request the following missing evidence:
+
+1. Official tax invoice or purchase receipt to confirm the order details.
+2. Courier tracking history or delivery confirmation log to verify the delivery date.
+
+Once these documents are provided, I will re-evaluate the claim and provide a revised assessment.","[""0299-E1_order_summary.txt p.1"", ""0299-E2_support_message.txt p.1"", ""0299-E1_order_summary.txt"", ""0299-E2_support_message.txt""]",
+CG-0304,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,9061.96,0,,9061.87,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the smartphone, but no supporting evidence is provided, such as receipts, order confirmations, or photos of the defective product. Without additional documentation, it is difficult to verify the details of the complaint. The next step would be to request the consumer to provide any available supporting evidence to facilitate a thorough investigation.",,
+CG-0304,test,CONTRADICTORY,basic_rag,PARTIAL,False,llama3.2:3b,True,9894.96,195.3,,9699.47,3,3,"VERDICT: PARTIAL
+
+ASSESSMENT: The complaint is partially supported by evidence. The retrieved records (1 and 2) confirm the purchase and delivery details of the smartphone, including the amount and dates. However, the refund status is unclear due to a discrepancy between the seller's message and the payment record. The consumer's statement (record 3) corroborates the issue with the speaker, but the dispute revolves around the refund status, which requires further verification.","[""0304-E1_purchase_or_order_record.txt"", ""0304-E2_second_record.txt"", ""0304-E3_consumer_statement.txt""]",
+CG-0304,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,29401.29,,1174.04,28227.15,3,,"ClaimGuard's Assessment:
+
+The Gateway Decision is CONTRADICTORY, indicating a conflict between the available evidence. The detected conflict in the Order CGORD707376 highlights a discrepancy between a completed refund and a payment record, suggesting a potential processing delay. To resolve this claim, it is essential to reconcile the transaction references and statement dates.
+
+Recommended Resolution:
+
+1. Obtain the official tax invoice, purchase receipt, or UPI/bank payment proof to verify the purchase price of the smartphone.
+2. Request the authorized service center inspection report or timestamped defect photos to confirm the speaker's condition.
+3. Reconcile the reported discrepancies in the payment records and statement dates to determine the correct sequence of events.
+4. Once the discrepancies are resolved, re-evaluate the claim and provide a fair resolution grounded in the verified facts.
+
+Abstain from making any judgments on the claim's validity until the missing evidence is obtained and the discrepancies are resolved.","[""0304-E1_purchase_or_order_record.txt p.1"", ""0304-E2_second_record.txt p.1"", ""0304-E3_consumer_statement.txt p.1"", ""0304-E1_purchase_or_order_record.txt"", ""0304-E2_second_record.txt"", ""0304-E3_consumer_statement.txt""]",
+CG-0311,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,6911.6,0,,6911.54,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a product defect, but no evidence is provided to support the claim. Without documentation, such as receipts, invoices, or repair records, it is difficult to verify the authenticity of the complaint or the extent of the defect. Further investigation would be necessary to determine the validity of the complaint.",,
+CG-0311,test,CONTRADICTORY,basic_rag,SUFFICIENT,False,llama3.2:3b,True,9073.64,140.8,,8932.7,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The complaint is supported by evidence that the laptop was purchased from Sahyadri Electronics for ₹8999, and the consumer reports a display defect. The retrieved records, including the purchase and delivery records, and the consumer's statement, corroborate the disputed material fact that the laptop was purchased for ₹8999. The discrepancy in the payment ledger extract may require further investigation, but the available evidence is sufficient to support the consumer's claim.","[""0311-E1_purchase_or_order_record.txt"", ""0311-E2_second_record.txt"", ""0311-E3_consumer_statement.txt""]",
+CG-0311,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,16682.31,,1261.32,15420.94,3,,"**Assessment:**
+
+The Gateway Decision is CONTRADICTORY, indicating a conflict between the reported evidence. The detected conflict in the Order CGORD762809 requires reconciliation of the invoice and payment-ledger amounts, which are reported to be INR 8999 and INR 9499, respectively. The missing evidence checklist highlights the need for official tax invoice, purchase receipt, or UPI/bank payment proof, as well as courier tracking history or delivery confirmation log.
+
+**Recommended Resolution:**
+
+Before proceeding with the claim, Sahyadri Electronics must provide the missing evidence to reconcile the discrepancies. This includes:
+
+1. Official tax invoice or purchase receipt showing the correct purchase price of INR 8999.
+2. UPI/bank payment proof to confirm the payment amount.
+3. Courier tracking history or delivery confirmation log to verify the delivery details.
+
+Once the missing evidence is provided, ClaimGuard will re-evaluate the claim and provide a revised assessment.","[""0311-E2_second_record.txt p.1"", ""0311-E1_purchase_or_order_record.txt p.1"", ""0311-E3_consumer_statement.txt p.1"", ""0311-E2_second_record.txt"", ""0311-E1_purchase_or_order_record.txt"", ""0311-E3_consumer_statement.txt""]",
+CG-0320,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7795.56,0,,7795.51,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a statement of facts, but no supporting evidence such as order confirmation, delivery receipt, or repair request documentation is available. Without these documents, it is difficult to verify the details of the complaint, including the order amount, delivery date, and the nature of the issue with the smartphone. Further investigation would be required to assess the validity of the complaint.",,
+CG-0320,test,CONTRADICTORY,basic_rag,INSUFFICIENT,False,llama3.2:3b,True,7640.17,197.28,,7442.75,3,3,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The evidence provided contains discrepancies in the purchase/delivery date of the smartphone (Record A: 2026-10-14 vs. Record B: 2025-11-17). The correct event date needs verification to determine the validity of the consumer's complaint. Further investigation is required to resolve the dispute.","[""0320-E1_purchase_or_order_record.txt"", ""0320-E2_second_record.txt"", ""0320-E3_consumer_statement.txt""]",
+CG-0320,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,13872.99,,1329.77,12543.15,3,,"Based on the Evidence Sufficiency Gateway decision, I must escalate the manual review due to the Contradictory outcome.
+
+The detected conflict in the order records (Evidence review) indicates that the correct date of delivery requires verification. To resolve this, I recommend obtaining the original linked records and reconciling the reported discrepancies. Specifically, I need the official tax invoice, purchase receipt, or UPI/bank payment proof to confirm the date of purchase, as well as the authorized service center inspection report or timestamped defect photos to verify the issue with the speaker.
+
+Without these missing documents, it is not possible to determine the validity of the claim. Therefore, I advise the consumer to provide the required evidence to support their claim.","[""0320-E1_purchase_or_order_record.txt p.1"", ""0320-E2_second_record.txt p.1"", ""0320-E3_consumer_statement.txt p.1"", ""0320-E1_purchase_or_order_record.txt"", ""0320-E2_second_record.txt"", ""0320-E3_consumer_statement.txt""]",
+CG-0321,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,6850.8,0,,6850.75,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a description of the issue with the order, but no supporting evidence is provided, such as photos, serial numbers, or any documentation related to the order or the delivered product. Without this evidence, it is difficult to verify the accuracy of the complaint or determine the next steps.",,
+CG-0321,test,CONTRADICTORY,basic_rag,SUFFICIENT,False,llama3.2:3b,True,10954.62,137.08,,10817.39,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The retrieved evidence snippets provide sufficient information to corroborate the material disputed facts. The purchase and delivery records (snippets [1] and [2]) confirm the order CGORD841999, the seller Deccan Digital, and the product smart television, as well as the amount paid (INR 18999). The consumer's statement (snippet [3]) also aligns with the records, stating that the delivered model did not match the listing. The discrepancy in the payment ledger extract (snippet [2]) may require further investigation, but it does not contradict the other evidence.","[""0321-E1_purchase_or_order_record.txt"", ""0321-E2_second_record.txt"", ""0321-E3_consumer_statement.txt""]",
+CG-0321,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,18012.89,,1093.38,16919.4,3,,"Based on the Gateway Decision of CONTRADICTORY and the Claim-by-claim verification results, I recommend the following:
+
+The claimant's assertion that the smart television supplied by Deccan Digital cost ₹18999 is partially supported, but the evidence is limited (support=0.25). However, the detected conflict between the invoice amount (₹18999) and the payment-ledger amount (₹19499) in the document 0321-E2_second_record.txt requires reconciliation. To resolve this claim, I recommend obtaining the official tax invoice, purchase receipt, or UPI/bank payment proof to verify the correct invoice amount.
+
+Additionally, the claimant's assertion that the delivered model did not match the listing is partially supported (support=0.25), but the evidence is limited. To resolve this claim, I recommend obtaining the authorized service center inspection report or timestamped defect photos to verify the condition of the delivered model.
+
+Before deciding on a resolution, I recommend manual review to reconcile the reported discrepancies and obtain the missing evidence.","[""0321-E2_second_record.txt p.1"", ""0321-E1_purchase_or_order_record.txt p.1"", ""0321-E3_consumer_statement.txt p.1"", ""0321-E2_second_record.txt"", ""0321-E1_purchase_or_order_record.txt"", ""0321-E3_consumer_statement.txt""]",
+CG-0330,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,6863.98,0,,6863.92,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a material fact (laptop battery stopped holding charge) but lacks supporting evidence, such as repair or replacement records, witness statements, or documentation from the seller. Without additional evidence, it is difficult to verify the disputed fact, and the complaint is insufficient to proceed with further investigation.",,
+CG-0330,test,CONTRADICTORY,basic_rag,INSUFFICIENT,False,llama3.2:3b,True,8256.98,142.43,,8114.43,3,3,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear account of the issue with the laptop battery and the request for repair or replacement. However, the evidence snippets contain conflicting dates for the purchase and delivery of the laptop, which casts doubt on the accuracy of the complaint. The correct event date needs verification to determine the applicability of the warranty terms. Further investigation is required to resolve this matter.","[""0330-E1_purchase_or_order_record.txt"", ""0330-E2_second_record.txt"", ""0330-E3_consumer_statement.txt""]",
+CG-0330,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,15245.2,,1534.54,13710.54,3,,"**Assessment:**
+
+The Gateway Decision is CONTRADICTORY, indicating a conflict between the evidence. The detected conflicts highlight the need for manual review to reconcile the discrepancies. Specifically, the order CGORD913270 has two attributed records (A and B) with different dates for an event, which requires verification.
+
+**Missing Evidence:**
+
+The missing evidence checklist indicates that official tax invoice, purchase receipt, or UPI/bank payment proof, courier tracking history or delivery confirmation log, and the original linked records are required to resolve the claim.
+
+**Recommended Resolution:**
+
+Before proceeding, I need the missing evidence to be obtained and verified. Once the discrepancies are resolved, a re-evaluation of the claims can be conducted. Please provide the required evidence to proceed with a fair resolution grounded in verified facts.","[""0330-E1_purchase_or_order_record.txt p.1"", ""0330-E2_second_record.txt p.1"", ""0330-E3_consumer_statement.txt p.1"", ""0330-E1_purchase_or_order_record.txt"", ""0330-E2_second_record.txt"", ""0330-E3_consumer_statement.txt""]",
+CG-0339,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7626.02,0,,7625.69,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a statement of the issue, but no supporting evidence such as receipts, delivery notes, or photos of the damaged item are provided. Without this corroborating evidence, it is difficult to verify the disputed facts and make a determination. The next step would be to request the consumer to provide any available supporting documentation to facilitate a thorough assessment.",,
+CG-0339,test,CONTRADICTORY,basic_rag,INSUFFICIENT,False,llama3.2:3b,True,10957.63,641.51,,10315.89,3,3,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint and evidence snippets provide some information about the purchase and delivery of the pressure cooker, as well as the consumer's claim that it arrived damaged. However, the evidence is insufficient to verify the refund status or the seller's responsibility for the damaged item. The second record (E2) indicates that the refund was completed, but the payment record shows no corresponding credit as of 2026-02-16, which raises questions about the accuracy of the refund status. Further investigation is needed to verify the refund status and determine the seller's responsibility.","[""0339-E1_purchase_or_order_record.txt"", ""0339-E2_second_record.txt"", ""0339-E3_consumer_statement.txt""]",
+CG-0339,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,26017.16,,4110.07,21906.99,3,,"**Assessment:**
+
+The Gateway Decision is CONTRADICTORY, indicating a conflict between the evidence. The detected conflict in the Order CGORD984541 requires manual review to reconcile the transaction references and statement dates. The missing evidence checklist highlights the need for official tax invoice, purchase receipt, or UPI/bank payment proof, authorized service center inspection report or timestamped defect photos, and original linked records.
+
+**Recommended Resolution:**
+
+Before proceeding with a return or replacement review, ClaimGuard recommends the following:
+
+1. Obtain the official tax invoice, purchase receipt, or UPI/bank payment proof to verify the purchase amount.
+2. Request the authorized service center inspection report or timestamped defect photos to assess the damage.
+3. Reconcile the reported discrepancies in the Order CGORD984541 by obtaining the original linked records.
+4. Review the consumer statement (0339-E3_consumer_statement.txt p.1) and the purchase or order record (0339-E1_purchase_or_order_record.txt p.1) to understand the sequence of events.
+5. Escalate the manual review to ensure a thorough investigation and accurate resolution.
+
+A fair resolution can only be grounded in verified facts. Without the missing evidence, it is not possible to determine the validity of the claim.","[""0339-E1_purchase_or_order_record.txt p.1"", ""0339-E2_second_record.txt p.1"", ""0339-E3_consumer_statement.txt p.1"", ""0339-E1_purchase_or_order_record.txt"", ""0339-E2_second_record.txt"", ""0339-E3_consumer_statement.txt""]",
+CG-0360,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,8955.72,0,,8955.61,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the product and the discrepancy between the product description and the item received. However, without any supporting evidence, such as the product description or the order details, it is difficult to verify the accuracy of the complaint. To proceed with the investigation, additional evidence such as the product description, order confirmation, or images of the product received would be necessary to assess the situation further.",,
+CG-0360,test,CONTRADICTORY,basic_rag,INSUFFICIENT,False,llama3.2:3b,True,8939.23,208.22,,8730.74,3,3,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The evidence provided includes purchase records and a consumer statement, but the discrepancy in the dates of the purchase records (2026-02-22 and 2025-03-25) raises concerns about the accuracy of the information. To resolve this complaint, further verification of the purchase date and the product description is necessary to determine the validity of the consumer's claim.","[""0360-E1_purchase_or_order_record.txt"", ""0360-E2_second_record.txt"", ""0360-E3_consumer_statement.txt""]",
+CG-0360,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,19020.31,,2809.03,16211.08,3,,"Based on the Evidence Sufficiency Gateway decision, I must acknowledge the detected conflicts and recommend a manual review.
+
+The Gateway decision is CONTRADICTORY, indicating that the available evidence is insufficient to determine the validity of the claim. Specifically, the detected conflict in the order CGORD250840 requires verification of the event type and original timestamps for the event on 2026-02-22 and 2025-03-25.
+
+To resolve this claim, I recommend the following:
+
+1. Obtain the official tax invoice, purchase receipt, or UPI/bank payment proof to verify the purchase date and amount of ₹1299.
+2. Request the authorized service center inspection report or timestamped defect photos to confirm the condition of the office chair.
+3. Reconcile the reported discrepancies in the original linked records to determine the correct evidence.
+
+Until these missing documents are provided, I abstain from judging the claim as valid or invalid. Please provide the required evidence to facilitate a fair resolution grounded in verified facts.","[""0360-E1_purchase_or_order_record.txt p.1"", ""0360-E2_second_record.txt p.1"", ""0360-E3_consumer_statement.txt p.1"", ""0360-E1_purchase_or_order_record.txt"", ""0360-E2_second_record.txt"", ""0360-E3_consumer_statement.txt""]",
+CG-0364,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,8461.69,0,,8461.38,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue, including the product cost and the delay in repair. However, no supporting evidence, such as the warranty details, repair records, or any communication with Coastal Home Stores, is provided to corroborate the disputed facts. Without additional documentation, it is difficult to verify the accuracy of the complaint. A request for supporting evidence or documentation may be necessary to proceed with the investigation.",,
+CG-0364,test,CONTRADICTORY,basic_rag,PARTIAL,False,llama3.2:3b,True,9846.71,606.16,,9240.2,3,3,"VERDICT: PARTIAL
+
+ASSESSMENT: The complaint is partially supported by evidence. The retrieved records (1 and 2) confirm the purchase and delivery of the air conditioner, but the refund status is unclear due to a discrepancy between the seller's message and the payment record. The consumer's statement (3) corroborates the disputed fact of delayed repair, but the evidence does not provide sufficient information to verify the warranty inspection and written service response. Further investigation is needed to resolve the refund status and warranty inspection.","[""0364-E1_purchase_or_order_record.txt"", ""0364-E2_second_record.txt"", ""0364-E3_consumer_statement.txt""]",
+CG-0364,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,15509.04,,3442.77,12066.2,3,,"Based on the Evidence Sufficiency Gateway decision, I must acknowledge that the decision is CONTRADICTORY, recommending a manual review. 
+
+Detected conflicts indicate a discrepancy between a completed refund (0364-E2_second_record.txt) and a payment record with no corresponding credit (0364-E2_second_record.txt). To reconcile this, I recommend obtaining the official tax invoice, purchase receipt, or UPI/bank payment proof to verify the transaction details. This will help determine the accuracy of the refund and payment records.
+
+Before deciding on a resolution, I suggest manual review to reconcile the transaction references and statement dates. This will enable a more informed decision on the validity of the claims.","[""0364-E1_purchase_or_order_record.txt p.1"", ""0364-E2_second_record.txt p.1"", ""0364-E3_consumer_statement.txt p.1"", ""0364-E1_purchase_or_order_record.txt"", ""0364-E2_second_record.txt"", ""0364-E3_consumer_statement.txt""]",
+CG-0371,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,9350.41,0,,9350.33,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the mixer grinder, including the cost and the delay in the repair. However, no supporting evidence, such as the original order confirmation, repair request details, or any communication with Coastal Home Stores, is provided to corroborate the disputed facts. Without additional documentation, it is difficult to verify the accuracy of the complaint. The next step would be to request the consumer to provide any available supporting evidence or documentation to facilitate a thorough investigation.",,
+CG-0371,test,CONTRADICTORY,basic_rag,SUFFICIENT,False,llama3.2:3b,True,11277.97,528.19,,10749.57,3,3,"VERDICT: SUFFICIENT
+
+ASSESSMENT: The retrieved evidence snippets provide sufficient information to corroborate the material disputed facts. The purchase and delivery records (snippets [1] and [2]) confirm the order CGORD337949, the product, and the amount paid. Although there is a discrepancy in the amount paid (INR 45999 vs INR 46499), it does not directly relate to the complaint about the delayed repair. The consumer's statement (snippet [3]) also supports the claim of delayed repair. Given the available evidence, a review of the service request is warranted to investigate the delay.","[""0371-E1_purchase_or_order_record.txt"", ""0371-E2_second_record.txt"", ""0371-E3_consumer_statement.txt""]",
+CG-0371,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,22597.54,,2601.24,19996.1,3,,"Based on the Gateway Decision and Claim-by-Claim Verification, I have identified a contradiction in the evidence. The top evidence for claim [claim_2] indicates that the mixer grinder cost ₹45999, while the top evidence for claim [claim_3] states that the repair was delayed beyond the promised date, with a high level of entailment (0.99). This suggests that the two claims may be related, but the evidence is not sufficient to support either claim independently.
+
+To resolve this claim, I recommend the following:
+
+1. Obtain the official tax invoice, purchase receipt, or UPI/bank payment proof to reconcile the reported discrepancies in the invoice and payment-ledger amounts.
+2. Verify the original linked records, including the second record (0371-E2_second_record.txt), to determine the correct amount and any fees or adjustments.
+3. Review the consumer's statement (0371-E3_consumer_statement.txt) to understand the promised date for the repair and the actual delay.
+4. Based on the verified facts, provide a fair resolution that takes into account the discrepancies in the evidence.
+
+Without the missing evidence, it is not possible to make a definitive judgment on the validity of the claim. Therefore, I abstain from recommending a resolution and instead request the missing documents to be obtained and reviewed manually.","[""0371-E1_purchase_or_order_record.txt p.1"", ""0371-E2_second_record.txt p.1"", ""0371-E3_consumer_statement.txt p.1"", ""0371-E1_purchase_or_order_record.txt"", ""0371-E2_second_record.txt"", ""0371-E3_consumer_statement.txt""]",
+CG-0372,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,8159.7,0,,8159.51,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a description of the issue with the mixer grinder, including the order details and a request for a review of the service request. However, no evidence is provided to support the claim, such as receipts, order confirmations, or communication with the retailer. Without additional documentation, it is not possible to verify the disputed facts, making the available evidence insufficient to proceed with the review.",,
+CG-0372,test,CONTRADICTORY,basic_rag,INSUFFICIENT,False,llama3.2:3b,True,10926.44,573.66,,10352.46,3,3,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The evidence provided is insufficient to verify the disputed fact that the repair was delayed beyond the promised date. The retrieved records from Aarav Retail (CGORD345868) show that the mixer grinder was delivered on 2025-03-22, but the product identity needs confirmation as the separate service note identifies a different product model. The consumer's statement (record 0372-E3) supports the complaint, but it is not corroborated by independent evidence. Further investigation is required to verify the product identity and the delay in the repair.","[""0372-E1_purchase_or_order_record.txt"", ""0372-E2_second_record.txt"", ""0372-E3_consumer_statement.txt""]",
+CG-0372,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,20658.26,,3772.09,16886.08,3,,"**Assessment:**
+
+The Gateway Decision is CONTRADICTORY, indicating a conflict between the provided evidence. The detected conflict in the Order CGORD345868 suggests a discrepancy between the reported product model/item and the order record. To resolve this claim, it is essential to obtain the original linked records and reconcile the reported discrepancies.
+
+**Recommended Resolution:**
+
+1. Obtain the original linked records, including the tax invoice, purchase receipt, or UPI/bank payment proof, to confirm the product details.
+2. Verify the courier tracking history or delivery confirmation log to ensure the correct delivery date and details.
+3. Reconcile the reported discrepancies between the service or inspection record and the original records to determine the correct information.
+4. Once the discrepancies are resolved, re-evaluate the claim and provide a revised assessment.
+
+**Next Steps:**
+
+Please provide the missing evidence (official tax invoice, purchase receipt, or UPI/bank payment proof, courier tracking history or delivery confirmation log) to facilitate a thorough review and resolution of the claim.","[""0372-E2_second_record.txt p.1"", ""0372-E1_purchase_or_order_record.txt p.1"", ""0372-E3_consumer_statement.txt p.1"", ""0372-E2_second_record.txt"", ""0372-E1_purchase_or_order_record.txt"", ""0372-E3_consumer_statement.txt""]",
+CG-0374,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,9361.0,0,,9360.81,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear account of the issue with the mixer grinder, including the order details and the delay in repair. However, no supporting evidence, such as the original order confirmation, delivery receipt, or any communication with Deccan Digital, is provided to corroborate the disputed facts. Without additional documentation, it is difficult to verify the accuracy of the complaint. A possible next step would be to request the consumer to provide any available supporting documents or evidence to facilitate a thorough investigation.",,
+CG-0374,test,CONTRADICTORY,basic_rag,INSUFFICIENT,False,llama3.2:3b,True,12240.21,987.49,,11252.52,3,3,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The evidence provided does not adequately corroborate the material disputed facts. While records [1] and [2] confirm the purchase and delivery of the mixer grinder, they do not provide information on the repair status or the promised date for the repair. Record [3] supports the consumer's claim of delayed repair, but it does not provide sufficient evidence to verify the promised date or the warranty inspection request. The refund status needs verification, and the payment record shows no corresponding credit as of 2025-07-23, which raises questions about the refund status. Further investigation is required to verify the disputed facts.","[""0374-E1_purchase_or_order_record.txt"", ""0374-E2_second_record.txt"", ""0374-E3_consumer_statement.txt""]",
+CG-0374,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,19722.11,,4792.33,14929.7,3,,"**Assessment:**
+
+The Gateway Decision is CONTRADICTORY, indicating a conflict between the evidence. The detected conflict in the order CGORD361706 suggests a processing delay that may account for the discrepancy between the completed refund and the payment record. To resolve this, it is essential to reconcile the transaction references and statement dates.
+
+**Missing Evidence:**
+
+The following evidence is missing to support the claims:
+
+* Official tax invoice, purchase receipt, or UPI/bank payment proof
+* Manufacturer warranty card or warranty terms document
+* Courier tracking history or delivery confirmation log
+
+**Recommended Resolution:**
+
+Before proceeding with the warranty inspection and written service response, obtain the missing evidence to ensure accuracy. Reconcile the transaction references and statement dates to determine the correct information. Once the missing evidence is obtained, manually review the claims to ensure a fair resolution grounded in verified facts.","[""0374-E1_purchase_or_order_record.txt p.1"", ""0374-E2_second_record.txt p.1"", ""0374-E3_consumer_statement.txt p.1"", ""0374-E1_purchase_or_order_record.txt"", ""0374-E2_second_record.txt"", ""0374-E3_consumer_statement.txt""]",
+CG-0381,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,10318.08,0,,10317.98,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear account of the consumer's experience with the air conditioner, including the order details and the issue with the product. However, no supporting evidence, such as the service request or warranty documents, is provided to corroborate the disputed facts. Without additional documentation, it is not possible to verify the accuracy of the consumer's claims. The next step would be to request the consumer to provide any available supporting evidence or documentation to facilitate a thorough review of the case.",,
+CG-0381,test,CONTRADICTORY,basic_rag,INSUFFICIENT,False,llama3.2:3b,True,15496.11,1216.95,,14278.83,3,3,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The retrieved evidence snippets provide some information about the purchase and delivery of the air conditioner, but they do not adequately corroborate the material disputed facts. The consumer's statement that the product failed during the stated warranty period is not supported by any independent evidence, and the discrepancy in the payment ledger extract (INR 1299 vs. INR 799) raises questions about the accuracy of the records. Further investigation is needed to verify the consumer's claim and determine the validity of the service request.","[""0381-E1_purchase_or_order_record.txt"", ""0381-E2_second_record.txt"", ""0381-E3_consumer_statement.txt""]",
+CG-0381,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,20392.58,,2885.49,17506.98,3,,"**Assessment:**
+
+The Gateway Decision is CONTRADICTORY, indicating a conflict between evidence. The detected conflict in the Order CGORD417139 requires reconciliation of the reported invoice and payment-ledger amounts (INR 799 vs INR 1299). To resolve this, I recommend obtaining the official tax invoice, purchase receipt, or UPI/bank payment proof to verify the correct amount paid.
+
+**Recommended Resolution:**
+
+1. Obtain the official tax invoice, purchase receipt, or UPI/bank payment proof to reconcile the reported discrepancies.
+2. Verify the correct amount paid and update the records accordingly.
+3. Once the discrepancies are resolved, re-evaluate the claims and provide a revised assessment.
+
+**Next Steps:**
+
+Please provide the missing evidence to support the claims, specifically the official tax invoice, purchase receipt, or UPI/bank payment proof. This will enable ClaimGuard to provide a revised assessment and recommend a fair resolution grounded in verified facts.","[""0381-E2_second_record.txt p.1"", ""0381-E1_purchase_or_order_record.txt p.1"", ""0381-E3_consumer_statement.txt p.1"", ""0381-E2_second_record.txt"", ""0381-E1_purchase_or_order_record.txt"", ""0381-E3_consumer_statement.txt""]",
+CG-0393,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,8902.2,0,,8902.12,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the order, but no supporting evidence is provided, such as the order confirmation, return receipt, or any communication with Sahyadri Electronics. Without additional documentation, it is difficult to verify the details of the complaint and determine the status of the refund. A manual review of the order and refund history may be necessary to investigate the complaint further.",,
+CG-0393,test,CONTRADICTORY,basic_rag,PARTIAL,False,llama3.2:3b,True,9237.75,608.68,,8628.74,3,3,"VERDICT: PARTIAL
+
+ASSESSMENT: The evidence provides sufficient details about the order CGORD512167, including the seller, product, amount, and recorded purchase/delivery dates. However, the delivery evidence is contradictory, as the seller's record marks the order as delivered, while the consumer's signed receiving note indicates that the product was not received. This discrepancy requires further examination to determine the validity of the delivery and subsequent refund process.","[""0393-E1_purchase_or_order_record.txt"", ""0393-E2_second_record.txt"", ""0393-E3_consumer_statement.txt""]",
+CG-0393,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,15283.4,,1434.77,13848.53,3,,"Based on the Gateway Decision of CONTRADICTORY, I recommend manual review to identify the conflicting evidence.
+
+The detected conflict between the delivery event and proof of receipt for Order CGORD512167 requires further investigation. The evidence review suggests that a record reports delivery, while another record reports non-receipt. To resolve this, I recommend obtaining the original linked records and reconciling the reported discrepancies.
+
+To proceed, I need the following missing evidence:
+
+1. Official tax invoice
+2. Purchase receipt
+3. UPI/bank payment proof
+4. The original linked records (delivery and proof of receipt) for Order CGORD512167.
+
+Once these records are obtained, a thorough review can be conducted to determine the correct evidence and provide a fair resolution.","[""0393-E1_purchase_or_order_record.txt p.1"", ""0393-E2_second_record.txt p.1"", ""0393-E3_consumer_statement.txt p.1"", ""0393-E1_purchase_or_order_record.txt"", ""0393-E2_second_record.txt"", ""0393-E3_consumer_statement.txt""]",
+CG-0400,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7674.94,0,,7674.85,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a dispute over a return request and a potential discrepancy in the amount paid and refunded. However, no evidence is provided to support the disputed facts, making it impossible to verify the accuracy of the complaint. Without documentation or other evidence, it is not possible to determine the validity of the consumer's claim.",,
+CG-0400,test,CONTRADICTORY,basic_rag,INSUFFICIENT,False,llama3.2:3b,True,11566.25,261.18,,11304.86,3,3,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The available evidence does not provide a clear resolution to the dispute. While Records 1 and 2 provide details about the purchase and delivery of the bookshelf, the discrepancy in the recorded dates (2026-06-03 vs. 2025-07-06) raises questions about the accuracy of the records. Record 3 confirms the consumer's statement about the rejected return request, but it does not provide any information about the amount paid or refunded. To resolve the dispute, further evidence is needed to verify the correct event date and the amount paid and refunded.","[""0400-E1_purchase_or_order_record.txt"", ""0400-E2_second_record.txt"", ""0400-E3_consumer_statement.txt""]",
+CG-0400,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,18865.13,,1990.61,16874.43,3,,"**Assessment:**
+
+The Gateway Decision is CONTRADICTORY, indicating a conflict between the evidence. ClaimGuard detects a NLI (Named Entity Linkage) contradiction in claim 3, where the event date reported in 0400-E3_consumer_statement.txt p.1 (2025-07-06) differs from the event date reported in 0400-E1_purchase_or_order_record.txt p.1 (2026-06-03). This discrepancy requires manual review to verify the correct event type and original timestamps.
+
+**Recommended Resolution:**
+
+To resolve this claim, the following evidence is required:
+
+1. Verification of the event type and original timestamps for the purchase and delivery dates.
+2. Confirmation of the correct event dates and any discrepancies between the two records.
+
+Once the discrepancies are resolved, ClaimGuard will provide a revised assessment and recommended resolution grounded in verified facts.","[""0400-E1_purchase_or_order_record.txt p.1"", ""0400-E2_second_record.txt p.1"", ""0400-E3_consumer_statement.txt p.1"", ""0400-E1_purchase_or_order_record.txt"", ""0400-E2_second_record.txt"", ""0400-E3_consumer_statement.txt""]",
+CG-0406,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7992.35,0,,7992.23,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a dispute over a refund for a fitness band purchased from Prism Appliances, but no evidence is provided to support the claim. Without documentation, such as the receipt, delivery confirmation, or communication records with the seller, it is impossible to verify the disputed facts. Further investigation would be required to gather more information before making a determination.",,
+CG-0406,test,CONTRADICTORY,basic_rag,INSUFFICIENT,False,llama3.2:3b,True,11755.28,242.7,,11512.37,3,3,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint and evidence snippets provide some information about the purchase and return of the fitness band, but the evidence is not sufficient to verify the disputed fact that the item was not received. The first two evidence snippets provide records of the purchase and delivery of the item, but they do not confirm that the item was not received. The third evidence snippet is a statement from the consumer, but it does not provide any independent verification of the disputed fact. To resolve the complaint, additional evidence would be needed to confirm that the item was not received or to provide an explanation for why it was marked as not received.","[""0406-E1_purchase_or_order_record.txt"", ""0406-E2_second_record.txt"", ""0406-E3_consumer_statement.txt""]",
+CG-0406,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,20706.1,,2159.09,18546.94,3,,"**Assessment:**
+
+The Gateway Decision is CONTRADICTORY, indicating a conflict between the evidence. The detected conflict in Evidence review [Evidence review] Order CGORD615114 highlights a discrepancy in the invoice and payment-ledger amounts, which needs to be reconciled. The missing evidence checklist reveals the need for official tax invoice, purchase receipt, or UPI/bank payment proof, courier tracking history or delivery confirmation log, and the original linked records.
+
+**Recommended Resolution:**
+
+To resolve this claim, I recommend the following:
+
+1. Obtain the official tax invoice, purchase receipt, or UPI/bank payment proof to verify the purchase amount.
+2. Request the courier tracking history or delivery confirmation log to confirm the delivery of the fitness band.
+3. Reconcile the reported discrepancies in the invoice and payment-ledger amounts, including any fees or adjustments.
+4. Review the original linked records to determine the correct evidence.
+5. Once the discrepancies are resolved, reassess the claim and provide a fair resolution grounded in the verified facts.
+
+**Next Steps:**
+
+Please provide the missing evidence to support the claim.","[""0406-E1_purchase_or_order_record.txt p.1"", ""0406-E2_second_record.txt p.1"", ""0406-E3_consumer_statement.txt p.1"", ""0406-E1_purchase_or_order_record.txt"", ""0406-E2_second_record.txt"", ""0406-E3_consumer_statement.txt""]",
+CG-0407,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,8125.05,0,,8125.0,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear account of the transaction, including the amount paid and the date of delivery. However, it lacks concrete evidence to support the claim of the seller's rejection of the return request. Without documentation or witness statements, it is difficult to verify the disputed fact. The next step would be to request additional evidence or documentation from the seller to support or refute the complaint.",,
+CG-0407,test,CONTRADICTORY,basic_rag,INSUFFICIENT,False,llama3.2:3b,True,9694.31,166.31,,9527.87,3,3,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The evidence provided does not adequately corroborate the material disputed facts. While records [1] and [2] confirm the purchase and delivery of a bookshelf, the product identity is unclear due to a separate service note identifying a different product model. Additionally, record [3] only reports the consumer's claim of a rejected return request, but does not provide sufficient detail to verify this claim. Further investigation is needed to confirm the product identity and the details of the return request.","[""0407-E1_purchase_or_order_record.txt"", ""0407-E2_second_record.txt"", ""0407-E3_consumer_statement.txt""]",
+CG-0407,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,22544.81,,1829.47,20715.25,3,,"**Assessment:**
+
+The Gateway Decision is CONTRADICTORY, indicating a conflict between the claims. The detected conflicts, particularly the NLI contradiction in claim 3, suggest that the consumer's statement about the seller rejecting a return request may not be supported by the available evidence. The missing evidence checklist highlights the need for additional documentation to reconcile the reported discrepancies.
+
+**Recommended Resolution:**
+
+To resolve this claim, I recommend the following:
+
+1. Obtain the original linked records, including the tax invoice, purchase receipt, or UPI/bank payment proof, to verify the order details.
+2. Request the authorized service center inspection report or timestamped defect photos to confirm the product model or serial identifiers.
+3. Obtain the courier tracking history or delivery confirmation log to verify the delivery date and any potential issues with the order.
+4. Request written email/ticket correspondence showing the seller's response or rejection reason to understand the seller's stance on the return request.
+5. Once the missing evidence is obtained, manually review the claims and reconcile the reported discrepancies to determine a fair resolution.
+
+**Note:** Without the missing evidence, it is not possible to determine the validity of the consumer's claim. Therefore, I abstain from making a judgment on the claim's validity and instead recommend a manual review to gather the necessary evidence.","[""0407-E2_second_record.txt p.1"", ""0407-E1_purchase_or_order_record.txt p.1"", ""0407-E2_second_record.txt"", ""0407-E1_purchase_or_order_record.txt""]",
+CG-0409,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7637.05,0,,7637.0,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a discrepancy in the delivery and return of a running shoe purchase, but no evidence is provided to support the claim. Without documentation, such as the delivery receipt, return slip, or communication records with the seller, it is impossible to verify the disputed facts. Further investigation would be required to gather evidence to support or refute the complaint.",,
+CG-0409,test,CONTRADICTORY,basic_rag,PARTIAL,False,llama3.2:3b,True,9690.82,145.33,,9545.34,3,3,"VERDICT: PARTIAL
+
+ASSESSMENT: The evidence supports that the consumer purchased running shoes from BluePeacock Online for ₹4999, but the refund status is unclear. The first two evidence snippets confirm the purchase and delivery dates, while the third snippet provides the consumer's statement about the returned item being marked as not received. However, the refund status is not explicitly confirmed, and the payment record shows no corresponding credit as of 2026-12-03. Further investigation is needed to verify the refund status.","[""0409-E1_purchase_or_order_record.txt"", ""0409-E2_second_record.txt"", ""0409-E3_consumer_statement.txt""]",
+CG-0409,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,18936.83,,1597.3,17339.43,3,,"**Assessment:**
+
+The Gateway Decision is CONTRADICTORY, indicating a conflict between evidence. The detected conflict (Evidence review) highlights a discrepancy between a seller record and a payment record, suggesting a processing delay. The missing evidence checklist reveals gaps in documentation, including an official tax invoice, purchase receipt, or UPI/bank payment proof, and courier tracking history or delivery confirmation log.
+
+**Recommended Resolution:**
+
+To resolve this claim, I recommend the following:
+
+1. Obtain the missing official tax invoice, purchase receipt, or UPI/bank payment proof to verify the purchase amount.
+2. Request the courier tracking history or delivery confirmation log to confirm delivery and return details.
+3. Reconcile the reported discrepancies between the seller record and payment record, considering the possibility of a processing delay.
+4. Once the missing evidence is obtained, manually review the case to determine the correct evidence and proceed with a fair resolution.
+
+**No judgment on the claim's validity can be made without the missing evidence.**","[""0409-E1_purchase_or_order_record.txt p.1"", ""0409-E2_second_record.txt p.1"", ""0409-E3_consumer_statement.txt p.1"", ""0409-E1_purchase_or_order_record.txt"", ""0409-E2_second_record.txt"", ""0409-E3_consumer_statement.txt""]",
+CG-0414,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,8482.81,0,,8482.72,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the order, but no supporting evidence is provided to verify the details. Without documentation, such as the original order confirmation, return receipt, or refund confirmation, it is difficult to assess the accuracy of the complaint. A manual review of the order and refund history is required to determine the validity of the complaint.",,
+CG-0414,test,CONTRADICTORY,basic_rag,PARTIAL,False,llama3.2:3b,True,9841.3,307.76,,9533.37,3,3,"VERDICT: PARTIAL
+
+ASSESSMENT: The evidence supports that the consumer received a refund for order CGORD678466, as indicated by record [2] showing a refund completion message from the seller. However, the refund status needs verification, and the refund amount is not reflected in the payment record as of 2025-11-04. The consumer's statement corroborates the order details, but the discrepancy between the refund completion message and the payment record requires further investigation to determine the accuracy of the refund status.","[""0414-E1_purchase_or_order_record.txt"", ""0414-E2_second_record.txt"", ""0414-E3_consumer_statement.txt""]",
+CG-0414,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,13048.93,,1158.53,11890.34,3,,"Based on the Gateway Decision of CONTRADICTORY and the Claim-by-claim verification results, I recommend a manual review to resolve the discrepancies.
+
+The detected conflict between the seller record and the payment record raises questions about the accuracy of the refund process. To reconcile the transaction, I suggest obtaining the official tax invoice, purchase receipt, or UPI/bank payment proof to verify the amount paid and the refund details. This will help determine if a processing delay or other factors are responsible for the discrepancy.
+
+Before making a decision, I recommend manual review to reconcile the transaction references and statement dates. This will ensure that the correct evidence is considered to resolve the claim.","[""0414-E1_purchase_or_order_record.txt p.1"", ""0414-E2_second_record.txt p.1"", ""0414-E3_consumer_statement.txt p.1"", ""0414-E1_purchase_or_order_record.txt"", ""0414-E2_second_record.txt"", ""0414-E3_consumer_statement.txt""]",
+CG-0424,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,9029.31,0,,9029.21,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a clear description of the issue with the order, including the cost and the delay in delivery. However, no supporting evidence, such as receipts, delivery confirmations, or communication records, are provided to corroborate the disputed facts. Without additional documentation, it is difficult to verify the accuracy of the complaint. A manual review of the order and delivery history may be necessary to investigate the matter further.",,
+CG-0424,test,CONTRADICTORY,basic_rag,PARTIAL,False,llama3.2:3b,True,9019.37,148.58,,8870.64,3,3,"VERDICT: PARTIAL
+
+ASSESSMENT: The evidence supports the consumer's claim that the delivery of the study table was substantially delayed. Records [1] and [2] confirm the purchase and delivery dates, but the refund status is unclear due to a discrepancy between the seller's message and the payment record. The consumer's statement in record [3] corroborates the delay. Further investigation is needed to verify the refund status and determine the extent of the delay.","[""0424-E1_purchase_or_order_record.txt"", ""0424-E2_second_record.txt"", ""0424-E3_consumer_statement.txt""]",
+CG-0424,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,15749.93,,1143.62,14606.23,3,,"Based on the Evidence Sufficiency Gateway decision, I must acknowledge that the decision is CONTRADICTORY, indicating a conflict between the available evidence. The detected conflict in the order CGORD757656 requires manual review to reconcile the discrepancies between the seller record and the payment record.
+
+To proceed, I recommend that the investigation team obtain the missing evidence, specifically the official tax invoice, purchase receipt, or UPI/bank payment proof, as well as the courier tracking history or delivery confirmation log. This will enable a thorough examination of the transaction references and statement dates to determine the correct evidence.
+
+Until the missing evidence is obtained and the discrepancies are reconciled, I abstain from making a judgment on the validity of the claim. A fair resolution can only be grounded in verified facts, and it is essential to ensure that all evidence is examined before making a determination.","[""0424-E1_purchase_or_order_record.txt p.1"", ""0424-E2_second_record.txt p.1"", ""0424-E3_consumer_statement.txt p.1"", ""0424-E1_purchase_or_order_record.txt"", ""0424-E2_second_record.txt"", ""0424-E3_consumer_statement.txt""]",
+CG-0429,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7281.58,0,,7281.5,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a basic description of the issue, but no supporting evidence such as the order confirmation, delivery receipt, or any communication with the seller is provided. Without additional documentation, it is difficult to verify the disputed facts, making the available evidence insufficient to support the complaint.",,
+CG-0429,test,CONTRADICTORY,basic_rag,PARTIAL,False,llama3.2:3b,True,10323.77,152.01,,10171.66,3,3,"VERDICT: PARTIAL
+
+ASSESSMENT: The evidence supports the consumer's claim that the package was left at an unconfirmed location, as stated in the consumer's statement (record 3). However, the refund status of the order (record 2) is unclear, as the payment record shows no corresponding credit as of 2026-08-07, but the seller's message indicates that the refund was completed. Further investigation is needed to verify the refund status and its impact on the delivery investigation.","[""0429-E1_purchase_or_order_record.txt"", ""0429-E2_second_record.txt"", ""0429-E3_consumer_statement.txt""]",
+CG-0429,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,17933.1,,1821.51,16111.49,3,,"**Assessment:**
+
+The Gateway Decision is CONTRADICTORY, indicating a conflict between the evidence. The detected conflict in the order CGORD797251 suggests a processing delay that may account for the discrepancy between the refund and payment records. However, the missing evidence checklist highlights the need for additional documentation to reconcile the reported discrepancies.
+
+**Recommended Resolution:**
+
+To resolve this claim, I recommend the following:
+
+1. Obtain the official tax invoice, purchase receipt, or UPI/bank payment proof to verify the purchase details.
+2. Request the courier tracking history or delivery confirmation log to confirm the delivery date and location.
+3. Reconcile the reported discrepancies between the refund and payment records, considering the possibility of a processing delay.
+
+Without the missing evidence, it is not possible to determine the validity of the claim. Therefore, I abstain from making a judgment on the claim's validity and request the consumer to provide the missing documents to facilitate a fair resolution.","[""0429-E1_purchase_or_order_record.txt p.1"", ""0429-E2_second_record.txt p.1"", ""0429-E3_consumer_statement.txt p.1"", ""0429-E1_purchase_or_order_record.txt"", ""0429-E2_second_record.txt"", ""0429-E3_consumer_statement.txt""]",
+CG-0432,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7607.7,0,,7607.62,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint provides a description of the issue with the mobile phone order, but no supporting evidence such as receipts, delivery confirmations, or witness statements are provided. Without additional documentation, it is difficult to verify the disputed facts and determine the validity of the complaint. A request for additional evidence or documentation may be necessary to proceed with the investigation.",,
+CG-0432,test,CONTRADICTORY,basic_rag,PARTIAL,False,llama3.2:3b,True,10743.83,139.51,,10604.19,3,3,"VERDICT: PARTIAL
+
+ASSESSMENT: The complaint and retrieved evidence snippets partially corroborate the material disputed facts. The records from Sahyadri Electronics (CGORD821008) confirm the purchase and delivery of a mobile phone for ₹12999, but the separate service note indicates a different product model. The consumer's statement about the package being left at an unconfirmed location is also supported. However, the product identity needs confirmation due to the discrepancy between the order record and the separate service note. Further investigation is required to verify the product identity and determine the accuracy of the consumer's statement.","[""0432-E1_purchase_or_order_record.txt"", ""0432-E2_second_record.txt"", ""0432-E3_consumer_statement.txt""]",
+CG-0432,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,15884.76,,994.27,14890.43,3,,"Based on the Evidence Sufficiency Gateway decision, I must acknowledge the detected conflicts and recommend a manual review. The Gateway decision is CONTRADICTORY, indicating that the current evidence does not provide sufficient support for the claims.
+
+The detected conflict in the order CGORD821008 requires further investigation. Specifically, the service or inspection record reportedly identifies a different product model/item from the order record. To resolve this, I recommend obtaining the official tax invoice, purchase receipt, or UPI/bank payment proof to verify the product details. Additionally, I suggest obtaining the original linked records and reconciling the reported discrepancies before deciding which evidence is correct.
+
+Without the missing evidence, it is not possible to determine the validity of the claims. Therefore, I abstain from making a judgment on the claim's validity and recommend that the manual review proceed with caution.","[""0432-E2_second_record.txt p.1"", ""0432-E1_purchase_or_order_record.txt p.1"", ""0432-E3_consumer_statement.txt p.1"", ""0432-E2_second_record.txt"", ""0432-E1_purchase_or_order_record.txt"", ""0432-E3_consumer_statement.txt""]",
+CG-0439,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,8224.34,0,,8224.26,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a discrepancy in the delivered item, but no supporting evidence, such as photos or documentation, is provided to corroborate the claim. Without additional evidence, it is difficult to verify the disputed facts. The next step would be to request the consumer to provide any available evidence, such as photos or documentation, to support their claim.",,
+CG-0439,test,CONTRADICTORY,basic_rag,INSUFFICIENT,False,llama3.2:3b,True,11517.39,143.31,,11373.94,3,3,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The retrieved evidence snippets provide conflicting information regarding the purchase and delivery of the study table. Record [1] indicates the purchase was made on 2025-03-27, while record [2] shows the delivery was on 2026-04-03. However, the payment record shows no corresponding credit as of 2026-06-09, suggesting that the refund status needs verification. The consumer's statement in record [3] confirms the discrepancy in the contents of the package. To resolve this matter, further investigation is required to verify the refund status and confirm the contents of the package.","[""0439-E1_purchase_or_order_record.txt"", ""0439-E2_second_record.txt"", ""0439-E3_consumer_statement.txt""]",
+CG-0439,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,18546.22,,1757.81,16788.34,3,,"**Assessment:**
+
+Based on the Gateway Decision of CONTRADICTORY, I recommend a manual review to identify the conflicting evidence and reconcile the discrepancies. The detected conflict in the order CGORD876441 suggests a processing delay that may account for the difference between the completed refund and the payment record. To resolve this claim, I request the following missing evidence:
+
+* Official tax invoice, purchase receipt, or UPI/bank payment proof to verify the purchase amount and payment details.
+* Courier tracking history or delivery confirmation log to confirm the delivery date and contents of the package.
+
+**Recommended Resolution:**
+
+Once the missing evidence is obtained and the discrepancies are reconciled, I will re-evaluate the claim and provide a revised assessment. If the evidence supports the claim, I will recommend a fair resolution, such as a replacement or refund, based on the verified facts. If the evidence does not support the claim, I will provide a clear explanation of the findings and any applicable policies or procedures.","[""0439-E1_purchase_or_order_record.txt p.1"", ""0439-E2_second_record.txt p.1"", ""0439-E3_consumer_statement.txt p.1"", ""0439-E1_purchase_or_order_record.txt"", ""0439-E2_second_record.txt"", ""0439-E3_consumer_statement.txt""]",
+CG-0440,test,CONTRADICTORY,ordinary_llm,INSUFFICIENT,False,llama3.2:3b,True,7880.84,0,,7880.78,3,0,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges a missing component in the purchase, but no evidence is provided to support the claim. Without documentation, such as the original receipt, delivery confirmation, or photos of the missing components, it is difficult to verify the disputed facts. The consumer's request for a review of proof of delivery and replacement or refund options cannot be addressed without additional evidence.",,
+CG-0440,test,CONTRADICTORY,basic_rag,INSUFFICIENT,False,llama3.2:3b,True,14260.93,166.48,,14094.27,3,3,"VERDICT: INSUFFICIENT
+
+ASSESSMENT: The complaint alleges that the headphones purchase from OrbitKart India was incomplete upon delivery, with missing components. However, the retrieved evidence snippets contain conflicting information regarding the recorded purchase and delivery dates. Record A and Record B have different dates, which requires manual verification to determine the correct event date. Without verifying the correct date, it is difficult to assess the sufficiency of the evidence. The consumer's statement is consistent with the alleged issue, but the conflicting dates in the records raise concerns about the accuracy of the evidence. A manual review of the records and further verification of the purchase and delivery dates are necessary to determine the sufficiency of the evidence.","[""0440-E1_purchase_or_order_record.txt"", ""0440-E2_second_record.txt"", ""0440-E3_consumer_statement.txt""]",
+CG-0440,test,CONTRADICTORY,claimguard,CONTRADICTORY,True,llama3.2:3b,True,121756.19,,103261.39,18494.72,3,,"Based on the Gateway Decision of CONTRADICTORY and the Claim-by-claim verification results, I recommend the following assessment and resolution:
+
+The Gateway Decision indicates a contradiction, suggesting that there are conflicting evidence sources. The detected conflicts highlight the need for verification of the event type and original timestamps for the order date. Specifically, the two attributed records (A and B) report different dates for the same event, which requires confirmation.
+
+To resolve this claim, I recommend the following steps:
+
+1. Verify the event type and original timestamps for the order date.
+2. Obtain the original linked records (0440-E2_second_record.txt and 0440-E1_purchase_or_order_record.txt) to reconcile the reported discrepancies.
+3. Review the official tax invoice, purchase receipt, or UPI/bank payment proof to confirm the purchase details.
+4. Investigate the courier tracking history or delivery confirmation log to verify the delivery status of the package.
+
+Only after verifying and reconciling the evidence can a fair resolution be determined. I abstain from making any judgments about the claim's validity until the missing evidence is obtained and the discrepancies are resolved.","[""0440-E1_purchase_or_order_record.txt p.1"", ""0440-E2_second_record.txt p.1"", ""0440-E3_consumer_statement.txt p.1"", ""0440-E1_purchase_or_order_record.txt"", ""0440-E2_second_record.txt"", ""0440-E3_consumer_statement.txt""]",

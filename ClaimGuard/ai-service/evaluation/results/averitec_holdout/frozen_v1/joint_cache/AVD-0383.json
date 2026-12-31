@@ -1,0 +1,52 @@
+{
+  "case_id": "AVD-0383",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 2126.99,
+  "ollama_ms": 15179.11,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "No record under @KamalaHarris and @SenKamalaHarris of her tweeting about filing a complaint to remove the @cops.page Instagram account."
+      },
+      {
+        "id": "E2",
+        "quote": "There is no record in @KamalaHarris and @SenKamalaHarris deleted tweet history of filing a complaint to remove the @cops.page Instagram account."
+      },
+      {
+        "id": "E3",
+        "quote": "@cops.page"
+      }
+    ],
+    "reason": "Evidence directly refutes a material component of the claim."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "No record under @KamalaHarris and @SenKamalaHarris of her tweeting about filing a complaint to remove the @cops.page Instagram account."
+    },
+    {
+      "id": "E2",
+      "quote": "There is no record in @KamalaHarris and @SenKamalaHarris deleted tweet history of filing a complaint to remove the @cops.page Instagram account."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 433,
+    "eval_count": 131,
+    "total_duration": 13150298500,
+    "done_reason": "stop"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0401",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Math Mistake Caused U.S. Leaders To Panic And Order COVID Lockdowns",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0401_ans1",
+      "text": "In February, US Covid guru Anthony Fauci predicted the virus was 'akin to a severe flu' and would therefore kill around 0.1 percent of people. Then fatality rate predictions were somehow mixed up to make it look ten times WORSE.\"",
+      "char_count": 229,
+      "word_count": 40,
+      "source_name": "https://web.archive.org/web/20210206072823/https://www.rt.com/op-ed/500000-covid19-math-mistake-panic/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.498580664396286,
+      "entailment": 0.0021762847900390625,
+      "neutral": 0.9970703125,
+      "contradiction": 0.0007729530334472656
+    },
+    {
+      "chunk_id": "AVD-0401_ans2",
+      "text": "the stay home order happened because we had rapid spread of COVID-19 in the population and knew the health care system would become overwhelmed (as happened in Wuhan and Italy) if transmission was not slowed.\"",
+      "char_count": 209,
+      "word_count": 35,
+      "source_name": "https://www.imperial.ac.uk/news/198074/lockdown-school-closures-europe-have-prevented/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4294392168521881,
+      "entailment": 0.0083770751953125,
+      "neutral": 0.8916015625,
+      "contradiction": 0.10003662109375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1839.96
+}

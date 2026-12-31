@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0423",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1808.78,
+  "ollama_ms": 10378.47,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E3",
+        "quote": "UNITED STATES FOOD AND DRUG ADMINISTRATION (FDA OR USFDA)"
+      },
+      {
+        "id": "E4",
+        "quote": "but the USFDA did seize a consignment and issued a warning letter in 2017"
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish all material facts, specifically that all Haldiram’s food products were banned, not just a consignment."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E3",
+      "quote": "UNITED STATES FOOD AND DRUG ADMINISTRATION (FDA OR USFDA)"
+    },
+    {
+      "id": "E4",
+      "quote": "but the USFDA did seize a consignment and issued a warning letter in 2017"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 424,
+    "eval_count": 95,
+    "total_duration": 8312664400,
+    "done_reason": "stop"
+  }
+}

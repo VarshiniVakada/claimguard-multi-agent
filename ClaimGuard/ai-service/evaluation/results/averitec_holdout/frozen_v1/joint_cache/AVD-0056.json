@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0056",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1629.51,
+  "ollama_ms": 9675.95,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [],
+    "opposing": [
+      {
+        "id": "E1",
+        "quote": "The graph shows there is an increase in death rate"
+      },
+      {
+        "id": "E2",
+        "quote": "There was an increase of 917 from the 1st of September and the 1st of November"
+      }
+    ],
+    "reason": "Evidence contradicts claim that deaths from Covid-19 are flat."
+  },
+  "valid_support_quotes": [],
+  "valid_oppose_quotes": [
+    {
+      "id": "E1",
+      "quote": "The graph shows there is an increase in death rate"
+    },
+    {
+      "id": "E2",
+      "quote": "There was an increase of 917 from the 1st of September and the 1st of November"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 373,
+    "eval_count": 82,
+    "total_duration": 7626344800,
+    "done_reason": "stop"
+  }
+}

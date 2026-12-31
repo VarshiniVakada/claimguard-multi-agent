@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0112",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Daughters of President Muhammadu Buhari and Vice President Yemi Osinbajo brought about the dissolution of Special Anti-Robbery Squad (SARS).",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0112_ans1",
+      "text": "executive order (from president of Nigeria Muhammadu Buhari)",
+      "char_count": 60,
+      "word_count": 8,
+      "source_name": "https://www.bbc.com/pidgin/tori-54501013",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2759703993797302,
+      "entailment": 0.00274658203125,
+      "neutral": 0.6513671875,
+      "contradiction": 0.345703125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 931.22
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0001",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "In a letter to Steve Jobs, Sean Connery refused to appear in an apple commercial.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0001_ans2",
+      "text": "Scoopertino is an imaginary news organization devoted to ferreting out the most relevant stories in the world of Apple, whether or not they actually occurred - says their about page",
+      "char_count": 181,
+      "word_count": 30,
+      "source_name": "https://web.archive.org/web/20201202085933/https://scoopertino.com/about-scoopertino/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.23997867107391357,
+      "entailment": 0.0016880035400390625,
+      "neutral": 0.99462890625,
+      "contradiction": 0.0035915374755859375
+    },
+    {
+      "chunk_id": "AVD-0001_ans1",
+      "text": "It was first published on Sccopertino",
+      "char_count": 37,
+      "word_count": 6,
+      "source_name": "https://web.archive.org/web/20201129141238/https://scoopertino.com/exposed-the-imac-disaster-that-almost-was/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.07854785025119781,
+      "entailment": 0.0017547607421875,
+      "neutral": 0.99072265625,
+      "contradiction": 0.007755279541015625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1491.28
+}

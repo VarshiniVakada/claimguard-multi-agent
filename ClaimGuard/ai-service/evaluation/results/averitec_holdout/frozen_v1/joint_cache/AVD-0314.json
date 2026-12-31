@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0314",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 2017.79,
+  "ollama_ms": 12837.63,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Amelia Bassano also known as Aemilia Lanyer (b. 1569–d. 1645) was one of the first women in England to publish her original literary compositions."
+      },
+      {
+        "id": "E2",
+        "quote": "There is no evidence that someone else wrote Shakespeare's plays"
+      }
+    ],
+    "opposing": [],
+    "reason": "The evidence establishes Amelia Bassano as the author of Shakespeare's plays and refutes the claim that someone else wrote them."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Amelia Bassano also known as Aemilia Lanyer (b. 1569–d. 1645) was one of the first women in England to publish her original literary compositions."
+    },
+    {
+      "id": "E2",
+      "quote": "There is no evidence that someone else wrote Shakespeare's plays"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 401,
+    "eval_count": 113,
+    "total_duration": 10784325700,
+    "done_reason": "stop"
+  }
+}

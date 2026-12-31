@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0190",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "During a speech on 2nd October 2020 Joe Biden said he would create 550 million new jobs.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0190_ans2",
+      "text": "If he said he would create 550 million new jobs, it likely would have been picked up by media outlets, yet none appear to have done so on Oct. 2 or any other date.",
+      "char_count": 163,
+      "word_count": 34,
+      "source_name": "https://www.google.com/search?q=550+million+jobs+joe+biden&client=safari&rls=en&source=lnms&tbm=nws&sa=X&ved=2ahUKEwiWhLbSn7LsAhUWknIEHctCA_gQ_AUoAXoECAsQAw&biw=1440&bih=837",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.686770498752594,
+      "entailment": 0.002429962158203125,
+      "neutral": 0.297119140625,
+      "contradiction": 0.7001953125
+    },
+    {
+      "chunk_id": "AVD-0190_ans1",
+      "text": "There is no record of Biden making the remark on Oct. 2. It appears to be a misrepresentation of Biden saying in Michigan that he wants to create 5 million new manufacturing and technology jobs.",
+      "char_count": 194,
+      "word_count": 35,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.6456437706947327,
+      "entailment": 0.00033736228942871094,
+      "neutral": 0.001865386962890625,
+      "contradiction": 0.99755859375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1820.5
+}

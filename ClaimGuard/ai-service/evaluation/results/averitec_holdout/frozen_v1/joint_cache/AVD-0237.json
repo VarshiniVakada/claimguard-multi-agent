@@ -1,0 +1,45 @@
+{
+  "case_id": "AVD-0237",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 1518.94,
+  "ollama_ms": 7901.49,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The tests will save lives"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "people who have the virus will have it whether they get tested or not"
+      }
+    ],
+    "reason": "Evidence does not establish that stopping testing will cause the virus to go away or that people are intentionally infected."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The tests will save lives"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 409,
+    "eval_count": 76,
+    "total_duration": 5849420000,
+    "done_reason": "stop"
+  }
+}

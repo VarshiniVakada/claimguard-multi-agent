@@ -1,0 +1,58 @@
+{
+  "case_id": "AVD-0498",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "SUFFICIENT",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 4680.65,
+  "ollama_ms": 9522.06,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "China would prefer Joe Biden."
+      },
+      {
+        "id": "E3",
+        "quote": "both China and Iran don't want President Trump to win reelection."
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "China views President Donald Trump as \"unpredictable\" and prefers that he not win re-election,"
+      }
+    ],
+    "reason": "Evidence does not establish that China prefers Joe Biden over other options."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "China would prefer Joe Biden."
+    },
+    {
+      "id": "E3",
+      "quote": "both China and Iran don't want President Trump to win reelection."
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "China views President Donald Trump as \"unpredictable\" and prefers that he not win re-election,"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 546,
+    "eval_count": 96,
+    "total_duration": 7490692400,
+    "done_reason": "stop"
+  }
+}

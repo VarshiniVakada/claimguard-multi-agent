@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0138",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "it is unknown whether a person under 20 can pass the disease to an older adult.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0138_ans1",
+      "text": "A Centers for Disease Control and Prevention report on transmission dynamics by age group in hotspot areas of the U.S., released Oct. 9, 2020, found that the percentage of people testing positive among older age groups began to increase after it increased among people ages 0-17 and 18-24. That suggests that at least some younger people were passing the virus to older people.",
+      "char_count": 377,
+      "word_count": 63,
+      "source_name": "https://www.cdc.gov/mmwr/volumes/69/wr/mm6941e1.htm",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6186444759368896,
+      "entailment": 0.330322265625,
+      "neutral": 0.492431640625,
+      "contradiction": 0.17724609375
+    },
+    {
+      "chunk_id": "AVD-0138_ans2",
+      "text": "Household transmission studies showed that children were rarely the index case and case studies suggested that children with COVID-19 seldom caused outbreaks. However, it is highly likely that children can transmit the SARS-COV-2 virus.",
+      "char_count": 236,
+      "word_count": 34,
+      "source_name": "https://pubmed.ncbi.nlm.nih.gov/32430964/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.40698331594467163,
+      "entailment": 0.09417724609375,
+      "neutral": 0.8740234375,
+      "contradiction": 0.031982421875
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 2592.17
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0475",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "George Floyd died of drug overdose, not US police brutality",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0475_ans2",
+      "text": "The press release report from the medical examiner's office states: Cause of death: Cardiopulmonary arrest complicating law enforcement subdual, restraint, and neck compression.",
+      "char_count": 177,
+      "word_count": 23,
+      "source_name": "https://web.archive.org/web/20210708080751/https://content.govdelivery.com/attachments/MNHENNE/2020/06/01/file_attachments/1464238/2020-3700%20Floyd,%20George%20Perry%20Update%206.1.2020.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.46822088956832886,
+      "entailment": 0.007350921630859375,
+      "neutral": 0.03759765625,
+      "contradiction": 0.955078125
+    },
+    {
+      "chunk_id": "AVD-0475_ans1",
+      "text": "The press release report from the medical examiner's office states: Manner of death: Homicide",
+      "char_count": 93,
+      "word_count": 14,
+      "source_name": "https://content.govdelivery.com/attachments/MNHENNE/2020/06/01/file_attachments/1464238/2020-3700%20Floyd%2C%20George%20Perry%20Update%206.1.2020.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.38607707619667053,
+      "entailment": 0.00010341405868530273,
+      "neutral": 0.00095367431640625,
+      "contradiction": 0.9990234375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1423.59
+}

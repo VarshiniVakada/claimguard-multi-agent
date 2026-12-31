@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0388",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "In England only 69.4% of COVID-19 contacts are now reached and asked to self-isolate.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0388_ans1",
+      "text": "31,388 people were identified as coming into close contact with someone who has tested positive between 20 August and 26 August. Of these, 69.4% were reached and asked to self-isolate.",
+      "char_count": 184,
+      "word_count": 30,
+      "source_name": "https://www.gov.uk/government/publications/nhs-test-and-trace-england-and-coronavirus-testing-uk-statistics-20-august-to-26-august-2020/weekly-statistics-for-nhs-test-and-trace-england-and-coronavirus-testing-uk-20-august-to-26-august",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.557005763053894,
+      "entailment": 0.004100799560546875,
+      "neutral": 0.9951171875,
+      "contradiction": 0.0009851455688476562
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1152.77
+}

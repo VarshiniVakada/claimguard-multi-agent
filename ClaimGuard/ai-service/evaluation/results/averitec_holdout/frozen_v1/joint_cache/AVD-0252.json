@@ -1,0 +1,52 @@
+{
+  "case_id": "AVD-0252",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 1455.02,
+  "ollama_ms": 15524.2,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "2, 677 or 80.8% of the total killings"
+      },
+      {
+        "id": "E2",
+        "quote": "16%"
+      },
+      {
+        "id": "E3",
+        "quote": "The estimated number was 16, 214"
+      }
+    ],
+    "opposing": [],
+    "reason": ""
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "2, 677 or 80.8% of the total killings"
+    },
+    {
+      "id": "E3",
+      "quote": "The estimated number was 16, 214"
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 377,
+    "eval_count": 71,
+    "total_duration": 13476983200,
+    "done_reason": "stop"
+  }
+}

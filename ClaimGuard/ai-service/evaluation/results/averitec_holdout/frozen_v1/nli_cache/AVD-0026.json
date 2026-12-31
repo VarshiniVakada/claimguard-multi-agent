@@ -1,0 +1,10 @@
+{
+  "case_id": "AVD-0026",
+  "expected": "SUFFICIENT",
+  "original_label": "supported",
+  "claim": "McDonald’s Azerbaijan's official account was promoting the military taking of Nagorno-Karabakh.",
+  "evidence": [],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 0.03
+}

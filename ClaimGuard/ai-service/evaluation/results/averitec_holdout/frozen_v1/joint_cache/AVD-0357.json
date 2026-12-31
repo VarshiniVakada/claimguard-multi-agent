@@ -1,0 +1,56 @@
+{
+  "case_id": "AVD-0357",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "SUFFICIENT",
+  "quote_gate": "SUFFICIENT",
+  "disagreement_gate": "PARTIAL",
+  "complementary_fusion": "PARTIAL",
+  "strict_consensus_fusion": "PARTIAL",
+  "nli_ms": 3197.16,
+  "ollama_ms": 22934.56,
+  "error": "",
+  "verifier": {
+    "verdict": "SUFFICIENT",
+    "supporting": [
+      {
+        "id": "E3",
+        "quote": "National Agency for Food Administration and Control, (NAFDAC) has regulatory responsibilities for alcohol."
+      },
+      {
+        "id": "E1",
+        "quote": "producers of alcohol in sachets and small volume PET and glass bottles are to reduce production by 50% of capacity prior to January 2020."
+      },
+      {
+        "id": "E2",
+        "quote": "sale and consumption of alcoholic beverages in sachets and small volume glass and Poly-Ethylene Terephthalate (PET) bottles."
+      }
+    ],
+    "opposing": [],
+    "reason": "The claim is supported by evidence establishing the regulatory responsibilities of NAFDAC and the reduction in production of alcohol in sachet and polythene."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E3",
+      "quote": "National Agency for Food Administration and Control, (NAFDAC) has regulatory responsibilities for alcohol."
+    },
+    {
+      "id": "E1",
+      "quote": "producers of alcohol in sachets and small volume PET and glass bottles are to reduce production by 50% of capacity prior to January 2020."
+    },
+    {
+      "id": "E2",
+      "quote": "sale and consumption of alcoholic beverages in sachets and small volume glass and Poly-Ethylene Terephthalate (PET) bottles."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 489,
+    "eval_count": 152,
+    "total_duration": 20876199900,
+    "done_reason": "stop"
+  }
+}

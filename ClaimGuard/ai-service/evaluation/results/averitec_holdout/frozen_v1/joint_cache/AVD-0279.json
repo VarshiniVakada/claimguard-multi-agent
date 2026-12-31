@@ -1,0 +1,48 @@
+{
+  "case_id": "AVD-0279",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 1768.5,
+  "ollama_ms": 9688.73,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "The IMF only lends to national governments."
+      },
+      {
+        "id": "E2",
+        "quote": "Australia and the State of Victoria do not appear on the IMF Credit Outstanding list."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish the amount or existence of a bribe."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "The IMF only lends to national governments."
+    },
+    {
+      "id": "E2",
+      "quote": "Australia and the State of Victoria do not appear on the IMF Credit Outstanding list."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 387,
+    "eval_count": 73,
+    "total_duration": 7624717600,
+    "done_reason": "stop"
+  }
+}

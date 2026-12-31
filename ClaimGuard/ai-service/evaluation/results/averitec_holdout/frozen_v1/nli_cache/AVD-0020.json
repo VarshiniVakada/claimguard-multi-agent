@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0020",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Video shows attack of French embassy in Sudan",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0020_ans2",
+      "text": "In Sudan, demonstrators stormed the German embassy and set it on fire in a bloody protest against an Islam-critical abusive video",
+      "char_count": 129,
+      "word_count": 21,
+      "source_name": "https://web.archive.org/web/20220311134915/https://www.tagesspiegel.de/politik/proteste-gegen-anti-islam-film-demonstranten-setzen-deutsche-botschaft-im-sudan-in-brand/7132474.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6992946267127991,
+      "entailment": 0.0001443624496459961,
+      "neutral": 0.0013532638549804688,
+      "contradiction": 0.99853515625
+    },
+    {
+      "chunk_id": "AVD-0020_ans1",
+      "text": "The video was taken on 14th September 2012",
+      "char_count": 42,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20220311134915/https://www.tagesspiegel.de/politik/proteste-gegen-anti-islam-film-demonstranten-setzen-deutsche-botschaft-im-sudan-in-brand/7132474.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.36763161420822144,
+      "entailment": 0.0003924369812011719,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0006728172302246094
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1261.44
+}

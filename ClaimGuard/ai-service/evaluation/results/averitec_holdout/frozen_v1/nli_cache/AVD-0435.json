@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0435",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "US President Trump issued an executive order to reopen states in lockdown during COVID-19 pandemic; governors who refuse will be sued",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0435_ans2",
+      "text": "\"Trump has no authority to ease social distancing, or to open schools or private businesses,\" she said. \"These are matters for states to decide under their power to promote public health and welfare, a power guaranteed by the 10th Amendment to the Constitution. Despite what he claims, no president has absolute authority over domestic policy, and he certainly has no power to override the type of measures that have been taken across the country that have proved successful in flattening the curve.\"",
+      "char_count": 500,
+      "word_count": 82,
+      "source_name": "https://web.archive.org/web/20210701135412/https://www.npr.org/2020/04/14/834040912/fact-check-trump-doesnt-have-the-authority-to-order-states-to-reopen",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.3980986475944519,
+      "entailment": 8.338689804077148e-05,
+      "neutral": 0.00490570068359375,
+      "contradiction": 0.9951171875
+    },
+    {
+      "chunk_id": "AVD-0435_ans1",
+      "text": "Not according to the Federal Register.",
+      "char_count": 38,
+      "word_count": 6,
+      "source_name": "https://web.archive.org/web/20210727120854/https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump/2020",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.12709331512451172,
+      "entailment": 0.00042319297790527344,
+      "neutral": 0.98974609375,
+      "contradiction": 0.0096282958984375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 3483.67
+}

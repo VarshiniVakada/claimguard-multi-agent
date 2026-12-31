@@ -1,0 +1,140 @@
+{
+  "case_id": "AVD-0054",
+  "expected": "Supported",
+  "input": {
+    "complaint_text": "The FBI is in possession of the president of the US's son  Hunter Biden's laptop.",
+    "chunks": [
+      {
+        "chunk_id": "AVD-0054_e1",
+        "text": "Question: Is the FBI In possession of Hunter Bidens Laptop? Answer: Yes Explanation: The FBI is in possession of the laptop purportedly belonging to Hunter Biden which contained emails revealing his foreign business dealings, including contacts in Ukraine and China, two senior administration officials told Fox News",
+        "char_count": 316,
+        "word_count": 47,
+        "source_name": "web.archive.org",
+        "document_type": "other",
+        "page_number": null
+      }
+    ],
+    "top_k": 4,
+    "run_llm": false
+  },
+  "response": {
+    "success": true,
+    "total_indexed_chunks": 1,
+    "claim_count": 1,
+    "gateway": {
+      "decision": "INSUFFICIENT",
+      "sufficiency_score": 0.3503,
+      "avg_support_score": 0.1141,
+      "avg_reliability_score": 0.33,
+      "coverage_score": 0.8,
+      "max_contradiction_risk": 0.0,
+      "total_claims": 1,
+      "supported_claims": 0,
+      "partially_supported_claims": 0,
+      "contradicted_claims": 0,
+      "unsupported_claims": 1,
+      "recommended_action": "ABSTAIN_REQUEST_EVIDENCE",
+      "rationale": "Available evidence is too weak or missing to verify the complaint safely. The gateway abstains from a verdict and requests missing proof.",
+      "detected_conflicts": [],
+      "missing_evidence": [
+        "Official tax invoice, purchase receipt, or UPI/bank payment proof"
+      ],
+      "thresholds": {
+        "high_sufficiency": 0.6,
+        "low_sufficiency": 0.4,
+        "contradiction_risk": 0.55
+      }
+    },
+    "claim_assessments": [
+      {
+        "claim": {
+          "claim_id": "claim_1",
+          "text": "The FBI is in possession of the president of the US's son Hunter Biden's laptop.",
+          "claim_type": "general",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.1141,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.33,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "AVD-0054_e1",
+            "text": "Question: Is the FBI In possession of Hunter Bidens Laptop? Answer: Yes Explanation: The FBI is in possession of the laptop purportedly belonging to Hunter Biden which contained emails revealing his foreign business dealings, including contacts in Ukraine and China, two senior administration officials told Fox News",
+            "source_name": "web.archive.org",
+            "document_type": "other",
+            "page_number": null,
+            "similarity_score": 0.8473,
+            "reliability_score": 0.33,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0193,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.8532,
+            "combined_score": 0.4178,
+            "conflict_notes": []
+          }
+        ]
+      }
+    ],
+    "approaches": {
+      "ordinary_llm": {
+        "approach": "ordinary_llm",
+        "label": "Approach 1: Ordinary LLM (No Retrieval)",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": false,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "basic_rag": {
+        "approach": "basic_rag",
+        "label": "Approach 2: Basic RAG Pipeline",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": true,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [
+          "web.archive.org"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "claimguard": {
+        "approach": "claimguard",
+        "label": "Approach 3: Complete ClaimGuard (with Evidence Sufficiency Gateway)",
+        "assessment": "Gateway Decision: INSUFFICIENT (score=0.35). ClaimGuard abstains from approving or rejecting this claim. Please upload: Official tax invoice, purchase receipt, or UPI/bank payment proof.",
+        "verdict": "INSUFFICIENT",
+        "used_retrieval": true,
+        "used_reliability_scoring": true,
+        "used_nli": true,
+        "used_sufficiency_gateway": true,
+        "citations": [
+          "web.archive.org"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      }
+    }
+  }
+}

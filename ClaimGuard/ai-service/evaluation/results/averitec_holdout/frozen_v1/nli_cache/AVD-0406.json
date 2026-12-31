@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0406",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Tweet shows Maharashtra Navnirman Sena (MNS) president Raj Thackeray showing their support of Bollywood actress Kangana Ranaut.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0406_ans2",
+      "text": "Advanced search on Twitter for mentions of Kangana Ranaut on @RajThackeray found no results.",
+      "char_count": 92,
+      "word_count": 14,
+      "source_name": "https://twitter.com/search?q=Kangana%20Ranaut%20(from%3ARajThackeray)&src=typed_query",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5916288495063782,
+      "entailment": 0.00016987323760986328,
+      "neutral": 0.002223968505859375,
+      "contradiction": 0.99755859375
+    },
+    {
+      "chunk_id": "AVD-0406_ans1",
+      "text": "@RajThackeray",
+      "char_count": 13,
+      "word_count": 1,
+      "source_name": "https://twitter.com/RajThackeray?s=09",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5108420252799988,
+      "entailment": 0.0016269683837890625,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0005807876586914062
+    },
+    {
+      "chunk_id": "AVD-0406_ans3",
+      "text": "@RealThackeray",
+      "char_count": 14,
+      "word_count": 1,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.3119238018989563,
+      "entailment": 0.001674652099609375,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0009293556213378906
+    },
+    {
+      "chunk_id": "AVD-0406_ans4",
+      "text": "A search on twitter found that the handle @RealThackeray no longer exists.",
+      "char_count": 74,
+      "word_count": 12,
+      "source_name": "https://twitter.com/search?f=top&q=(from%3ARealThackeray)&src=typed_query",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.27875930070877075,
+      "entailment": 0.0014200210571289062,
+      "neutral": 0.33935546875,
+      "contradiction": 0.6591796875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2400.06
+}

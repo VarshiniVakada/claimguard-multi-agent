@@ -1,0 +1,25 @@
+{
+  "case_id": "AVD-0192",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Flu shots lead to severe or life-threatening conditions making them unsafe.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0192_ans1",
+      "text": "Severe reactions are more likely in people with other co morbidities, but amongst healthy adults, severe side effects are very rare - 'Many patients will experience no side effects and most known side effects are mild, transient, and manageable, such as injection-site pain after receipt...'",
+      "char_count": 291,
+      "word_count": 45,
+      "source_name": "http://www.cdc.gov/MMWr/preview/mmwrhtml/rr5908a1.htm",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.371489018201828,
+      "entailment": 0.0008697509765625,
+      "neutral": 0.2958984375,
+      "contradiction": 0.703125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 1264.38
+}

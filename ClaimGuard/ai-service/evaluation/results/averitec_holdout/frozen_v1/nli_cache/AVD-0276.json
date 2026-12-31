@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0276",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Shah Rukh Khan's Kolkata Knight Riders (KKR) is acquiring a 1.28 per cent stake in Reliance Retail at Rs 5,500 crore",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0276_ans1",
+      "text": "Global investment firm KKR has proposed to invest Rs 5,550 crore in Reliance Retail Ventures Ltd (RRVL), a subsidiary of Reliance Industries",
+      "char_count": 140,
+      "word_count": 22,
+      "source_name": "https://indianexpress.com/article/business/reliance-retail-kkr-investment-6607072/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.6934978365898132,
+      "entailment": 0.040191650390625,
+      "neutral": 0.86865234375,
+      "contradiction": 0.09136962890625
+    },
+    {
+      "chunk_id": "AVD-0276_ans2",
+      "text": "Kohlberg Kravis Roberts & Co. L.P",
+      "char_count": 33,
+      "word_count": 6,
+      "source_name": "http://www.kkr.com/our-firm/firm-history",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.30970728397369385,
+      "entailment": 0.0070037841796875,
+      "neutral": 0.98193359375,
+      "contradiction": 0.010986328125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1687.01
+}

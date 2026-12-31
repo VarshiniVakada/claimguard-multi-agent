@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0123",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "A BLM or antifa activist shot and killed a patriot at a protest in Denver, Colorado on October 10, 2020.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0123_ans1",
+      "text": "The victim was identified Monday by the Denver Office of the Medical Examiner as 49-year-old Lee Keltner.",
+      "char_count": 105,
+      "word_count": 17,
+      "source_name": "https://www.denver7.com/news/local-news/1-shot-during-protests-in-denver-2-suspects-in-custody",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.30928298830986023,
+      "entailment": 0.0016374588012695312,
+      "neutral": 0.712890625,
+      "contradiction": 0.285400390625
+    },
+    {
+      "chunk_id": "AVD-0123_ans4",
+      "text": "Further investigation has determined the suspect is a private security guard with no affiliation with Antifa.",
+      "char_count": 109,
+      "word_count": 16,
+      "source_name": "https://web.archive.org/web/20210808215001/https://twitter.com/DenverPolice/status/1315100293940441088?ref_src=twsrc%5Etfw",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.29009318351745605,
+      "entailment": 0.0002541542053222656,
+      "neutral": 0.06597900390625,
+      "contradiction": 0.93359375
+    },
+    {
+      "chunk_id": "AVD-0123_ans3",
+      "text": "On the day of the shooting, Dolloff was working as a security guard for 9News, although he was not licensed to do so.",
+      "char_count": 117,
+      "word_count": 23,
+      "source_name": "https://www.denver7.com/news/local-news/1-shot-during-protests-in-denver-2-suspects-in-custody",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.27387818694114685,
+      "entailment": 0.0009927749633789062,
+      "neutral": 0.9892578125,
+      "contradiction": 0.00986480712890625
+    },
+    {
+      "chunk_id": "AVD-0123_ans2",
+      "text": "Matthew Dolloff.",
+      "char_count": 16,
+      "word_count": 2,
+      "source_name": "https://www.denver7.com/news/local-news/1-shot-during-protests-in-denver-2-suspects-in-custody",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.1344914734363556,
+      "entailment": 0.016998291015625,
+      "neutral": 0.8408203125,
+      "contradiction": 0.14208984375
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 2491.17
+}

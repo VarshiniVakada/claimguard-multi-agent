@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0421",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Sturgis Motorcycle Rally resulted in no more positive Covid results than the rest of the state, South Dakota, average stating 88 positive tests to Sturgis Rally, 0.02% infection rate of attendees.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0421_ans2",
+      "text": "South Dakota confirmed 124 COVID-19 cases tied to the Sturgis Rally as of Sept. 8, and other states have reported at least 290 people in 12 states testing positive after attending the rally. About 460,000 people attended the rally. The infection rate based on the above numbers is 0.09%, found by dividing 414 (South Dakota's cases plus the other states' cases) by 460,000, and multiplying that by 100.",
+      "char_count": 402,
+      "word_count": 68,
+      "source_name": "https://web.archive.org/web/20210621220429/http://health.utah.gov/epi/diseases/HAI/resources/Cal_Inf_Rates.pdf",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8536904454231262,
+      "entailment": 0.8515625,
+      "neutral": 0.0616455078125,
+      "contradiction": 0.08697509765625
+    },
+    {
+      "chunk_id": "AVD-0421_ans1",
+      "text": "the state reported 124 cases among South Dakota residents who got sick after attending the rally.",
+      "char_count": 97,
+      "word_count": 16,
+      "source_name": "https://web.archive.org/web/20210621220601/https://www.usatoday.com/story/news/2020/09/08/study-260-000-coronavirus-cases-likely-tied-sturgis-rally/5739139002/",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5651575326919556,
+      "entailment": 0.73486328125,
+      "neutral": 0.2379150390625,
+      "contradiction": 0.0274505615234375
+    }
+  ],
+  "fixed_nli": "SUFFICIENT",
+  "calibrated_nli": "SUFFICIENT",
+  "nli_ms": 3444.46
+}

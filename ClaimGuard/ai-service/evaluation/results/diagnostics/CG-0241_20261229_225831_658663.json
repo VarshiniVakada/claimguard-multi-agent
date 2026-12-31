@@ -1,0 +1,20 @@
+{
+  "case_id": "CG-0241",
+  "expected_label": "INSUFFICIENT",
+  "complaint_text": "I ordered a kitchen appliance from Aarav Retail for ₹799 in Kochi. The order was delivered on 2026-10-12. I reported that the cancellation was acknowledged but the refund is pending. I am requesting a reconciliation of the amount paid and amount refunded.",
+  "evidence": [
+    {
+      "evidence_id": "0241-E1",
+      "file_name": "purchase_invoice.txt",
+      "evidence_type": "Purchase invoice",
+      "evidence_text": "Invoice CGORD208479. Seller: Aarav Retail. Item: kitchen appliance. Amount: INR 799. Date: 2025-09-09."
+    },
+    {
+      "evidence_id": "0241-E2",
+      "file_name": "consumer_statement.txt",
+      "evidence_type": "Consumer statement",
+      "evidence_text": "Consumer reports: the cancellation was acknowledged but the refund is pending. No photograph, service report, return receipt or other issue-specific corroboration supplied."
+    }
+  ],
+  "error": "URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+}

@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0499",
+  "expected": "INSUFFICIENT",
+  "original_label": "not enough evidence",
+  "claim": "As we speak the US are developing a growing number of treatments, including convalescent plasma, that are saving lives all across the country.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0499_ans1",
+      "text": "FDA Issues Emergency Use Authorization for Convalescent Plasma as Potential Promising COVID–19 Treatment, Another Achievement in Administration’s Fight Against Pandemic",
+      "char_count": 168,
+      "word_count": 20,
+      "source_name": "https://web.archive.org/web/20210504041618/https://www.fda.gov/news-events/press-announcements/fda-issues-emergency-use-authorization-convalescent-plasma-potential-promising-covid-19-treatment",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5682746171951294,
+      "entailment": 0.0017061233520507812,
+      "neutral": 0.99755859375,
+      "contradiction": 0.0008187294006347656
+    },
+    {
+      "chunk_id": "AVD-0499_ans2",
+      "text": "But clinical trials have not proved whether plasma can help people fighting the coronavirus. Several top health officials — led by Dr. Collins, the director of the National Institutes of Health; Dr. Fauci, the government’s top infectious disease expert; and Dr. Lane — urged their colleagues last week to hold off, citing recent data from the country’s largest plasma study, run by the Mayo Clinic. They thought the study’s data to date was not strong enough to warrant an emergency approval.",
+      "char_count": 492,
+      "word_count": 81,
+      "source_name": "https://www.nytimes.com/2020/08/19/us/politics/blood-plasma-covid-19.html",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5300484299659729,
+      "entailment": 0.0015697479248046875,
+      "neutral": 0.98681640625,
+      "contradiction": 0.0115509033203125
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 3411.79
+}

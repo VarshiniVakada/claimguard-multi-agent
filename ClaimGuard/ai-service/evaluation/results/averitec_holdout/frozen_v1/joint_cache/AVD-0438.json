@@ -1,0 +1,90 @@
+{
+  "case_id": "AVD-0438",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "INSUFFICIENT",
+  "strict_consensus_fusion": "INSUFFICIENT",
+  "nli_ms": 7989.5,
+  "ollama_ms": 35193.89,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E3",
+        "quote": "The age of consent refers to the age at which a person can legally marry and/or engage in sexual acts."
+      },
+      {
+        "id": "E4",
+        "quote": "The age of consent is also the point at which a child can consent to engage in sexual intercourse without the act being considered statutory rape. The age of consent with regard to sexual relations in California is 18"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E5",
+        "quote": "The legal age of consent in California is 18 years old."
+      },
+      {
+        "id": "E6",
+        "quote": "Senator Scott Wiener (D-San Francisco) introduced Senate Bill 145 to end blatant discrimination against LGBT young people regarding California’s sex offender registry."
+      },
+      {
+        "id": "E2",
+        "quote": "SB 145 simply extends that discretion to other forms of intercourse."
+      },
+      {
+        "id": "E1",
+        "quote": "for consensual yet illegal sexual relations between a teenager age 15 and over and a partner within 10 years of age, “sexual intercourse” (i.e., vaginal intercourse) does not require the offender to go onto the sex offender registry;"
+      },
+      {
+        "id": "E2",
+        "quote": "the bill simply gives judges the ability to evaluate whether or not to require registration as a sex offender."
+      }
+    ],
+    "reason": "The claim requires that a 21-year-old can have sex with an 11-year-old and not be listed on the sex registry, but the evidence does not establish the specific age range for sex offender registration, and E5 and E6 imply an age of consent of 18, which would not allow such a relationship."
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E3",
+      "quote": "The age of consent refers to the age at which a person can legally marry and/or engage in sexual acts."
+    },
+    {
+      "id": "E4",
+      "quote": "The age of consent is also the point at which a child can consent to engage in sexual intercourse without the act being considered statutory rape. The age of consent with regard to sexual relations in California is 18"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E5",
+      "quote": "The legal age of consent in California is 18 years old."
+    },
+    {
+      "id": "E6",
+      "quote": "Senator Scott Wiener (D-San Francisco) introduced Senate Bill 145 to end blatant discrimination against LGBT young people regarding California’s sex offender registry."
+    },
+    {
+      "id": "E2",
+      "quote": "SB 145 simply extends that discretion to other forms of intercourse."
+    },
+    {
+      "id": "E1",
+      "quote": "for consensual yet illegal sexual relations between a teenager age 15 and over and a partner within 10 years of age, “sexual intercourse” (i.e., vaginal intercourse) does not require the offender to go onto the sex offender registry;"
+    },
+    {
+      "id": "E2",
+      "quote": "the bill simply gives judges the ability to evaluate whether or not to require registration as a sex offender."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 709,
+    "eval_count": 329,
+    "total_duration": 33158675700,
+    "done_reason": "stop"
+  }
+}

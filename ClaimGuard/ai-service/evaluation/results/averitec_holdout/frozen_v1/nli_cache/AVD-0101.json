@@ -1,0 +1,67 @@
+{
+  "case_id": "AVD-0101",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "claim": "US president Joe Biden (candidate at the time of claim) supports the new green deal (The Green New Deal is a nonbinding resolution, introduced by Rep. Alexandria Ocasio-Cortez and Sen. Ed Markey last year, to tackle climate change.)",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0101_ans2",
+      "text": "Part of Biden’s “Build Back Better” agenda, these plans are a Green New Deal in all but name. If you set aside the most attention-grabbing left-wing programs included in New York Representative Alexandria Ocasio-Cortez’s 2019 Green New Deal resolution, like Medicare for All and a federal job guarantee, Biden’s plans broadly align with an approach advocated by the left-wing of the Democratic party. Firstly, like the Green New Deal, Biden’s plans reframe climate action as a jobs, infrastructure and clean energy stimulus.",
+      "char_count": 524,
+      "word_count": 82,
+      "source_name": "https://www.theguardian.com/commentisfree/2020/jul/20/joe-biden-has-endorsed-the-green-new-deal-in-all-but-name",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.8052910566329956,
+      "entailment": 0.0289154052734375,
+      "neutral": 0.966796875,
+      "contradiction": 0.004150390625
+    },
+    {
+      "chunk_id": "AVD-0101_ans1",
+      "text": "If you set aside the most left-wing programs included in New York Representative Alexandria Ocasio-Cortez’s 2019 Green New Deal resolution, like Medicare for All and a federal job guarantee, Biden’s plans broadly align with an approach advocated by the green new deal.",
+      "char_count": 268,
+      "word_count": 42,
+      "source_name": "https://www.theguardian.com/commentisfree/2020/jul/20/joe-biden-has-endorsed-the-green-new-deal-in-all-but-name",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.7299289703369141,
+      "entailment": 0.00867462158203125,
+      "neutral": 0.990234375,
+      "contradiction": 0.0010747909545898438
+    },
+    {
+      "chunk_id": "AVD-0101_ans4",
+      "text": "Biden railed against the Trump administration's countless attacks on the Affordable Care Act. As president, he promised to protect and build on the ACA. Although he wants to ensure healthcare is a right and not a privilege, he does not support Medicare-for-all or eliminating private insurance because it would mean getting rid of Obamacare and starting over on political negotiations.",
+      "char_count": 385,
+      "word_count": 60,
+      "source_name": "https://www.investopedia.com/joe-biden-s-economic-plan-save-the-middle-class-4769869",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5391323566436768,
+      "entailment": 0.0101165771484375,
+      "neutral": 0.97998046875,
+      "contradiction": 0.009674072265625
+    },
+    {
+      "chunk_id": "AVD-0101_ans3",
+      "text": "Medicare for all was in the Green New Deal.",
+      "char_count": 43,
+      "word_count": 9,
+      "source_name": "https://www.theguardian.com/commentisfree/2020/jul/20/joe-biden-has-endorsed-the-green-new-deal-in-all-but-name",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5152429342269897,
+      "entailment": 0.0009670257568359375,
+      "neutral": 0.998046875,
+      "contradiction": 0.0010137557983398438
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 8238.39
+}

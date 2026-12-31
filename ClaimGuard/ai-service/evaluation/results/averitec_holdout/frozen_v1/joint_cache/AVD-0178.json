@@ -1,0 +1,50 @@
+{
+  "case_id": "AVD-0178",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "CONTRADICTORY",
+  "quote_gate": "CONTRADICTORY",
+  "disagreement_gate": "CONTRADICTORY",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 850.95,
+  "ollama_ms": 6730.56,
+  "error": "",
+  "verifier": {
+    "verdict": "CONTRADICTORY",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "Trumps doctor says he received supplemental oxygen"
+      }
+    ],
+    "opposing": [
+      {
+        "id": "E2",
+        "quote": "Because he tested positive for COVID-19."
+      }
+    ],
+    "reason": "Evidence on same material fact conflicts"
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E1",
+      "quote": "Trumps doctor says he received supplemental oxygen"
+    }
+  ],
+  "valid_oppose_quotes": [
+    {
+      "id": "E2",
+      "quote": "Because he tested positive for COVID-19."
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 349,
+    "eval_count": 61,
+    "total_duration": 4669009200,
+    "done_reason": "stop"
+  }
+}

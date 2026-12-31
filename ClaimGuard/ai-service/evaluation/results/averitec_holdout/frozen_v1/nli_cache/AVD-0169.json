@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0169",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "People in the UK who are required to self-isolate due to having tested positive for the COVID-19 virus will receive a support payment of £500 per week",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0169_ans2",
+      "text": "People in the UK were required by law to self isolate if infected with covid 19 during the start of the 2020 covid pandemic.",
+      "char_count": 124,
+      "word_count": 24,
+      "source_name": "https://www.legislation.gov.uk/uksi/2020/1045/made",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.736824631690979,
+      "entailment": 0.00021219253540039062,
+      "neutral": 0.9990234375,
+      "contradiction": 0.0008726119995117188
+    },
+    {
+      "chunk_id": "AVD-0169_ans3",
+      "text": "The £500 payment was described as a “lump sum payment” not a weekly payment by HM Revenue and Customs.",
+      "char_count": 102,
+      "word_count": 19,
+      "source_name": "https://web.archive.org/web/20201102132407/https://www.gov.uk/government/publications/exemption-from-national-insurance-contributions-for-covid-19-test-and-trace-support-payments",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.37350425124168396,
+      "entailment": 0.00711822509765625,
+      "neutral": 0.1717529296875,
+      "contradiction": 0.8212890625
+    },
+    {
+      "chunk_id": "AVD-0169_ans1",
+      "text": "5th October 2020",
+      "char_count": 16,
+      "word_count": 3,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.06077263876795769,
+      "entailment": 0.00037479400634765625,
+      "neutral": 0.998046875,
+      "contradiction": 0.0017681121826171875
+    }
+  ],
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "nli_ms": 189767.64
+}

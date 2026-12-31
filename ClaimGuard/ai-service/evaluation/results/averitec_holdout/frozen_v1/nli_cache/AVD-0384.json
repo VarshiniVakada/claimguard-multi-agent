@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0384",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Asha Ranaut tweeted ‘you havent crushed my daughter’s office but Bal Thackeray’s soul.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0384_ans1",
+      "text": "@RealAshaRanaut",
+      "char_count": 15,
+      "word_count": 1,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.18640711903572083,
+      "entailment": 0.01029205322265625,
+      "neutral": 0.345947265625,
+      "contradiction": 0.6435546875
+    },
+    {
+      "chunk_id": "AVD-0384_ans2",
+      "text": "The account was earlier called DrmohanRss1 and is a fake.",
+      "char_count": 57,
+      "word_count": 10,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.08666981756687164,
+      "entailment": 0.003543853759765625,
+      "neutral": 0.9580078125,
+      "contradiction": 0.038665771484375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1219.32
+}

@@ -1,0 +1,53 @@
+{
+  "case_id": "AVD-0336",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "In India, actor Kangana Ranaut was forced to vote for the Shiv Sena in the elections as they were in alliance with the Bharatiya Janata Party (BJP).",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0336_ans2",
+      "text": "Because there was no option for her to vote for BJP.",
+      "char_count": 52,
+      "word_count": 11,
+      "source_name": "https://web.archive.org/web/20210822075130/https://www.youtube.com/watch?v=Mwym6ESawDA&t=1894s",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.4975961446762085,
+      "entailment": 0.0035114288330078125,
+      "neutral": 0.98876953125,
+      "contradiction": 0.00748443603515625
+    },
+    {
+      "chunk_id": "AVD-0336_ans1",
+      "text": "it would not have been possible because they did not field any candidates.",
+      "char_count": 74,
+      "word_count": 13,
+      "source_name": "https://web.archive.org/web/20210719224005im_/https://www.boomlive.in/h-upload/2020/09/18/930231-mumbai-north-central-2009.jpg",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.2819361388683319,
+      "entailment": 0.0023593902587890625,
+      "neutral": 0.802734375,
+      "contradiction": 0.1947021484375
+    },
+    {
+      "chunk_id": "AVD-0336_ans3",
+      "text": "Bandra, her polling station is BPM High School.",
+      "char_count": 47,
+      "word_count": 8,
+      "source_name": "https://web.archive.org/web/20200918044013if_/https://twitter.com/kamleshsutar/status/1306642420558376961",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.20590686798095703,
+      "entailment": 0.00400543212890625,
+      "neutral": 0.97265625,
+      "contradiction": 0.0230865478515625
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1803.8
+}

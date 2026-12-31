@@ -1,0 +1,39 @@
+{
+  "case_id": "AVD-0319",
+  "expected": "CONTRADICTORY",
+  "original_label": "refuted",
+  "claim": "Joe Biden would be the first person without an Ivy League degree to be elected president.",
+  "evidence": [
+    {
+      "chunk_id": "AVD-0319_ans1",
+      "text": "Ronald Reagan, elected in 1980, was the last president who did not go to an Ivy League university. (He went to little Eureka College in Illinois.)",
+      "char_count": 146,
+      "word_count": 26,
+      "source_name": "unattributed",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": false,
+      "similarity": 0.5703738331794739,
+      "entailment": 7.158517837524414e-05,
+      "neutral": 0.0018167495727539062,
+      "contradiction": 0.998046875
+    },
+    {
+      "chunk_id": "AVD-0319_ans2",
+      "text": "Biden double majored in history and political science and received his Bachelor of Arts (BA) from the University of Delaware in Newark in 1965. He received his Doctor of Jurisprudence (JD) from Syracuse University in New York state in 1968.",
+      "char_count": 240,
+      "word_count": 40,
+      "source_name": "https://www.newsweek.com/biden-harris-would-first-president-vp-40-years-not-have-ivy-league-degrees-1524494",
+      "document_type": "other",
+      "page_number": null,
+      "traceable": true,
+      "similarity": 0.5685598850250244,
+      "entailment": 0.00220489501953125,
+      "neutral": 0.99658203125,
+      "contradiction": 0.001312255859375
+    }
+  ],
+  "fixed_nli": "INSUFFICIENT",
+  "calibrated_nli": "INSUFFICIENT",
+  "nli_ms": 1743.54
+}

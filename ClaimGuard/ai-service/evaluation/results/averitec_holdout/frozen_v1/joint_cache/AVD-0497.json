@@ -1,0 +1,52 @@
+{
+  "case_id": "AVD-0497",
+  "expected": "CONTRADICTORY",
+  "original_label": "conflicting evidence/cherry-picking",
+  "majority_baseline": "CONTRADICTORY",
+  "fixed_nli": "CONTRADICTORY",
+  "calibrated_nli": "CONTRADICTORY",
+  "joint_llm": "INSUFFICIENT",
+  "quote_gate": "INSUFFICIENT",
+  "disagreement_gate": "INSUFFICIENT",
+  "complementary_fusion": "CONTRADICTORY",
+  "strict_consensus_fusion": "CONTRADICTORY",
+  "nli_ms": 7846.39,
+  "ollama_ms": 14848.69,
+  "error": "",
+  "verifier": {
+    "verdict": "INSUFFICIENT",
+    "supporting": [
+      {
+        "id": "E1",
+        "quote": "But it doesn’t specify “free lawyers.”"
+      },
+      {
+        "id": "E3",
+        "quote": "But it doesn’t specify “free lawyers.”"
+      },
+      {
+        "id": "E4",
+        "quote": "But that’s not the same as advocating for “open borders.”"
+      },
+      {
+        "id": "E7",
+        "quote": "This is a mix of misleading and accurate characterizations of Biden's positions. As a single sentence, it is not correct."
+      }
+    ],
+    "opposing": [],
+    "reason": "Evidence does not establish all material facts, particularly the claim of “free lawyers” and “open borders.”"
+  },
+  "valid_support_quotes": [
+    {
+      "id": "E7",
+      "quote": "This is a mix of misleading and accurate characterizations of Biden's positions. As a single sentence, it is not correct."
+    }
+  ],
+  "valid_oppose_quotes": [],
+  "usage": {
+    "prompt_eval_count": 685,
+    "eval_count": 129,
+    "total_duration": 12787658200,
+    "done_reason": "stop"
+  }
+}

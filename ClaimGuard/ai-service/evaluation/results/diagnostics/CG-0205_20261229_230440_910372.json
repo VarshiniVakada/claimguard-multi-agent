@@ -1,0 +1,278 @@
+{
+  "case_id": "CG-0205",
+  "expected_label": "INSUFFICIENT",
+  "complaint_text": "I ordered a desk lamp from Aarav Retail for ₹4999 in Visakhapatnam. The order was delivered on 2026-10-21. I reported that an accessory was missing. I am requesting a return or replacement review.",
+  "evidence": [
+    {
+      "evidence_id": "0205-E1",
+      "file_name": "purchase_invoice.txt",
+      "evidence_type": "Purchase invoice",
+      "evidence_text": "Invoice CGORD823395. Seller: Aarav Retail. Item: desk lamp. Amount: INR 4999. Date: 2025-09-18."
+    },
+    {
+      "evidence_id": "0205-E2",
+      "file_name": "consumer_statement.txt",
+      "evidence_type": "Consumer statement",
+      "evidence_text": "Consumer reports: an accessory was missing. No photograph, service report, return receipt or other issue-specific corroboration supplied."
+    }
+  ],
+  "latency_ms": 2980.96,
+  "response": {
+    "success": true,
+    "total_indexed_chunks": 2,
+    "claim_count": 3,
+    "gateway": {
+      "decision": "PARTIAL",
+      "sufficiency_score": 0.6845,
+      "avg_support_score": 0.3056,
+      "avg_reliability_score": 0.99,
+      "coverage_score": 1.0,
+      "max_contradiction_risk": 0.0,
+      "total_claims": 3,
+      "supported_claims": 1,
+      "partially_supported_claims": 0,
+      "contradicted_claims": 0,
+      "unsupported_claims": 2,
+      "recommended_action": "CONDITIONAL_RESOLUTION",
+      "rationale": "Some claims are corroborated, but supporting evidence is incomplete. Provide cautious guidance and request the remaining documents.",
+      "detected_conflicts": [],
+      "missing_evidence": [
+        "Courier tracking history or delivery confirmation log"
+      ],
+      "thresholds": {
+        "high_sufficiency": 0.6,
+        "low_sufficiency": 0.4,
+        "contradiction_risk": 0.55
+      }
+    },
+    "claim_assessments": [
+      {
+        "claim": {
+          "claim_id": "claim_1",
+          "text": "I ordered a desk lamp from Aarav Retail for ₹4999 in Visakhapatnam.",
+          "claim_type": "purchase",
+          "entities": {
+            "order_ids": [],
+            "amounts": [
+              "₹4999"
+            ],
+            "dates": [],
+            "defect_terms": []
+          }
+        },
+        "verdict": "SUPPORTED",
+        "support_score": 0.5218,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.99,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0205-E1_1",
+            "text": "Invoice CGORD823395. Seller: Aarav Retail. Item: desk lamp. Amount: INR 4999. Date: 2025-09-18.",
+            "source_name": "0205-E1_purchase_invoice.txt",
+            "document_type": "invoice",
+            "page_number": 1,
+            "similarity_score": 0.6912,
+            "reliability_score": 0.99,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 1.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0016,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9935,
+            "combined_score": 0.5889,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0205-E2_1",
+            "text": "Consumer reports: an accessory was missing. No photograph, service report, return receipt or other issue-specific corroboration supplied.",
+            "source_name": "0205-E2_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.2788,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.7262,
+            "combined_score": 0.2201,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_2",
+          "text": "The order was delivered on 2026-10-21.",
+          "claim_type": "delivery",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [
+              "2026-10-21"
+            ],
+            "defect_terms": []
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.1822,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.99,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0205-E1_1",
+            "text": "Invoice CGORD823395. Seller: Aarav Retail. Item: desk lamp. Amount: INR 4999. Date: 2025-09-18.",
+            "source_name": "0205-E1_purchase_invoice.txt",
+            "document_type": "invoice",
+            "page_number": 1,
+            "similarity_score": 0.46,
+            "reliability_score": 0.99,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9855,
+            "combined_score": 0.5075,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0205-E2_1",
+            "text": "Consumer reports: an accessory was missing. No photograph, service report, return receipt or other issue-specific corroboration supplied.",
+            "source_name": "0205-E2_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.2363,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9772,
+            "combined_score": 0.2052,
+            "conflict_notes": []
+          }
+        ]
+      },
+      {
+        "claim": {
+          "claim_id": "claim_3",
+          "text": "I reported that an accessory was missing.",
+          "claim_type": "general",
+          "entities": {
+            "order_ids": [],
+            "amounts": [],
+            "dates": [],
+            "defect_terms": [
+              "missing"
+            ]
+          }
+        },
+        "verdict": "UNSUPPORTED",
+        "support_score": 0.2129,
+        "contradiction_risk": 0.0,
+        "best_reliability": 0.99,
+        "conflict_notes": [],
+        "evidence": [
+          {
+            "chunk_id": "dataset_0205-E2_1",
+            "text": "Consumer reports: an accessory was missing. No photograph, service report, return receipt or other issue-specific corroboration supplied.",
+            "source_name": "0205-E2_consumer_statement.txt",
+            "document_type": "other",
+            "page_number": 1,
+            "similarity_score": 0.8201,
+            "reliability_score": 0.35,
+            "reliability_tier": "low",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "entailment",
+            "entailment_score": 0.8009,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.1991,
+            "combined_score": 0.6498,
+            "conflict_notes": []
+          },
+          {
+            "chunk_id": "dataset_0205-E1_1",
+            "text": "Invoice CGORD823395. Seller: Aarav Retail. Item: desk lamp. Amount: INR 4999. Date: 2025-09-18.",
+            "source_name": "0205-E1_purchase_invoice.txt",
+            "document_type": "invoice",
+            "page_number": 1,
+            "similarity_score": 0.1852,
+            "reliability_score": 0.99,
+            "reliability_tier": "high",
+            "authenticity_status": "UNVERIFIED",
+            "entity_match_score": 0.0,
+            "nli_label": "neutral",
+            "entailment_score": 0.0,
+            "contradiction_score": 0.0,
+            "neutral_score": 0.9783,
+            "combined_score": 0.4113,
+            "conflict_notes": []
+          }
+        ]
+      }
+    ],
+    "approaches": {
+      "ordinary_llm": {
+        "approach": "ordinary_llm",
+        "label": "Approach 1: Ordinary LLM (No Retrieval)",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": false,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "basic_rag": {
+        "approach": "basic_rag",
+        "label": "Approach 2: Basic RAG Pipeline",
+        "assessment": "Skipped (run_llm=false).",
+        "verdict": "SKIPPED",
+        "used_retrieval": true,
+        "used_reliability_scoring": false,
+        "used_nli": false,
+        "used_sufficiency_gateway": false,
+        "citations": [
+          "0205-E1_purchase_invoice.txt",
+          "0205-E2_consumer_statement.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      },
+      "claimguard": {
+        "approach": "claimguard",
+        "label": "Approach 3: Complete ClaimGuard (with Evidence Sufficiency Gateway)",
+        "assessment": "Gateway Decision: PARTIAL (score=0.68). Some claims are corroborated, but supporting evidence is incomplete. Provide cautious guidance and request the remaining documents.",
+        "verdict": "PARTIAL",
+        "used_retrieval": true,
+        "used_reliability_scoring": true,
+        "used_nli": true,
+        "used_sufficiency_gateway": true,
+        "citations": [
+          "0205-E1_purchase_invoice.txt",
+          "0205-E2_consumer_statement.txt"
+        ],
+        "warnings": [],
+        "latency_ms": 0,
+        "model": "llama3.2:3b",
+        "used_ollama": false
+      }
+    }
+  }
+}
