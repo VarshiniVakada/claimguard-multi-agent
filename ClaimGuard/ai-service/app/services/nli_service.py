@@ -17,7 +17,7 @@ _UNIT_NORMALIZATIONS = [
     (re.compile(r"\b24[\s-]+months?\b", re.IGNORECASE), "2-year"),
     (re.compile(r"\b36[\s-]+months?\b", re.IGNORECASE), "3-year"),
     (re.compile(r"\b6[\s-]+months?\b", re.IGNORECASE), "half-year"),
-    (re.compile(r"\bone[\s-]+year\b", re.IGNORECASE), "1-year"),
+    (re.compile(r"\bone[\s-]+years?\b", re.IGNORECASE), "1-year"),
     (re.compile(r"\btwo[\s-]+years?\b", re.IGNORECASE), "2-year"),
     (re.compile(r"\bthree[\s-]+years?\b", re.IGNORECASE), "3-year"),
     (re.compile(r"\b1[\s-]+years?\b", re.IGNORECASE), "1-year"),
@@ -60,8 +60,8 @@ def get_nli_model():
                     elif "neutral" in label:
                         resolved["neutral"] = int(idx)
 
-                if len(resolved) < 3:
-                    resolved = {"contradiction": 0, "entailment": 1, "neutral": 2}
+                if set(resolved) != {"contradiction", "entailment", "neutral"} or set(resolved.values()) != {0, 1, 2}:
+                    raise RuntimeError("NLI model label mapping is ambiguous; configure a model with explicit NLI labels.")
 
                 _label_index_map = resolved
                 _nli_model = model
@@ -81,6 +81,8 @@ def predict_nli_batch(pairs: List[Tuple[str, str]]) -> List[Dict[str, float | st
     if raw_scores.ndim == 1:
         raw_scores = raw_scores.reshape(1, -1)
 
+    if raw_scores.shape != (len(pairs), 3) or not np.isfinite(raw_scores).all():
+        raise RuntimeError("NLI returned invalid scores.")
     probs = _softmax(raw_scores)
 
     results: List[Dict[str, float | str]] = []

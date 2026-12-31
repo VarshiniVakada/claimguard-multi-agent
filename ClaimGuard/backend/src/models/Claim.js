@@ -86,6 +86,9 @@ const claimSchema = new mongoose.Schema(
         ref: "EvidenceDocument",
       },
     ],
+    inputRevision: { type: Number, default: 0, min: 0 },
+    verificationRunId: { type: String, default: null },
+    verificationStartedAt: { type: Date, default: null },
     // Stores the latest 3-approach comparison & Evidence Sufficiency Gateway output (Phase 8)
     latestVerification: {
       type: mongoose.Schema.Types.Mixed,

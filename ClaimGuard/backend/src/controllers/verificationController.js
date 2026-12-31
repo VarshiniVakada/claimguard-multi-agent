@@ -1,10 +1,12 @@
-import mongoose from "mongoose";
+import crypto from "node:crypto";
 import Claim from "../models/Claim.js";
 import EvidenceDocument from "../models/Document.js";
 import {
   compareClaimApproaches,
-  extractDocumentByPath,
+  extractStoredDocument,
 } from "../services/aiServiceClient.js";
+import { findOwnedClaimOrError } from "./claimController.js";
+import { PIPELINE_VERSION, revisionOf, snapshotFilter, activeRunFilter, publicClaim, currentVerification, conflictError } from "../services/claimState.js";
 
 const GATEWAY_TO_CLAIM_STATUS = {
   SUFFICIENT: "verified",
@@ -17,9 +19,9 @@ const RESOLUTION_GUIDANCE = {
   PROCEED_WITH_CLAIM: {
     title: "Strong Evidence — Ready for Resolution Request",
     steps: [
-      "Send a formal written demand to the merchant citing the verified invoice, warranty, and order ID.",
-      "Request repair, replacement, or full refund within 7 business days.",
-      "If unresolved, file a complaint with the National Consumer Helpline (NCH) attaching ClaimGuard's report.",
+      "Prepare a documented request using only corroborated facts and the cited evidence.",
+      "Ask the merchant to clarify the appropriate resolution and applicable terms.",
+      "If unresolved, consider human review and the appropriate official grievance channel.",
     ],
   },
   CONDITIONAL_RESOLUTION: {
@@ -48,144 +50,116 @@ const RESOLUTION_GUIDANCE = {
   },
 };
 
-const findOwnedClaim = async (claimId, user) => {
-  if (!mongoose.Types.ObjectId.isValid(claimId)) {
-    const err = new Error("Invalid claim ID format.");
-    err.statusCode = 400;
-    throw err;
-  }
+const MAX_VERIFY_CHUNKS = 4000;
+const LEASE_MS = 20 * 60 * 1000;
 
-  const claim = await Claim.findById(claimId);
-  if (!claim) {
-    const err = new Error("Claim not found.");
-    err.statusCode = 404;
-    throw err;
-  }
-
-  const isOwner = claim.user.toString() === user._id.toString();
-  if (!isOwner && user.role !== "admin") {
-    const err = new Error("You do not have permission to access this claim.");
-    err.statusCode = 403;
-    throw err;
-  }
-
-  return claim;
-};
-
-// POST /api/claims/:id/verify
+// A revision and unique run ID guard both start and completion. A late result
+// cannot overwrite a changed complaint/evidence set or a newer verification.
 export const verifyClaim = async (req, res, next) => {
-  let claim = null;
+  let snapshot = null;
+  let runId = null;
   let previousStatus = "submitted";
-
   try {
-    claim = await findOwnedClaim(req.params.id, req.user);
-    previousStatus = claim.status;
+    snapshot = await findOwnedClaimOrError(req.params.id, req.user);
+    previousStatus = currentVerification(snapshot) ? (GATEWAY_TO_CLAIM_STATUS[snapshot.latestVerification.gateway?.decision] || "submitted") : "submitted";
+    const topK = req.body?.topK ?? 4;
+    const runLlm = req.body?.runLlm ?? true;
+    if (!Number.isInteger(topK) || topK < 1 || topK > 10 || typeof runLlm !== "boolean") {
+      throw Object.assign(new Error("topK must be an integer 1–10; runLlm must be boolean."), { statusCode: 400 });
+    }
+    runId = crypto.randomUUID();
+    const started = await Claim.findOneAndUpdate({
+      $and: [
+        snapshotFilter(snapshot),
+        { $or: [{ verificationRunId: null }, { verificationStartedAt: { $lt: new Date(Date.now() - LEASE_MS) } }] },
+      ],
+    }, { $set: { status: "analyzing", verificationRunId: runId, verificationStartedAt: new Date() } }, { new: true });
+    if (!started) { runId = null; throw conflictError("Verification already running or claim changed. Reload and try again."); }
 
-    const topK = Math.max(1, Math.min(10, Number(req.body?.topK) || 4));
-    const runLlm = req.body?.runLlm === undefined ? true : Boolean(req.body.runLlm);
-
-    claim.status = "analyzing";
-    await claim.save();
-
-    const docs = await EvidenceDocument.find({ claim: claim._id });
+    const docs = await EvidenceDocument.find({ _id: { $in: snapshot.documents }, claim: snapshot._id });
+    if (docs.length !== snapshot.documents.length) {
+      throw Object.assign(new Error("Some attached evidence records are missing. Remove or reupload them."), { statusCode: 409 });
+    }
     const allChunks = [];
     const extractionWarnings = [];
-
     for (const doc of docs) {
       try {
-        const extracted = await extractDocumentByPath({
-          filePath: doc.filePath,
-          documentType: doc.documentType,
-          sourceName: doc.originalName,
+        const extracted = await extractStoredDocument({
+          storedName: doc.storedName, documentType: doc.documentType,
+          sourceName: doc.originalName, documentId: doc._id,
         });
-
         doc.extractionStatus = "extracted";
-        doc.extractedText = extracted.full_text || "";
-        doc.extractedChunksCount = extracted.chunk_count || 0;
+        doc.extractedText = extracted.full_text;
+        doc.extractedChunksCount = extracted.chunks.length;
         await doc.save();
-
-        if (Array.isArray(extracted.chunks)) {
-          allChunks.push(...extracted.chunks);
+        allChunks.push(...extracted.chunks);
+        if (Array.isArray(extracted.warnings)) {
+          extractionWarnings.push(...extracted.warnings.map(w => `${doc.originalName}: ${w}`));
         }
-        if (Array.isArray(extracted.warnings) && extracted.warnings.length > 0) {
-          extractionWarnings.push(
-            ...extracted.warnings.map((w) => `${doc.originalName}: ${w}`)
-          );
-        }
-      } catch (docErr) {
+      } catch {
         doc.extractionStatus = "failed";
-        await doc.save();
-        extractionWarnings.push(`${doc.originalName}: ${docErr.message}`);
+        await doc.save().catch(() => {});
+        throw Object.assign(new Error("An attached document could not be processed. Reupload it or check the AI service, then retry."), { statusCode: 422 });
       }
+      if (allChunks.length > MAX_VERIFY_CHUNKS)
+        throw Object.assign(new Error("Too much extracted evidence for one verification. Narrow the documents."), { statusCode: 400 });
     }
 
-    const aiResult = await compareClaimApproaches({
-      complaintText: claim.complaintText,
-      chunks: allChunks,
-      topK,
-      runLlm,
-    });
-
-    const gatewayDecision = aiResult.gateway?.decision || "INSUFFICIENT";
-    const actionKey = aiResult.gateway?.recommended_action || "ABSTAIN_REQUEST_EVIDENCE";
-
-    const verificationRecord = {
-      verifiedAt: new Date().toISOString(),
-      runLlm,
-      topK,
-      documentsProcessed: docs.length,
-      totalIndexedChunks: aiResult.total_indexed_chunks ?? allChunks.length,
-      claimCount: aiResult.claim_count ?? 0,
-      gateway: aiResult.gateway,
-      resolutionGuidance: RESOLUTION_GUIDANCE[actionKey] || RESOLUTION_GUIDANCE.ABSTAIN_REQUEST_EVIDENCE,
-      claimAssessments: aiResult.claim_assessments || [],
-      approaches: aiResult.approaches || {},
-      extractionWarnings,
+    const aiResult = await compareClaimApproaches({ complaintText: snapshot.complaintText, chunks: allChunks, topK, runLlm });
+    const gatewayDecision = aiResult.gateway?.decision;
+    const actionKey = aiResult.gateway?.recommended_action;
+    const expectedActions = {
+      SUFFICIENT: "PROCEED_WITH_CLAIM", PARTIAL: "CONDITIONAL_RESOLUTION",
+      INSUFFICIENT: "ABSTAIN_REQUEST_EVIDENCE", CONTRADICTORY: "ESCALATE_MANUAL_REVIEW",
     };
-
-    claim.status = GATEWAY_TO_CLAIM_STATUS[gatewayDecision] || "needs_evidence";
-    claim.latestVerification = verificationRecord;
-    claim.markModified("latestVerification");
-    await claim.save();
-
-    await claim.populate({
+    if (aiResult.pipeline_version !== PIPELINE_VERSION || !Object.hasOwn(expectedActions, gatewayDecision) ||
+        expectedActions[gatewayDecision] !== actionKey || !Array.isArray(aiResult.claim_assessments)) {
+      throw Object.assign(new Error("AI service returned an invalid or incompatible verification result."), { statusCode: 502 });
+    }
+    const verificationRecord = {
+      pipelineVersion: PIPELINE_VERSION, inputRevision: revisionOf(snapshot),
+      verifiedAt: new Date().toISOString(), runLlm, topK, documentsProcessed: docs.length,
+      totalIndexedChunks: aiResult.total_indexed_chunks ?? allChunks.length,
+      claimCount: aiResult.claim_count ?? 0, gateway: aiResult.gateway,
+      resolutionGuidance: RESOLUTION_GUIDANCE[actionKey],
+      claimAssessments: aiResult.claim_assessments, approaches: aiResult.approaches || {}, extractionWarnings,
+    };
+    const completed = await Claim.findOneAndUpdate(
+      activeRunFilter(snapshot, runId),
+      { $set: { status: GATEWAY_TO_CLAIM_STATUS[gatewayDecision], latestVerification: verificationRecord,
+                verificationRunId: null, verificationStartedAt: null } },
+      { new: true }
+    );
+    if (!completed) throw conflictError("Evidence or complaint changed during analysis; result discarded. Re-run verification.");
+    await completed.populate({
       path: "documents",
-      select:
-        "originalName mimeType sizeBytes documentType sourceLabel extractionStatus extractedChunksCount createdAt",
+      select: "originalName mimeType sizeBytes documentType sourceLabel extractionStatus extractedChunksCount createdAt",
     });
-
     res.status(200).json({
-      success: true,
-      message: `Verification complete. Evidence Sufficiency Gateway decision: ${gatewayDecision}.`,
-      claim,
-      verification: verificationRecord,
+      success: true, message: `Verification complete. Evidence Sufficiency Gateway decision: ${gatewayDecision}.`,
+      claim: publicClaim(completed), verification: verificationRecord,
     });
   } catch (err) {
-    if (claim && claim.status === "analyzing") {
-      claim.status = previousStatus;
-      await claim.save().catch(() => {});
+    if (snapshot && runId) {
+      // Conditional cleanup must never reset a newer run or a changed claim.
+      // A failed extraction invalidates prior results even at the same revision.
+      const reset = { status: err.statusCode === 422 ? "submitted" : previousStatus,
+        verificationRunId: null, verificationStartedAt: null };
+      if (err.statusCode === 422) reset.latestVerification = null;
+      await Claim.updateOne(activeRunFilter(snapshot, runId), { $set: reset }).catch(() => {});
     }
     next(err);
   }
 };
 
-// GET /api/claims/:id/verification
 export const getClaimVerification = async (req, res, next) => {
   try {
-    const claim = await findOwnedClaim(req.params.id, req.user);
-    if (!claim.latestVerification) {
-      const err = new Error("This claim has not been verified yet. Run POST /api/claims/:id/verify first.");
-      err.statusCode = 404;
-      return next(err);
+    const claim = await findOwnedClaimOrError(req.params.id, req.user);
+    if (!currentVerification(claim)) {
+      throw Object.assign(new Error("No current verification. Re-run verification after changes."), { statusCode: 404 });
     }
-
     res.status(200).json({
-      success: true,
-      claimId: claim._id,
-      status: claim.status,
-      verification: claim.latestVerification,
+      success: true, claimId: claim._id, status: claim.status, verification: claim.latestVerification,
     });
-  } catch (err) {
-    next(err);
-  }
+  } catch (err) { next(err); }
 };

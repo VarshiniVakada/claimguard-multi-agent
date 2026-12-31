@@ -21,7 +21,7 @@ export const protect = async (req, res, next) => {
       return next(error);
     }
 
-    const decoded = jwt.verify(token, env.jwtSecret);
+    const decoded = jwt.verify(token, env.jwtSecret, { algorithms: ["HS256"] });
     const user = await User.findById(decoded.userId);
 
     if (!user) {

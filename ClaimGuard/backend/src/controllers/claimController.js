@@ -1,22 +1,17 @@
-import fs from "fs/promises";
 import mongoose from "mongoose";
 import Claim from "../models/Claim.js";
 import EvidenceDocument, { DOCUMENT_TYPES } from "../models/Document.js";
+import { safeUnlinkStored } from "../services/evidenceFiles.js";
+import { extractStoredDocument } from "../services/aiServiceClient.js";
+import { publicClaim, snapshotFilter, invalidateUpdate, conflictError } from "../services/claimState.js";
 
-const safeUnlink = async (filePath) => {
-  if (!filePath) return;
-  try {
-    await fs.unlink(filePath);
-  } catch (err) {
-    if (err.code !== "ENOENT") {
-      console.warn(`[Upload Cleanup] Could not delete ${filePath}: ${err.message}`);
-    }
-  }
-};
+const summaryFields = "originalName mimeType sizeBytes documentType sourceLabel extractionStatus extractedChunksCount createdAt";
+const badRequest = (message) => Object.assign(new Error(message), { statusCode: 400 });
+const MAX_DOCS_PER_CLAIM = 25;
 
 const isValidObjectId = (id) => mongoose.Types.ObjectId.isValid(id);
 
-const findOwnedClaimOrError = async (claimId, user) => {
+export const findOwnedClaimOrError = async (claimId, user) => {
   if (!isValidObjectId(claimId)) {
     const err = new Error("Invalid claim ID format.");
     err.statusCode = 400;
@@ -90,7 +85,7 @@ export const createClaim = async (req, res, next) => {
     res.status(201).json({
       success: true,
       message: "Claim submitted successfully.",
-      claim,
+      claim: publicClaim(claim),
     });
   } catch (err) {
     if (err.name === "ValidationError") {
@@ -116,7 +111,7 @@ export const getClaims = async (req, res, next) => {
     res.status(200).json({
       success: true,
       count: claims.length,
-      claims,
+      claims: claims.map(publicClaim),
     });
   } catch (err) {
     next(err);
@@ -135,7 +130,7 @@ export const getClaimById = async (req, res, next) => {
 
     res.status(200).json({
       success: true,
-      claim,
+      claim: publicClaim(claim),
     });
   } catch (err) {
     next(err);
@@ -158,23 +153,22 @@ export const updateClaim = async (req, res, next) => {
       "purchaseDate",
     ];
 
+    const changes = {};
     for (const field of allowedFields) {
-      if (req.body && Object.prototype.hasOwnProperty.call(req.body, field)) {
-        claim[field] = req.body[field];
-      }
+      if (req.body && Object.prototype.hasOwnProperty.call(req.body, field)) changes[field] = req.body[field];
     }
-
-    await claim.save();
-    await claim.populate({
-      path: "documents",
-      select:
-        "originalName mimeType sizeBytes documentType sourceLabel extractionStatus extractedChunksCount createdAt",
-    });
+    if (!Object.keys(changes).length) throw badRequest("No editable claim fields supplied.");
+    const updated = await Claim.findOneAndUpdate(
+      snapshotFilter(claim), invalidateUpdate({ $set: changes }),
+      { new: true, runValidators: true }
+    );
+    if (!updated) throw conflictError();
+    await updated.populate({ path: "documents", select: summaryFields });
 
     res.status(200).json({
       success: true,
       message: "Claim updated successfully.",
-      claim,
+      claim: publicClaim(updated),
     });
   } catch (err) {
     if (err.name === "ValidationError") {
@@ -188,105 +182,112 @@ export const updateClaim = async (req, res, next) => {
 export const deleteClaim = async (req, res, next) => {
   try {
     const claim = await findOwnedClaimOrError(req.params.id, req.user);
-    const docs = await EvidenceDocument.find({ claim: claim._id });
-
-    for (const doc of docs) {
-      await safeUnlink(doc.filePath);
+    const removed = await Claim.findOneAndDelete(snapshotFilter(claim));
+    if (!removed) throw conflictError();
+    // The claim is already inaccessible. Orphan cleanup is best effort, never
+    // follow a filesystem path stored in a database record.
+    let deletedDocuments = 0;
+    try {
+      const docs = await EvidenceDocument.find({ claim: claim._id });
+      await EvidenceDocument.deleteMany({ claim: claim._id });
+      for (const doc of docs) await safeUnlinkStored(doc.storedName);
+      deletedDocuments = docs.length;
+    } catch {
+      console.warn("[Claim cleanup] Database cleanup requires operator review.");
     }
-
-    await EvidenceDocument.deleteMany({ claim: claim._id });
-    await claim.deleteOne();
-
-    res.status(200).json({
-      success: true,
-      message: "Claim and attached documents deleted successfully.",
-      deletedDocuments: docs.length,
-    });
-  } catch (err) {
-    next(err);
-  }
+    res.status(200).json({ success: true, message: "Claim deleted.", deletedDocuments });
+  } catch (err) { next(err); }
 };
 
-// POST /api/claims/:id/documents (expects verifyClaimOwnership + uploadEvidenceFiles before it)
+// Stage all validated documents, then atomically attach all IDs to the current
+// claim revision. Never expose staged records through claim reads/verification.
 export const uploadClaimDocuments = async (req, res, next) => {
   const uploadedFiles = req.files || [];
-
+  const plannedIds = uploadedFiles.map(() => new mongoose.Types.ObjectId());
+  let attached = false;
+  let attachAttempted = false;
+  let keepForReconciliation = false;
   try {
-    if (uploadedFiles.length === 0) {
-      const err = new Error('No files uploaded. Attach 1 to 5 files using the "files" field.');
-      err.statusCode = 400;
-      return next(err);
-    }
-
-    const rawType = req.body?.documentType ? String(req.body.documentType).trim() : "other";
-    const documentType = DOCUMENT_TYPES.includes(rawType) ? rawType : "other";
-    const sourceLabel = req.body?.sourceLabel ? String(req.body.sourceLabel).trim() : "";
-
+    if (!uploadedFiles.length) throw badRequest('Attach 1 to 5 files using the "files" field.');
+    const documentType = String(req.body?.documentType || "other").trim();
+    if (!DOCUMENT_TYPES.includes(documentType)) throw badRequest("Invalid document type.");
+    const sourceLabel = String(req.body?.sourceLabel || "").trim();
+    if (sourceLabel.length > 200) throw badRequest("Source label cannot exceed 200 characters.");
     const claim = req.claim;
-    const savedDocs = [];
-
-    for (const file of uploadedFiles) {
-      const doc = await EvidenceDocument.create({
-        claim: claim._id,
-        uploadedBy: req.user._id,
-        originalName: file.originalname,
-        storedName: file.filename,
-        filePath: file.path,
-        mimeType: file.mimetype,
-        sizeBytes: file.size,
-        documentType,
-        sourceLabel,
+    if (claim.documents.length + uploadedFiles.length > MAX_DOCS_PER_CLAIM) {
+      throw badRequest(`At most ${MAX_DOCS_PER_CLAIM} documents are allowed per claim.`);
+    }
+    // Parse all files before any document record is committed; AI service is
+    // required for uploads, but no embedding/NLI/Ollama model is called here.
+    const validated = [];
+    for (const [index, file] of uploadedFiles.entries()) {
+      const result = await extractStoredDocument({
+        storedName: file.filename, sourceName: file.originalname,
+        documentId: plannedIds[index], documentType,
       });
-
-      claim.documents.push(doc._id);
+      validated.push(result);
+    }
+    const savedDocs = [];
+    for (const [index, file] of uploadedFiles.entries()) {
+      const extracted = validated[index];
+      const doc = await EvidenceDocument.create({
+        _id: plannedIds[index], claim: claim._id, uploadedBy: req.user._id,
+        originalName: file.originalname, storedName: file.filename,
+        filePath: file.path, mimeType: file.mimetype, sizeBytes: file.size,
+        documentType, sourceLabel, extractionStatus: "extracted",
+        extractedText: extracted.full_text, extractedChunksCount: extracted.chunks.length,
+      });
       savedDocs.push(doc.toPublicJSON());
     }
-
-    await claim.save();
-
+    attachAttempted = true;
+    const updated = await Claim.findOneAndUpdate(
+      snapshotFilter(claim), invalidateUpdate({ $push: { documents: { $each: plannedIds } } }),
+      { new: true, runValidators: true }
+    );
+    if (!updated) { attachAttempted = false; throw conflictError(); }
+    attached = true;
     res.status(201).json({
-      success: true,
-      message: `${savedDocs.length} document(s) uploaded successfully.`,
-      documents: savedDocs,
+      success: true, message: `${savedDocs.length} document(s) uploaded; rerun verification.`,
+      documents: savedDocs, inputRevision: updated.inputRevision,
     });
   } catch (err) {
-    for (const file of uploadedFiles) {
-      await safeUnlink(file.path);
+    if (!attached && attachAttempted) {
+      // A connection failure can leave the write outcome uncertain. Do not
+      // delete files that may already be referenced by a committed claim.
+      try {
+        const current = await Claim.findById(req.claim._id);
+        const refs = new Set((current?.documents || []).map(String));
+        keepForReconciliation = plannedIds.some(id => refs.has(String(id)));
+      } catch { keepForReconciliation = true; }
+    }
+    if (!attached && !keepForReconciliation) {
+      try { await EvidenceDocument.deleteMany({ _id: { $in: plannedIds } }); }
+      catch { console.warn("[Upload cleanup] Staged records require cleanup."); }
+      for (const file of uploadedFiles) await safeUnlinkStored(file.filename);
+    } else if (keepForReconciliation) {
+      console.warn("[Upload cleanup] Attachment outcome uncertain; retained files for reconciliation.");
     }
     next(err);
   }
 };
 
-// DELETE /api/claims/:id/documents/:docId
 export const deleteClaimDocument = async (req, res, next) => {
   try {
     const claim = await findOwnedClaimOrError(req.params.id, req.user);
     const { docId } = req.params;
-
-    if (!isValidObjectId(docId)) {
-      const err = new Error("Invalid document ID format.");
-      err.statusCode = 400;
-      return next(err);
+    if (!isValidObjectId(docId)) throw badRequest("Invalid document ID format.");
+    if (!claim.documents.some(id => String(id) === docId)) {
+      throw Object.assign(new Error("Document not found on this claim."), { statusCode: 404 });
     }
-
     const doc = await EvidenceDocument.findOne({ _id: docId, claim: claim._id });
-    if (!doc) {
-      const err = new Error("Document not found on this claim.");
-      err.statusCode = 404;
-      return next(err);
-    }
-
-    await safeUnlink(doc.filePath);
-    await doc.deleteOne();
-
-    claim.documents = claim.documents.filter((id) => id.toString() !== docId);
-    await claim.save();
-
-    res.status(200).json({
-      success: true,
-      message: "Document deleted successfully.",
-    });
-  } catch (err) {
-    next(err);
-  }
+    if (!doc) throw Object.assign(new Error("Document not found on this claim."), { statusCode: 404 });
+    const result = await Claim.findOneAndUpdate(
+      snapshotFilter(claim), invalidateUpdate({ $pull: { documents: doc._id } }), { new: true }
+    );
+    if (!result) throw conflictError();
+    // Ref detached first, so failed cleanup cannot leave a visible stale result.
+    try { await doc.deleteOne(); } catch { console.warn("[Evidence cleanup] Staged record requires cleanup."); }
+    await safeUnlinkStored(doc.storedName);
+    res.status(200).json({ success: true, message: "Document removed; rerun verification.", inputRevision: result.inputRevision });
+  } catch (err) { next(err); }
 };

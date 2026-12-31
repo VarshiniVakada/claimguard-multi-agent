@@ -32,3 +32,8 @@ frontend/build/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Local secrets/overrides. Example templates remain tracked.
+.env.*
+!.env.example
+!**/.env.example

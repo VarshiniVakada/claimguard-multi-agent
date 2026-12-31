@@ -1,4 +1,3 @@
-import env from "../config/env.js";
 
 export const notFound = (req, res, next) => {
   const error = new Error(`Route not found: ${req.method} ${req.originalUrl}`);
@@ -8,16 +7,15 @@ export const notFound = (req, res, next) => {
 
 // Express recognizes error-handling middleware by its 4 parameters: (err, req, res, next)
 export const errorHandler = (err, req, res, _next) => {
-  const statusCode = err.statusCode || (res.statusCode !== 200 ? res.statusCode : 500);
+  const supplied = err.statusCode || err.status;
+  const statusCode = Number.isInteger(supplied) && supplied >= 400 && supplied <= 599 ? supplied : 500;
 
   const response = {
     success: false,
-    message: err.message || "Internal server error",
+    message: statusCode >= 500 ? "The request could not be completed. Check server logs." : (err.message || "Invalid request."),
   };
 
-  if (env.nodeEnv === "development") {
-    response.stack = err.stack;
-  }
+  if (statusCode >= 500) console.error("[API error]", err.name || "Error", statusCode);
 
   res.status(statusCode).json(response);
 };

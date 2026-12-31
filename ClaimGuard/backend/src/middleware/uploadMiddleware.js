@@ -2,26 +2,21 @@ import multer from "multer";
 import path from "path";
 import fs from "fs";
 import crypto from "crypto";
-import { fileURLToPath } from "url";
+import { UPLOAD_DIR, MAX_FILE_SIZE_BYTES, safeUnlinkStored } from "../services/evidenceFiles.js";
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-
-export const UPLOAD_DIR = path.resolve(__dirname, "../../uploads");
+export { UPLOAD_DIR };
 
 // Ensure uploads directory always exists
 if (!fs.existsSync(UPLOAD_DIR)) {
   fs.mkdirSync(UPLOAD_DIR, { recursive: true });
 }
 
-const ALLOWED_EXTENSIONS = new Set([".pdf", ".docx", ".txt"]);
-const ALLOWED_MIME_TYPES = new Set([
-  "application/pdf",
-  "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-  "text/plain",
-]);
+const ALLOWED_MIME_TYPES = {
+  ".pdf": "application/pdf",
+  ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  ".txt": "text/plain",
+};
 
-const MAX_FILE_SIZE_BYTES = 10 * 1024 * 1024; // 10 MB per file
 const MAX_FILES_PER_REQUEST = 5;
 
 const storage = multer.diskStorage({
@@ -37,7 +32,7 @@ const storage = multer.diskStorage({
 
 const fileFilter = (_req, file, cb) => {
   const ext = path.extname(file.originalname).toLowerCase();
-  if (!ALLOWED_EXTENSIONS.has(ext) || !ALLOWED_MIME_TYPES.has(file.mimetype)) {
+  if (ALLOWED_MIME_TYPES[ext] !== file.mimetype) {
     const err = new Error(
       `Unsupported file type for "${file.originalname}". Allowed formats: PDF, DOCX, TXT.`
     );
@@ -53,12 +48,15 @@ const uploader = multer({
   limits: {
     fileSize: MAX_FILE_SIZE_BYTES,
     files: MAX_FILES_PER_REQUEST,
+    fields: 2,
+    fieldSize: 512,
+    parts: MAX_FILES_PER_REQUEST + 3,
   },
 });
 
 // Wrapper converts Multer-specific errors into clean HTTP 400 responses
 export const uploadEvidenceFiles = (req, res, next) => {
-  uploader.array("files", MAX_FILES_PER_REQUEST)(req, res, (err) => {
+  uploader.array("files", MAX_FILES_PER_REQUEST)(req, res, async (err) => {
     if (!err) return next();
 
     if (err instanceof multer.MulterError) {
@@ -72,6 +70,7 @@ export const uploadEvidenceFiles = (req, res, next) => {
       err.statusCode = 400;
     }
 
+    for (const file of req.files || []) await safeUnlinkStored(file.filename);
     next(err);
   });
 };

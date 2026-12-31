@@ -9,6 +9,7 @@ const env = {
   mongodbUri: process.env.MONGODB_URI || "",
   jwtSecret: process.env.JWT_SECRET || "",
   jwtExpiresIn: process.env.JWT_EXPIRES_IN || "7d",
+  aiServiceKey: process.env.AI_SERVICE_KEY || "",
   aiServiceUrl: process.env.AI_SERVICE_URL || "http://localhost:8000",
 };
 

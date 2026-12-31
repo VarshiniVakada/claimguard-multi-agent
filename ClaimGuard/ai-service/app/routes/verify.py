@@ -1,5 +1,6 @@
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Depends
 
+from app.security import require_service_key
 from app.config import DEFAULT_TOP_K, NLI_MODEL
 from app.models.schemas import (
     CompareRequest,
@@ -10,7 +11,7 @@ from app.models.schemas import (
 from app.pipelines.comparison_pipelines import compare_all_approaches
 from app.services.nli_service import predict_nli_batch
 
-router = APIRouter(prefix="/api/verify", tags=["Verification & Sufficiency Gateway"])
+router = APIRouter(prefix="/api/verify", tags=["Verification & Sufficiency Gateway"], dependencies=[Depends(require_service_key)])
 
 
 @router.post("/nli", response_model=NLIPairResponse)
@@ -26,7 +27,7 @@ def check_nli_pair(payload: NLIPairRequest):
             model=NLI_MODEL,
         )
     except Exception as exc:
-        raise HTTPException(status_code=500, detail=f"NLI inference failed: {exc}")
+        raise HTTPException(status_code=500, detail="NLI inference failed.")
 
 
 @router.post("/compare", response_model=CompareResponse)
@@ -43,5 +44,7 @@ def compare_approaches_endpoint(payload: CompareRequest):
             top_k=top_k,
             run_llm=payload.run_llm,
         )
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail="Invalid or oversized verification input.") from exc
     except Exception as exc:
-        raise HTTPException(status_code=500, detail=f"Verification comparison failed: {exc}")
+        raise HTTPException(status_code=500, detail="Verification comparison failed.")

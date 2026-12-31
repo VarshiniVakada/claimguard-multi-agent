@@ -1,4 +1,3 @@
-import math
 import re
 from typing import Dict, List, Set, Tuple
 
@@ -15,15 +14,11 @@ from app.models.schemas import (
     RetrievedEvidence,
 )
 from app.services.evidence_conflict_service import contradiction_in_scope
+from app.services.evidence_scope import topic_aligns, same_explicit_order, events, refs
 from app.services.nli_service import predict_nli_batch
-"""from app.services.reliability_service import (
-    compute_entity_match_and_conflict,
-    score_source_reliability,
-)"""
 from app.services.reliability_service import (
-    compute_entity_match_and_conflict,
-    score_source_reliability,
-    detect_authenticity_status,
+    compute_entity_match_and_conflict, score_source_reliability,
+    detect_authenticity_status, money_can_support, money_conflict_in_scope, dates_can_support,
 )
 from app.utils.text_utils import split_into_sentences
 
@@ -36,7 +31,8 @@ STOPWORDS = {
 
 NEGATION_OR_CONFLICT_CUES = {
     "no", "not", "never", "excluded", "void", "refused", "denied", "rejected",
-    "final", "as-is", "without", "expired", "invalid", "lapsed", "none",
+    "final", "as-is", "without", "expired", "invalid", "lapsed", "none", "uncovered",
+    "approved", "accepted", "delivered", "received", "functional", "working",
 }
 
 
@@ -45,7 +41,8 @@ def _clamp(val: float, low: float = 0.0, high: float = 1.0) -> float:
 
 
 def _content_tokens(text: str) -> Set[str]:
-    words = re.findall(r"[a-z0-9]{2,}", text.lower())
+    normalized = re.sub(r"\btv\b", "television", text.lower())
+    words = re.findall(r"[a-z0-9]{2,}", normalized)
     return {w for w in words if w not in STOPWORDS}
 
 
@@ -68,8 +65,12 @@ def _build_missing_evidence_checklist(
     gate_decision: str,
 ) -> List[str]:
     missing: List[str] = []
+    if gate_decision == "SUFFICIENT":
+        return missing
+    unresolved = [c for c in claims if c.verdict != "SUPPORTED"]
+    claims = unresolved
 
-    if "invoice" not in present_doc_types and "bank_statement" not in present_doc_types:
+    if any(c.claim.claim_type in {"purchase", "payment"} for c in claims) and "invoice" not in present_doc_types and "bank_statement" not in present_doc_types:
         missing.append("Official tax invoice, purchase receipt, or UPI/bank payment proof")
 
     has_warranty_claim = any(c.claim.claim_type == "warranty" for c in claims)
@@ -101,67 +102,51 @@ def _build_missing_evidence_checklist(
     if gate_decision == "CONTRADICTORY":
         missing.append("Clarification or original unedited receipt to resolve conflicting figures/terms")
 
-    if not missing and gate_decision != "SUFFICIENT":
-        missing.append("Additional independent supporting documents corroborating the disputed claim")
+    if gate_decision != "SUFFICIENT":
+        for assessment in claims:
+            if assessment.verdict in {"UNSUPPORTED", "PARTIALLY_SUPPORTED"}:
+                missing.append(f"Corroborate {assessment.claim.claim_id}: {assessment.claim.text}")
+        if not missing:
+            missing.append("Additional independent supporting documents corroborating the disputed claim")
 
     return missing
 
 
 def _aggregate_chunk_nli(
-    claim_text: str,
-    sentences: List[str],
-    sentence_nli: List[Dict[str, float | str]],
-) -> Dict[str, float | str]:
-    """
-    Aggregate sentence-level NLI scores against a claim so unrelated policy lines
-    inside a long chunk don't cause false contradictions.
-    """
-    if not sentences or not sentence_nli:
-        return {"label": "neutral", "entailment": 0.0, "contradiction": 0.0, "neutral": 1.0}
-
-    best_ent = 0.0
-    best_con = 0.0
+    claim_text: str, sentences: List[str], sentence_nli: List[Dict[str, float | str]]
+) -> dict:
+    """Keep the exact eligible premise for each direction. Lexical overlap is
+    a corroborating signal for conflict, not a hard entailment gate."""
+    best_ent = best_con = 0.0
+    support_text = conflict_text = None
     best_neu = 0.0
-
     for sent, nli in zip(sentences, sentence_nli):
-        overlap = _lexical_overlap(claim_text, sent)
-        ent = float(nli["entailment"])
-        con = float(nli["contradiction"])
-        neu = float(nli["neutral"])
-
-        if overlap >= 0.20:
-            best_ent = max(best_ent, ent)
-
-        # Only treat a sentence as a true contradiction if it discusses the same topic
-        # AND either expresses an explicit negation/exclusion cue or very strong NLI contradiction
-        # ClaimGuard review v4: an NLI contradiction must address the same event.
-        if (
-            overlap >= 0.25
-            and (_has_negation_cue(sent) or con >= 0.90)
-            and contradiction_in_scope(claim_text, sent)
-        ):
-            best_con = max(best_con, con)
-
+        ent, con, neu = (float(nli[k]) for k in ("entailment", "contradiction", "neutral"))
+        if not topic_aligns(claim_text, sent):
+            continue
         best_neu = max(best_neu, neu)
-
-    # Clear entailment on one sentence overrides weaker unrelated contradiction noise
-    if best_ent >= 0.65 and best_con < 0.70:
-        best_con = min(best_con, 0.25)
-
-    # Normalize label choice cleanly
-    if best_con >= GATEWAY_CONTRADICTION_THRESHOLD and best_con >= best_ent:
-        label = "contradiction"
-    elif best_ent >= 0.45 and best_ent > best_con:
-        label = "entailment"
-    else:
-        label = "neutral"
-
-    return {
-        "label": label,
-        "entailment": round(best_ent, 4),
-        "contradiction": round(best_con, 4),
-        "neutral": round(best_neu if (best_ent < 0.45 and best_con < 0.45) else max(0.0, 1.0 - max(best_ent, best_con)), 4),
-    }
+        if (ent >= 0.45 and ent > max(con, neu) and money_can_support(claim_text, sent)
+                and dates_can_support(claim_text, sent) and ent > best_ent):
+            best_ent, support_text = ent, sent
+        # An unrelated sentence or absent record is not explicit contradictory
+        # evidence. Numeric differences are checked separately by role/currency.
+        same_event = bool(events(claim_text) & events(sent))
+        aligned = (_lexical_overlap(claim_text, sent) >= 0.25
+                   or same_explicit_order(claim_text, sent))
+        if (con >= GATEWAY_CONTRADICTION_THRESHOLD and con > max(ent, neu)
+                and aligned and (same_event or same_explicit_order(claim_text, sent))
+                and (_has_negation_cue(sent) or _has_negation_cue(claim_text))
+                and contradiction_in_scope(claim_text, sent)
+                and dates_can_support(claim_text, sent)
+                and money_conflict_in_scope(claim_text, sent)
+                and con > best_con):
+            best_con, conflict_text = con, sent
+    label = "contradiction" if best_con >= GATEWAY_CONTRADICTION_THRESHOLD and best_con >= best_ent else (
+        "entailment" if best_ent >= 0.45 else "neutral"
+    )
+    return {"label": label, "entailment": round(best_ent, 4), "contradiction": round(best_con, 4),
+            "neutral": round(max(best_neu, 1.0 - max(best_ent, best_con)), 4),
+            "supporting_text": support_text, "contradicting_text": conflict_text}
 
 
 def evaluate_evidence_sufficiency(
@@ -178,7 +163,6 @@ def evaluate_evidence_sufficiency(
 
     # Build sentence-level (premise, hypothesis) pairs for ONE fast batched NLI inference
     nli_pairs: List[Tuple[str, str]] = []
-    pair_meta: List[Tuple[int, int, List[str]]] = []  # (start, end, sentences)
     chunk_slices: List[List[Tuple[int, int, List[str]]]] = []
 
     for claim, ev_list in zip(claims, per_claim_evidence):
@@ -188,8 +172,11 @@ def evaluate_evidence_sufficiency(
             sents = split_into_sentences(ev.text)
             if not sents:
                 sents = [ev.text]
-            if len(sents) > 6:
-                sents = sorted(sents, key=lambda s: _lexical_overlap(claim.text, s), reverse=True)[:6]
+            # Context windows can carry two related structured lines, while
+            # NLI on individual sentences still supplies precise spans.
+            if len(sents) > 1 and len(ev.text) <= 700:
+                sents = [ev.text] + sents
+            sents = sents[:8]
 
             start = len(nli_pairs)
             for sent in sents:
@@ -199,6 +186,8 @@ def evaluate_evidence_sufficiency(
         chunk_slices.append(ev_slices)
 
     nli_outputs = predict_nli_batch(nli_pairs) if nli_pairs else []
+    if len(nli_outputs) != len(nli_pairs):
+        raise RuntimeError("NLI output length mismatch.")
 
     claim_assessments: List[ClaimAssessment] = []
     all_conflicts: List[str] = []
@@ -208,29 +197,42 @@ def evaluate_evidence_sufficiency(
         claim_conflicts: List[str] = []
 
         for ev, (start, end, sents) in zip(ev_list, ev_slices):
+            wanted_refs = refs(claim.text)
+            document_refs = set(ev.document_order_refs) or refs(ev.text)
+            # If a claim specifies an order, evidence from a different or
+            # ambiguous order is not an eligible premise.
+            if wanted_refs and (len(document_refs) != 1 or not wanted_refs & document_refs):
+                continue
             nli = _aggregate_chunk_nli(claim.text, sents, nli_outputs[start:end])
             reliability, tier = score_source_reliability(ev)
-            entity_match, numeric_conflict, conflict_reasons = compute_entity_match_and_conflict(
-                claim.entities, ev.text
+            support_text = nli["supporting_text"]
+            conflict_text = nli["contradicting_text"]
+            entity_match, _, _ = compute_entity_match_and_conflict(
+                claim.entities, support_text or "", claim_text=claim.text
             )
-
+            # Numeric contradiction has its own exact source span; never
+            # compare a repair estimate/tax/refund to an unrelated price.
+            numeric_conflict = 0.0
+            conflict_reasons = []
+            numeric_text = None
+            for premise in sents:
+                _, risk, reasons = compute_entity_match_and_conflict(claim.entities, premise, claim_text=claim.text)
+                if risk > numeric_conflict:
+                    numeric_conflict, conflict_reasons, numeric_text = risk, reasons, premise
             p_ent = float(nli["entailment"])
             p_con = float(nli["contradiction"])
             p_neu = float(nli["neutral"])
-
             effective_con = max(p_con, numeric_conflict)
+            if numeric_conflict > p_con:
+                conflict_text = numeric_text
             if p_con >= GATEWAY_CONTRADICTION_THRESHOLD:
-                msg = (
-                    f"NLI contradiction (p={p_con:.2f}) in {ev.source_name}"
-                    + (f" p.{ev.page_number}" if ev.page_number else "")
-                )
+                msg = f"NLI contradiction (p={p_con:.2f}) in {ev.source_name}" + (f" p.{ev.page_number}" if ev.page_number else "")
                 claim_conflicts.append(msg)
                 all_conflicts.append(f"[{claim.claim_id}] {msg}")
             for reason in conflict_reasons:
                 full_reason = f"{reason} ({ev.source_name})"
                 claim_conflicts.append(full_reason)
                 all_conflicts.append(f"[{claim.claim_id}] {full_reason}")
-
             combined_score = _clamp(
                 0.35 * ev.similarity_score + 0.35 * reliability + 0.30 * p_ent - 0.35 * effective_con
             )
@@ -238,18 +240,20 @@ def evaluate_evidence_sufficiency(
             assessed_items.append(
                 AssessedEvidence(
                     chunk_id=ev.chunk_id,
+                    document_id=ev.document_id,
+                    parent_chunk_id=ev.parent_chunk_id,
+                    supporting_text=support_text,
+                    contradicting_text=conflict_text,
                     text=ev.text,
                     source_name=ev.source_name,
                     document_type=ev.document_type,
                     page_number=ev.page_number,
                     similarity_score=ev.similarity_score,
-                  reliability_score=reliability,
-reliability_tier=tier,
-authenticity_status=detect_authenticity_status(ev.text),
-entity_match_score=entity_match,
-                    
-
-                    nli_label=str(nli["label"]),
+                    reliability_score=reliability,
+                    reliability_tier=tier,
+                    authenticity_status=detect_authenticity_status(ev.text),
+                    entity_match_score=entity_match,
+                    nli_label="contradiction" if effective_con >= GATEWAY_CONTRADICTION_THRESHOLD and effective_con >= p_ent else str(nli["label"]),
                     entailment_score=p_ent,
                     contradiction_score=round(effective_con, 4),
                     neutral_score=p_neu,
@@ -260,21 +264,22 @@ entity_match_score=entity_match,
 
         assessed_items.sort(key=lambda item: item.combined_score, reverse=True)
 
+        grounded_items = [item for item in assessed_items if item.supporting_text]
         if assessed_items:
-            top_support = max(
+            top_support = max((
                 item.reliability_score
                 * (
                     0.40 * item.similarity_score
                     + 0.35 * item.entailment_score
                     + 0.25 * item.entity_match_score
                 )
-                for item in assessed_items
-            )
+                for item in grounded_items
+            ), default=0.0)
             support_score = _clamp(top_support)
             contradiction_risk = _clamp(
                 max(item.reliability_score * item.contradiction_score for item in assessed_items)
             )
-            best_reliability = _clamp(max(item.reliability_score for item in assessed_items))
+            best_reliability = _clamp(max((item.reliability_score for item in grounded_items), default=0.0))
         else:
             support_score = 0.0
             contradiction_risk = 0.0
@@ -315,9 +320,10 @@ entity_match_score=entity_match,
         _clamp(max(c.contradiction_risk for c in claim_assessments)) if total else 0.0
     )
 
-    claims_with_evidence = sum(1 for c in claim_assessments if c.evidence)
+    claims_with_evidence = sum(1 for c in claim_assessments if any(e.supporting_text for e in c.evidence))
     evidence_presence = claims_with_evidence / total if total else 0.0
-    doc_diversity = min(1.0, len(present_doc_types) / 2.0) if present_doc_types else 0.0
+    grounded_types = {e.document_type for c in claim_assessments for e in c.evidence if e.supporting_text}
+    doc_diversity = min(1.0, len(grounded_types) / 2.0) if grounded_types else 0.0
     coverage_score = _clamp(0.6 * evidence_presence + 0.4 * doc_diversity)
 
     sufficiency_score = _clamp(
@@ -344,7 +350,7 @@ entity_match_score=entity_match,
         )
     elif (
         sufficiency_score >= GATEWAY_HIGH_THRESHOLD
-        and unsupported_count <= max(0, math.floor(total * 0.25))
+        and supported_count == total  # no unresolved factual allegation is auto-approved
     ):
         decision = "SUFFICIENT"
         action = "PROCEED_WITH_CLAIM"

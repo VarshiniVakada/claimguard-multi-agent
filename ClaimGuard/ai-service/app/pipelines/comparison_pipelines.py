@@ -1,10 +1,12 @@
 import time
+import json
 from typing import List
 
 from app.config import DEFAULT_TOP_K, OLLAMA_MODEL
 from app.models.schemas import (
     ApproachResult,
     ClaimAssessment,
+    EvidenceCitation,
     CompareResponse,
     GatewaySummary,
     TextChunk,
@@ -13,7 +15,7 @@ from app.services.claim_extractor import extract_claims
 from app.services.evidence_conflict_service import apply_evidence_conflict_review
 from app.services.ollama_service import generate_with_ollama
 from app.services.sufficiency_gateway import evaluate_evidence_sufficiency
-from app.services.vector_store import retrieve_evidence_for_claims
+from app.services.vector_store import retrieve_evidence_for_claims, retrieve_sentence_evidence_for_claims
 
 
 def _format_evidence_snippets(chunks_with_meta: List[dict], max_items: int = 6) -> str:
@@ -75,7 +77,7 @@ def run_ordinary_llm_approach(complaint_text: str) -> ApproachResult:
         used_sufficiency_gateway=False,
         citations=[],
         warnings=["No evidence documents retrieved; output may assume unverified facts."]
-        + ([err] if err else []),
+        + (["Ollama unavailable."] if err else []),
         latency_ms=latency_ms,
         model=OLLAMA_MODEL,
         used_ollama=used_ollama,
@@ -111,7 +113,7 @@ def run_basic_rag_approach(
     if not retrieved_unique:
         warnings.append("No document chunks provided; Basic RAG effectively degraded to raw LLM.")
     if err:
-        warnings.append(err)
+        warnings.append("Ollama unavailable.")
 
     return ApproachResult(
         approach="basic_rag",
@@ -130,84 +132,111 @@ def run_basic_rag_approach(
     )
 
 
-def run_claimguard_approach(
-    complaint_text: str,
-    assessments: List[ClaimAssessment],
-    gateway: GatewaySummary,
-) -> ApproachResult:
-    """Approach 3: Complete ClaimGuard (reliability + NLI + Evidence Sufficiency Gateway -> grounded LLM)."""
-    t0 = time.perf_counter()
+# Ollama may choose ONLY a gateway-compatible next step, never supply factual prose.
+_SAFE_ACTIONS = {
+    "SUFFICIENT": {
+        "documented_request": "Request a fair resolution in writing using the corroborated facts; a human reviewer should confirm the documents and applicable terms.",
+        "review_first": "Have a reviewer confirm the original records before making a documented resolution request.",
+    },
+    "PARTIAL": {
+        "collect_evidence": "Provide the outstanding evidence and rerun verification before drawing a final conclusion.",
+        "conditional_contact": "Contact the seller with the supported facts and ask for written clarification of the unresolved allegations.",
+    },
+    "INSUFFICIENT": {
+        "collect_evidence": "ClaimGuard abstains. Upload the requested corroborating records before rerunning verification.",
+    },
+    "CONTRADICTORY": {
+        "manual_review": "Do not automatically approve or reject this complaint. Reconcile the original records and escalate to manual review.",
+    },
+}
 
-    claim_lines = []
+
+def _verified_citations(assessments: List[ClaimAssessment]) -> List[EvidenceCitation]:
     citations = []
-    for c in assessments:
-        top_ev = c.evidence[0] if c.evidence else None
-        ev_desc = (
-            f"top evidence [{top_ev.document_type}, rel={top_ev.reliability_score:.2f}, "
-            f"nli={top_ev.nli_label} ent={top_ev.entailment_score:.2f} con={top_ev.contradiction_score:.2f}] "
-            f"{top_ev.source_name}" + (f" p.{top_ev.page_number}" if top_ev.page_number else "")
-            if top_ev
-            else "NO MATCHING EVIDENCE"
+    for assessment in assessments:
+        evidence = assessment.evidence
+        if assessment.verdict in {"SUPPORTED", "PARTIALLY_SUPPORTED", "CONTRADICTED"}:
+            support = sorted((e for e in evidence if e.supporting_text),
+                             key=lambda e: e.reliability_score * (0.4 * e.similarity_score + 0.35 * e.entailment_score + 0.25 * e.entity_match_score), reverse=True)
+            conflict = sorted((e for e in evidence if e.contradicting_text),
+                              key=lambda e: e.reliability_score * e.contradiction_score, reverse=True)
+            for role, pool in (("support", support[:1]), ("conflict", conflict[:1])):
+                if role == "conflict" and assessment.verdict != "CONTRADICTED":
+                    continue
+                for item in pool:
+                    citations.append(EvidenceCitation(
+                        citation_id=f"C{len(citations)+1}", claim_id=assessment.claim.claim_id,
+                        role=role, source_name=item.source_name, document_id=item.document_id,
+                        page_number=item.page_number, chunk_id=item.chunk_id, parent_chunk_id=item.parent_chunk_id,
+                        matched_text=item.supporting_text if role == "support" else item.contradicting_text,
+                    ))
+    return citations
+
+
+def _citation_label(citation: EvidenceCitation) -> str:
+    location = f" p.{citation.page_number}" if citation.page_number is not None else ""
+    identity = f" · {citation.document_id}" if citation.document_id else ""
+    return f"[{citation.citation_id}] {citation.source_name}{location}{identity} ({citation.role})"
+
+
+def run_claimguard_approach(
+    complaint_text: str, assessments: List[ClaimAssessment], gateway: GatewaySummary, run_llm: bool = True,
+) -> ApproachResult:
+    """Deterministic facts/citations from the gateway. The optional model can select
+    a safe action ID, not write or override facts, verdicts, policies or citations."""
+    t0 = time.perf_counter()
+    citation_details = _verified_citations(assessments)
+    actions = _SAFE_ACTIONS.get(gateway.decision, _SAFE_ACTIONS["INSUFFICIENT"])
+    chosen = next(iter(actions))
+    used_ollama = False
+    warnings = ["Evidence support is not external authentication of documents."]
+    if run_llm:
+        prompt = json.dumps({
+            "gateway_decision": gateway.decision,
+            "allowed_recommendations": actions,
+            "instruction": "Choose exactly one listed recommendation_id. Return JSON with only that key.",
+        })
+        response, _, called, error = generate_with_ollama(
+            prompt, system_prompt="Return only a JSON object with a recommendation_id from the supplied allowlist.", temperature=0.1
         )
-        claim_lines.append(
-            f"- [{c.claim.claim_id}] {c.verdict} (support={c.support_score:.2f}, "
-            f"conflict_risk={c.contradiction_risk:.2f}): {c.claim.text} | {ev_desc}"
-        )
-        for ev in c.evidence[:2]:
-            citations.append(
-                f"{ev.source_name}" + (f" p.{ev.page_number}" if ev.page_number else "")
-            )
+        if called:
+            try:
+                choice = json.loads(response)
+                if not isinstance(choice, dict) or set(choice) != {"recommendation_id"} or not isinstance(choice["recommendation_id"], str) or choice["recommendation_id"] not in actions:
+                    raise ValueError("Invalid recommendation")
+                chosen = choice["recommendation_id"]
+                used_ollama = True
+            except (ValueError, TypeError):
+                warnings.append("Ollama response rejected; deterministic gateway recommendation used.")
+        elif error:
+            warnings.append("Ollama unavailable; deterministic gateway recommendation used.")
+    else:
+        warnings.append("Ollama skipped; deterministic gateway recommendation used.")
 
-    conflicts_block = (
-        "\n".join(f"- {m}" for m in gateway.detected_conflicts)
-        if gateway.detected_conflicts
-        else "None detected."
+    lines = [f"Gateway decision: {gateway.decision} (score {gateway.sufficiency_score:.2f}). {gateway.rationale}"]
+    lines.append(
+        f"Factual claims: {gateway.supported_claims} supported, {gateway.partially_supported_claims} partially supported, "
+        f"{gateway.unsupported_claims} unsupported, {gateway.contradicted_claims} contradicted."
     )
-    missing_block = (
-        "\n".join(f"- {m}" for m in gateway.missing_evidence)
-        if gateway.missing_evidence
-        else "None."
-    )
-
-    system = (
-        "You are ClaimGuard, a strict evidence-grounded consumer claim verification assistant. "
-        "You MUST obey the Evidence Sufficiency Gateway decision. "
-        "If the decision is INSUFFICIENT, abstain from judging the claim as valid and clearly ask for the missing documents. "
-        "If the decision is CONTRADICTORY, describe reported or detected conflicts and recommend manual review; do not infer fraud or claim that a record is authentic. "
-        "If PARTIAL, give cautious guidance noting what is supported and what is missing. "
-        "If SUFFICIENT, recommend a fair resolution grounded only in the cited verified facts. "
-        "Keep the answer concise (4-6 sentences) and never invent missing dates, amounts, or policies."
-    )
-    prompt = (
-        f"Consumer complaint:\n{complaint_text}\n\n"
-        f"GATEWAY DECISION: {gateway.decision}\n"
-        f"RECOMMENDED ACTION: {gateway.recommended_action}\n"
-        f"Sufficiency Score: {gateway.sufficiency_score:.2f} | Avg Support: {gateway.avg_support_score:.2f} | "
-        f"Avg Reliability: {gateway.avg_reliability_score:.2f} | Max Contradiction Risk: {gateway.max_contradiction_risk:.2f}\n\n"
-        f"Claim-by-claim verification:\n" + "\n".join(claim_lines) + "\n\n"
-        f"Detected Conflicts:\n{conflicts_block}\n\n"
-        f"Missing Evidence Checklist:\n{missing_block}\n\n"
-        "Write ClaimGuard's grounded assessment and recommended resolution:"
-    )
-
-    text, _, used_ollama, err = generate_with_ollama(prompt, system_prompt=system, temperature=0.1)
-    latency_ms = int((time.perf_counter() - t0) * 1000)
-
-    warnings = [err] if err else []
+    if citation_details:
+        for citation in citation_details[:4]:
+            quote = citation.matched_text or ""
+            lines.append(f"{citation.claim_id} · {citation.role}: evidence states “{quote}” [{citation.citation_id}].")
+    if gateway.review_notes:
+        lines.append("Document review: " + "; ".join(gateway.review_notes[:2]))
+    if gateway.missing_evidence:
+        lines.append("Outstanding evidence: " + "; ".join(gateway.missing_evidence[:3]) + ".")
+    lines.append(actions[chosen])
     return ApproachResult(
         approach="claimguard",
         label="Approach 3: Complete ClaimGuard (with Evidence Sufficiency Gateway)",
-        assessment=text if used_ollama else _fallback_narrative("claimguard", gateway),
-        verdict=gateway.decision,
-        used_retrieval=True,
-        used_reliability_scoring=True,
-        used_nli=True,
+        assessment="\n".join(lines), verdict=gateway.decision,
+        used_retrieval=True, used_reliability_scoring=True, used_nli=True,
         used_sufficiency_gateway=True,
-        citations=list(dict.fromkeys(citations)),
-        warnings=warnings,
-        latency_ms=latency_ms,
-        model=OLLAMA_MODEL,
-        used_ollama=used_ollama,
+        citations=[_citation_label(c) for c in citation_details],
+        citation_details=citation_details,
+        warnings=warnings, latency_ms=int((time.perf_counter() - t0) * 1000),
+        model=OLLAMA_MODEL, used_ollama=used_ollama,
     )
 
 
@@ -225,25 +254,32 @@ def compare_all_approaches(
         claim for claim in all_claims
         if claim.claim_type not in {"refund_request", "context"}
     ]
+    if len(claims) > 100:
+        raise ValueError("Complaint contains too many factual clauses; split into separate cases.")
     claim_texts = [claim.text for claim in claims]
 
     if claim_texts:
-        per_claim_evidence, total_indexed = retrieve_evidence_for_claims(
+        basic_evidence, _ = retrieve_evidence_for_claims(
             claims=claim_texts,
             chunks=chunks,
             top_k=top_k,
         )
+        per_claim_evidence, total_indexed = retrieve_sentence_evidence_for_claims(
+            claims=claim_texts, chunks=chunks, top_k=top_k,
+        )
     else:
+        basic_evidence = []
         per_claim_evidence = []
         total_indexed = 0
 
     # Deduplicate retrieved chunks for Approach 2 (Basic RAG)
     seen_ids = set()
     unique_retrieved: List[dict] = []
-    for ev_list in per_claim_evidence:
+    for ev_list in basic_evidence:
         for ev in ev_list:
-            if ev.chunk_id not in seen_ids:
-                seen_ids.add(ev.chunk_id)
+            identity = (ev.document_id, ev.source_name, ev.page_number, ev.chunk_id, ev.text)
+            if identity not in seen_ids:
+                seen_ids.add(identity)
                 unique_retrieved.append(ev.model_dump())
 
     all_doc_types = [c.document_type for c in chunks]
@@ -291,24 +327,20 @@ def compare_all_approaches(
             model=OLLAMA_MODEL,
             used_ollama=False,
         )
-        approach_3 = ApproachResult(
-            approach="claimguard",
-            label="Approach 3: Complete ClaimGuard (with Evidence Sufficiency Gateway)",
-            assessment=_fallback_narrative("claimguard", gateway),
-            verdict=gateway.decision,
-            used_retrieval=True,
-            used_reliability_scoring=True,
-            used_nli=True,
-            used_sufficiency_gateway=True,
-            citations=list(
-                dict.fromkeys(ev.source_name for c in assessments for ev in c.evidence[:2])
-            ),
-            model=OLLAMA_MODEL,
-            used_ollama=False,
-        )
+        approach_3 = run_claimguard_approach(complaint_text, assessments, gateway, run_llm=False)
 
     if review_sources:
-        approach_3.citations = list(dict.fromkeys(approach_3.citations + review_sources))
+        # Independent review groups complete documents; do not falsely
+        # attach an arbitrary sentence/page to a document-level discrepancy.
+        for source in review_sources:
+            item = next((c for c in chunks if (f"{c.source_name} [{c.document_id}]" if c.document_id else c.source_name) == source), None)
+            citation = EvidenceCitation(
+                citation_id=f"C{len(approach_3.citation_details)+1}", role="document_review",
+                source_name=item.source_name if item else source,
+                document_id=item.document_id if item else None,
+            )
+            approach_3.citation_details.append(citation)
+            approach_3.citations.append(_citation_label(citation))
         approach_3.warnings.append(
             "Independent evidence consistency review: reported discrepancies require "
             "manual reconciliation; claim-level scores and counts are unchanged."

@@ -13,6 +13,7 @@ export const generateToken = (user) => {
     },
     env.jwtSecret,
     {
+      algorithm: "HS256",
       expiresIn: env.jwtExpiresIn,
     }
   );

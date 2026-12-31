@@ -30,3 +30,13 @@ GATEWAY_CONTRADICTION_THRESHOLD = float(os.getenv("GATEWAY_CONTRADICTION_THRESHO
 
 VECTOR_STORE_DIR = BASE_DIR / "vector_store"
 VECTOR_STORE_DIR.mkdir(parents=True, exist_ok=True)
+
+# Phase 9A: protect every expensive/document endpoint with a shared service key.
+# Health endpoints remain available for local startup diagnostics.
+AI_SERVICE_KEY = os.getenv("AI_SERVICE_KEY", "")
+MAX_FILE_BYTES = 10 * 1024 * 1024
+MAX_EXPANDED_DOCX_BYTES = 40 * 1024 * 1024
+MAX_DOCUMENT_PAGES = 300
+MAX_DOCUMENT_TEXT_CHARS = 250_000
+MAX_HTTP_BODY_BYTES = 24 * 1024 * 1024
+MAX_CHUNKS = 4000

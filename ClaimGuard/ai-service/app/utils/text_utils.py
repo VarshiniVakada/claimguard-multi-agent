@@ -35,7 +35,7 @@ def split_into_sentences(text: str) -> List[str]:
 
             # Preserve amounts such as Rs. 35000.
             if (
-                re.search(r"\bRs\.$", before, re.IGNORECASE)
+                re.search(r"\b(?:Rs|INR|No|Ref|Inv)\.$", before, re.IGNORECASE)
                 and re.match(r"\d", after)
             ):
                 continue
@@ -60,6 +60,7 @@ def chunk_text(
     document_type: str = "other",
     page_number: Optional[int] = None,
     id_prefix: str = "chunk",
+    document_id: Optional[str] = None,
 ) -> List[TextChunk]:
     """Group sentences into overlapping chunks so evidence context is never cut abruptly."""
     cleaned = clean_text(text)
@@ -72,13 +73,15 @@ def chunk_text(
     current_len = 0
 
     def emit_chunk(parts: List[str]) -> None:
-        chunk_body = " ".join(parts).strip()
+        # Keep normalized line/sentence boundaries for invoice fields and citations.
+        chunk_body = "\n".join(parts).strip()
         if not chunk_body:
             return
         chunks.append(
             TextChunk(
                 chunk_id=f"{id_prefix}_{len(chunks) + 1}",
                 text=chunk_body,
+                document_id=document_id,
                 char_count=len(chunk_body),
                 word_count=len(chunk_body.split()),
                 source_name=source_name,

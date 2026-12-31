@@ -5,7 +5,7 @@ from pydantic import BaseModel, Field
 class HealthResponse(BaseModel):
     success: bool = True
     service: str = "ClaimGuard AI Service"
-    version: str = "0.7.0"
+    version: str = "0.8.0"
     extractors: List[str] = Field(default_factory=lambda: ["pymupdf", "python-docx", "txt"])
     embedding_model: str
     nli_model: str
@@ -15,10 +15,13 @@ class HealthResponse(BaseModel):
 
 class TextChunk(BaseModel):
     chunk_id: str
-    text: str
+    text: str = Field(..., max_length=4000)
+    document_id: Optional[str] = Field(default=None, max_length=128)
+    parent_chunk_id: Optional[str] = None
+    document_order_refs: List[str] = Field(default_factory=list)
     char_count: int
     word_count: int
-    source_name: str
+    source_name: str = Field(..., max_length=512)
     document_type: str = "other"
     page_number: Optional[int] = None
 
@@ -38,14 +41,6 @@ class ExtractionResponse(BaseModel):
     metadata: Dict[str, Any] = Field(default_factory=dict)
 
 
-class ExtractPathRequest(BaseModel):
-    file_path: str = Field(..., description="Absolute path to the uploaded PDF, DOCX, or TXT file")
-    document_type: str = Field(default="other", description="Evidence category tag (invoice, warranty, etc.)")
-    source_name: Optional[str] = Field(default=None, description="Friendly display filename")
-    chunk_size: Optional[int] = Field(default=None, ge=100, le=2000)
-    chunk_overlap: Optional[int] = Field(default=None, ge=0, le=500)
-
-
 # --- Phase 6: Claim Extraction & Semantic Retrieval (FAISS) ---
 
 
@@ -61,10 +56,11 @@ class ExtractedClaim(BaseModel):
     text: str
     claim_type: str = "general"
     entities: ExtractedEntities = Field(default_factory=ExtractedEntities)
+    source_text: Optional[str] = None
 
 
 class ClaimExtractionRequest(BaseModel):
-    complaint_text: str = Field(..., min_length=5)
+    complaint_text: str = Field(..., min_length=5, max_length=10000)
 
 
 class ClaimExtractionResponse(BaseModel):
@@ -76,6 +72,9 @@ class ClaimExtractionResponse(BaseModel):
 
 class RetrievedEvidence(BaseModel):
     chunk_id: str
+    document_id: Optional[str] = None
+    parent_chunk_id: Optional[str] = None
+    document_order_refs: List[str] = Field(default_factory=list)
     text: str
     source_name: str
     document_type: str = "other"
@@ -90,8 +89,8 @@ class ClaimRetrievalResult(BaseModel):
 
 
 class RetrieveRequest(BaseModel):
-    complaint_text: str = Field(..., min_length=5)
-    chunks: List[TextChunk] = Field(..., description="Extracted document chunks to index in FAISS")
+    complaint_text: str = Field(..., min_length=5, max_length=10000)
+    chunks: List[TextChunk] = Field(..., max_length=4000, description="Extracted document chunks to index in FAISS")
     top_k: Optional[int] = Field(default=None, ge=1, le=20)
     persist_index_id: Optional[str] = Field(
         default=None,
@@ -112,8 +111,8 @@ class RetrieveResponse(BaseModel):
 
 
 class NLIPairRequest(BaseModel):
-    evidence: str = Field(..., min_length=3, description="Premise text from a supporting document")
-    claim: str = Field(..., min_length=3, description="Hypothesis statement from the consumer complaint")
+    evidence: str = Field(..., min_length=3, max_length=4000, description="Premise text from a supporting document")
+    claim: str = Field(..., min_length=3, max_length=10000, description="Hypothesis statement from the consumer complaint")
 
 
 class NLIPairResponse(BaseModel):
@@ -127,6 +126,10 @@ class NLIPairResponse(BaseModel):
 
 class AssessedEvidence(BaseModel):
     chunk_id: str
+    document_id: Optional[str] = None
+    parent_chunk_id: Optional[str] = None
+    supporting_text: Optional[str] = None
+    contradicting_text: Optional[str] = None
     text: str
     source_name: str
     document_type: str = "other"
@@ -169,8 +172,21 @@ class GatewaySummary(BaseModel):
     recommended_action: str
     rationale: str
     detected_conflicts: List[str] = Field(default_factory=list)
+    review_notes: List[str] = Field(default_factory=list)
     missing_evidence: List[str] = Field(default_factory=list)
     thresholds: Dict[str, float] = Field(default_factory=dict)
+
+
+class EvidenceCitation(BaseModel):
+    citation_id: str
+    claim_id: Optional[str] = None
+    role: str  # support | conflict | document_review
+    source_name: str
+    document_id: Optional[str] = None
+    page_number: Optional[int] = None
+    chunk_id: Optional[str] = None
+    parent_chunk_id: Optional[str] = None
+    matched_text: Optional[str] = None
 
 
 class ApproachResult(BaseModel):
@@ -183,6 +199,7 @@ class ApproachResult(BaseModel):
     used_nli: bool
     used_sufficiency_gateway: bool
     citations: List[str] = Field(default_factory=list)
+    citation_details: List[EvidenceCitation] = Field(default_factory=list)
     warnings: List[str] = Field(default_factory=list)
     latency_ms: int = 0
     model: str
@@ -190,8 +207,8 @@ class ApproachResult(BaseModel):
 
 
 class CompareRequest(BaseModel):
-    complaint_text: str = Field(..., min_length=10)
-    chunks: List[TextChunk] = Field(default_factory=list)
+    complaint_text: str = Field(..., min_length=10, max_length=10000)
+    chunks: List[TextChunk] = Field(default_factory=list, max_length=4000)
     top_k: Optional[int] = Field(default=None, ge=1, le=20)
     run_llm: bool = Field(
         default=True,
@@ -201,6 +218,7 @@ class CompareRequest(BaseModel):
 
 class CompareResponse(BaseModel):
     success: bool = True
+    pipeline_version: str = "phase-9a-v1"
     total_indexed_chunks: int
     claim_count: int
     gateway: GatewaySummary

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import {
   AlertCircle,
@@ -62,71 +62,98 @@ export default function ClaimDetailPage() {
   // Verification state
   const [runLlm, setRunLlm] = useState(true);
   const [verifying, setVerifying] = useState(false);
+  const [deletingEvidence, setDeletingEvidence] = useState(false);
+  const requestSequence = useRef(0);
+  const currentId = useRef(id);
+  currentId.current = id;
+  const busy = uploading || verifying || deletingEvidence;
 
   const loadClaim = async () => {
+    const sequence = ++requestSequence.current;
     setError("");
     try {
       const res = await api.getClaim(id);
-      setClaim(res.claim);
+      if (currentId.current === id && sequence === requestSequence.current) setClaim(res.claim);
     } catch (err) {
-      setError(err.message || "Could not load claim.");
+      if (currentId.current === id && sequence === requestSequence.current) setError(err.message || "Could not load claim.");
     } finally {
-      setLoading(false);
+      if (currentId.current === id && sequence === requestSequence.current) setLoading(false);
     }
   };
 
   useEffect(() => {
+    setClaim(null);
+    setLoading(true);
+    setNotice("");
+    setUploading(false);
+    setVerifying(false);
+    setDeletingEvidence(false);
     loadClaim();
+    return () => { requestSequence.current++; };
   }, [id]);
 
   const handleUpload = async (e) => {
     e.preventDefault();
-    if (files.length === 0) return;
+    if (busy || files.length === 0) return;
     setError("");
     setNotice("");
     setUploading(true);
     try {
       await api.uploadDocuments(id, { files, documentType: docType, sourceLabel });
+      if (currentId.current !== id) return;
+      setClaim(old => old ? { ...old, latestVerification: null, status: "submitted" } : old);
       setFiles([]);
       setSourceLabel("");
       e.target.reset();
       await loadClaim();
       setNotice("Document(s) uploaded. Re-run verification to include them in the Evidence Sufficiency Gateway.");
     } catch (err) {
-      setError(err.message || "Upload failed.");
+      if (currentId.current === id) setError(err.message || "Upload failed.");
     } finally {
-      setUploading(false);
+      if (currentId.current === id) setUploading(false);
     }
   };
 
   const handleDeleteDoc = async (docId, name) => {
-    if (!window.confirm(`Remove "${name}" from this claim?`)) return;
+    if (busy || !window.confirm(`Remove "${name}" from this claim?`)) return;
     setError("");
+    setDeletingEvidence(true);
     try {
       await api.deleteDocument(id, docId);
+      if (currentId.current !== id) return;
+      setClaim(old => old ? { ...old, latestVerification: null, status: "submitted" } : old);
       await loadClaim();
+      setNotice("Evidence changed. Re-run verification for the current revision.");
     } catch (err) {
-      setError(err.message || "Could not remove document.");
+      if (currentId.current === id) setError(err.message || "Could not remove document.");
+    } finally {
+      if (currentId.current === id) setDeletingEvidence(false);
     }
   };
 
   const handleVerify = async () => {
+    if (busy) return;
     setError("");
     setNotice("");
     setVerifying(true);
     try {
       const res = await api.verifyClaim(id, { topK: 4, runLlm });
-      setClaim(res.claim);
+      if (currentId.current !== id) return;
+      // Refresh server state instead of trusting an older response snapshot.
+      await loadClaim();
       setNotice(res.message);
     } catch (err) {
-      setError(err.message || "Verification failed.");
+      if (currentId.current === id) {
+        await loadClaim();
+        setError(err.message || "Verification failed.");
+      }
     } finally {
-      setVerifying(false);
+      if (currentId.current === id) setVerifying(false);
     }
   };
 
   const handleDeleteClaim = async () => {
-    if (!window.confirm("Permanently delete this claim and all attached files?")) return;
+    if (busy || !window.confirm("Permanently delete this claim and all attached files?")) return;
     try {
       await api.deleteClaim(id);
       navigate("/");
@@ -157,7 +184,8 @@ export default function ClaimDetailPage() {
     );
   }
 
-  const verification = claim.latestVerification;
+  const verification = !busy && claim.latestVerification?.pipelineVersion === "phase-9a-v1" &&
+    claim.latestVerification?.inputRevision === (claim.inputRevision ?? 0) ? claim.latestVerification : null;
   const gateway = verification?.gateway;
   const guidance = verification?.resolutionGuidance;
   const approaches = verification?.approaches;
@@ -181,7 +209,7 @@ export default function ClaimDetailPage() {
           </p>
         </div>
 
-        <button type="button" className="btn btn-danger btn-sm" onClick={handleDeleteClaim}>
+        <button type="button" className="btn btn-danger btn-sm" onClick={handleDeleteClaim} disabled={busy}>
           <Trash2 size={14} /> Delete Claim
         </button>
       </div>
@@ -251,7 +279,7 @@ export default function ClaimDetailPage() {
                 type="checkbox"
                 checked={runLlm}
                 onChange={(e) => setRunLlm(e.target.checked)}
-                disabled={verifying}
+                disabled={busy}
               />
               Run full Ollama (`llama3.2:3b`) 3-approach comparison
             </label>
@@ -260,7 +288,7 @@ export default function ClaimDetailPage() {
               type="button"
               className="btn btn-primary"
               onClick={handleVerify}
-              disabled={verifying}
+              disabled={busy}
             >
               {verifying ? (
                 <>
@@ -300,6 +328,7 @@ export default function ClaimDetailPage() {
                   className="btn btn-danger btn-sm"
                   onClick={() => handleDeleteDoc(doc._id, doc.originalName)}
                   title="Delete document"
+                  disabled={busy}
                 >
                   <Trash2 size={13} />
                 </button>
@@ -343,7 +372,7 @@ export default function ClaimDetailPage() {
                 onChange={(e) => setSourceLabel(e.target.value)}
               />
             </div>
-            <button type="submit" className="btn btn-secondary btn-sm" disabled={uploading || files.length === 0}>
+            <button type="submit" className="btn btn-secondary btn-sm" disabled={busy || files.length === 0}>
               {uploading ? "Uploading..." : "Attach File(s)"}
             </button>
           </form>
@@ -388,6 +417,13 @@ export default function ClaimDetailPage() {
               <ScoreMeter label="Contradiction Risk" value={gateway.max_contradiction_risk} inverse />
             </div>
 
+            {gateway.review_notes?.length > 0 && (
+              <div className="alert alert-warning">
+                <div><strong>Records requiring clarification (not confirmed contradictions)</strong>
+                  <ul>{gateway.review_notes.map((note, i) => <li key={i}>{note}</li>)}</ul>
+                </div>
+              </div>
+            )}
             {gateway.detected_conflicts?.length > 0 && (
               <div className="alert alert-error">
                 <AlertTriangle size={17} style={{ flexShrink: 0, marginTop: 2 }} />
@@ -473,7 +509,19 @@ export default function ClaimDetailPage() {
 
                   <div className="approach-body">{ap.assessment}</div>
 
-                  {ap.citations?.length > 0 && (
+                  {ap.citation_details?.length > 0 ? (
+                    <div style={{ fontSize: "0.78rem", color: "var(--text-secondary)" }}>
+                      <strong>Evidence citations</strong>
+                      {ap.citation_details.map(c => (
+                        <div key={c.citation_id} style={{ marginTop: 8 }}>
+                          <strong>[{c.citation_id}] {c.source_name}</strong> {c.page_number ? `p.${c.page_number}` : ""} · {c.role.replaceAll("_", " ")}
+                          {c.claim_id && <span> · {c.claim_id}</span>}
+                          {c.matched_text && <div style={{ whiteSpace: "pre-wrap" }}>“{c.matched_text}”</div>}
+                          {c.document_id && <small>Evidence ID: {c.document_id}</small>}
+                        </div>
+                      ))}
+                    </div>
+                  ) : ap.citations?.length > 0 && (
                     <div style={{ fontSize: "0.76rem", color: "var(--text-secondary)" }}>
                       <strong>Citations:</strong> {ap.citations.join(", ")}
                     </div>
@@ -481,12 +529,12 @@ export default function ClaimDetailPage() {
 
                   {ap.warnings?.length > 0 && (
                     <div style={{ fontSize: "0.75rem", color: "var(--warning)" }}>
-                      <strong>Note:</strong> {ap.warnings[0]}
+                      <strong>Note:</strong> {ap.warnings.join(" ")}
                     </div>
                   )}
 
                   <div className="approach-footer">
-                    Model: {ap.model} · {ap.used_ollama ? "Live Ollama" : "Deterministic Fallback"}
+                    Model: {ap.model} · {ap.used_ollama ? (ap.approach === "claimguard" ? "Ollama recommendation selection" : "Live Ollama") : "Deterministic / skipped"}
                   </div>
                 </div>
               );
@@ -519,7 +567,7 @@ export default function ClaimDetailPage() {
               )}
 
               {item.evidence?.length > 0 ? (
-                item.evidence.slice(0, 2).map((ev) => (
+                [...item.evidence].sort((a,b) => Number(Boolean(b.contradicting_text || b.supporting_text)) - Number(Boolean(a.contradicting_text || a.supporting_text))).slice(0, 2).map((ev) => (
                   <div
                     key={`${item.claim.claim_id}-${ev.chunk_id}`}
                     className={`evidence-box ${ev.contradiction_score >= 0.55 ? "contra" : ""}`}
@@ -533,7 +581,10 @@ export default function ClaimDetailPage() {
                       <span>Con: {ev.contradiction_score.toFixed(2)}</span>
                       <span>Match: {ev.entity_match_score.toFixed(2)}</span>
                     </div>
-                    <div>{ev.text}</div>
+                    {ev.supporting_text && <div><strong>Supporting passage:</strong> “{ev.supporting_text}”</div>}
+                    {ev.contradicting_text && <div><strong>Conflicting passage:</strong> “{ev.contradicting_text}”</div>}
+                    {!ev.supporting_text && !ev.contradicting_text && <div>Retrieved context (not verified support): {ev.text}</div>}
+                    <small>{ev.document_id ? `Evidence ID: ${ev.document_id} · ` : ""}{ev.authenticity_status === "SYNTHETIC_TEST_DATA" ? "Synthetic test data" : "Authenticity unverified"}</small>
                   </div>
                 ))
               ) : (

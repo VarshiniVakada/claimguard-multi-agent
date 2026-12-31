@@ -11,6 +11,8 @@ ORDER_ID_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
+LABELED_ORDER_PATTERN = re.compile(r"\border\s+(?:id|number|reference|ref)\s*[:#]?\s+([A-Z0-9][A-Z0-9_-]*\d[A-Z0-9_-]*)\b", re.I)
+
 AMOUNT_PATTERN = re.compile(
     r"(?:INR|Rs\.?|\u20B9|\$|USD)\s*"
     r"\d[\d,]*(?:\.\d{1,2})?",
@@ -18,7 +20,7 @@ AMOUNT_PATTERN = re.compile(
 )
 
 DATE_PATTERN = re.compile(
-    r"\b(?:\d{1,2}\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{4}"
+    r"\b(?:\d{1,2}[-\s]+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)[-\s]+\d{4}"
     r"|\d{4}-\d{2}-\d{2}"
     r"|\d{1,2}/\d{1,2}/\d{2,4})\b",
     re.IGNORECASE,
@@ -46,14 +48,14 @@ DEFECT_TERMS = [
 REQUEST_PATTERN = re.compile(
     r"^(?:(?:i|we)\s+(?:(?:am|are)\s+(?:requesting|seeking|asking for)"
     r"|(?:request|want|seek|demand|would like|ask for))\b"
-    r"|please\s+(?:provide|arrange|issue|refund|replace|repair|consider|review|investigate)\b)",
+    r"|please\s+(?:provide|arrange|issue|refund|replace|repair|consider|review|investigate|help)\b)",
     re.IGNORECASE,
 )
 
 RESOLUTION_KEYWORDS = [
     "refund", "replacement", "repair", "reimburse", "money back",
     "compensation", "return", "review", "investigation", "investigate",
-    "assistance", "resolution",
+    "assistance", "resolution", "help",
 ]
 
 # Procedural introductions are context, not factual allegations.
@@ -99,6 +101,9 @@ def extract_entities(text: str) -> ExtractedEntities:
             value = match.group("identifier")
         if value not in order_ids:
             order_ids.append(value)
+    for raw_id in LABELED_ORDER_PATTERN.findall(cleaned):
+        if raw_id not in order_ids:
+            order_ids.append(raw_id)
     amounts = list(dict.fromkeys(m.strip() for m in AMOUNT_PATTERN.findall(cleaned)))
     dates = list(dict.fromkeys(m.strip() for m in DATE_PATTERN.findall(cleaned)))
     lower = cleaned.lower()
@@ -138,6 +143,66 @@ def _classify_claim(sentence: str) -> str:
     return best_type
 
 
+
+# Deliberately conservative coordinated-clause decomposition. Preserve attributed
+# allegations ("seller said ...") and conditional clauses rather than inventing facts.
+_COORDINATE = re.compile(r"\s*[,]?\s+\b(?:and|but|while|however)\b\s*[,]?\s+", re.I)
+_PREDICATE = re.compile(
+    r"^(?:(?:had|has|have|came with|was|were|is|are|stopped|failed|malfunctioned|"
+    r"broke|became|developed|showed|appeared|did not|does not|has not|"
+    r"contacted|called|emailed|messaged|reported|submitted|sent|requested|"
+    r"refused|rejected|denied|paid|purchased|bought|delivered|received|was charged)\b)", re.I
+)
+# Subject can include a specific product/model or a named seller, but not a
+# complete prior predicate. Exclude quotations and attribution to avoid changing scope.
+_SUBJECT_PREDICATE = re.compile(
+    r"^(?P<subject>[^.!?;,]+?)\s+(?P<predicate>"
+    r"had\b|has\b|have\b|came with\b|was\b|were\b|is\b|are\b|stopped\b|failed\b|"
+    r"malfunctioned\b|broke\b|became\b|developed\b|showed\b|appeared\b|did not\b|"
+    r"does not\b|contacted\b|called\b|emailed\b|messaged\b|reported\b|submitted\b|"
+    r"sent\b|requested\b|refused\b|rejected\b|denied\b|paid\b|purchased\b|bought\b|"
+    r"delivered\b|received\b)(?=\s|[.!?]|$)", re.I
+)
+_ATTRIBUTED = re.compile(r"\b(?:said|stated|claimed|alleged|told|according to|if|unless|whether)\b", re.I)
+_INITIAL_DATE = re.compile(r"^on\s+(?:" + DATE_PATTERN.pattern.replace(r"\b", "") + r")\s*,?\s+", re.I)
+
+
+def _standalone_clause(text: str) -> bool:
+    match = _SUBJECT_PREDICATE.match(text)
+    return bool(match and len(match.group("subject").split()) <= 14)
+
+
+def _subject_of(text: str) -> str | None:
+    # A leading event date is owned by that event, not necessarily by a later clause.
+    text = _INITIAL_DATE.sub("", text)
+    match = _SUBJECT_PREDICATE.match(text)
+    if not match or len(match.group("subject").split()) > 14:
+        return None
+    return match.group("subject").strip()
+
+
+def _split_coordinate(sentence: str) -> list[str]:
+    for boundary in _COORDINATE.finditer(sentence):
+        left = sentence[:boundary.start()].strip().rstrip(".!?")
+        right = sentence[boundary.end():].strip().rstrip(".!?")
+        if not left or not right or _ATTRIBUTED.search(left):
+            continue
+        subject = _subject_of(left)
+        if not subject:
+            continue
+        if _PREDICATE.match(right):
+            right = f"{subject} {right}"
+        elif not _standalone_clause(right):
+            continue  # Lists, product names, date ranges, and noun phrases.
+        elif re.match(r"^it\s+", right, re.I) and subject.lower() not in {"i", "we", "you", "they", "he", "she", "it"}:
+            right = re.sub(r"^it\b", lambda _: subject, right, count=1, flags=re.I)
+        # Keep scope of explicit negation/attribution. A shared subject is
+        # copied, but dates/amounts in a prior predicate are never invented.
+        if _ATTRIBUTED.search(right) and not re.search(r"\b(?:rejected|refused|denied)\b", right, re.I):
+            continue
+        return _split_coordinate(left + ".") + _split_coordinate(right + ".")
+    return [sentence]
+
 def _decompose_claim(sentence: str) -> List[str]:
     """Split clear compound statements without treating requests as facts."""
     # Semicolons are explicit clause boundaries. Keep the original when
@@ -163,7 +228,7 @@ def _decompose_claim(sentence: str) -> List[str]:
 
     match = WARRANTY_CONCESSION_PATTERN.fullmatch(sentence.strip())
     if not match:
-        return [sentence]
+        return _split_coordinate(sentence)
 
     main = match.group("main").strip().rstrip(".!?")
     warranty = match.group("warranty").strip()
@@ -173,7 +238,9 @@ def _decompose_claim(sentence: str) -> List[str]:
         return [sentence]
 
     # Preserve the original warranty qualifier (valid, expired, etc.).
-    return [f"{main}.", f"The product had {warranty}."]
+    # Rejection subjects often identify the seller, not the product.
+    # Preserve the exact warranty phrase without assigning it to that seller.
+    return _split_coordinate(f"{main}.") + [f"The product had {warranty}."]
 
 
 def extract_claims(complaint_text: str) -> List[ExtractedClaim]:
@@ -184,7 +251,7 @@ def extract_claims(complaint_text: str) -> List[ExtractedClaim]:
 
     for sentence in sentences:
         for atomic_sentence in _decompose_claim(sentence):
-            if len(atomic_sentence.split()) < 4:
+            if len(atomic_sentence.split()) < 2:
                 continue
 
             claims.append(
@@ -193,6 +260,7 @@ def extract_claims(complaint_text: str) -> List[ExtractedClaim]:
                     text=atomic_sentence,
                     claim_type=_classify_claim(atomic_sentence),
                     entities=extract_entities(atomic_sentence),
+                    source_text=sentence,
                 )
             )
 
@@ -203,6 +271,7 @@ def extract_claims(complaint_text: str) -> List[ExtractedClaim]:
                 text=cleaned,
                 claim_type=_classify_claim(cleaned),
                 entities=extract_entities(cleaned),
+                source_text=cleaned,
             )
         )
 

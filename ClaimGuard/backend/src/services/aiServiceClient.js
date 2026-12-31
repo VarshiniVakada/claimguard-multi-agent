@@ -6,43 +6,38 @@ const buildAiError = (message, statusCode = 502) => {
   return err;
 };
 
-const postJson = async (path, payload, timeoutMs = 60000) => {
-  const url = `${env.aiServiceUrl.replace(/\/+$/, "")}${path}`;
+import { readStoredEvidence, validateEvidenceBytes } from "./evidenceFiles.js";
+import pathModule from "node:path";
+
+const post = async (route, body, timeoutMs, isMultipart = false) => {
+  if (env.aiServiceKey.length < 32) throw buildAiError("AI service authentication is not configured.", 503);
+  const url = `${env.aiServiceUrl.replace(/\/+$/, "")}${route}`;
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
-
   try {
+    const headers = { "X-ClaimGuard-Service-Key": env.aiServiceKey };
+    if (!isMultipart) headers["Content-Type"] = "application/json";
     const res = await fetch(url, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(payload),
-      signal: controller.signal,
+      method: "POST", headers, body: isMultipart ? body : JSON.stringify(body), signal: controller.signal,
+      redirect: "error",
     });
-
-    const data = await res.json().catch(() => ({}));
+    const data = await res.json().catch(() => null);
     if (!res.ok) {
-      throw buildAiError(
-        data.detail || `AI service returned HTTP ${res.status} on ${path}.`,
-        res.status >= 400 && res.status < 500 ? res.status : 502
-      );
+      if ([400, 413, 422].includes(res.status)) {
+        throw buildAiError("AI service rejected the evidence or input. Check format and size.", 400);
+      }
+      throw buildAiError("AI service could not complete the request.", 502);
     }
+    if (!data || data.success !== true) throw buildAiError("Invalid AI service response.", 502);
     return data;
   } catch (err) {
-    if (err.name === "AbortError") {
-      throw buildAiError(
-        `AI service timed out after ${Math.round(timeoutMs / 1000)}s on ${path}.`,
-        504
-      );
-    }
+    if (err.name === "AbortError") throw buildAiError("AI service request timed out.", 504);
     if (err.statusCode) throw err;
-    throw buildAiError(
-      `Could not reach the ClaimGuard AI service at ${env.aiServiceUrl}. Ensure FastAPI is running on port 8000.`,
-      503
-    );
-  } finally {
-    clearTimeout(timer);
-  }
+    throw buildAiError("Could not reach the ClaimGuard AI service. Ensure FastAPI is running.", 503);
+  } finally { clearTimeout(timer); }
 };
+
+const postJson = (route, payload, timeout = 60000) => post(route, payload, timeout);
 
 export const checkAiServiceHealth = async () => {
   const url = `${env.aiServiceUrl.replace(/\/+$/, "")}/health`;
@@ -68,16 +63,24 @@ export const checkAiServiceHealth = async () => {
   }
 };
 
-export const extractDocumentByPath = async ({ filePath, documentType, sourceName }) => {
-  return postJson(
-    "/api/extract-path",
-    {
-      file_path: filePath,
-      document_type: documentType || "other",
-      source_name: sourceName,
-    },
-    30000
-  );
+// Only the stored evidence basename chosen by Multer is accepted. The AI
+// service receives bytes, never a path to arbitrary local files.
+export const extractStoredDocument = async ({ storedName, documentType, sourceName, documentId }) => {
+  const bytes = await readStoredEvidence(storedName);
+  const ext = validateEvidenceBytes(bytes, sourceName);
+  if (ext !== pathModule.extname(storedName).toLowerCase()) {
+    throw buildAiError("Evidence type mismatch.", 400);
+  }
+  const form = new FormData();
+  form.append("file", new Blob([bytes]), sourceName);
+  form.append("document_type", documentType || "other");
+  form.append("document_id", String(documentId));
+  const extracted = await post("/api/extract", form, 30000, true);
+  if (!Array.isArray(extracted.chunks) || typeof extracted.full_text !== "string" ||
+      extracted.chunks.some((chunk) => chunk.document_id !== String(documentId))) {
+    throw buildAiError("AI service returned invalid evidence provenance.", 502);
+  }
+  return extracted;
 };
 
 export const compareClaimApproaches = async ({
@@ -94,6 +97,6 @@ export const compareClaimApproaches = async ({
       top_k: topK,
       run_llm: runLlm,
     },
-    240000
+    420000
   );
 };

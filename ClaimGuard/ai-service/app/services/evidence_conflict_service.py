@@ -95,9 +95,10 @@ def contradiction_in_scope(claim_text: str, premise: str) -> bool:
     Genuine report-related denials remain eligible for NLI verification.
     Direct factual allegations keep the existing NLI and numeric checks.
     """
-    if _REPORT_CLAIM.match(claim_text.strip()):
-        return bool(_REPORT_PREMISE.search(premise))
-    return True
+    from app.services.evidence_scope import topic_aligns
+    if _REPORT_CLAIM.match(claim_text.strip()) and not _REPORT_PREMISE.search(premise):
+        return False
+    return topic_aligns(claim_text, premise)
 
 
 def _stated_amounts(pattern: re.Pattern, text: str) -> set[tuple[str, Decimal]]:
@@ -156,7 +157,8 @@ def _linked_records(complaint_text: str, chunks: Iterable[TextChunk]) -> dict[st
     by_source: dict[str, list[str]] = defaultdict(list)
     for chunk in chunks:
         if chunk.text and chunk.source_name:
-            by_source[chunk.source_name].append(chunk.text.strip())
+            label = f"{chunk.source_name} [{chunk.document_id}]" if chunk.document_id else chunk.source_name
+            by_source[label].append(chunk.text.strip())
 
     by_order: dict[str, dict[str, str]] = defaultdict(dict)
     all_refs: set[str] = set()
@@ -177,16 +179,17 @@ def _linked_records(complaint_text: str, chunks: Iterable[TextChunk]) -> dict[st
     return {}
 
 
-def find_evidence_conflicts(
+def _find_review_findings(
     complaint_text: str, chunks: Iterable[TextChunk]
-) -> tuple[list[str], list[str]]:
+) -> tuple[list[str], list[str], list[str]]:
     """Return review reasons and sources; never infer fraud or truth."""
     reasons: list[str] = []
     sources: list[str] = []
+    notes: list[str] = []
     for ref, records in _linked_records(complaint_text, chunks).items():
-        def add(message: str, involved: list[str]) -> None:
+        def add(message: str, involved: list[str], *, review_only: bool = False) -> None:
             names = list(dict.fromkeys(involved))
-            reasons.append(
+            (notes if review_only else reasons).append(
                 f"[Evidence review] Order {ref}: {message} Sources: {', '.join(names)}."
             )
             sources.extend(names)
@@ -209,7 +212,7 @@ def find_evidence_conflicts(
                 "A seller record reports a completed refund, but a payment record reports "
                 "no corresponding credit. Reconcile transaction references and statement dates; "
                 "a processing delay may account for the difference.",
-                refund_done + refund_absent,
+                refund_done + refund_absent, review_only=True,
             )
 
         delivered = _sources_matching(records, _DELIVERED)
@@ -218,7 +221,7 @@ def find_evidence_conflicts(
             add(
                 "A record reports delivery while a receiving or delivery record reports "
                 "non-receipt. Check the delivery event and proof of receipt.",
-                delivered + not_received,
+                delivered + not_received, review_only=True,
             )
 
 
@@ -236,7 +239,7 @@ def find_evidence_conflicts(
                         f"The document reports different invoice and payment-ledger "
                         f"amounts ({curr_a} {value_a} vs {curr_b} {value_b}). "
                         "Reconcile the amounts, including any fees or adjustments.",
-                        [source],
+                        [source], review_only=True,
                     )
 
             # A difference between invoice date and delivery date is normal.
@@ -276,32 +279,39 @@ def find_evidence_conflicts(
                         [source_a, source_b],
                     )
 
-    return list(dict.fromkeys(reasons)), list(dict.fromkeys(sources))
+    return list(dict.fromkeys(reasons)), list(dict.fromkeys(notes)), list(dict.fromkeys(sources))
+
+
+def find_evidence_conflicts(complaint_text: str, chunks: Iterable[TextChunk]) -> tuple[list[str], list[str]]:
+    """Retained helper interface; return explicit conflicts plus reconciliation notes."""
+    conflicts, notes, sources = _find_review_findings(complaint_text, chunks)
+    return conflicts + notes, sources
 
 
 def apply_evidence_conflict_review(
     complaint_text: str, chunks: Iterable[TextChunk], gateway: GatewaySummary
 ) -> tuple[GatewaySummary, list[str]]:
-    """Add a separate review rule, preserving the claim/NLI scores and counts."""
-    reasons, sources = find_evidence_conflicts(complaint_text, chunks)
-    if not reasons:
+    """Escalate explicit same-record discrepancies; ambiguous event/role
+    differences are review notes, not automatic contradictions."""
+    reasons, notes, sources = _find_review_findings(complaint_text, chunks)
+    if not reasons and not notes:
         return gateway, []
-
-    clarification = (
-        "Obtain the original linked records and reconcile the reported discrepancies "
-        "before deciding which evidence is correct."
-    )
+    clarification = "Obtain the original linked records and reconcile the reported discrepancies before deciding which evidence is correct."
+    decision = gateway.decision
+    action = gateway.recommended_action
+    if reasons:
+        decision, action = "CONTRADICTORY", "ESCALATE_MANUAL_REVIEW"
+    elif gateway.decision == "SUFFICIENT":
+        decision, action = "PARTIAL", "CONDITIONAL_RESOLUTION"
     rationale = (
-        gateway.rationale + " Independent document consistency review found a reported "
-        "or observed discrepancy for the linked order. Manual review is required; "
-        "the numerical claim-level NLI and sufficiency scores are unchanged. "
-        "This does not establish fraud or prove that either record is true."
+        gateway.rationale + " Independent document consistency review requires clarification. "
+        "Numerical claim-level NLI and sufficiency scores are unchanged. "
+        "A review note is not a contradiction; neither finding establishes fraud or document authenticity."
     )
     updated = gateway.model_copy(update={
-        "decision": "CONTRADICTORY",
-        "recommended_action": "ESCALATE_MANUAL_REVIEW",
-        "rationale": rationale,
+        "decision": decision, "recommended_action": action, "rationale": rationale,
         "detected_conflicts": list(dict.fromkeys(gateway.detected_conflicts + reasons)),
+        "review_notes": list(dict.fromkeys(gateway.review_notes + notes)),
         "missing_evidence": list(dict.fromkeys(gateway.missing_evidence + [clarification])),
     })
     return updated, sources

@@ -15,8 +15,7 @@ router.get("/", (req, res) => {
     environment: env.nodeEnv,
     timestamp: new Date().toISOString(),
     uptimeSeconds: Math.round(process.uptime()),
-    database: db,
-    aiServiceUrl: env.aiServiceUrl,
+    database: { status: db.status },
   });
 });
 
@@ -25,7 +24,8 @@ router.get("/ai", async (_req, res) => {
   const aiStatus = await checkAiServiceHealth();
   res.status(aiStatus.online ? 200 : 503).json({
     success: aiStatus.online,
-    ...aiStatus,
+    online: aiStatus.online,
+    version: aiStatus.details?.version || null,
   });
 });
 
