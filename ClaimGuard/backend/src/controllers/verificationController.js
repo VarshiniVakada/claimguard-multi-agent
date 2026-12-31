@@ -1,5 +1,5 @@
 import crypto from "node:crypto";
-import { verifiedAgentTrace } from "../services/agentTrace.js";
+import { verifiedAgentTrace, ARCHITECTURE_VERSION, ADAPTIVE_ARCHITECTURE_VERSION } from "../services/agentTrace.js";
 import Claim from "../models/Claim.js";
 import EvidenceDocument from "../models/Document.js";
 import {
@@ -65,8 +65,10 @@ export const verifyClaim = async (req, res, next) => {
     previousStatus = currentVerification(snapshot) ? (GATEWAY_TO_CLAIM_STATUS[snapshot.latestVerification.gateway?.decision] || "submitted") : "submitted";
     const topK = req.body?.topK ?? 4;
     const runLlm = req.body?.runLlm ?? true;
-    if (!Number.isInteger(topK) || topK < 1 || topK > 10 || typeof runLlm !== "boolean") {
-      throw Object.assign(new Error("topK must be an integer 1–10; runLlm must be boolean."), { statusCode: 400 });
+    const workflowMode = req.body?.workflowMode ?? "adaptive";
+    if (!Number.isInteger(topK) || topK < 1 || topK > 10 || typeof runLlm !== "boolean" ||
+        !["adaptive", "sequential"].includes(workflowMode)) {
+      throw Object.assign(new Error("topK must be an integer 1–10; runLlm must be boolean; workflowMode must be adaptive or sequential."), { statusCode: 400 });
     }
     runId = crypto.randomUUID();
     const started = await Claim.findOneAndUpdate({
@@ -106,7 +108,7 @@ export const verifyClaim = async (req, res, next) => {
         throw Object.assign(new Error("Too much extracted evidence for one verification. Narrow the documents."), { statusCode: 400 });
     }
 
-    const aiResult = await compareClaimApproaches({ complaintText: snapshot.complaintText, chunks: allChunks, topK, runLlm });
+    const aiResult = await compareClaimApproaches({ complaintText: snapshot.complaintText, chunks: allChunks, topK, runLlm, workflowMode });
     const gatewayDecision = aiResult.gateway?.decision;
     const actionKey = aiResult.gateway?.recommended_action;
     const expectedActions = {
@@ -117,8 +119,15 @@ export const verifyClaim = async (req, res, next) => {
         expectedActions[gatewayDecision] !== actionKey || !Array.isArray(aiResult.claim_assessments)) {
       throw Object.assign(new Error("AI service returned an invalid or incompatible verification result."), { statusCode: 502 });
     }
+    const execution = verifiedAgentTrace(aiResult);
+    // Explicitly selected experiments must not silently run a different mode.
+    // Requests from older clients without the new field remain compatible.
+    if (req.body?.workflowMode != null &&
+        execution.architectureVersion !== (workflowMode === "adaptive" ? ADAPTIVE_ARCHITECTURE_VERSION : ARCHITECTURE_VERSION)) {
+      throw Object.assign(new Error("AI service did not execute the requested workflow mode. Restart the updated AI service."), { statusCode: 502 });
+    }
     const verificationRecord = {
-      ...verifiedAgentTrace(aiResult),
+      ...execution,
       pipelineVersion: PIPELINE_VERSION, inputRevision: revisionOf(snapshot),
       verifiedAt: new Date().toISOString(), runLlm, topK, documentsProcessed: docs.length,
       totalIndexedChunks: aiResult.total_indexed_chunks ?? allChunks.length,

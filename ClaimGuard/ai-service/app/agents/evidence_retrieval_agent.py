@@ -24,9 +24,13 @@ class EvidenceRetrievalAgent(BaseAgent[EvidenceRetrievalInput, EvidenceRetrieval
         if not texts:
             return EvidenceRetrievalOutput(per_claim=[], basic_unique=[], total_indexed_chunks=0)
         try:
-            basic, _ = self.basic_retrieve(
-                claims=texts, chunks=request.chunks, top_k=request.top_k,
-            )
+            # Retry is full ClaimGuard only. The initial Basic RAG input
+            # and its original top-k remain frozen for comparison.
+            basic = [[] for _ in texts]
+            if request.mode == "initial":
+                basic, _ = self.basic_retrieve(
+                    claims=texts, chunks=request.chunks, top_k=request.top_k,
+                )
             full, total = self.sentence_retrieve(
                 claims=texts, chunks=request.chunks, top_k=request.top_k,
             )

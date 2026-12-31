@@ -43,6 +43,7 @@ def compare_approaches_endpoint(payload: CompareRequest):
             chunks=payload.chunks,
             top_k=top_k,
             run_llm=payload.run_llm,
+            workflow_mode=payload.workflow_mode,
         )
     except ValueError as exc:
         raise HTTPException(status_code=400, detail="Invalid or oversized verification input.") from exc

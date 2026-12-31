@@ -149,6 +149,17 @@ def _aggregate_chunk_nli(
             "supporting_text": support_text, "contradicting_text": conflict_text}
 
 
+def claim_verdict(support_score: float, contradiction_risk: float) -> str:
+    """Phase 9A claim-level decision thresholds, also used for evidence unions."""
+    if contradiction_risk >= GATEWAY_CONTRADICTION_THRESHOLD:
+        return "CONTRADICTED"
+    if support_score >= 0.45:
+        return "SUPPORTED"
+    if support_score >= 0.25:
+        return "PARTIALLY_SUPPORTED"
+    return "UNSUPPORTED"
+
+
 def assess_claim_evidence(
     claims: List[ExtractedClaim],
     per_claim_evidence: List[List[RetrievedEvidence]],
@@ -281,14 +292,7 @@ def assess_claim_evidence(
             contradiction_risk = 0.0
             best_reliability = 0.0
 
-        if contradiction_risk >= GATEWAY_CONTRADICTION_THRESHOLD:
-            verdict = "CONTRADICTED"
-        elif support_score >= 0.45:
-            verdict = "SUPPORTED"
-        elif support_score >= 0.25:
-            verdict = "PARTIALLY_SUPPORTED"
-        else:
-            verdict = "UNSUPPORTED"
+        verdict = claim_verdict(support_score, contradiction_risk)
 
         claim_assessments.append(
             ClaimAssessment(

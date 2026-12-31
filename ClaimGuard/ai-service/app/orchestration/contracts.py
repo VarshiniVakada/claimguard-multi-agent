@@ -3,6 +3,8 @@
 Documents and claims are data, not executable instructions. No agent can
 dispatch another agent or change the gateway policy.
 """
+from typing import Literal
+
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from app.models.schemas import (
@@ -36,6 +38,7 @@ class EvidenceRetrievalInput(Message):
     claims: list[ExtractedClaim] = Field(max_length=100)
     chunks: list[TextChunk] = Field(max_length=4000)
     top_k: int = Field(ge=1, le=20)
+    mode: Literal["initial", "retry"] = "initial"
 
 
 class ClaimEvidence(Message):
@@ -60,6 +63,7 @@ class EvidenceVerificationInput(Message):
     claims: list[ExtractedClaim]
     retrieved: list[ClaimEvidence]
     chunks: list[TextChunk]
+    review_documents: bool = True
 
     @model_validator(mode="after")
     def aligned_claim_ids(self):

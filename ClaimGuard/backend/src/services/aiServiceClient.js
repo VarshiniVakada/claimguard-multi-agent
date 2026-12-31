@@ -88,6 +88,7 @@ export const compareClaimApproaches = async ({
   chunks,
   topK = 4,
   runLlm = true,
+  workflowMode = "adaptive",
 }) => {
   return postJson(
     "/api/verify/compare",
@@ -96,6 +97,7 @@ export const compareClaimApproaches = async ({
       chunks: chunks || [],
       top_k: topK,
       run_llm: runLlm,
+      workflow_mode: workflowMode,
     },
     420000
   );

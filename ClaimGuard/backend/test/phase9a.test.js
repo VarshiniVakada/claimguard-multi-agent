@@ -319,3 +319,69 @@ test("document deletion detaches the matching claim reference before cleanup", a
   assert.equal(r.status, 200);
   assert.equal((await r.json()).inputRevision, 3);
 });
+
+test("invalid workflow mode rejected before starting verification", async ctx => {
+  stubAuth(ctx);
+  const start = ctx.mock.method(Claim, "findOneAndUpdate", async () => { throw Error("must not start"); });
+  const response = await nativeFetch(`${url}/api/claims/${CLAIM}/verify`, {
+    method: "POST", headers: { ...authHeaders(), "Content-Type":"application/json" },
+    body: JSON.stringify({ runLlm: false, workflowMode: "unbounded" }),
+  });
+  assert.equal(response.status, 400);
+  assert.equal(start.mock.callCount(), 0);
+});
+
+test("explicit adaptive mode is forwarded and a valid trace is revision guarded", async ctx => {
+  stubAuth(ctx, snapshot({ inputRevision: 9 }));
+  ctx.mock.method(EvidenceDocument, "find", async () => []);
+  let runId, calls = 0;
+  const agentTrace = {
+    run_id: "b".repeat(32), total_latency_ms: 4,
+    stages: ["claim_analysis","evidence_retrieval","evidence_verification","decision_recommendation"]
+      .map(agent => ({ agent, status: "completed", latency_ms: 1 })),
+    routing: { retry_limit: 1, retry_attempts: 0, initial_support_gaps: 1, remaining_support_gaps: 1,
+      target_claim_ids: [], retry_top_k: 0, new_spans: 0, reverified_claims: 0, stop_reason: "no_evidence" },
+  };
+  ctx.mock.method(Claim, "findOneAndUpdate", async (filter, update) => {
+    if (++calls === 1) {
+      runId = update.$set.verificationRunId;
+      return snapshot({ inputRevision: 9, ...update.$set });
+    }
+    assert.equal(filter.verificationRunId, runId);
+    assert.equal(filter.inputRevision, 9);
+    assert.equal(update.$set.latestVerification.architectureVersion, "phase-9c-v1");
+    assert.deepEqual(update.$set.latestVerification.agentTrace, agentTrace);
+    return snapshot({ inputRevision: 9, ...update.$set });
+  });
+  ctx.mock.method(global, "fetch", async (_address, options) => {
+    assert.equal(JSON.parse(options.body).workflow_mode, "adaptive");
+    return new Response(JSON.stringify({ ...aiResult, architecture_version: "phase-9c-v1",
+      claim_assessments: [{ claim: { claim_id:"claim_1" }, verdict:"UNSUPPORTED" }], agent_trace: agentTrace }), { status:200 });
+  });
+  const response = await nativeFetch(`${url}/api/claims/${CLAIM}/verify`, {
+    method:"POST",headers:{ ...authHeaders(),"Content-Type":"application/json" },
+    body:JSON.stringify({runLlm:false,workflowMode:"adaptive"}),
+  });
+  assert.equal(response.status,200);
+  assert.deepEqual((await response.json()).claim.latestVerification.agentTrace,agentTrace);
+  assert.equal(calls,2);
+});
+
+test("explicit sequential selection cannot silently save a differently versioned result", async ctx => {
+  stubAuth(ctx, snapshot({ inputRevision: 9 }));
+  ctx.mock.method(EvidenceDocument, "find", async () => []);
+  const start = ctx.mock.method(Claim, "findOneAndUpdate", async (_filter,update) =>
+    snapshot({ inputRevision:9,...update.$set }));
+  const reset = ctx.mock.method(Claim,"updateOne",async()=>({matchedCount:1}));
+  ctx.mock.method(global,"fetch",async(_address,options)=>{
+    assert.equal(JSON.parse(options.body).workflow_mode,"sequential");
+    return new Response(JSON.stringify(aiResult),{status:200}); // legacy response, no architecture
+  });
+  const response=await nativeFetch(`${url}/api/claims/${CLAIM}/verify`,{
+    method:"POST",headers:{...authHeaders(),"Content-Type":"application/json"},
+    body:JSON.stringify({runLlm:false,workflowMode:"sequential"}),
+  });
+  assert.equal(response.status,502);
+  assert.equal(start.mock.callCount(),1);
+  assert.equal(reset.mock.callCount(),1);
+});

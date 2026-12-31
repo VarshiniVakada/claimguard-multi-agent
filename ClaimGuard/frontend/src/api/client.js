@@ -66,10 +66,10 @@ export const api = {
     request(`/claims/${claimId}/documents/${docId}`, { method: "DELETE" }),
 
   // Verification & 3-Approach Comparison
-  verifyClaim: (claimId, { topK = 4, runLlm = true } = {}) =>
+  verifyClaim: (claimId, { topK = 4, runLlm = true, workflowMode = "adaptive" } = {}) =>
     request(`/claims/${claimId}/verify`, {
       method: "POST",
-      body: { topK, runLlm },
+      body: { topK, runLlm, workflowMode },
     }),
   getVerification: (claimId) => request(`/claims/${claimId}/verification`),
 };

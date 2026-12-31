@@ -61,6 +61,7 @@ export default function ClaimDetailPage() {
 
   // Verification state
   const [runLlm, setRunLlm] = useState(true);
+  const [adaptive, setAdaptive] = useState(true);
   const [verifying, setVerifying] = useState(false);
   const [deletingEvidence, setDeletingEvidence] = useState(false);
   const requestSequence = useRef(0);
@@ -137,7 +138,7 @@ export default function ClaimDetailPage() {
     setNotice("");
     setVerifying(true);
     try {
-      const res = await api.verifyClaim(id, { topK: 4, runLlm });
+      const res = await api.verifyClaim(id, { topK: 4, runLlm, workflowMode: adaptive ? "adaptive" : "sequential" });
       if (currentId.current !== id) return;
       // Refresh server state instead of trusting an older response snapshot.
       await loadClaim();
@@ -282,6 +283,11 @@ export default function ClaimDetailPage() {
                 disabled={busy}
               />
               Run full Ollama (`llama3.2:3b`) 3-approach comparison
+            </label>
+            <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: "0.86rem", fontWeight: 600, cursor: "pointer" }}>
+              <input type="checkbox" checked={adaptive} disabled={busy}
+                onChange={(e) => setAdaptive(e.target.checked)} />
+              Adaptive evidence search (max 1 retry)
             </label>
 
             <button
@@ -471,27 +477,62 @@ export default function ClaimDetailPage() {
             </div>
           </section>
 
-          {verification.architectureVersion === "phase-9b-v1" && verification.agentTrace?.stages?.length === 4 && (
+          {["phase-9b-v1", "phase-9c-v1"].includes(verification.architectureVersion) &&
+            verification.agentTrace?.stages?.length >= 4 && (
             <section className="card" style={{ marginTop: 16 }}>
               <details open>
                 <summary style={{ cursor: "pointer", fontWeight: 700 }}>
-                  Four-agent verification workflow · {Math.round(verification.agentTrace.total_latency_ms)} ms
+                  {verification.architectureVersion === "phase-9c-v1" ? "Adaptive" : "Sequential"} four-agent workflow
+                  {" · "}{Math.round(verification.agentTrace.total_latency_ms)} ms
                 </summary>
+                {verification.agentTrace.routing && (() => {
+                  const route = verification.agentTrace.routing;
+                  const reasons = {
+                    no_factual_claims: "No factual claims to search.",
+                    no_evidence: "No attached evidence spans are available to search.",
+                    all_claims_supported: "All factual claims have claim-level support; no retry needed.",
+                    conflict_detected: "Conflict detected; skip retries and follow manual-review guidance.",
+                    record_review_required: "Existing record discrepancies require clarification, not another search.",
+                    search_exhausted: "No eligible unexamined spans within the retrieval budget.",
+                    retry_no_new_spans: "Expanded search found no new spans; no repeat NLI performed.",
+                    retry_completed: "Expanded search resolved the claim-level support gaps.",
+                    retry_budget_exhausted: "Retry budget reached; follow the gateway's missing-evidence guidance.",
+                    retry_conflict_detected: "New conflicting evidence found; follow manual-review guidance.",
+                  };
+                  return (
+                    <div style={{ marginTop: 12, padding: 12, background: "var(--primary-soft)", borderRadius: 8 }}>
+                      <strong>{reasons[route.stop_reason]}</strong>
+                      <div style={{ marginTop: 6, fontSize: "0.84rem" }}>
+                        Retries: {route.retry_attempts}/{route.retry_limit}
+                        {" · "}Support gaps before/after: {route.initial_support_gaps} / {route.remaining_support_gaps}
+                        {" · "}New spans examined: {route.new_spans}
+                      </div>
+                      {route.retry_attempts > 0 && (
+                        <div style={{ marginTop: 6, fontSize: "0.84rem" }}>
+                          Targeted: {route.target_claim_ids.join(", ")}
+                          {" · "}Expanded top-k: {route.retry_top_k}
+                          {" · "}Claims with new assessments: {route.reverified_claims}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })()}
                 <ol style={{ margin: "12px 0", paddingLeft: 22 }}>
-                  {verification.agentTrace.stages.map((stage) => (
-                    <li key={stage.agent} style={{ margin: "8px 0" }}>
+                  {verification.agentTrace.stages.map((stage, index) => (
+                    <li key={`${stage.agent}-${index}`} style={{ margin: "8px 0" }}>
                       <strong>{({
                         claim_analysis: "Claim Analysis Agent",
                         evidence_retrieval: "Evidence Retrieval Agent",
                         evidence_verification: "Evidence Verification Agent",
                         decision_recommendation: "Decision & Recommendation Agent",
                       })[stage.agent]}</strong>
+                      {index >= 3 && stage.agent !== "decision_recommendation" ? " (feedback pass)" : ""}
                       {" — "}Completed · {stage.latency_ms} ms
                     </li>
                   ))}
                 </ol>
                 <p className="subtitle">
-                  Fixed Python orchestrator; baseline LLM generations are outside this trace.
+                  Four agents; the Python orchestrator controls routing. Baseline LLM generations are outside this trace.
                   Completion records execution, not the authenticity of evidence.
                 </p>
               </details>

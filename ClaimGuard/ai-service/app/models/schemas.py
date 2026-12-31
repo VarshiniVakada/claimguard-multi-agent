@@ -5,8 +5,8 @@ from pydantic import BaseModel, Field
 class HealthResponse(BaseModel):
     success: bool = True
     service: str = "ClaimGuard AI Service"
-    version: str = "0.9.0"
-    architecture_version: str = "phase-9b-v1"
+    version: str = "0.9.1"
+    architecture_version: str = "phase-9c-v1"
     extractors: List[str] = Field(default_factory=lambda: ["pymupdf", "python-docx", "txt"])
     embedding_model: str
     nli_model: str
@@ -211,6 +211,7 @@ class CompareRequest(BaseModel):
     complaint_text: str = Field(..., min_length=10, max_length=10000)
     chunks: List[TextChunk] = Field(default_factory=list, max_length=4000)
     top_k: Optional[int] = Field(default=None, ge=1, le=20)
+    workflow_mode: Literal["adaptive", "sequential"] = "adaptive"
     run_llm: bool = Field(
         default=True,
         description="Set false to evaluate only retrieval, NLI, and Evidence Sufficiency Gateway rapidly",
@@ -226,10 +227,30 @@ class AgentTraceStep(BaseModel):
     latency_ms: int = Field(ge=0)
 
 
+RoutingStopReason = Literal[
+    "no_factual_claims", "no_evidence", "all_claims_supported", "conflict_detected",
+    "record_review_required", "search_exhausted", "retry_no_new_spans",
+    "retry_completed", "retry_budget_exhausted", "retry_conflict_detected",
+]
+
+
+class AdaptiveRoutingTrace(BaseModel):
+    retry_limit: Literal[1] = 1
+    retry_attempts: int = Field(ge=0, le=1)
+    initial_support_gaps: int = Field(ge=0, le=100)
+    remaining_support_gaps: int = Field(ge=0, le=100)
+    target_claim_ids: List[str] = Field(default_factory=list, max_length=10)
+    retry_top_k: int = Field(ge=0, le=20)
+    new_spans: int = Field(ge=0, le=80)
+    reverified_claims: int = Field(ge=0, le=10)
+    stop_reason: RoutingStopReason
+
+
 class AgentTrace(BaseModel):
     run_id: str
     stages: List[AgentTraceStep]
     total_latency_ms: int = Field(ge=0)
+    routing: Optional[AdaptiveRoutingTrace] = None
 
 
 class CompareResponse(BaseModel):

@@ -18,7 +18,7 @@ class EvidenceVerificationAgent(BaseAgent[EvidenceVerificationInput, EvidenceVer
             request.claims, [row.evidence for row in request.retrieved],
         )
         review = ReviewFindings()
-        if request.claims:
+        if request.claims and request.review_documents:
             reasons, notes, sources = find_review_findings(
                 request.complaint_text, request.chunks,
             )

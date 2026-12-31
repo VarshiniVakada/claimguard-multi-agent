@@ -16,7 +16,7 @@ from app.agents.evidence_retrieval_agent import EvidenceRetrievalAgent
 from app.agents.evidence_verification_agent import EvidenceVerificationAgent
 from app.agents.decision_recommendation_agent import DecisionRecommendationAgent
 from app.orchestration.agent_orchestrator import AgentOrchestrator
-from app.orchestration.workflow_state import ARCHITECTURE_VERSION
+from app.orchestration.workflow_state import ARCHITECTURE_VERSION, ADAPTIVE_ARCHITECTURE_VERSION
 from app.services.ollama_service import generate_with_ollama
 from app.services.vector_store import retrieve_evidence_for_claims, retrieve_sentence_evidence_for_claims
 
@@ -248,15 +248,18 @@ def compare_all_approaches(
     chunks: List[TextChunk],
     top_k: int = DEFAULT_TOP_K,
     run_llm: bool = True,
+    workflow_mode: str = "sequential",
 ) -> CompareResponse:
-    """Compare unchanged baselines with the four-agent ClaimGuard workflow."""
+    """Keep the research caller default sequential; the HTTP API defaults adaptive."""
+    if workflow_mode not in {"sequential", "adaptive"}:
+        raise ValueError("Unknown workflow mode.")
     orchestrator = AgentOrchestrator(
         ClaimAnalysisAgent(),
         EvidenceRetrievalAgent(retrieve_evidence_for_claims, retrieve_sentence_evidence_for_claims),
         EvidenceVerificationAgent(),
         DecisionRecommendationAgent(run_claimguard_approach, _citation_label),
     )
-    workflow = orchestrator.run(complaint_text, chunks, top_k, run_llm)
+    workflow = orchestrator.run(complaint_text, chunks, top_k, run_llm, adaptive=workflow_mode == "adaptive")
     unique_retrieved = [ev.model_dump() for ev in workflow.retrieval.basic_unique]
 
     # The baselines are comparison harnesses, not agents. They do not receive
@@ -292,7 +295,7 @@ def compare_all_approaches(
         )
 
     return CompareResponse(
-        architecture_version=ARCHITECTURE_VERSION,
+        architecture_version=ADAPTIVE_ARCHITECTURE_VERSION if workflow_mode == "adaptive" else ARCHITECTURE_VERSION,
         agent_trace=workflow.trace,
         total_indexed_chunks=workflow.retrieval.total_indexed_chunks,
         claim_count=len(workflow.analysis.claims),
